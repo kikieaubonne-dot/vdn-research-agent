@@ -1,27 +1,52 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-11-28T07:51:32+00:00",
-  "finished": "2026-11-28T07:52:11+00:00",
+  "started": "2026-11-28T16:54:25+00:00",
+  "finished": "2026-11-28T16:55:18+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "Keyframe tutorial",
+      "query": "viewmodel animation step by step implementation tutorial code",
+      "topic": "fp_hands",
+      "depth": 1,
+      "origin": "relance_lacune",
+      "status": "done",
+      "created": 0,
+      "rejected": 8,
+      "duplicates": 3,
+      "fetched": 8,
+      "notes": [],
+      "followups": []
+    },
+    {
+      "query": "animation priority blending settings",
       "topic": "blender_animation",
       "depth": 1,
       "origin": "relance",
       "status": "done",
-      "created": 3,
-      "rejected": 5,
+      "created": 4,
+      "rejected": 4,
       "duplicates": 3,
       "fetched": 8,
       "notes": [
         {
-          "id": "vdn-bd4862e0125e",
-          "path": "knowledge/animation/bd4862e0125e-tutorials.md",
+          "id": "vdn-6a920079c07d",
+          "path": "knowledge/animation/6a920079c07d-setting-the-priority-to-action-isn-t-stopping-my-a.md",
           "status": "candidat",
           "topic": "blender_animation",
-          "query": "Keyframe tutorial",
-          "url": "https://create.roblox.com/docs/avatar/tutorials",
+          "query": "animation priority blending settings",
+          "url": "https://devforum.roblox.com/t/3067476",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune etape exploitable"
+          ]
+        },
+        {
+          "id": "vdn-568688d300f3",
+          "path": "knowledge/animation/568688d300f3-crash-when-setting-animation-priority.md",
+          "status": "candidat",
+          "topic": "blender_animation",
+          "query": "animation priority blending settings",
+          "url": "https://devforum.roblox.com/t/421600",
           "missing": [
             "aucun parametre chiffre dans la source",
             "aucune limite Roblox citee",
@@ -29,119 +54,113 @@
           ]
         },
         {
-          "id": "vdn-53c44795646f",
-          "path": "knowledge/animation/53c44795646f-start-learning-with-tutorials.md",
-          "status": "documente",
+          "id": "vdn-d5938ec1ff40",
+          "path": "knowledge/animation/d5938ec1ff40-setting-moon-animation-priority.md",
+          "status": "candidat",
           "topic": "blender_animation",
-          "query": "Keyframe tutorial",
-          "url": "https://create.roblox.com/docs/tutorials",
+          "query": "animation priority blending settings",
+          "url": "https://devforum.roblox.com/t/1896822",
           "missing": [
             "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee"
+            "aucune limite Roblox citee",
+            "aucune etape exploitable"
           ]
         },
         {
-          "id": "vdn-b13f0888058c",
-          "path": "knowledge/animation/b13f0888058c-any-good-tutorial-to-make-realistic-trees.md",
-          "status": "documente",
+          "id": "vdn-05f8cbcbe632",
+          "path": "knowledge/animation/05f8cbcbe632-setting-animation-priority-doesn-t-do-anything.md",
+          "status": "candidat",
           "topic": "blender_animation",
-          "query": "Keyframe tutorial",
-          "url": "https://devforum.roblox.com/t/551742",
+          "query": "animation priority blending settings",
+          "url": "https://devforum.roblox.com/t/26639",
           "missing": [
-            "aucun parametre chiffre dans la source"
+            "aucune limite Roblox citee",
+            "aucune etape exploitable"
           ]
         }
       ],
       "followups": [
         {
-          "query": "Keyframe tutorial step by step implementation tutorial code",
-          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-          "topic": "blender_animation"
-        },
-        {
-          "query": "Keyframe tutorial Roblox Studio implementation compatibility",
+          "query": "animation priority blending settings Roblox Studio implementation compatibility",
           "reason": "compatibilite Roblox non etablie",
           "topic": "blender_animation"
         }
       ]
     },
     {
-      "query": "arms Motor6D viewmodel step by step implementation tutorial code",
-      "topic": "fp_hands",
+      "query": "crouch sprint stamina Roblox Studio implementation compatibility",
+      "topic": "movement",
       "depth": 1,
       "origin": "relance_lacune",
       "status": "done",
       "created": 1,
       "rejected": 7,
-      "duplicates": 1,
+      "duplicates": 0,
       "fetched": 8,
       "notes": [
         {
-          "id": "vdn-cce01531011d",
-          "path": "knowledge/animation/cce01531011d-animating-fps-viewmodel-arms.md",
+          "id": "vdn-c709010a06d9",
+          "path": "knowledge/gameplay/c709010a06d9-k7oky-ucsourcecharacter-a-behavioural-replica-of-c.md",
           "status": "candidat",
-          "topic": "fp_hands",
-          "query": "arms Motor6D viewmodel step by step implementation tutorial code",
-          "url": "https://devforum.roblox.com/t/1122319",
+          "topic": "movement",
+          "query": "crouch sprint stamina Roblox Studio implementation compatibility",
+          "url": "https://github.com/k7oky/ucsourcecharacter",
           "missing": [
             "aucun parametre chiffre dans la source",
-            "aucune etape exploitable"
+            "aucune limite Roblox citee"
           ]
         }
       ],
       "followups": [
         {
-          "query": "arms Motor6D viewmodel settings",
-          "reason": "lacune : aucun parametre chiffre dans la source (vdn-cce01531011d)",
-          "topic": "fp_hands"
+          "query": "crouch sprint stamina settings",
+          "reason": "lacune : aucun parametre chiffre dans la source (vdn-c709010a06d9)",
+          "topic": "movement"
         }
       ]
     },
     {
-      "query": "terrain heightmap import step by step implementation tutorial code",
-      "topic": "terrain",
+      "query": "MicroProfiler rendering tutorial",
+      "topic": "performance",
       "depth": 1,
-      "origin": "relance_lacune",
+      "origin": "relance",
       "status": "done",
       "created": 1,
-      "rejected": 1,
-      "duplicates": 10,
-      "fetched": 2,
+      "rejected": 7,
+      "duplicates": 3,
+      "fetched": 8,
       "notes": [
         {
-          "id": "vdn-c354c7432bf0",
-          "path": "knowledge/terrain/c354c7432bf0-how-i-can-import-massive-map-with-heightmap.md",
-          "status": "candidat",
-          "topic": "terrain",
-          "query": "terrain heightmap import step by step implementation tutorial code",
-          "url": "https://devforum.roblox.com/t/1020579",
+          "id": "vdn-9da37f93da9f",
+          "path": "knowledge/performance/9da37f93da9f-vertex-painting-and-rendering-in-blender-tutorial.md",
+          "status": "documente",
+          "topic": "performance",
+          "query": "MicroProfiler rendering tutorial",
+          "url": "https://devforum.roblox.com/t/254998",
           "missing": [
             "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee",
-            "aucune etape exploitable"
+            "aucune limite Roblox citee"
           ]
         }
       ],
-      "followups": []
-    },
-    {
-      "query": "crouch sprint stamina step by step implementation tutorial code",
-      "topic": "movement",
-      "depth": 1,
-      "origin": "relance_lacune",
-      "status": "done",
-      "created": 0,
-      "rejected": 8,
-      "duplicates": 1,
-      "fetched": 8,
-      "notes": [],
-      "followups": []
+      "followups": [
+        {
+          "query": "MicroProfiler rendering tutorial settings",
+          "reason": "lacune : aucun parametre chiffre dans la source (vdn-9da37f93da9f)",
+          "topic": "performance"
+        },
+        {
+          "query": "MicroProfiler rendering tutorial Roblox Studio implementation compatibility",
+          "reason": "compatibilite Roblox non etablie",
+          "topic": "performance"
+        }
+      ]
     }
   ],
-  "created": 5,
-  "fetched": 26,
-  "rejected": 21,
-  "followups_added": 3,
+  "created": 6,
+  "fetched": 32,
+  "rejected": 26,
+  "followups_added": 4,
   "seeded": 0,
   "recovered": 0,
   "errors": [],
@@ -150,40 +169,40 @@
     "counts": {
       "pending": 91,
       "running": 0,
-      "done": 154,
+      "done": 158,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
       "date": "2026-11-28",
-      "items": 4,
-      "fetch": 26
+      "items": 8,
+      "fetch": 58
     },
     "next": [
       {
-        "query": "viewmodel animation step by step implementation tutorial code",
+        "query": "viewmodel animation Roblox Studio implementation compatibility",
         "topic": "fp_hands",
         "priority": 7.5,
         "depth": 1,
         "origin": "relance_lacune"
       },
       {
-        "query": "animation priority blending settings",
+        "query": "animation priority blending tutorial",
         "topic": "blender_animation",
         "priority": 7.5,
         "depth": 1,
         "origin": "relance"
       },
       {
-        "query": "crouch sprint stamina Roblox Studio implementation compatibility",
-        "topic": "movement",
+        "query": "MicroProfiler rendering settings",
+        "topic": "performance",
         "priority": 7.5,
         "depth": 1,
-        "origin": "relance_lacune"
+        "origin": "relance"
       },
       {
-        "query": "MicroProfiler rendering tutorial",
-        "topic": "performance",
+        "query": "Humanoid WalkSpeed smoothing settings",
+        "topic": "movement",
         "priority": 7.5,
         "depth": 1,
         "origin": "relance"

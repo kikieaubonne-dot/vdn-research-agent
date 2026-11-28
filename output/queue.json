@@ -5036,11 +5036,23 @@
       "depth": 1,
       "parent": "54fe7778a47312b7",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-22T23:38:04+00:00",
-      "updated": "2026-11-22T23:38:04+00:00",
-      "result": null
+      "updated": "2026-11-28T16:54:39+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 0,
+        "rejected": 8,
+        "duplicates": 3,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1795884865.6597884,
+      "finished_ts": 1795884879.2075732
     },
     "86af1786f7bc1c83": {
       "key": "86af1786f7bc1c83",
@@ -5066,11 +5078,30 @@
       "depth": 1,
       "parent": "618a5caa07ac3daf",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-c8713a79ef8e)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-23T07:42:30+00:00",
-      "updated": "2026-11-23T07:42:30+00:00",
-      "result": null
+      "updated": "2026-11-28T16:54:52+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 4,
+        "rejected": 4,
+        "duplicates": 3,
+        "updated": 0,
+        "notes": [
+          "vdn-6a920079c07d",
+          "vdn-568688d300f3",
+          "vdn-d5938ec1ff40",
+          "vdn-05f8cbcbe632"
+        ],
+        "followups": [
+          "animation priority blending settings Roblox Studio implementation compatibility"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1795884879.2166548,
+      "finished_ts": 1795884892.4491026
     },
     "d879de82bba4aa7a": {
       "key": "d879de82bba4aa7a",
@@ -5184,11 +5215,27 @@
       "depth": 1,
       "parent": "9a7dbdf69f016311",
       "reason": "compatibilite Roblox non etablie",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-24T04:51:13+00:00",
-      "updated": "2026-11-24T04:51:13+00:00",
-      "result": null
+      "updated": "2026-11-28T16:55:05+00:00",
+      "result": {
+        "returned": 9,
+        "fetched": 8,
+        "created": 1,
+        "rejected": 7,
+        "duplicates": 0,
+        "updated": 0,
+        "notes": [
+          "vdn-c709010a06d9"
+        ],
+        "followups": [
+          "crouch sprint stamina settings"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1795884892.466562,
+      "finished_ts": 1795884905.3734276
     },
     "73196a8361f8fc3e": {
       "key": "73196a8361f8fc3e",
@@ -5304,11 +5351,28 @@
       "depth": 1,
       "parent": "a731a4bdaf945fb2",
       "reason": "lacune : aucune etape exploitable (vdn-3b5c7e612d30)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-25T00:47:04+00:00",
-      "updated": "2026-11-25T00:47:04+00:00",
-      "result": null
+      "updated": "2026-11-28T16:55:18+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 1,
+        "rejected": 7,
+        "duplicates": 3,
+        "updated": 0,
+        "notes": [
+          "vdn-9da37f93da9f"
+        ],
+        "followups": [
+          "MicroProfiler rendering tutorial settings",
+          "MicroProfiler rendering tutorial Roblox Studio implementation compatibility"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1795884905.3818839,
+      "finished_ts": 1795884918.4503615
     },
     "f6e829dbefb32840": {
       "key": "f6e829dbefb32840",
@@ -6074,11 +6138,71 @@
       "created": "2026-11-28T07:51:56+00:00",
       "updated": "2026-11-28T07:51:56+00:00",
       "result": null
+    },
+    "88b7e9e3a4715b10": {
+      "key": "88b7e9e3a4715b10",
+      "topic": "blender_animation",
+      "query": "animation priority blending settings Roblox Studio implementation compatibility",
+      "priority": 7.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "1e270d01f7a791c4",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-11-28T16:54:52+00:00",
+      "updated": "2026-11-28T16:54:52+00:00",
+      "result": null
+    },
+    "9d2f05845a565bd0": {
+      "key": "9d2f05845a565bd0",
+      "topic": "movement",
+      "query": "crouch sprint stamina settings",
+      "priority": 7.0,
+      "origin": "relance",
+      "depth": 2,
+      "parent": "4c599817396ee7e3",
+      "reason": "lacune : aucun parametre chiffre dans la source (vdn-c709010a06d9)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-11-28T16:55:05+00:00",
+      "updated": "2026-11-28T16:55:05+00:00",
+      "result": null
+    },
+    "93044933a454980c": {
+      "key": "93044933a454980c",
+      "topic": "performance",
+      "query": "MicroProfiler rendering tutorial settings",
+      "priority": 7.0,
+      "origin": "relance",
+      "depth": 2,
+      "parent": "20b46bff02a68b97",
+      "reason": "lacune : aucun parametre chiffre dans la source (vdn-9da37f93da9f)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-11-28T16:55:18+00:00",
+      "updated": "2026-11-28T16:55:18+00:00",
+      "result": null
+    },
+    "26b6c7af7bd01586": {
+      "key": "26b6c7af7bd01586",
+      "topic": "performance",
+      "query": "MicroProfiler rendering tutorial Roblox Studio implementation compatibility",
+      "priority": 7.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "20b46bff02a68b97",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-11-28T16:55:18+00:00",
+      "updated": "2026-11-28T16:55:18+00:00",
+      "result": null
     }
   },
   "daily": {
     "date": "2026-11-28",
-    "items": 4,
-    "fetch": 26
+    "items": 8,
+    "fetch": 58
   }
 }

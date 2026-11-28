@@ -1259,6 +1259,30 @@
   "https://devforum.roblox.com/t/1020579": {
    "id": "vdn-c354c7432bf0",
    "path": "knowledge/terrain/c354c7432bf0-how-i-can-import-massive-map-with-heightmap.md"
+  },
+  "https://devforum.roblox.com/t/3067476": {
+   "id": "vdn-6a920079c07d",
+   "path": "knowledge/animation/6a920079c07d-setting-the-priority-to-action-isn-t-stopping-my-a.md"
+  },
+  "https://devforum.roblox.com/t/421600": {
+   "id": "vdn-568688d300f3",
+   "path": "knowledge/animation/568688d300f3-crash-when-setting-animation-priority.md"
+  },
+  "https://devforum.roblox.com/t/1896822": {
+   "id": "vdn-d5938ec1ff40",
+   "path": "knowledge/animation/d5938ec1ff40-setting-moon-animation-priority.md"
+  },
+  "https://devforum.roblox.com/t/26639": {
+   "id": "vdn-05f8cbcbe632",
+   "path": "knowledge/animation/05f8cbcbe632-setting-animation-priority-doesn-t-do-anything.md"
+  },
+  "https://github.com/k7oky/ucsourcecharacter": {
+   "id": "vdn-c709010a06d9",
+   "path": "knowledge/gameplay/c709010a06d9-k7oky-ucsourcecharacter-a-behavioural-replica-of-c.md"
+  },
+  "https://devforum.roblox.com/t/254998": {
+   "id": "vdn-9da37f93da9f",
+   "path": "knowledge/performance/9da37f93da9f-vertex-painting-and-rendering-in-blender-tutorial.md"
   }
  },
  "fingerprints": {
@@ -2682,6 +2706,48 @@
   "23a89c533d8176be": "vdn-cce01531011d",
   "298c8b77cfd36fd6": "vdn-cce01531011d",
   "9daf9a41b49b309e": "vdn-c354c7432bf0",
-  "ae8f5b70ebb43a92": "vdn-f111a03b775d"
+  "ae8f5b70ebb43a92": "vdn-f111a03b775d",
+  "c22f2215124d5d69": "vdn-932ced3f9c1e",
+  "e882bfb8124260e6": "vdn-6a920079c07d",
+  "e1460846fa9eab51": "vdn-6a920079c07d",
+  "ea2ca6e9c1c40a91": "vdn-6a920079c07d",
+  "1d27a885b4009e21": "vdn-6a920079c07d",
+  "7770b0601a878e09": "vdn-6a920079c07d",
+  "f491d9880ef4e3a1": "vdn-6a920079c07d",
+  "1d8196baa4b4650d": "vdn-568688d300f3",
+  "a86a7ddf7fd95aed": "vdn-d5938ec1ff40",
+  "a78672bd5f2b1e65": "vdn-05f8cbcbe632",
+  "c0f34ed22ec5ca18": "vdn-1437590a4b14",
+  "67c779df31173a1c": "vdn-1437590a4b14",
+  "a1dabc1c0a9286a8": "vdn-1437590a4b14",
+  "653752eed52756e4": "vdn-1437590a4b14",
+  "592a5af60f7bd914": "vdn-1437590a4b14",
+  "b5c760007bd01451": "vdn-1437590a4b14",
+  "fe91f89245724f34": "vdn-1437590a4b14",
+  "0414cbf155a583b4": "vdn-1437590a4b14",
+  "80e26119c1c736ee": "vdn-5e9ac2c033e9",
+  "ce0d7b8a9bacb0ab": "vdn-c709010a06d9",
+  "698f75821dc797cb": "vdn-c709010a06d9",
+  "f5f5e6745d4e7f09": "vdn-c709010a06d9",
+  "605d66fe3c3d815f": "vdn-c709010a06d9",
+  "64ed643956bbb6ed": "vdn-c709010a06d9",
+  "e270bfabcb603831": "vdn-c709010a06d9",
+  "0db7609bf9e20578": "vdn-c709010a06d9",
+  "8f6a5f9aabf70bb9": "vdn-c709010a06d9",
+  "2e304d0d35f905ba": "vdn-9da37f93da9f",
+  "1b6050fdfe87a24c": "vdn-9da37f93da9f",
+  "2e01f1e77ccc0a93": "vdn-9da37f93da9f",
+  "c050bc2ba3d44048": "vdn-9da37f93da9f",
+  "eed8a9b23bb5c43a": "vdn-9da37f93da9f",
+  "638e092a9aaf66d1": "vdn-4730588719d6",
+  "016a6aca663f30c1": "vdn-c370fb44ef0d",
+  "b26de97443d53359": "vdn-c370fb44ef0d",
+  "13a15636a26bf64b": "vdn-c370fb44ef0d",
+  "e86de3934c953665": "vdn-c370fb44ef0d",
+  "98442df17da020bc": "vdn-c370fb44ef0d",
+  "a1194902fea4c782": "vdn-c370fb44ef0d",
+  "b98e572e8bfa2ed2": "vdn-c370fb44ef0d",
+  "2dbae5d5e2388e31": "vdn-c370fb44ef0d",
+  "3e77ca81e2f938f1": "vdn-8dfd7b0262db"
  }
 }

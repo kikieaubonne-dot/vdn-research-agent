@@ -22,7 +22,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/6b1aec16f010-how-to-export-from-blender-with-color|How to export from blender with color?]] — niv. 2 · conf. faible — « I was wondering how I can color a mesh in blender with multiple colors, and be able to import it into roblox studio. »
 - [[animation/b69331a599eb-how-to-export-textures-from-blender|How to export textures from blender?]] — niv. 2 · conf. faible — « He doesn’t have roblox studio so I have to export the textures. »
 
-## Candidat (30)
+## Candidat (34)
 
 - [[animation/31039f3b0285-class-keyframe|Class: Keyframe]] — niv. 1 · conf. faible — « [Keyframe](/docs/reference/engine/classes/Keyframe.md) names can be set in the Roblox Animation Editor when »
 - [[animation/30313273c7d0-class-keyframesequence|Class: KeyframeSequence]] — niv. 1 · conf. faible — « - **Property `Loop`** (`boolean`): Determines whether the animation stored in this AnimationClip is »
@@ -31,6 +31,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/0a9d12ab6395-export-animations|Export animations]] — niv. 1 · conf. faible — « To use the animation, it will need to be exported from the animation editor to the Roblox platform. »
 - [[animation/a1e8285a8e0c-is-it-possible-to-set-animation-priority-in-moon-a|Is it possible to set animation priority in moon animator?]] — niv. 1 · conf. faible — « So just asking if I can set animation priority in it »
 - [[animation/c4ec9a89a5d5-next-steps|Next steps]] — niv. 1 · conf. faible — « - [Animation lesson](/docs/en-us/tutorials/curriculums/animator.md) — Learn how to **create keyframes for various poses**, then loop them in… »
+- [[animation/05f8cbcbe632-setting-animation-priority-doesn-t-do-anything|Setting Animation Priority doesn't do anything]] — niv. 1 · conf. faible — « > AT = workspace.Humanoid:LoadAnimation(workspace.Animation) »
 - [[animation/fb9fb728a09f-setting-the-animation-priority-of-a-single-keyfram|Setting the animation priority of a single keyframe]] — niv. 1 · conf. faible — « Thus, is there a way to set the animation priority of a single keyframe (e.g. »
 - [[animation/bd4862e0125e-tutorials|Tutorials]] — niv. 1 · conf. faible — « [<h5>Import into Studio</h5>](/docs/en-us/art/accessories/creating-rigid/importing.md) »
 - [[animation/0b316a523626-work-with-the-animation-editor|Work with the Animation Editor]] — niv. 1 · conf. faible — « description: "Explains how to work with the Animation Editor to create a custom animation." »
@@ -38,6 +39,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/d2d2f8df3bea-animation-editor-messing-up-on-import|Animation Editor messing up on import]] — niv. 2 · conf. faible — « The weird thing is that it plays fine in online mode, but hitting Play in the animator looks different (making me assume the import is faili… »
 - [[animation/e5c1be2df836-blender-export-failed|Blender export failed]] — niv. 2 · conf. faible — « That’s probably because your character model is far away from the center point in Studio—to fix this, import the model again and go to the t… »
 - [[traversal/8650ce849d209e7acff7-building-a-parkour-system-cuz-i-m-bored-devlo|Building a parkour system cuz i'm bored(devlog)]] — niv. 2 · conf. faible
+- [[animation/568688d300f3-crash-when-setting-animation-priority|Crash when setting animation priority]] — niv. 2 · conf. faible — « Or are you seeing this also happen if you tried to change priority in the beta animation editor or manually via script? »
 - [[animation/b57f0f16fbeb-create-animations-from-keyframesequences-in-live-g|Create Animations from KeyframeSequences in live games]] — niv. 2 · conf. faible — « As of now, we have to manually publish each change to an Animation because there are no automated alternatives. »
 - [[traversal/968a46a8b1f239345201-creating-an-advanced-ledge-climbing-system|Creating an advanced ledge climbing system]] — niv. 2 · conf. faible
 - [[animation/c8713a79ef8e-how-can-i-change-the-animation-priority-inside-of|How can I change the animation priority inside of Moon Animator?]] — niv. 2 · conf. faible — « How can I change the animation priority inside of Moon Animator? »
@@ -49,6 +51,8 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/8d7fe56a4e24-import-option-for-marketplace-animations-in-animat|Import option for Marketplace animations in Animation Editor]] — niv. 2 · conf. faible — « Please add a quick asset “Import” feature under the “Export” button. »
 - [[animation/6099c3899f79-model-animation-tutorial-blender-and-studio|Model Animation Tutorial ( Blender and Studio )]] — niv. 2 · conf. faible — « Joints are the bones, basically what you will use to animate your characters. »
 - [[animation/56c111b389f7-problem-with-animation-for-right-hand-only|Problem with animation for right hand only]] — niv. 2 · conf. faible — « When I create my Idle animation for my Pistol, this issue is occurring: »
+- [[animation/d5938ec1ff40-setting-moon-animation-priority|Setting Moon Animation Priority]] — niv. 2 · conf. faible — « I’m new in moon animator so i want to know how i can export my animation wit a certain priority if someone knows please make me know »
+- [[animation/6a920079c07d-setting-the-priority-to-action-isn-t-stopping-my-a|Setting the priority to action isn't stopping my animation from blending]] — niv. 2 · conf. faible — « I already tried setting the priority of my animation to action, but it did nothing. »
 - [[animation/25c3adc09550-you-can-no-longer-import-by-animation-id-in-the-ed|You can no longer import by Animation ID in the editor.]] — niv. 2 · conf. faible — « You can no longer import by Animation ID in the editor. »
 - [[animation/1f830f8d303a-jim-kroovy-mr-mannequins-tools-install-the-latest|Jim-Kroovy/mr_mannequins_tools — Install the latest release for intuitive Blender imports and easy Unreal exports!]] — niv. 3 · conf. faible — « Alongside the core Manny and Quinn import/export workflow, you'll find tools for: »
 - [[animation/cbba47158be6-pherakki-blender-tools-for-dscs-this-repository-pr|Pherakki/Blender-Tools-for-DSCS — This repository provides a work-in-progress addon for Blender 2.8 that can (to some degree) import model files from the PC ver]] — niv. 3 · conf. faible — « This repository provides a work-in-progress addon for Blender 2.8 that can (to some degree) import model files from the PC version of Digimo… »

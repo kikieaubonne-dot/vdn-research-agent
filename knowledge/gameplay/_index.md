@@ -8,7 +8,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[gameplay/0e2647f71d95-custom-characters|Custom characters]] — niv. 1 · conf. moyenne — « You can import custom meshes to create everything from NPCs to an animated cloth of a sail boat. »
 - [[gameplay/65401376af00-create-your-first-game|Create your first game]] — niv. 1 · conf. faible — « Change the third projectile's material to have the right amount of mass to travel to your third platform's targets. »
 
-## Candidat (16)
+## Candidat (17)
 
 - [[gameplay/eb19a9fed396-class-camera|Class: Camera]] — niv. 1 · conf. faible — « The camera's render [CFrame](/docs/reference/engine/datatypes/CFrame.md) will only be changed to account for »
 - [[gameplay/1cc1e90f40db-control-the-user-s-camera|Control the user's camera]] — niv. 1 · conf. faible — « The split second it takes to do all of the calculations necessary is called the **render step**. »
@@ -23,6 +23,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[gameplay/26e4159f41cf-how-would-i-make-a-vault-system|How would I make a vault system?]] — niv. 2 · conf. faible — « local result = workspace:Raycast(rayOrigin,dir,params) »
 - [[gameplay/861abcc4858c-scope-sway-camera|Scope sway (Camera)]] — niv. 2 · conf. faible — « a way this can work is by setting the idle animation to one with movement so a player cannot steady movement, »
 - [[gameplay/abfb1e76db63-jonathankwak-r6-viewmodel-arms-in-a-default-roblox|JonathanKwak/R6-viewmodel-arms — In a default ROBLOX game, your character's arms will not follow your camera like a first person shooter's viewmodel would. This]] — niv. 3 · conf. faible — « Import the `spring.lua` code into a ModuleScript, and place it under the LocalScript »
+- [[gameplay/c709010a06d9-k7oky-ucsourcecharacter-a-behavioural-replica-of-c|K7oky/UCSourceCharacter — A behavioural replica of CS:GO player movement in Unreal Engine 5.6 — a line-by-line port of Source's CGameMovement/CCSGameMovement. B]] — niv. 3 · conf. faible — « A fresh clone therefore opens to an empty level: create or import one, »
 - [[gameplay/8bf656dd2188-aiagentstarter-zombie-hunter-first-person-3d-zombi|aiagentstarter/zombie-hunter — First-person 3D zombie night street — slash by waving at the camera. Three.js, hand tracking, no build step.]] — niv. 3 · conf. faible — « crawler use a **crawl** animation; check **In Place** if shown). »
 - [[gameplay/429ee16a736d-mbushuev-fighting-force-recharged-compatibility-an|mbushuev/fighting-force-recharged — Compatibility and gameplay patch for Fighting Force (1997) on Windows 10/11: widescreen, 60 FPS rendering, modern controls, ]] — niv. 3 · conf. faible — « Compatibility and gameplay patch for Fighting Force (1997) on Windows 10/11: widescreen, 60 FPS rendering, modern controls, free and first-p… »
 - [[gameplay/20871b10ce2c-naufalalamsyah453-savagewindrecomp-tbench-personal|naufalalamsyah453/SavageWindRecomp-Tbench — Personal fork of Savage Wind Recomp with mouse input fixes (side buttons + camera lag).]] — niv. 3 · conf. faible — « Savage Wind Configuration can import that save: open **Settings > Saves** and choose »
