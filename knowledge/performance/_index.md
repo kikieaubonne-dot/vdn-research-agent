@@ -2,9 +2,10 @@
 
 Classement : statut, puis confiance, puis niveau de la source (1 = doc officielle). Les fiches rejetées sont en bas, gardées pour l'historique.
 
-## Documenté (11)
+## Documenté (12)
 
 - [[performance/06fe4174654e-instance-streaming|Instance streaming]] — niv. 1 · conf. moyenne — « Instance streaming is controlled through the `Class.Workspace.StreamingEnabled` property, enabled by default for new places created in Studi… »
+- [[performance/4fdb86f27e83-microprofiler-walkthrough|MicroProfiler walkthrough]] — niv. 1 · conf. moyenne — « url: /docs/en-us/performance-optimization/microprofiler/use-microprofiler »
 - [[performance/56f63407c909-slim|SLIM]] — niv. 1 · conf. moyenne — « SLIM works best on models that represent **static world geometry** — buildings, props, vehicles, terrain features, and other environment obj… »
 - [[performance/203abcb9f990-instance-streaming-issue-with-a-locker-system|Instance Streaming issue with a locker system]] — niv. 1 · conf. faible — « I’ve tried with and without streaming ON, and it only works when it’s OFF. »
 - [[performance/4262958e24ac-different-triangle-count|Different triangle count?]] — niv. 2 · conf. faible — « My object mode and edit mode triangle count is different, if the object mode is the triangle count that will actually import into roblox, is… »
@@ -16,12 +17,14 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[performance/d261dc0cba32-what-is-a-good-triangle-count-for-a-mesh|What is a good triangle count for a mesh?]] — niv. 2 · conf. faible — « CSG parts are now limited to 5k triangles (instead of the old limit of 3k). »
 - [[performance/fc8ba15fa1f6-why-does-the-same-mesh-use-more-than-1-draw-call-w|Why does the same mesh use more than 1 draw call when duped a lot?]] — niv. 2 · conf. faible — « When set to Vulkan, on the 74 instances i had 2 draw calls, on 147 i had 3, on 220 4, thats new draw call each 73 instances. »
 
-## Candidat (13)
+## Candidat (15)
 
 - [[performance/ecfc9381818e-performance|Performance]] — niv. 1 · conf. faible — « To access the performance dashboard, you must either be the game owner or have [analytics group permissions](/docs/en-us/production/analytic… »
 - [[performance/429655fffbe0-foveated-vr-rendering|Foveated VR Rendering]] — niv. 2 · conf. faible — « Whereas, eye tracked foveated rendering not only delivers a greater performance gain (since a smaller area has to be rendered because it mov… »
 - [[performance/2736f67dee2b-i-need-help-about-rendering-distance|I need help about rendering distance]] — niv. 2 · conf. faible — « also its bright ahead because you probably disable shadows on 1 of the parts properties. »
+- [[performance/bcef67c0cd8d-microprofiler-high-network-verbosity-setting-for-s|MicroProfiler: High Network Verbosity setting for server profiler]] — niv. 2 · conf. faible — « EDIT: I realized that what I was precisely asking for, is to allow the server microprofiler to be set to “High Verbosity” as you can do on t… »
 - [[performance/3b5c7e612d30-performance-regression-for-text-rendering|Performance regression for text rendering]] — niv. 2 · conf. faible — « There was a recent release or flag change which introduced a performance regression for text rendering. »
+- [[performance/279d35a99b0e-setting-a-rendering-distance-limit|Setting a rendering distance limit?]] — niv. 2 · conf. faible — « I would like my game not to render any parts that are more than 800 studs away from the player, as my game currently suffers from minor lag. »
 - [[performance/c10b1fdbc126-streaming-instance-blacklist-whitelist|Streaming instance blacklist/whitelist]] — niv. 2 · conf. faible — « As a bonus suggestion, it could also be useful to have a separate streaming instance system for visual only data. »
 - [[performance/4a784889b34c-trying-to-make-optimization-and-beautiful-graphics|Trying to make optimization and beautiful graphics in a procedural planet]] — niv. 2 · conf. faible — « Instead of trying to render the entire map at once, the game intelligently streams chunks in 512 stud chunks in and out around the player. »
 - [[performance/0ded63993d38-regression-major-performance-regression-for-text-r|[Regression] Major performance regression for text rendering]] — niv. 2 · conf. faible — « This method is run very often in the default roblox ingame chat script, so this is likely a major performance hit for any game using it (Kee… »

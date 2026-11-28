@@ -1389,37 +1389,39 @@
         "best_mean": 0.342
       },
       "facet": {
-        "n": 2,
-        "reward": 0.062,
-        "returned": 8,
-        "accepted": 0,
-        "new": 0,
-        "offtopic": 3,
-        "duplicates": 5,
+        "n": 3,
+        "reward": 0.362,
+        "returned": 12,
+        "accepted": 1,
+        "new": 1,
+        "offtopic": 4,
+        "duplicates": 7,
         "errors": 0,
         "empty": 0,
         "recent": [
           0.0,
-          0.062
+          0.062,
+          0.3
         ],
-        "best_mean": 0.031
+        "best_mean": 0.12066666666666666
       }
     },
     "devforum:performance": {
       "terms": {
-        "n": 1,
-        "reward": 0.0,
-        "returned": 4,
-        "accepted": 0,
-        "new": 0,
-        "offtopic": 0,
+        "n": 2,
+        "reward": 0.284,
+        "returned": 8,
+        "accepted": 2,
+        "new": 2,
+        "offtopic": 2,
         "duplicates": 0,
         "errors": 0,
         "empty": 0,
         "recent": [
-          0.0
+          0.0,
+          0.284
         ],
-        "best_mean": 0.0
+        "best_mean": 0.142
       },
       "synonyms": {
         "n": 4,
@@ -1494,13 +1496,13 @@
         "best_mean": 0.212
       },
       "facet": {
-        "n": 5,
+        "n": 6,
         "reward": 1.6067,
-        "returned": 13,
+        "returned": 14,
         "accepted": 3,
         "new": 3,
         "offtopic": 7,
-        "duplicates": 0,
+        "duplicates": 1,
         "errors": 0,
         "empty": 0,
         "recent": [
@@ -1508,6 +1510,7 @@
           0.92,
           0.12,
           0.0347,
+          0.0,
           0.0
         ],
         "best_mean": 0.726
@@ -1929,11 +1932,11 @@
     },
     "roblox_docs:blender_animation": {
       "terms": {
-        "n": 4,
-        "reward": 2.254,
-        "returned": 16,
-        "accepted": 8,
-        "new": 8,
+        "n": 5,
+        "reward": 3.166,
+        "returned": 20,
+        "accepted": 12,
+        "new": 12,
         "offtopic": 1,
         "duplicates": 7,
         "errors": 0,
@@ -1942,7 +1945,8 @@
           0.7272,
           0.4208,
           0.55,
-          0.556
+          0.556,
+          0.912
         ],
         "best_mean": 0.7272
       },
@@ -1982,20 +1986,21 @@
     },
     "devforum:blender_animation": {
       "terms": {
-        "n": 4,
-        "reward": 2.36,
-        "returned": 16,
-        "accepted": 12,
-        "new": 12,
-        "offtopic": 2,
-        "duplicates": 2,
+        "n": 5,
+        "reward": 2.5008,
+        "returned": 20,
+        "accepted": 13,
+        "new": 13,
+        "offtopic": 4,
+        "duplicates": 3,
         "errors": 0,
         "empty": 0,
         "recent": [
           0.892,
           0.5,
           0.236,
-          0.732
+          0.732,
+          0.1408
         ],
         "best_mean": 0.892
       },
@@ -2068,11 +2073,11 @@
         "best_mean": 0.079
       },
       "facet": {
-        "n": 4,
-        "reward": 1.1888,
-        "returned": 10,
-        "accepted": 2,
-        "new": 2,
+        "n": 5,
+        "reward": 1.7388000000000001,
+        "returned": 14,
+        "accepted": 3,
+        "new": 3,
         "offtopic": 6,
         "duplicates": 0,
         "errors": 0,
@@ -2081,27 +2086,29 @@
           0.0,
           1.0,
           0.1888,
-          0.0
+          0.0,
+          0.55
         ],
         "best_mean": 0.5
       }
     },
     "roblox_docs:fp_hands": {
       "terms": {
-        "n": 4,
-        "reward": 0.828,
-        "returned": 16,
+        "n": 5,
+        "reward": 0.9019999999999999,
+        "returned": 20,
         "accepted": 2,
         "new": 2,
-        "offtopic": 9,
-        "duplicates": 5,
+        "offtopic": 12,
+        "duplicates": 6,
         "errors": 0,
         "empty": 0,
         "recent": [
           0.364,
           0.34,
           0.124,
-          0.0
+          0.0,
+          0.074
         ],
         "best_mean": 0.364
       },
@@ -2175,18 +2182,19 @@
         "best_mean": 0.0
       },
       "facet": {
-        "n": 3,
+        "n": 4,
         "reward": 0.194,
-        "returned": 12,
+        "returned": 16,
         "accepted": 2,
         "new": 2,
-        "offtopic": 8,
+        "offtopic": 12,
         "duplicates": 2,
         "errors": 0,
         "empty": 0,
         "recent": [
           0.032,
           0.162,
+          0.0,
           0.0
         ],
         "best_mean": 0.097
@@ -2229,16 +2237,17 @@
         "best_mean": 0.0
       },
       "facet": {
-        "n": 2,
+        "n": 3,
         "reward": 0.0,
-        "returned": 7,
+        "returned": 11,
         "accepted": 0,
         "new": 0,
-        "offtopic": 3,
+        "offtopic": 4,
         "duplicates": 0,
         "errors": 0,
         "empty": 0,
         "recent": [
+          0.0,
           0.0,
           0.0
         ],
@@ -2247,19 +2256,20 @@
     },
     "roblox_docs:movement": {
       "terms": {
-        "n": 1,
-        "reward": 0.0,
-        "returned": 0,
+        "n": 2,
+        "reward": 0.35,
+        "returned": 4,
         "accepted": 0,
         "new": 0,
-        "offtopic": 0,
-        "duplicates": 0,
+        "offtopic": 1,
+        "duplicates": 3,
         "errors": 0,
         "empty": 1,
         "recent": [
-          0.0
+          0.0,
+          0.35
         ],
-        "best_mean": 0.0
+        "best_mean": 0.175
       },
       "synonyms": {
         "n": 3,
@@ -2297,19 +2307,20 @@
     },
     "devforum:movement": {
       "terms": {
-        "n": 1,
-        "reward": 0.0,
-        "returned": 4,
-        "accepted": 0,
-        "new": 0,
-        "offtopic": 4,
-        "duplicates": 0,
+        "n": 2,
+        "reward": 0.1088,
+        "returned": 8,
+        "accepted": 1,
+        "new": 1,
+        "offtopic": 6,
+        "duplicates": 1,
         "errors": 0,
         "empty": 0,
         "recent": [
-          0.0
+          0.0,
+          0.1088
         ],
-        "best_mean": 0.0
+        "best_mean": 0.0544
       },
       "synonyms": {
         "n": 2,
@@ -2379,18 +2390,19 @@
         "best_mean": 0.03
       },
       "facet": {
-        "n": 2,
+        "n": 3,
         "reward": 0.1888,
-        "returned": 8,
+        "returned": 12,
         "accepted": 1,
         "new": 1,
-        "offtopic": 2,
+        "offtopic": 6,
         "duplicates": 0,
         "errors": 0,
         "empty": 0,
         "recent": [
           0.0,
-          0.1888
+          0.1888,
+          0.0
         ],
         "best_mean": 0.0944
       }

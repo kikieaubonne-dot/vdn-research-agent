@@ -5063,11 +5063,23 @@
       "depth": 1,
       "parent": "54fe7778a47312b7",
       "reason": "compatibilite Roblox non etablie",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-22T23:38:04+00:00",
-      "updated": "2026-11-22T23:38:04+00:00",
-      "result": null
+      "updated": "2026-11-28T22:48:58+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 0,
+        "rejected": 8,
+        "duplicates": 1,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1795906125.7930038,
+      "finished_ts": 1795906138.1612973
     },
     "1e270d01f7a791c4": {
       "key": "1e270d01f7a791c4",
@@ -5112,11 +5124,34 @@
       "depth": 1,
       "parent": "618a5caa07ac3daf",
       "reason": "lacune : aucune etape exploitable (vdn-c8713a79ef8e)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-23T07:42:30+00:00",
-      "updated": "2026-11-23T07:42:30+00:00",
-      "result": null
+      "updated": "2026-11-28T22:49:09+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 6,
+        "rejected": 2,
+        "duplicates": 1,
+        "updated": 0,
+        "notes": [
+          "vdn-5a8a37647cbd",
+          "vdn-918b1424af74",
+          "vdn-bbdbb4ec4598",
+          "vdn-3415f7f6d341",
+          "vdn-bc5d173890e9",
+          "vdn-0c93fca2be8e"
+        ],
+        "followups": [
+          "Bone settings",
+          "Bone limitations",
+          "animation priority blending tutorial step by step implementation tutorial code"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1795906138.1703165,
+      "finished_ts": 1795906149.734611
     },
     "27b56184be646af4": {
       "key": "27b56184be646af4",
@@ -5336,11 +5371,27 @@
       "depth": 1,
       "parent": "a731a4bdaf945fb2",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-3b5c7e612d30)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-25T00:47:04+00:00",
-      "updated": "2026-11-25T00:47:04+00:00",
-      "result": null
+      "updated": "2026-11-28T22:49:18+00:00",
+      "result": {
+        "returned": 9,
+        "fetched": 6,
+        "created": 3,
+        "rejected": 3,
+        "duplicates": 3,
+        "updated": 0,
+        "notes": [
+          "vdn-4fdb86f27e83",
+          "vdn-279d35a99b0e",
+          "vdn-bcef67c0cd8d"
+        ],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1795906149.7436593,
+      "finished_ts": 1795906158.1378632
     },
     "20b46bff02a68b97": {
       "key": "20b46bff02a68b97",
@@ -5488,11 +5539,25 @@
       "depth": 1,
       "parent": "ae45aee36b28d726",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-4500a9943930)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-25T19:57:39+00:00",
-      "updated": "2026-11-25T19:57:39+00:00",
-      "result": null
+      "updated": "2026-11-28T22:49:31+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 1,
+        "rejected": 7,
+        "duplicates": 4,
+        "updated": 0,
+        "notes": [
+          "vdn-76a9d2233147"
+        ],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1795906158.1471322,
+      "finished_ts": 1795906171.5092034
     },
     "3fe00e22c473295f": {
       "key": "3fe00e22c473295f",
@@ -6198,11 +6263,56 @@
       "created": "2026-11-28T16:55:18+00:00",
       "updated": "2026-11-28T16:55:18+00:00",
       "result": null
+    },
+    "2d3adaf9c7b609ec": {
+      "key": "2d3adaf9c7b609ec",
+      "topic": "spruce",
+      "query": "Bone settings",
+      "priority": 7.0,
+      "origin": "relance",
+      "depth": 2,
+      "parent": "d879de82bba4aa7a",
+      "reason": "lacune : aucun parametre chiffre dans la source (vdn-5a8a37647cbd)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-11-28T22:49:09+00:00",
+      "updated": "2026-11-28T22:49:09+00:00",
+      "result": null
+    },
+    "ffdf4ccbf050a0f3": {
+      "key": "ffdf4ccbf050a0f3",
+      "topic": "spruce",
+      "query": "Bone limitations",
+      "priority": 7.0,
+      "origin": "relance",
+      "depth": 2,
+      "parent": "d879de82bba4aa7a",
+      "reason": "lacune : aucune limite Roblox citee (vdn-5a8a37647cbd)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-11-28T22:49:09+00:00",
+      "updated": "2026-11-28T22:49:09+00:00",
+      "result": null
+    },
+    "b36d863f7cbb74e5": {
+      "key": "b36d863f7cbb74e5",
+      "topic": "blender_animation",
+      "query": "animation priority blending tutorial step by step implementation tutorial code",
+      "priority": 7.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "d879de82bba4aa7a",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-11-28T22:49:09+00:00",
+      "updated": "2026-11-28T22:49:09+00:00",
+      "result": null
     }
   },
   "daily": {
     "date": "2026-11-28",
-    "items": 8,
-    "fetch": 58
+    "items": 12,
+    "fetch": 88
   }
 }

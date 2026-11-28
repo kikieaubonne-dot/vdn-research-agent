@@ -1283,6 +1283,46 @@
   "https://devforum.roblox.com/t/254998": {
    "id": "vdn-9da37f93da9f",
    "path": "knowledge/performance/9da37f93da9f-vertex-painting-and-rendering-in-blender-tutorial.md"
+  },
+  "https://create.roblox.com/docs/tutorials/use-case-tutorials/animation/create-an-animation": {
+   "id": "vdn-5a8a37647cbd",
+   "path": "knowledge/animation/5a8a37647cbd-create-character-animations.md"
+  },
+  "https://create.roblox.com/docs/tutorials/use-case-tutorials/animation/play-character-animations": {
+   "id": "vdn-918b1424af74",
+   "path": "knowledge/animation/918b1424af74-play-character-animations.md"
+  },
+  "https://create.roblox.com/docs/tutorials/curriculums/animator/play-your-animation": {
+   "id": "vdn-bbdbb4ec4598",
+   "path": "knowledge/animation/bbdbb4ec4598-play-your-animation.md"
+  },
+  "https://create.roblox.com/docs/tutorials/curriculums/animator": {
+   "id": "vdn-3415f7f6d341",
+   "path": "knowledge/animation/3415f7f6d341-intro-to-animation.md"
+  },
+  "https://devforum.roblox.com/t/2227523": {
+   "id": "vdn-bc5d173890e9",
+   "path": "knowledge/animation/bc5d173890e9-animation-blending-issue.md"
+  },
+  "https://github.com/godlander/objmc": {
+   "id": "vdn-0c93fca2be8e",
+   "path": "knowledge/animation/0c93fca2be8e-godlander-objmc-a-tool-to-bypass-minecraft-java-ed.md"
+  },
+  "https://create.roblox.com/docs/performance-optimization/microprofiler/use-microprofiler": {
+   "id": "vdn-4fdb86f27e83",
+   "path": "knowledge/performance/4fdb86f27e83-microprofiler-walkthrough.md"
+  },
+  "https://devforum.roblox.com/t/658772": {
+   "id": "vdn-279d35a99b0e",
+   "path": "knowledge/performance/279d35a99b0e-setting-a-rendering-distance-limit.md"
+  },
+  "https://devforum.roblox.com/t/4677038": {
+   "id": "vdn-bcef67c0cd8d",
+   "path": "knowledge/performance/bcef67c0cd8d-microprofiler-high-network-verbosity-setting-for-s.md"
+  },
+  "https://devforum.roblox.com/t/3666579": {
+   "id": "vdn-76a9d2233147",
+   "path": "knowledge/gameplay/76a9d2233147-animation-smoothing.md"
   }
  },
  "fingerprints": {
@@ -2748,6 +2788,58 @@
   "a1194902fea4c782": "vdn-c370fb44ef0d",
   "b98e572e8bfa2ed2": "vdn-c370fb44ef0d",
   "2dbae5d5e2388e31": "vdn-c370fb44ef0d",
-  "3e77ca81e2f938f1": "vdn-8dfd7b0262db"
+  "3e77ca81e2f938f1": "vdn-8dfd7b0262db",
+  "a1519112145bddf1": "vdn-91d352c222d8",
+  "c3f8af5adacfaf8f": "vdn-98de3364670f",
+  "866036d073834170": "vdn-98de3364670f",
+  "e214ee4fd19e2e3e": "vdn-98de3364670f",
+  "c7611bb1b3ca42ab": "vdn-98de3364670f",
+  "a88f679d35e0f25f": "vdn-98de3364670f",
+  "01b179a30255e805": "vdn-5a8a37647cbd",
+  "bec7dbd6c013aa1e": "vdn-5a8a37647cbd",
+  "f3abba38e8f85292": "vdn-5a8a37647cbd",
+  "e878e277d2636516": "vdn-5a8a37647cbd",
+  "94ff6a40a1cc7b9a": "vdn-5a8a37647cbd",
+  "bf9073fe7139790d": "vdn-5a8a37647cbd",
+  "70993c6c5288afc8": "vdn-5a8a37647cbd",
+  "7da6d18bfeb97239": "vdn-5a8a37647cbd",
+  "cfc878910a0c9b50": "vdn-918b1424af74",
+  "b89380eb70a6f323": "vdn-918b1424af74",
+  "b82b304754f2dc7c": "vdn-918b1424af74",
+  "f508fe6b350802ff": "vdn-918b1424af74",
+  "0e2d28401dabf1f1": "vdn-918b1424af74",
+  "80e6502bd5df45b2": "vdn-918b1424af74",
+  "6d3b19b92f2b9d2f": "vdn-918b1424af74",
+  "03e94df3e71b3f52": "vdn-918b1424af74",
+  "ef1b62481130a573": "vdn-3415f7f6d341",
+  "4d27e41a83480df3": "vdn-3415f7f6d341",
+  "7afc8bd4dad7dd2d": "vdn-bc5d173890e9",
+  "a272549ec616b317": "vdn-bc5d173890e9",
+  "657df9fcfeb6c32e": "vdn-bc5d173890e9",
+  "ee0464820fbf49b0": "vdn-bc5d173890e9",
+  "f2a3d46ab470d352": "vdn-0c93fca2be8e",
+  "be201eed3d1da13c": "vdn-0c93fca2be8e",
+  "4b3b0064eca3139f": "vdn-0c93fca2be8e",
+  "a100c01e284af21b": "vdn-0c93fca2be8e",
+  "9c49cf6db46f7dce": "vdn-0c93fca2be8e",
+  "fdb41c75eefca734": "vdn-0c93fca2be8e",
+  "115d3ca28d241f40": "vdn-0c93fca2be8e",
+  "f3fcc70e3ec23c7d": "vdn-0c93fca2be8e",
+  "ef2f1ec49e705c9a": "vdn-4fdb86f27e83",
+  "b1284d7c070d3164": "vdn-4fdb86f27e83",
+  "f8a0a00bc0b777fe": "vdn-4fdb86f27e83",
+  "97f0e4ae5a2f2003": "vdn-4fdb86f27e83",
+  "30cb5f8f024aaa20": "vdn-b679967ee937",
+  "ce00895b97d2bc5c": "vdn-b679967ee937",
+  "9c95b3715cf19b4a": "vdn-8d8c5207ad2f",
+  "c7c0ad02b8615564": "vdn-bcef67c0cd8d",
+  "4b868675d4a52d36": "vdn-bcef67c0cd8d",
+  "bd9b5aa9d2c898ae": "vdn-5bfc9fb5046a",
+  "136a07e820d2aa45": "vdn-76a9d2233147",
+  "282de4e4802250b1": "vdn-76a9d2233147",
+  "5f20ed351360cbd5": "vdn-e6240fdf6c1b",
+  "ecadd10b3e8a83cb": "vdn-e6240fdf6c1b",
+  "27526332263e99ea": "vdn-e6240fdf6c1b",
+  "42d6c65634274659": "vdn-ebe7ebc68376"
  }
 }
