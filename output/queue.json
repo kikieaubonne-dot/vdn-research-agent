@@ -5393,11 +5393,25 @@
       "depth": 1,
       "parent": "a12910e1f9d69453",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-24T15:55:27+00:00",
-      "updated": "2026-11-24T15:55:27+00:00",
-      "result": null
+      "updated": "2026-11-29T21:46:13+00:00",
+      "result": {
+        "returned": 9,
+        "fetched": 2,
+        "created": 1,
+        "rejected": 1,
+        "duplicates": 7,
+        "updated": 0,
+        "notes": [
+          "vdn-86134768c90b"
+        ],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1795988770.0475266,
+      "finished_ts": 1795988773.924384
     },
     "5b1cc1824bb4228e": {
       "key": "5b1cc1824bb4228e",
@@ -5701,11 +5715,23 @@
       "depth": 1,
       "parent": "b5b8432e62745841",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-5bc56469e395)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-25T19:57:50+00:00",
-      "updated": "2026-11-25T19:57:50+00:00",
-      "result": null
+      "updated": "2026-11-29T21:46:26+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 0,
+        "rejected": 8,
+        "duplicates": 4,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1795988773.9296854,
+      "finished_ts": 1795988786.7202587
     },
     "e76781c469fdac3c": {
       "key": "e76781c469fdac3c",
@@ -5807,11 +5833,27 @@
       "depth": 1,
       "parent": "ced05002fb282f60",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-26T02:52:49+00:00",
-      "updated": "2026-11-26T02:52:49+00:00",
-      "result": null
+      "updated": "2026-11-29T21:46:39+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 3,
+        "rejected": 5,
+        "duplicates": 4,
+        "updated": 0,
+        "notes": [
+          "vdn-28c2674f4d8a",
+          "vdn-72d8988cb9a0",
+          "vdn-87e6c523cd83"
+        ],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1795988786.725763,
+      "finished_ts": 1795988799.251723
     },
     "747cb18fd09d886d": {
       "key": "747cb18fd09d886d",
@@ -5852,11 +5894,25 @@
       "depth": 1,
       "parent": "d0e4428b919a818d",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-26T12:38:05+00:00",
-      "updated": "2026-11-26T12:38:05+00:00",
-      "result": null
+      "updated": "2026-11-29T21:46:48+00:00",
+      "result": {
+        "returned": 10,
+        "fetched": 7,
+        "created": 0,
+        "rejected": 7,
+        "duplicates": 3,
+        "updated": 0,
+        "notes": [],
+        "followups": [
+          "custom character controller step by step implementation tutorial code Roblox Studio implementation compatibility"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1795988799.2569163,
+      "finished_ts": 1795988808.7524214
     },
     "263412e85c3d11a3": {
       "key": "263412e85c3d11a3",
@@ -6562,11 +6618,26 @@
       "created": "2026-11-29T13:26:46+00:00",
       "updated": "2026-11-29T13:26:46+00:00",
       "result": null
+    },
+    "dd278b85c04467d8": {
+      "key": "dd278b85c04467d8",
+      "topic": "movement",
+      "query": "custom character controller step by step implementation tutorial code Roblox Studio implementation compatibility",
+      "priority": 7.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "0c30a6709c653042",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-11-29T21:46:48+00:00",
+      "updated": "2026-11-29T21:46:48+00:00",
+      "result": null
     }
   },
   "daily": {
     "date": "2026-11-29",
-    "items": 8,
-    "fetch": 52
+    "items": 12,
+    "fetch": 77
   }
 }

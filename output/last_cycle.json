@@ -1,169 +1,91 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-11-29T13:26:19+00:00",
-  "finished": "2026-11-29T13:26:58+00:00",
+  "started": "2026-11-29T21:46:10+00:00",
+  "finished": "2026-11-29T21:46:48+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "viewmodel animation settings",
-      "topic": "fp_hands",
-      "depth": 1,
-      "origin": "relance",
-      "status": "done",
-      "created": 1,
-      "rejected": 5,
-      "duplicates": 6,
-      "fetched": 6,
-      "notes": [
-        {
-          "id": "vdn-ae116c82d070",
-          "path": "knowledge/animation/ae116c82d070-skycoder42-qtmvvm-a-mvvm-oriented-library-for-qt-t.md",
-          "status": "candidat",
-          "topic": "fp_hands",
-          "query": "viewmodel animation settings",
-          "url": "https://github.com/skycoder42/qtmvvm",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee",
-            "aucune etape exploitable"
-          ]
-        }
-      ],
-      "followups": [
-        {
-          "query": "viewmodel animation settings step by step implementation tutorial code",
-          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-          "topic": "fp_hands"
-        }
-      ]
-    },
-    {
-      "query": "KeyframeSequence settings",
+      "query": "Animation Editor import fbx step by step implementation tutorial code",
       "topic": "blender_animation",
       "depth": 1,
-      "origin": "relance",
+      "origin": "relance_lacune",
       "status": "done",
       "created": 1,
-      "rejected": 2,
-      "duplicates": 5,
-      "fetched": 3,
+      "rejected": 1,
+      "duplicates": 7,
+      "fetched": 2,
       "notes": [
         {
-          "id": "vdn-4f5ae312ddad",
-          "path": "knowledge/animation/4f5ae312ddad-how-do-i-make-an-animation-out-of-a-keyframesequen.md",
-          "status": "candidat",
+          "id": "vdn-86134768c90b",
+          "path": "knowledge/animation/86134768c90b-import-multiple-fbx-animations.md",
+          "status": "documente",
           "topic": "blender_animation",
-          "query": "KeyframeSequence settings",
-          "url": "https://devforum.roblox.com/t/823258",
+          "query": "Animation Editor import fbx step by step implementation tutorial code",
+          "url": "https://devforum.roblox.com/t/982247",
           "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee",
-            "aucune etape exploitable"
+            "aucun parametre chiffre dans la source"
           ]
         }
       ],
-      "followups": [
-        {
-          "query": "KeyframeSequence settings tutorial",
-          "reason": "lacune : aucune etape exploitable (vdn-4f5ae312ddad)",
-          "topic": "blender_animation"
-        },
-        {
-          "query": "KeyframeSequence settings step by step implementation tutorial code",
-          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-          "topic": "blender_animation"
-        }
-      ]
+      "followups": []
     },
     {
-      "query": "draw calls instancing settings",
-      "topic": "performance",
+      "query": "normal map baking settings",
+      "topic": "rendering",
       "depth": 1,
       "origin": "relance",
       "status": "done",
-      "created": 2,
-      "rejected": 5,
-      "duplicates": 5,
-      "fetched": 7,
-      "notes": [
-        {
-          "id": "vdn-958014afbc25",
-          "path": "knowledge/performance/958014afbc25-roblox-terrain-draw-call-optimization.md",
-          "status": "candidat",
-          "topic": "performance",
-          "query": "draw calls instancing settings",
-          "url": "https://devforum.roblox.com/t/3301623",
-          "missing": [
-            "aucune etape exploitable"
-          ]
-        },
-        {
-          "id": "vdn-f7ab1540a68b",
-          "path": "knowledge/performance/f7ab1540a68b-is-renderfidelity-performance-actually-draw-call-p.md",
-          "status": "documente",
-          "topic": "performance",
-          "query": "draw calls instancing settings",
-          "url": "https://devforum.roblox.com/t/3576935",
-          "missing": [
-            "aucune limite Roblox citee"
-          ]
-        }
-      ],
-      "followups": [
-        {
-          "query": "draw calls instancing tutorial",
-          "reason": "lacune : aucune etape exploitable (vdn-958014afbc25)",
-          "topic": "performance"
-        },
-        {
-          "query": "draw calls instancing settings Roblox Studio implementation compatibility",
-          "reason": "compatibilite Roblox non etablie",
-          "topic": "performance"
-        }
-      ]
+      "created": 0,
+      "rejected": 8,
+      "duplicates": 4,
+      "fetched": 8,
+      "notes": [],
+      "followups": []
     },
     {
-      "query": "normal map baking Blender step by step implementation tutorial code",
-      "topic": "rendering",
+      "query": "terrain texture realistic step by step implementation tutorial code",
+      "topic": "terrain",
       "depth": 1,
       "origin": "relance_lacune",
       "status": "done",
       "created": 3,
       "rejected": 5,
-      "duplicates": 3,
+      "duplicates": 4,
       "fetched": 8,
       "notes": [
         {
-          "id": "vdn-257ffdb98449",
-          "path": "knowledge/rendering/257ffdb98449-oceanscurse-bsdf-texture-baker-blender-add-on-auto.md",
+          "id": "vdn-28c2674f4d8a",
+          "path": "knowledge/terrain/28c2674f4d8a-llamacademy-get-terrain-texture-sing-this-tutorial.md",
           "status": "candidat",
-          "topic": "rendering",
-          "query": "normal map baking Blender step by step implementation tutorial code",
-          "url": "https://github.com/oceanscurse/bsdf-texture-baker-blender-add-on",
+          "topic": "terrain",
+          "query": "terrain texture realistic step by step implementation tutorial code",
+          "url": "https://github.com/llamacademy/get-terrain-texture",
           "missing": [
             "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee"
+            "aucune limite Roblox citee",
+            "aucune etape exploitable"
           ]
         },
         {
-          "id": "vdn-bc967cab2c1e",
-          "path": "knowledge/rendering/bc967cab2c1e-classoutside-bakers-assistant-blender-add-on-to-as.md",
+          "id": "vdn-72d8988cb9a0",
+          "path": "knowledge/terrain/72d8988cb9a0-wybiral-terrain-create-a-3d-terrain-with-webgl.md",
           "status": "candidat",
-          "topic": "rendering",
-          "query": "normal map baking Blender step by step implementation tutorial code",
-          "url": "https://github.com/classoutside/bakers-assistant",
+          "topic": "terrain",
+          "query": "terrain texture realistic step by step implementation tutorial code",
+          "url": "https://github.com/wybiral/terrain",
           "missing": [
             "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee"
+            "aucune limite Roblox citee",
+            "aucune etape exploitable"
           ]
         },
         {
-          "id": "vdn-c5bd1abd9ad5",
-          "path": "knowledge/rendering/c5bd1abd9ad5-berkan6-texferry-texture-transfer-and-high-to-low.md",
+          "id": "vdn-87e6c523cd83",
+          "path": "knowledge/terrain/87e6c523cd83-syncpoint-terrain-rgb-a-detailed-tutorial-about-ho.md",
           "status": "candidat",
-          "topic": "rendering",
-          "query": "normal map baking Blender step by step implementation tutorial code",
-          "url": "https://github.com/berkan6/texferry",
+          "topic": "terrain",
+          "query": "terrain texture realistic step by step implementation tutorial code",
+          "url": "https://github.com/syncpoint/terrain-rgb",
           "missing": [
             "aucun parametre chiffre dans la source",
             "aucune limite Roblox citee"
@@ -171,57 +93,76 @@
         }
       ],
       "followups": []
+    },
+    {
+      "query": "custom character controller step by step implementation tutorial code",
+      "topic": "movement",
+      "depth": 1,
+      "origin": "relance_lacune",
+      "status": "done",
+      "created": 0,
+      "rejected": 7,
+      "duplicates": 3,
+      "fetched": 7,
+      "notes": [],
+      "followups": [
+        {
+          "query": "custom character controller step by step implementation tutorial code Roblox Studio implementation compatibility",
+          "reason": "compatibilite Roblox non etablie",
+          "topic": "movement"
+        }
+      ]
     }
   ],
-  "created": 7,
-  "fetched": 24,
-  "rejected": 17,
-  "followups_added": 5,
+  "created": 4,
+  "fetched": 25,
+  "rejected": 21,
+  "followups_added": 1,
   "seeded": 0,
   "recovered": 0,
   "errors": [],
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 90,
+      "pending": 87,
       "running": 0,
-      "done": 170,
+      "done": 174,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
       "date": "2026-11-29",
-      "items": 8,
-      "fetch": 52
+      "items": 12,
+      "fetch": 77
     },
     "next": [
       {
-        "query": "Animation Editor import fbx step by step implementation tutorial code",
+        "query": "Animation Editor import settings",
         "topic": "blender_animation",
         "priority": 7.5,
         "depth": 1,
-        "origin": "relance_lacune"
+        "origin": "relance"
       },
       {
-        "query": "normal map baking settings",
+        "query": "normal map baking tutorial",
         "topic": "rendering",
         "priority": 7.5,
         "depth": 1,
         "origin": "relance"
       },
       {
-        "query": "terrain texture realistic step by step implementation tutorial code",
+        "query": "terrain texture realistic tutorial",
         "topic": "terrain",
         "priority": 7.5,
         "depth": 1,
-        "origin": "relance_lacune"
+        "origin": "relance"
       },
       {
-        "query": "custom character controller step by step implementation tutorial code",
+        "query": "custom character controller settings",
         "topic": "movement",
         "priority": 7.5,
         "depth": 1,
-        "origin": "relance_lacune"
+        "origin": "relance"
       },
       {
         "query": "Workspace StreamingEnabled",

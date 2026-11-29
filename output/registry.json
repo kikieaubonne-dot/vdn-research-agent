@@ -1391,6 +1391,22 @@
   "https://github.com/berkan6/texferry": {
    "id": "vdn-c5bd1abd9ad5",
    "path": "knowledge/rendering/c5bd1abd9ad5-berkan6-texferry-texture-transfer-and-high-to-low.md"
+  },
+  "https://devforum.roblox.com/t/982247": {
+   "id": "vdn-86134768c90b",
+   "path": "knowledge/animation/86134768c90b-import-multiple-fbx-animations.md"
+  },
+  "https://github.com/llamacademy/get-terrain-texture": {
+   "id": "vdn-28c2674f4d8a",
+   "path": "knowledge/terrain/28c2674f4d8a-llamacademy-get-terrain-texture-sing-this-tutorial.md"
+  },
+  "https://github.com/wybiral/terrain": {
+   "id": "vdn-72d8988cb9a0",
+   "path": "knowledge/terrain/72d8988cb9a0-wybiral-terrain-create-a-3d-terrain-with-webgl.md"
+  },
+  "https://github.com/syncpoint/terrain-rgb": {
+   "id": "vdn-87e6c523cd83",
+   "path": "knowledge/terrain/87e6c523cd83-syncpoint-terrain-rgb-a-detailed-tutorial-about-ho.md"
   }
  },
  "fingerprints": {
@@ -2967,6 +2983,24 @@
   "d52cd198a9f06358": "vdn-c5bd1abd9ad5",
   "ec71b918eab8c1c4": "vdn-c5bd1abd9ad5",
   "89c37e2c218eeac1": "vdn-c5bd1abd9ad5",
-  "604ea89695f6c963": "vdn-c5bd1abd9ad5"
+  "604ea89695f6c963": "vdn-c5bd1abd9ad5",
+  "32cbc29929db9d1c": "vdn-86134768c90b",
+  "d42a30cd64007d4a": "vdn-86134768c90b",
+  "4d3cd7554b03d52c": "vdn-86134768c90b",
+  "3e3e86ba7647bf17": "vdn-386d40c33a33",
+  "04af2ba441be8252": "vdn-72d8988cb9a0",
+  "1147a2980ff83c02": "vdn-72d8988cb9a0",
+  "7d85dd02fd48324f": "vdn-72d8988cb9a0",
+  "68eda08a59421f46": "vdn-72d8988cb9a0",
+  "6047b495bd913781": "vdn-72d8988cb9a0",
+  "45963f21fbf277d8": "vdn-72d8988cb9a0",
+  "cead4f0fef33a6e8": "vdn-72d8988cb9a0",
+  "1519d43fa44c82a5": "vdn-72d8988cb9a0",
+  "59ae7315d60180f4": "vdn-87e6c523cd83",
+  "22880270c395d6d5": "vdn-87e6c523cd83",
+  "e834db11b5ad0048": "vdn-87e6c523cd83",
+  "0ec2425a295f7292": "vdn-48bdd01a151a",
+  "4c583bc246cda252": "vdn-2713b5e0e57f",
+  "c474c4760b37bcba": "vdn-2713b5e0e57f"
  }
 }
