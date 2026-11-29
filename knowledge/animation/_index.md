@@ -27,7 +27,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/b69331a599eb-how-to-export-textures-from-blender|How to export textures from blender?]] — niv. 2 · conf. faible — « He doesn’t have roblox studio so I have to export the textures. »
 - [[animation/e661209abb7c-issue-with-fbx-animation-import|Issue with FBX Animation Import]] — niv. 2 · conf. faible — « I’m trying to import the following FBX animation into Roblox Studio using the animation editor’s “Import from FBX” feature. »
 
-## Candidat (43)
+## Candidat (45)
 
 - [[animation/bc5d173890e9-animation-blending-issue|Animation Blending Issue]] — niv. 1 · conf. faible — « You need to change the animation track’s priority via Enum.AnimationPriority »
 - [[animation/96da2f2efb24-class-animator|Class: Animator]] — niv. 1 · conf. faible — « See [Animation in Roblox](/docs/en-us/animation.md) to learn how to create and add »
@@ -56,6 +56,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/e4e6085d9485-how-can-i-go-about-setting-up-skinned-mesh-viewmod|How can I go about setting up Skinned Mesh Viewmodel]] — niv. 2 · conf. faible — « How can I go about setting up a skinned mesh view model? »
 - [[traversal/5466d1866451bdfac82f-how-do-i-create-a-ledge-climbing-system|How do I create a ledge climbing system?]] — niv. 2 · conf. faible
 - [[animation/c21d4af8f129-how-do-i-export-a-keyframesequence-to-a-file|How do I export a KeyframeSequence to a file?]] — niv. 2 · conf. faible — « The only thing I have is the animations and rig, but I don’t know how to import it. »
+- [[animation/4f5ae312ddad-how-do-i-make-an-animation-out-of-a-keyframesequen|How do I make an Animation out of a KeyFrameSequence?]] — niv. 2 · conf. faible — « I’ve read that you can create a temporary animation with it (Code: »
 - [[animation/cb328174acf3-how-would-i-export-a-blender-cutscene-to-moon-anim|How would I export a blender cutscene to moon animator?]] — niv. 2 · conf. faible — « Title self explanatory, but I wanna know how to animate the camera and a rig and export them to moon. »
 - [[animation/228567d633d9-import-fbx-animation-issue|Import fbx animation issue]] — niv. 2 · conf. faible
 - [[animation/6e258226bbf7-import-from-roblox-in-animation-editor-clears-clip|Import from Roblox in Animation Editor clears Clipboard]] — niv. 2 · conf. faible — « Copy an animation id to your clipboard (or anything really), insert a rig, open the Animation Editor and import an animation from Roblox. »
@@ -70,6 +71,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/0c93fca2be8e-godlander-objmc-a-tool-to-bypass-minecraft-java-ed|Godlander/objmc — A tool to bypass Minecraft Java Edition model limits by baking vertex data into texture.]] — niv. 3 · conf. faible — « these must have same number of vertices if used in same animation. »
 - [[animation/1f830f8d303a-jim-kroovy-mr-mannequins-tools-install-the-latest|Jim-Kroovy/mr_mannequins_tools — Install the latest release for intuitive Blender imports and easy Unreal exports!]] — niv. 3 · conf. faible — « Alongside the core Manny and Quinn import/export workflow, you'll find tools for: »
 - [[animation/cbba47158be6-pherakki-blender-tools-for-dscs-this-repository-pr|Pherakki/Blender-Tools-for-DSCS — This repository provides a work-in-progress addon for Blender 2.8 that can (to some degree) import model files from the PC ver]] — niv. 3 · conf. faible — « This repository provides a work-in-progress addon for Blender 2.8 that can (to some degree) import model files from the PC version of Digimo… »
+- [[animation/ae116c82d070-skycoder42-qtmvvm-a-mvvm-oriented-library-for-qt-t|Skycoder42/QtMvvm — A mvvm oriented library for Qt, to create Projects for Widgets and Quick in parallel]] — niv. 3 · conf. faible — « - Easy file based import and exports, as well as a fronted for the local Network-Exchange »
 - [[animation/f539071d8938-aravkp-godot-dungeon-crawler-fps-first-person-acti|aravkp/godot-dungeon-crawler-fps — First-person action prototype in Godot 4.7.1: rigged arms viewmodel, wall running, destructible dungeon corridors and an enem]] — niv. 3 · conf. faible — « Only the texture pack's licence (CC0) and the sky panorama's restriction are »
 - [[animation/b7dd232478c4-recp-assetkit-blender-blender-extension-to-import|recp/assetkit-blender — Blender Extension to import/export assets via high performance AssetKit]] — niv. 3 · conf. faible — « Blender Extension to import/export assets via high performance AssetKit »
 

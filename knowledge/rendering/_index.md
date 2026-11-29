@@ -25,7 +25,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[rendering/9cba45e13151-pbr-textures-help|PBR Textures Help]] — niv. 2 · conf. faible — « I am working on a game right now and want to use PBR textures, I have imported a couple, however, they aren’t working on meshes for some rea… »
 - [[rendering/b67efd4fc571-renderfidelity-update-for-meshparts-broke-obj-expo|RenderFidelity update for Meshparts broke .obj export]] — niv. 2 · conf. faible — « How do you export an obj file, by right-click on meshPart and choosing “Export Selection…”? »
 
-## Candidat (9)
+## Candidat (12)
 
 - [[rendering/5bc3a24df7c6-align-editableimage-size-limit-with-the-new-high-t|Align EditableImage Size Limit with the new High Texture Resolution update]] — niv. 2 · conf. faible — « I feel like it is much needed for EditableImages to have a higher Size limit, especially after the High Texture Resolution update for access… »
 - [[rendering/b6d15099418e-best-albedo-for-pbr-surfaceappearance|Best albedo for PBR surfaceAppearance]] — niv. 2 · conf. faible — « This is technically correct - the texture is meant to be uniform color, with only normals, metallic, and roughness being differentiated. »
@@ -33,7 +33,10 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[rendering/ad23edd62d3f-pbr-textures-help|PBR Textures Help]] — niv. 2 · conf. faible — « Only the diffuse image (in this case the albedoI think) goes into colormap, normal into normalmap and roughness into the roughness map. »
 - [[rendering/18dfaa91718a-roblox-and-normal-maps-a-guide-to-baking-and-hacks|Roblox and normal maps: a guide to baking and hacks for 3D modeling]] — niv. 2 · conf. faible
 - [[rendering/1e603e723691-weird-meshpart-shading-on-renderfidelity-performan|Weird meshpart shading on RenderFidelity: Performance]] — niv. 2 · conf. faible — « Have you tried setting RenderFidelity to Precise instead? »
+- [[rendering/bc967cab2c1e-classoutside-bakers-assistant-blender-add-on-to-as|ClassOutside/Bakers-Assistant — Blender add-on to assist with baking and saving diffuse and normal maps using a cage.]] — niv. 3 · conf. faible — « Create a new material for the destination mesh »
 - [[rendering/0a0efcbe2052-libinzyu-blender-3dgs-oil-paint-blender-add-on-tur|LiBinZyu/blender-3dgs-oil-paint — Blender add-on, turn 3DGS models into oil painting-style 3D assets, export as mesh model]] — niv. 3 · conf. faible — « Blender add-on, turn 3DGS models into oil painting-style 3D assets, export as mesh model »
+- [[rendering/257ffdb98449-oceanscurse-bsdf-texture-baker-blender-add-on-auto|OceansCurse/BSDF-Texture-baker-Blender-add-on — Automates baking of Base Color, Roughness, Normal, and AO maps from Principled BSDF for game models]] — niv. 3 · conf. faible — « Enable the Add on called Principled BSDF texture map exporter »
+- [[rendering/c5bd1abd9ad5-berkan6-texferry-texture-transfer-and-high-to-low|berkan6/texferry — Texture transfer and high-to-low baking for Blender 4.5. Explicit source and target pickers, PBR maps, tangent normals and cage projection.]] — niv. 3 · conf. faible — « Transfer textures between aligned meshes with different UV layouts, or bake high-poly detail onto a low-poly mesh in Blender 4.5. »
 - [[rendering/4470b7a15658-danielenger-principled-baker-blender-add-on-bake-p|danielenger/Principled-Baker — Blender Add-on: Bake PBR textures with a few clicks]] — niv. 3 · conf. faible — « Blender Add-on: Bake PBR textures with a few clicks »
 - [[rendering/347b565a57a3-gaming-multiverse-texray-windows-gui-tool-that-sca|gaming-multiverse/TexRay — Windows GUI tool that scans custom FiveM peds against server compliance rules (vertex/polygon limits, texture resolution & compressio]] — niv. 3 · conf. faible — « | Max vertices per geometry | **60,000** | »
 

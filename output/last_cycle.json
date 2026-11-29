@@ -1,63 +1,27 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-11-29T03:45:54+00:00",
-  "finished": "2026-11-29T03:46:39+00:00",
+  "started": "2026-11-29T13:26:19+00:00",
+  "finished": "2026-11-29T13:26:58+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "viewmodel animation tutorial",
+      "query": "viewmodel animation settings",
       "topic": "fp_hands",
       "depth": 1,
       "origin": "relance",
       "status": "done",
-      "created": 4,
-      "rejected": 4,
-      "duplicates": 2,
-      "fetched": 8,
+      "created": 1,
+      "rejected": 5,
+      "duplicates": 6,
+      "fetched": 6,
       "notes": [
         {
-          "id": "vdn-96da2f2efb24",
-          "path": "knowledge/animation/96da2f2efb24-class-animator.md",
+          "id": "vdn-ae116c82d070",
+          "path": "knowledge/animation/ae116c82d070-skycoder42-qtmvvm-a-mvvm-oriented-library-for-qt-t.md",
           "status": "candidat",
           "topic": "fp_hands",
-          "query": "viewmodel animation tutorial",
-          "url": "https://create.roblox.com/docs/reference/engine/classes/Animator",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune etape exploitable"
-          ]
-        },
-        {
-          "id": "vdn-90e57905cb55",
-          "path": "knowledge/animation/90e57905cb55-fps-tools-using-viewmodels-tutorial-with-working-a.md",
-          "status": "candidat",
-          "topic": "fp_hands",
-          "query": "viewmodel animation tutorial",
-          "url": "https://devforum.roblox.com/t/1000436",
-          "missing": [
-            "aucune etape exploitable"
-          ]
-        },
-        {
-          "id": "vdn-f026370cfc52",
-          "path": "knowledge/animation/f026370cfc52-viewmodel-animations-how-do-i-do-it.md",
-          "status": "candidat",
-          "topic": "fp_hands",
-          "query": "viewmodel animation tutorial",
-          "url": "https://devforum.roblox.com/t/1133075",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee",
-            "aucune etape exploitable"
-          ]
-        },
-        {
-          "id": "vdn-27fdc1723b52",
-          "path": "knowledge/animation/27fdc1723b52-viewmodel-animation-problem.md",
-          "status": "candidat",
-          "topic": "fp_hands",
-          "query": "viewmodel animation tutorial",
-          "url": "https://devforum.roblox.com/t/3217548",
+          "query": "viewmodel animation settings",
+          "url": "https://github.com/skycoder42/qtmvvm",
           "missing": [
             "aucun parametre chiffre dans la source",
             "aucune limite Roblox citee",
@@ -67,110 +31,79 @@
       ],
       "followups": [
         {
-          "query": "viewmodel animation tutorial settings",
-          "reason": "lacune : aucun parametre chiffre dans la source (vdn-96da2f2efb24)",
+          "query": "viewmodel animation settings step by step implementation tutorial code",
+          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
           "topic": "fp_hands"
         }
       ]
     },
     {
-      "query": "Animation Editor import fbx Roblox Studio implementation compatibility",
+      "query": "KeyframeSequence settings",
       "topic": "blender_animation",
       "depth": 1,
-      "origin": "relance_lacune",
+      "origin": "relance",
       "status": "done",
-      "created": 4,
-      "rejected": 1,
-      "duplicates": 4,
-      "fetched": 5,
+      "created": 1,
+      "rejected": 2,
+      "duplicates": 5,
+      "fetched": 3,
       "notes": [
         {
-          "id": "vdn-6c179d42aba4",
-          "path": "knowledge/animation/6c179d42aba4-fbx-import-help.md",
-          "status": "documente",
-          "topic": "blender_animation",
-          "query": "Animation Editor import fbx Roblox Studio implementation compatibility",
-          "url": "https://devforum.roblox.com/t/4110928",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee"
-          ]
-        },
-        {
-          "id": "vdn-228567d633d9",
-          "path": "knowledge/animation/228567d633d9-import-fbx-animation-issue.md",
+          "id": "vdn-4f5ae312ddad",
+          "path": "knowledge/animation/4f5ae312ddad-how-do-i-make-an-animation-out-of-a-keyframesequen.md",
           "status": "candidat",
           "topic": "blender_animation",
-          "query": "Animation Editor import fbx Roblox Studio implementation compatibility",
-          "url": "https://devforum.roblox.com/t/788975",
+          "query": "KeyframeSequence settings",
+          "url": "https://devforum.roblox.com/t/823258",
           "missing": [
             "aucun parametre chiffre dans la source",
             "aucune limite Roblox citee",
             "aucune etape exploitable"
           ]
-        },
-        {
-          "id": "vdn-e661209abb7c",
-          "path": "knowledge/animation/e661209abb7c-issue-with-fbx-animation-import.md",
-          "status": "documente",
-          "topic": "blender_animation",
-          "query": "Animation Editor import fbx Roblox Studio implementation compatibility",
-          "url": "https://devforum.roblox.com/t/1127320",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee"
-          ]
-        },
-        {
-          "id": "vdn-2f197fbab3c3",
-          "path": "knowledge/animation/2f197fbab3c3-import-fbx-model-issue.md",
-          "status": "documente",
-          "topic": "blender_animation",
-          "query": "Animation Editor import fbx Roblox Studio implementation compatibility",
-          "url": "https://devforum.roblox.com/t/2596214",
-          "missing": [
-            "aucun parametre chiffre dans la source"
-          ]
         }
       ],
       "followups": [
         {
-          "query": "Animation Editor import fbx Roblox Studio implementation compatibility step by step implementation tutorial code",
+          "query": "KeyframeSequence settings tutorial",
+          "reason": "lacune : aucune etape exploitable (vdn-4f5ae312ddad)",
+          "topic": "blender_animation"
+        },
+        {
+          "query": "KeyframeSequence settings step by step implementation tutorial code",
           "reason": "sources pertinentes mais sans etapes techniques suffisantes",
           "topic": "blender_animation"
         }
       ]
     },
     {
-      "query": "MicroProfiler rendering step by step implementation tutorial code",
+      "query": "draw calls instancing settings",
       "topic": "performance",
       "depth": 1,
-      "origin": "relance_lacune",
+      "origin": "relance",
       "status": "done",
       "created": 2,
-      "rejected": 6,
-      "duplicates": 2,
-      "fetched": 8,
+      "rejected": 5,
+      "duplicates": 5,
+      "fetched": 7,
       "notes": [
         {
-          "id": "vdn-ff1f1a34e673",
-          "path": "knowledge/performance/ff1f1a34e673-rramatchandran-big-o-performance-java-big-o-perfor.md",
+          "id": "vdn-958014afbc25",
+          "path": "knowledge/performance/958014afbc25-roblox-terrain-draw-call-optimization.md",
           "status": "candidat",
           "topic": "performance",
-          "query": "MicroProfiler rendering step by step implementation tutorial code",
-          "url": "https://github.com/rramatchandran/big-o-performance-java",
+          "query": "draw calls instancing settings",
+          "url": "https://devforum.roblox.com/t/3301623",
           "missing": [
-            "aucun parametre chiffre dans la source",
             "aucune etape exploitable"
           ]
         },
         {
-          "id": "vdn-57e8b4cb847c",
-          "path": "knowledge/performance/57e8b4cb847c-juude-awesome-android-performance-android-performa.md",
-          "status": "candidat",
+          "id": "vdn-f7ab1540a68b",
+          "path": "knowledge/performance/f7ab1540a68b-is-renderfidelity-performance-actually-draw-call-p.md",
+          "status": "documente",
           "topic": "performance",
-          "query": "MicroProfiler rendering step by step implementation tutorial code",
-          "url": "https://github.com/juude/awesome-android-performance",
+          "query": "draw calls instancing settings",
+          "url": "https://devforum.roblox.com/t/3576935",
           "missing": [
             "aucune limite Roblox citee"
           ]
@@ -178,75 +111,103 @@
       ],
       "followups": [
         {
-          "query": "MicroProfiler rendering step settings",
-          "reason": "lacune : aucun parametre chiffre dans la source (vdn-ff1f1a34e673)",
+          "query": "draw calls instancing tutorial",
+          "reason": "lacune : aucune etape exploitable (vdn-958014afbc25)",
+          "topic": "performance"
+        },
+        {
+          "query": "draw calls instancing settings Roblox Studio implementation compatibility",
+          "reason": "compatibilite Roblox non etablie",
           "topic": "performance"
         }
       ]
     },
     {
-      "query": "Humanoid WalkSpeed smoothing tutorial",
-      "topic": "movement",
+      "query": "normal map baking Blender step by step implementation tutorial code",
+      "topic": "rendering",
       "depth": 1,
-      "origin": "relance",
+      "origin": "relance_lacune",
       "status": "done",
-      "created": 0,
-      "rejected": 7,
-      "duplicates": 5,
-      "fetched": 7,
-      "notes": [],
+      "created": 3,
+      "rejected": 5,
+      "duplicates": 3,
+      "fetched": 8,
+      "notes": [
+        {
+          "id": "vdn-257ffdb98449",
+          "path": "knowledge/rendering/257ffdb98449-oceanscurse-bsdf-texture-baker-blender-add-on-auto.md",
+          "status": "candidat",
+          "topic": "rendering",
+          "query": "normal map baking Blender step by step implementation tutorial code",
+          "url": "https://github.com/oceanscurse/bsdf-texture-baker-blender-add-on",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee"
+          ]
+        },
+        {
+          "id": "vdn-bc967cab2c1e",
+          "path": "knowledge/rendering/bc967cab2c1e-classoutside-bakers-assistant-blender-add-on-to-as.md",
+          "status": "candidat",
+          "topic": "rendering",
+          "query": "normal map baking Blender step by step implementation tutorial code",
+          "url": "https://github.com/classoutside/bakers-assistant",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee"
+          ]
+        },
+        {
+          "id": "vdn-c5bd1abd9ad5",
+          "path": "knowledge/rendering/c5bd1abd9ad5-berkan6-texferry-texture-transfer-and-high-to-low.md",
+          "status": "candidat",
+          "topic": "rendering",
+          "query": "normal map baking Blender step by step implementation tutorial code",
+          "url": "https://github.com/berkan6/texferry",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee"
+          ]
+        }
+      ],
       "followups": []
     }
   ],
-  "created": 10,
-  "fetched": 28,
-  "rejected": 18,
-  "followups_added": 3,
+  "created": 7,
+  "fetched": 24,
+  "rejected": 17,
+  "followups_added": 5,
   "seeded": 0,
   "recovered": 0,
   "errors": [],
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 89,
+      "pending": 90,
       "running": 0,
-      "done": 166,
+      "done": 170,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
       "date": "2026-11-29",
-      "items": 4,
-      "fetch": 28
+      "items": 8,
+      "fetch": 52
     },
     "next": [
       {
-        "query": "viewmodel animation settings",
-        "topic": "fp_hands",
-        "priority": 7.5,
-        "depth": 1,
-        "origin": "relance"
-      },
-      {
-        "query": "KeyframeSequence settings",
+        "query": "Animation Editor import fbx step by step implementation tutorial code",
         "topic": "blender_animation",
         "priority": 7.5,
         "depth": 1,
-        "origin": "relance"
+        "origin": "relance_lacune"
       },
       {
-        "query": "draw calls instancing settings",
-        "topic": "performance",
-        "priority": 7.5,
-        "depth": 1,
-        "origin": "relance"
-      },
-      {
-        "query": "normal map baking Blender step by step implementation tutorial code",
+        "query": "normal map baking settings",
         "topic": "rendering",
         "priority": 7.5,
         "depth": 1,
-        "origin": "relance_lacune"
+        "origin": "relance"
       },
       {
         "query": "terrain texture realistic step by step implementation tutorial code",
@@ -254,6 +215,20 @@
         "priority": 7.5,
         "depth": 1,
         "origin": "relance_lacune"
+      },
+      {
+        "query": "custom character controller step by step implementation tutorial code",
+        "topic": "movement",
+        "priority": 7.5,
+        "depth": 1,
+        "origin": "relance_lacune"
+      },
+      {
+        "query": "Workspace StreamingEnabled",
+        "topic": "performance",
+        "priority": 7.5,
+        "depth": 1,
+        "origin": "relance"
       }
     ]
   }

@@ -1363,6 +1363,34 @@
   "https://github.com/juude/awesome-android-performance": {
    "id": "vdn-57e8b4cb847c",
    "path": "knowledge/performance/57e8b4cb847c-juude-awesome-android-performance-android-performa.md"
+  },
+  "https://github.com/skycoder42/qtmvvm": {
+   "id": "vdn-ae116c82d070",
+   "path": "knowledge/animation/ae116c82d070-skycoder42-qtmvvm-a-mvvm-oriented-library-for-qt-t.md"
+  },
+  "https://devforum.roblox.com/t/823258": {
+   "id": "vdn-4f5ae312ddad",
+   "path": "knowledge/animation/4f5ae312ddad-how-do-i-make-an-animation-out-of-a-keyframesequen.md"
+  },
+  "https://devforum.roblox.com/t/3301623": {
+   "id": "vdn-958014afbc25",
+   "path": "knowledge/performance/958014afbc25-roblox-terrain-draw-call-optimization.md"
+  },
+  "https://devforum.roblox.com/t/3576935": {
+   "id": "vdn-f7ab1540a68b",
+   "path": "knowledge/performance/f7ab1540a68b-is-renderfidelity-performance-actually-draw-call-p.md"
+  },
+  "https://github.com/oceanscurse/bsdf-texture-baker-blender-add-on": {
+   "id": "vdn-257ffdb98449",
+   "path": "knowledge/rendering/257ffdb98449-oceanscurse-bsdf-texture-baker-blender-add-on-auto.md"
+  },
+  "https://github.com/classoutside/bakers-assistant": {
+   "id": "vdn-bc967cab2c1e",
+   "path": "knowledge/rendering/bc967cab2c1e-classoutside-bakers-assistant-blender-add-on-to-as.md"
+  },
+  "https://github.com/berkan6/texferry": {
+   "id": "vdn-c5bd1abd9ad5",
+   "path": "knowledge/rendering/c5bd1abd9ad5-berkan6-texferry-texture-transfer-and-high-to-low.md"
   }
  },
  "fingerprints": {
@@ -2917,6 +2945,28 @@
   "395b6dc07fa8e7dd": "vdn-57e8b4cb847c",
   "bc7cc491107e50d4": "vdn-57e8b4cb847c",
   "4e03d951e2c63083": "vdn-57e8b4cb847c",
-  "b3189c99d1d3ece2": "vdn-57e8b4cb847c"
+  "b3189c99d1d3ece2": "vdn-57e8b4cb847c",
+  "4823d819738df01c": "vdn-ae116c82d070",
+  "a8b63a379a30a21b": "vdn-ae116c82d070",
+  "9ffbc35027d08b1f": "vdn-54a379dfbcfd",
+  "56a36ed193d18f25": "vdn-4f5ae312ddad",
+  "283c33370e66b686": "vdn-958014afbc25",
+  "ca3c7f45f48f4b41": "vdn-958014afbc25",
+  "16aaf2c79b1b5c89": "vdn-f7ab1540a68b",
+  "f4bb123abce1c4ad": "vdn-f7ab1540a68b",
+  "988caced4cb164ac": "vdn-f7ab1540a68b",
+  "82291ff7dbeee1d4": "vdn-2df221ffa8dc",
+  "30f27f6780e1c538": "vdn-257ffdb98449",
+  "7424575fc0844956": "vdn-257ffdb98449",
+  "73716ad229a50ed5": "vdn-bc967cab2c1e",
+  "a3e067c87a7232bb": "vdn-bc967cab2c1e",
+  "759d770d5a92cbcd": "vdn-c5bd1abd9ad5",
+  "9e4c4aebe7913ffe": "vdn-c5bd1abd9ad5",
+  "9eb78a25c34f803b": "vdn-c5bd1abd9ad5",
+  "3bd79bcbbe0e0237": "vdn-c5bd1abd9ad5",
+  "d52cd198a9f06358": "vdn-c5bd1abd9ad5",
+  "ec71b918eab8c1c4": "vdn-c5bd1abd9ad5",
+  "89c37e2c218eeac1": "vdn-c5bd1abd9ad5",
+  "604ea89695f6c963": "vdn-c5bd1abd9ad5"
  }
 }

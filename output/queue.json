@@ -5006,11 +5006,27 @@
       "depth": 1,
       "parent": "54fe7778a47312b7",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-e4e6085d9485)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-22T23:38:04+00:00",
-      "updated": "2026-11-22T23:38:04+00:00",
-      "result": null
+      "updated": "2026-11-29T13:26:30+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 6,
+        "created": 1,
+        "rejected": 5,
+        "duplicates": 6,
+        "updated": 0,
+        "notes": [
+          "vdn-ae116c82d070"
+        ],
+        "followups": [
+          "viewmodel animation settings step by step implementation tutorial code"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1795958779.0373318,
+      "finished_ts": 1795958790.3690352
     },
     "b7a90f71968b5613": {
       "key": "b7a90f71968b5613",
@@ -5315,11 +5331,28 @@
       "depth": 1,
       "parent": "a12910e1f9d69453",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-21ce8aee4188)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-24T15:55:27+00:00",
-      "updated": "2026-11-24T15:55:27+00:00",
-      "result": null
+      "updated": "2026-11-29T13:26:34+00:00",
+      "result": {
+        "returned": 8,
+        "fetched": 3,
+        "created": 1,
+        "rejected": 2,
+        "duplicates": 5,
+        "updated": 0,
+        "notes": [
+          "vdn-4f5ae312ddad"
+        ],
+        "followups": [
+          "KeyframeSequence settings tutorial",
+          "KeyframeSequence settings step by step implementation tutorial code"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1795958790.3749914,
+      "finished_ts": 1795958794.6258183
     },
     "dbe88d05e5f4e373": {
       "key": "dbe88d05e5f4e373",
@@ -5579,11 +5612,29 @@
       "depth": 1,
       "parent": "ae35f28ec3968555",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-d50c027e54d0)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-25T09:53:13+00:00",
-      "updated": "2026-11-25T09:53:13+00:00",
-      "result": null
+      "updated": "2026-11-29T13:26:46+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 7,
+        "created": 2,
+        "rejected": 5,
+        "duplicates": 5,
+        "updated": 0,
+        "notes": [
+          "vdn-958014afbc25",
+          "vdn-f7ab1540a68b"
+        ],
+        "followups": [
+          "draw calls instancing tutorial",
+          "draw calls instancing settings Roblox Studio implementation compatibility"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1795958794.6326344,
+      "finished_ts": 1795958806.4845936
     },
     "25d6e742952ff0c2": {
       "key": "25d6e742952ff0c2",
@@ -5680,11 +5731,27 @@
       "depth": 1,
       "parent": "b5b8432e62745841",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-25T19:57:50+00:00",
-      "updated": "2026-11-25T19:57:50+00:00",
-      "result": null
+      "updated": "2026-11-29T13:26:58+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 3,
+        "rejected": 5,
+        "duplicates": 3,
+        "updated": 0,
+        "notes": [
+          "vdn-257ffdb98449",
+          "vdn-bc967cab2c1e",
+          "vdn-c5bd1abd9ad5"
+        ],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1795958806.4913135,
+      "finished_ts": 1795958818.3586926
     },
     "47ff651e6cc26b89": {
       "key": "47ff651e6cc26b89",
@@ -6420,11 +6487,86 @@
       "created": "2026-11-29T03:46:26+00:00",
       "updated": "2026-11-29T03:46:26+00:00",
       "result": null
+    },
+    "161d7f2b7bc254cf": {
+      "key": "161d7f2b7bc254cf",
+      "topic": "fp_hands",
+      "query": "viewmodel animation settings step by step implementation tutorial code",
+      "priority": 7.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "ea10632e9f17e42c",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-11-29T13:26:30+00:00",
+      "updated": "2026-11-29T13:26:30+00:00",
+      "result": null
+    },
+    "8dbff12c2b940a3d": {
+      "key": "8dbff12c2b940a3d",
+      "topic": "blender_animation",
+      "query": "KeyframeSequence settings tutorial",
+      "priority": 7.0,
+      "origin": "relance",
+      "depth": 2,
+      "parent": "6a4cbb07f2c0c1ae",
+      "reason": "lacune : aucune etape exploitable (vdn-4f5ae312ddad)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-11-29T13:26:34+00:00",
+      "updated": "2026-11-29T13:26:34+00:00",
+      "result": null
+    },
+    "d4c6fb3b243f9b4f": {
+      "key": "d4c6fb3b243f9b4f",
+      "topic": "blender_animation",
+      "query": "KeyframeSequence settings step by step implementation tutorial code",
+      "priority": 7.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "6a4cbb07f2c0c1ae",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-11-29T13:26:34+00:00",
+      "updated": "2026-11-29T13:26:34+00:00",
+      "result": null
+    },
+    "3b5904b3cc32d58a": {
+      "key": "3b5904b3cc32d58a",
+      "topic": "performance",
+      "query": "draw calls instancing tutorial",
+      "priority": 7.0,
+      "origin": "relance",
+      "depth": 2,
+      "parent": "ed01c673a022ee0d",
+      "reason": "lacune : aucune etape exploitable (vdn-958014afbc25)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-11-29T13:26:46+00:00",
+      "updated": "2026-11-29T13:26:46+00:00",
+      "result": null
+    },
+    "c74f4db204dec0db": {
+      "key": "c74f4db204dec0db",
+      "topic": "performance",
+      "query": "draw calls instancing settings Roblox Studio implementation compatibility",
+      "priority": 7.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "ed01c673a022ee0d",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-11-29T13:26:46+00:00",
+      "updated": "2026-11-29T13:26:46+00:00",
+      "result": null
     }
   },
   "daily": {
     "date": "2026-11-29",
-    "items": 4,
-    "fetch": 28
+    "items": 8,
+    "fetch": 52
   }
 }

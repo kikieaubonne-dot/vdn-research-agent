@@ -1,61 +1,27 @@
 {
-  "started_utc": "2026-11-29T03:46:26+00:00",
+  "started_utc": "2026-11-29T13:26:46+00:00",
   "version": "5.0",
   "queries": 1,
   "trials": 3,
   "returned": 12,
-  "fetched": 7,
-  "accepted": 0,
-  "created": 0,
+  "fetched": 8,
+  "accepted": 3,
+  "created": 3,
   "updated": 0,
-  "duplicates": 5,
-  "rejected": 7,
+  "duplicates": 3,
+  "rejected": 5,
   "errors": [],
   "rejection_reasons": {
-    "hors sujet": 7,
-    "pas assez de contenu technique": 5
+    "hors sujet": 5,
+    "pas assez de contenu technique": 3
   },
   "trials_detail": [
     {
       "provider": "roblox_docs",
-      "topic": "movement",
-      "origin": "relance",
-      "strategy": "terms",
-      "query": "Humanoid WalkSpeed smoothing tutorial",
-      "returned": 4,
-      "accepted": 0,
-      "new": 0,
-      "updated": 0,
-      "duplicates": 3,
-      "offtopic": 1,
-      "error": null,
-      "technical_mean": 1.0,
-      "duration_s": 1.14,
-      "reward": 0.35
-    },
-    {
-      "provider": "devforum",
-      "topic": "movement",
-      "origin": "relance",
+      "topic": "rendering",
+      "origin": "relance_lacune",
       "strategy": "facet",
-      "query": "Humanoid WalkSpeed smoothing limit",
-      "returned": 4,
-      "accepted": 0,
-      "new": 0,
-      "updated": 0,
-      "duplicates": 2,
-      "offtopic": 2,
-      "error": null,
-      "technical_mean": 0.08,
-      "duration_s": 2.79,
-      "reward": 0.0
-    },
-    {
-      "provider": "github",
-      "topic": "movement",
-      "origin": "relance",
-      "strategy": "terms",
-      "query": "Humanoid WalkSpeed smoothing tutorial",
+      "query": "normal map baking bug",
       "returned": 4,
       "accepted": 0,
       "new": 0,
@@ -63,79 +29,118 @@
       "duplicates": 0,
       "offtopic": 4,
       "error": null,
-      "technical_mean": 0.01,
-      "duration_s": 8.09,
+      "technical_mean": 0.29,
+      "duration_s": 4.52,
       "reward": 0.0
+    },
+    {
+      "provider": "devforum",
+      "topic": "rendering",
+      "origin": "relance_lacune",
+      "strategy": "facet",
+      "query": "normal map baking bug",
+      "returned": 4,
+      "accepted": 0,
+      "new": 0,
+      "updated": 0,
+      "duplicates": 3,
+      "offtopic": 1,
+      "error": null,
+      "technical_mean": 0.04,
+      "duration_s": 1.56,
+      "reward": 0.0
+    },
+    {
+      "provider": "github",
+      "topic": "rendering",
+      "origin": "relance_lacune",
+      "strategy": "synonyms",
+      "query": "normals map baking Blender",
+      "returned": 4,
+      "accepted": 3,
+      "new": 3,
+      "updated": 0,
+      "duplicates": 0,
+      "offtopic": 0,
+      "error": null,
+      "technical_mean": 0.627,
+      "duration_s": 5.75,
+      "reward": 0.7008
     }
   ],
-  "created_notes": [],
+  "created_notes": [
+    {
+      "id": "vdn-257ffdb98449",
+      "path": "knowledge/rendering/257ffdb98449-oceanscurse-bsdf-texture-baker-blender-add-on-auto.md",
+      "status": "candidat",
+      "topic": "rendering",
+      "query": "normal map baking Blender step by step implementation tutorial code",
+      "url": "https://github.com/oceanscurse/bsdf-texture-baker-blender-add-on"
+    },
+    {
+      "id": "vdn-bc967cab2c1e",
+      "path": "knowledge/rendering/bc967cab2c1e-classoutside-bakers-assistant-blender-add-on-to-as.md",
+      "status": "candidat",
+      "topic": "rendering",
+      "query": "normal map baking Blender step by step implementation tutorial code",
+      "url": "https://github.com/classoutside/bakers-assistant"
+    },
+    {
+      "id": "vdn-c5bd1abd9ad5",
+      "path": "knowledge/rendering/c5bd1abd9ad5-berkan6-texferry-texture-transfer-and-high-to-low.md",
+      "status": "candidat",
+      "topic": "rendering",
+      "query": "normal map baking Blender step by step implementation tutorial code",
+      "url": "https://github.com/berkan6/texferry"
+    }
+  ],
   "rejected_candidates": [
     {
-      "topical": 0.125,
-      "technical": 1.0,
+      "topical": 0.071,
+      "technical": 0.92,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.125 < 0.5)"
+        "hors sujet (pertinence 0.071 < 0.5)"
       ]
     },
     {
-      "topical": 0.25,
-      "technical": 0.16,
+      "topical": 0.31,
+      "technical": 0.24,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.25 < 0.5)"
+        "hors sujet (pertinence 0.31 < 0.5)"
       ]
     },
     {
-      "topical": 0.25,
+      "topical": 0.071,
       "technical": 0.0,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.25 < 0.5)",
+        "hors sujet (pertinence 0.071 < 0.5)",
         "pas assez de contenu technique (0.0)"
       ]
     },
     {
-      "topical": 0.25,
+      "topical": 0.143,
+      "technical": 0.0,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.143 < 0.5)",
+        "pas assez de contenu technique (0.0)"
+      ]
+    },
+    {
+      "topical": 0.381,
       "technical": 0.04,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.25 < 0.5)",
+        "hors sujet (pertinence 0.381 < 0.5)",
         "pas assez de contenu technique (0.04)"
-      ]
-    },
-    {
-      "topical": 0.25,
-      "technical": 0.0,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.25 < 0.5)",
-        "pas assez de contenu technique (0.0)"
-      ]
-    },
-    {
-      "topical": 0.25,
-      "technical": 0.0,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.25 < 0.5)",
-        "pas assez de contenu technique (0.0)"
-      ]
-    },
-    {
-      "topical": 0.25,
-      "technical": 0.0,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.25 < 0.5)",
-        "pas assez de contenu technique (0.0)"
       ]
     }
   ],
@@ -144,5 +149,5 @@
     "devforum",
     "github"
   ],
-  "finished_utc": "2026-11-29T03:46:38+00:00"
+  "finished_utc": "2026-11-29T13:26:58+00:00"
 }
