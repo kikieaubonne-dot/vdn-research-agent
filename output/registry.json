@@ -1323,6 +1323,46 @@
   "https://devforum.roblox.com/t/3666579": {
    "id": "vdn-76a9d2233147",
    "path": "knowledge/gameplay/76a9d2233147-animation-smoothing.md"
+  },
+  "https://create.roblox.com/docs/reference/engine/classes/Animator": {
+   "id": "vdn-96da2f2efb24",
+   "path": "knowledge/animation/96da2f2efb24-class-animator.md"
+  },
+  "https://devforum.roblox.com/t/1000436": {
+   "id": "vdn-90e57905cb55",
+   "path": "knowledge/animation/90e57905cb55-fps-tools-using-viewmodels-tutorial-with-working-a.md"
+  },
+  "https://devforum.roblox.com/t/1133075": {
+   "id": "vdn-f026370cfc52",
+   "path": "knowledge/animation/f026370cfc52-viewmodel-animations-how-do-i-do-it.md"
+  },
+  "https://devforum.roblox.com/t/3217548": {
+   "id": "vdn-27fdc1723b52",
+   "path": "knowledge/animation/27fdc1723b52-viewmodel-animation-problem.md"
+  },
+  "https://devforum.roblox.com/t/4110928": {
+   "id": "vdn-6c179d42aba4",
+   "path": "knowledge/animation/6c179d42aba4-fbx-import-help.md"
+  },
+  "https://devforum.roblox.com/t/788975": {
+   "id": "vdn-228567d633d9",
+   "path": "knowledge/animation/228567d633d9-import-fbx-animation-issue.md"
+  },
+  "https://devforum.roblox.com/t/1127320": {
+   "id": "vdn-e661209abb7c",
+   "path": "knowledge/animation/e661209abb7c-issue-with-fbx-animation-import.md"
+  },
+  "https://devforum.roblox.com/t/2596214": {
+   "id": "vdn-2f197fbab3c3",
+   "path": "knowledge/animation/2f197fbab3c3-import-fbx-model-issue.md"
+  },
+  "https://github.com/rramatchandran/big-o-performance-java": {
+   "id": "vdn-ff1f1a34e673",
+   "path": "knowledge/performance/ff1f1a34e673-rramatchandran-big-o-performance-java-big-o-perfor.md"
+  },
+  "https://github.com/juude/awesome-android-performance": {
+   "id": "vdn-57e8b4cb847c",
+   "path": "knowledge/performance/57e8b4cb847c-juude-awesome-android-performance-android-performa.md"
   }
  },
  "fingerprints": {
@@ -2840,6 +2880,43 @@
   "5f20ed351360cbd5": "vdn-e6240fdf6c1b",
   "ecadd10b3e8a83cb": "vdn-e6240fdf6c1b",
   "27526332263e99ea": "vdn-e6240fdf6c1b",
-  "42d6c65634274659": "vdn-ebe7ebc68376"
+  "42d6c65634274659": "vdn-ebe7ebc68376",
+  "81b6ecf7e52162eb": "vdn-90e57905cb55",
+  "e884c2990a270bb3": "vdn-90e57905cb55",
+  "a7bcd296389207e1": "vdn-90e57905cb55",
+  "05af4d8d2bc9a531": "vdn-90e57905cb55",
+  "5adf695beefe35b3": "vdn-90e57905cb55",
+  "899c661513ecdc39": "vdn-90e57905cb55",
+  "e16ea0b6c9aaf86b": "vdn-90e57905cb55",
+  "9c386484c6ba0f37": "vdn-90e57905cb55",
+  "01070ed40543aa73": "vdn-f026370cfc52",
+  "2c519ace1fb9d494": "vdn-27fdc1723b52",
+  "11eed4f08cb4a81c": "vdn-6c179d42aba4",
+  "16bc4ba7c5a18ebb": "vdn-6c179d42aba4",
+  "0383ff1fed3d51e6": "vdn-6c179d42aba4",
+  "e2b59e02e428a059": "vdn-6c179d42aba4",
+  "cbd6013f44e71d22": "vdn-6c179d42aba4",
+  "5ce4922d34c3adab": "vdn-e661209abb7c",
+  "fdef3b2fa5c0416b": "vdn-e661209abb7c",
+  "af3e00ae80d68bf0": "vdn-e661209abb7c",
+  "1911ae730d481819": "vdn-2f197fbab3c3",
+  "18d5a7eaf9e3e735": "vdn-2f197fbab3c3",
+  "1056327548a9ad10": "vdn-2f197fbab3c3",
+  "bb8cb80588891b79": "vdn-ff1f1a34e673",
+  "d72e953afa70cc31": "vdn-ff1f1a34e673",
+  "b4eb2e6772bc4ee2": "vdn-ff1f1a34e673",
+  "166e26df7e9a247b": "vdn-ff1f1a34e673",
+  "665679c270f08bcf": "vdn-ff1f1a34e673",
+  "4013102da971e66e": "vdn-ff1f1a34e673",
+  "b0b7ce45be593966": "vdn-ff1f1a34e673",
+  "cd86ac421110428d": "vdn-ff1f1a34e673",
+  "4fbe9e6d2a48e399": "vdn-57e8b4cb847c",
+  "45f590796e6976ee": "vdn-57e8b4cb847c",
+  "1d857c109df8a178": "vdn-57e8b4cb847c",
+  "05b1297ff01d9390": "vdn-57e8b4cb847c",
+  "395b6dc07fa8e7dd": "vdn-57e8b4cb847c",
+  "bc7cc491107e50d4": "vdn-57e8b4cb847c",
+  "4e03d951e2c63083": "vdn-57e8b4cb847c",
+  "b3189c99d1d3ece2": "vdn-57e8b4cb847c"
  }
 }

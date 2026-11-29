@@ -5021,11 +5021,30 @@
       "depth": 1,
       "parent": "54fe7778a47312b7",
       "reason": "lacune : aucune etape exploitable (vdn-e4e6085d9485)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-22T23:38:04+00:00",
-      "updated": "2026-11-22T23:38:04+00:00",
-      "result": null
+      "updated": "2026-11-29T03:46:07+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 4,
+        "rejected": 4,
+        "duplicates": 2,
+        "updated": 0,
+        "notes": [
+          "vdn-96da2f2efb24",
+          "vdn-90e57905cb55",
+          "vdn-f026370cfc52",
+          "vdn-27fdc1723b52"
+        ],
+        "followups": [
+          "viewmodel animation tutorial settings"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1795923954.8506634,
+      "finished_ts": 1795923967.4216435
     },
     "2932cbf3330061ed": {
       "key": "2932cbf3330061ed",
@@ -5356,11 +5375,30 @@
       "depth": 1,
       "parent": "a12910e1f9d69453",
       "reason": "compatibilite Roblox non etablie",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-24T15:55:27+00:00",
-      "updated": "2026-11-24T15:55:27+00:00",
-      "result": null
+      "updated": "2026-11-29T03:46:14+00:00",
+      "result": {
+        "returned": 9,
+        "fetched": 5,
+        "created": 4,
+        "rejected": 1,
+        "duplicates": 4,
+        "updated": 0,
+        "notes": [
+          "vdn-6c179d42aba4",
+          "vdn-228567d633d9",
+          "vdn-e661209abb7c",
+          "vdn-2f197fbab3c3"
+        ],
+        "followups": [
+          "Animation Editor import fbx Roblox Studio implementation compatibility step by step implementation tutorial code"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1795923967.4274144,
+      "finished_ts": 1795923974.973574
     },
     "b6c74a232717df2e": {
       "key": "b6c74a232717df2e",
@@ -5434,11 +5472,28 @@
       "depth": 1,
       "parent": "a731a4bdaf945fb2",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-25T00:47:04+00:00",
-      "updated": "2026-11-25T00:47:04+00:00",
-      "result": null
+      "updated": "2026-11-29T03:46:26+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 2,
+        "rejected": 6,
+        "duplicates": 2,
+        "updated": 0,
+        "notes": [
+          "vdn-ff1f1a34e673",
+          "vdn-57e8b4cb847c"
+        ],
+        "followups": [
+          "MicroProfiler rendering step settings"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1795923974.9795434,
+      "finished_ts": 1795923986.7889822
     },
     "241ad255ab946be8": {
       "key": "241ad255ab946be8",
@@ -5568,11 +5623,23 @@
       "depth": 1,
       "parent": "ae45aee36b28d726",
       "reason": "lacune : aucune etape exploitable (vdn-a0af8915f7ed)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-25T19:57:39+00:00",
-      "updated": "2026-11-25T19:57:39+00:00",
-      "result": null
+      "updated": "2026-11-29T03:46:38+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 7,
+        "created": 0,
+        "rejected": 7,
+        "duplicates": 5,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1795923986.7949955,
+      "finished_ts": 1795923998.8490098
     },
     "884c5df2d8d7fc01": {
       "key": "884c5df2d8d7fc01",
@@ -6308,11 +6375,56 @@
       "created": "2026-11-28T22:49:09+00:00",
       "updated": "2026-11-28T22:49:09+00:00",
       "result": null
+    },
+    "0c1c4f9889cef3fd": {
+      "key": "0c1c4f9889cef3fd",
+      "topic": "fp_hands",
+      "query": "viewmodel animation tutorial settings",
+      "priority": 7.0,
+      "origin": "relance",
+      "depth": 2,
+      "parent": "b7a90f71968b5613",
+      "reason": "lacune : aucun parametre chiffre dans la source (vdn-96da2f2efb24)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-11-29T03:46:07+00:00",
+      "updated": "2026-11-29T03:46:07+00:00",
+      "result": null
+    },
+    "96eb369430ea39af": {
+      "key": "96eb369430ea39af",
+      "topic": "blender_animation",
+      "query": "Animation Editor import fbx Roblox Studio implementation compatibility step by step implementation tutorial code",
+      "priority": 7.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "5b1cc1824bb4228e",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-11-29T03:46:14+00:00",
+      "updated": "2026-11-29T03:46:14+00:00",
+      "result": null
+    },
+    "da40d77722b35836": {
+      "key": "da40d77722b35836",
+      "topic": "performance",
+      "query": "MicroProfiler rendering step settings",
+      "priority": 7.0,
+      "origin": "relance",
+      "depth": 2,
+      "parent": "f6e829dbefb32840",
+      "reason": "lacune : aucun parametre chiffre dans la source (vdn-ff1f1a34e673)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-11-29T03:46:26+00:00",
+      "updated": "2026-11-29T03:46:26+00:00",
+      "result": null
     }
   },
   "daily": {
-    "date": "2026-11-28",
-    "items": 12,
-    "fetch": 88
+    "date": "2026-11-29",
+    "items": 4,
+    "fetch": 28
   }
 }
