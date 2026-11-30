@@ -1447,6 +1447,30 @@
   "https://github.com/omarvision/procedural-terrain-generation": {
    "id": "vdn-07ce78cea58d",
    "path": "knowledge/terrain/07ce78cea58d-omarvision-procedural-terrain-generation-find-out.md"
+  },
+  "https://devforum.roblox.com/t/3066661": {
+   "id": "vdn-d4b50b016657",
+   "path": "knowledge/animation/d4b50b016657-a-animation-event-and-face-editor-tutorial.md"
+  },
+  "https://github.com/aj-phillips/blender-timelapse-tool": {
+   "id": "vdn-bc5bf5b20ed9",
+   "path": "knowledge/rendering/bc5bf5b20ed9-aj-phillips-blender-timelapse-tool-create-stunning.md"
+  },
+  "https://github.com/codec-xyz/game_export": {
+   "id": "vdn-247b4eaae7dd",
+   "path": "knowledge/rendering/247b4eaae7dd-codec-xyz-game-export-configure-settings-and-expor.md"
+  },
+  "https://github.com/elyeskacem/blender-forgetools": {
+   "id": "vdn-a436cae7fb7a",
+   "path": "knowledge/rendering/a436cae7fb7a-elyeskacem-blender-forgetools-blender-add-on-for-e.md"
+  },
+  "https://github.com/forestrf/custom-blender-unity-import-settings": {
+   "id": "vdn-7d8d5c488b1d",
+   "path": "knowledge/rendering/7d8d5c488b1d-forestrf-custom-blender-unity-import-settings-indi.md"
+  },
+  "https://devforum.roblox.com/t/2966014": {
+   "id": "vdn-54e585f81dd3",
+   "path": "knowledge/terrain/54e585f81dd3-kenney-s-prototype-textures-materialvariants.md"
   }
  },
  "fingerprints": {
@@ -3065,6 +3089,26 @@
   "2b1d3a1c7052763e": "vdn-b6c42370366e",
   "00808a071c0b1a52": "vdn-b6c42370366e",
   "9f24a966775cfaa2": "vdn-8a1d1375b332",
-  "7019dbfe8b4e4d43": "vdn-07ce78cea58d"
+  "7019dbfe8b4e4d43": "vdn-07ce78cea58d",
+  "d1cb3b37288d856f": "vdn-d4b50b016657",
+  "078c17663ceb48e0": "vdn-bc5bf5b20ed9",
+  "358f1f5a7fa94028": "vdn-bc5bf5b20ed9",
+  "557b3026efc4f351": "vdn-247b4eaae7dd",
+  "a3991b911311341d": "vdn-247b4eaae7dd",
+  "a5023b225f8abdb9": "vdn-247b4eaae7dd",
+  "fed41b60aa87d2d4": "vdn-247b4eaae7dd",
+  "3b893835d1185220": "vdn-247b4eaae7dd",
+  "05249d161b80c380": "vdn-247b4eaae7dd",
+  "7e11e9f48ad7c9ca": "vdn-247b4eaae7dd",
+  "56a750a4d38b5eb1": "vdn-a436cae7fb7a",
+  "aa72a377451a0f79": "vdn-a436cae7fb7a",
+  "bc88ed29026ac37d": "vdn-a436cae7fb7a",
+  "1919753f0a00a8aa": "vdn-a436cae7fb7a",
+  "899c5e159df68090": "vdn-a436cae7fb7a",
+  "f9bbe9f3440e30ce": "vdn-7d8d5c488b1d",
+  "5292e7de9a9d121c": "vdn-7d8d5c488b1d",
+  "44be1987e1132a23": "vdn-7d8d5c488b1d",
+  "9d9d55a79109ec76": "vdn-7d8d5c488b1d",
+  "f65433ced3ef72cf": "vdn-54e585f81dd3"
  }
 }

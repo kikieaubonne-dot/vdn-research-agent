@@ -5398,11 +5398,28 @@
       "depth": 1,
       "parent": "a12910e1f9d69453",
       "reason": "lacune : aucune etape exploitable (vdn-0b316a523626)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-24T15:55:27+00:00",
-      "updated": "2026-11-24T15:55:27+00:00",
-      "result": null
+      "updated": "2026-11-30T15:29:36+00:00",
+      "result": {
+        "returned": 9,
+        "fetched": 4,
+        "created": 1,
+        "rejected": 3,
+        "duplicates": 5,
+        "updated": 0,
+        "notes": [
+          "vdn-d4b50b016657"
+        ],
+        "followups": [
+          "Animation Editor import tutorial step by step implementation tutorial code",
+          "Animation Editor import tutorial Roblox Studio implementation compatibility"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1796052569.9385602,
+      "finished_ts": 1796052576.7920923
     },
     "6b372a5c178cb32d": {
       "key": "6b372a5c178cb32d",
@@ -5823,11 +5840,30 @@
       "depth": 1,
       "parent": "bd0fccb725190e36",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-096995d55f8c)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-26T02:52:35+00:00",
-      "updated": "2026-11-26T02:52:35+00:00",
-      "result": null
+      "updated": "2026-11-30T15:29:48+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 6,
+        "created": 4,
+        "rejected": 2,
+        "duplicates": 6,
+        "updated": 0,
+        "notes": [
+          "vdn-bc5bf5b20ed9",
+          "vdn-247b4eaae7dd",
+          "vdn-a436cae7fb7a",
+          "vdn-7d8d5c488b1d"
+        ],
+        "followups": [
+          "Blender export Roblox tutorial"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1796052576.7981336,
+      "finished_ts": 1796052588.4733725
     },
     "9a16a31b6f4c72b4": {
       "key": "9a16a31b6f4c72b4",
@@ -5838,11 +5874,25 @@
       "depth": 1,
       "parent": "ced05002fb282f60",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-1de3faf48f35)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-26T02:52:49+00:00",
-      "updated": "2026-11-26T02:52:49+00:00",
-      "result": null
+      "updated": "2026-11-30T15:29:53+00:00",
+      "result": {
+        "returned": 8,
+        "fetched": 3,
+        "created": 1,
+        "rejected": 2,
+        "duplicates": 5,
+        "updated": 0,
+        "notes": [
+          "vdn-54e585f81dd3"
+        ],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1796052588.4794693,
+      "finished_ts": 1796052593.591032
     },
     "7cff9a2c8a3de561": {
       "key": "7cff9a2c8a3de561",
@@ -5948,11 +5998,23 @@
       "depth": 1,
       "parent": "d0e4428b919a818d",
       "reason": "lacune : aucune etape exploitable (vdn-cf52e612683e)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-26T12:38:05+00:00",
-      "updated": "2026-11-26T12:38:05+00:00",
-      "result": null
+      "updated": "2026-11-30T15:30:02+00:00",
+      "result": {
+        "returned": 9,
+        "fetched": 6,
+        "created": 0,
+        "rejected": 6,
+        "duplicates": 3,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1796052593.5975647,
+      "finished_ts": 1796052602.078799
     },
     "0c30a6709c653042": {
       "key": "0c30a6709c653042",
@@ -6792,11 +6854,56 @@
       "created": "2026-11-30T03:28:32+00:00",
       "updated": "2026-11-30T03:28:32+00:00",
       "result": null
+    },
+    "8c060814f451f402": {
+      "key": "8c060814f451f402",
+      "topic": "blender_animation",
+      "query": "Animation Editor import tutorial step by step implementation tutorial code",
+      "priority": 7.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "94f01012435661ff",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-11-30T15:29:36+00:00",
+      "updated": "2026-11-30T15:29:36+00:00",
+      "result": null
+    },
+    "87bc4e14b6c8cdab": {
+      "key": "87bc4e14b6c8cdab",
+      "topic": "blender_animation",
+      "query": "Animation Editor import tutorial Roblox Studio implementation compatibility",
+      "priority": 7.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "94f01012435661ff",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-11-30T15:29:36+00:00",
+      "updated": "2026-11-30T15:29:36+00:00",
+      "result": null
+    },
+    "dfd55ecfa5c7392a": {
+      "key": "dfd55ecfa5c7392a",
+      "topic": "rendering",
+      "query": "Blender export Roblox tutorial",
+      "priority": 7.0,
+      "origin": "relance",
+      "depth": 2,
+      "parent": "47ff651e6cc26b89",
+      "reason": "lacune : aucune etape exploitable (vdn-bc5bf5b20ed9)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-11-30T15:29:48+00:00",
+      "updated": "2026-11-30T15:29:48+00:00",
+      "result": null
     }
   },
   "daily": {
     "date": "2026-11-30",
-    "items": 4,
-    "fetch": 29
+    "items": 8,
+    "fetch": 48
   }
 }

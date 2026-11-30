@@ -29,7 +29,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/86134768c90b-import-multiple-fbx-animations|Import Multiple FBX Animations]] — niv. 2 · conf. faible — « I want to import all of the animations from an FBX file into the animation editor in studio. »
 - [[animation/e661209abb7c-issue-with-fbx-animation-import|Issue with FBX Animation Import]] — niv. 2 · conf. faible — « I’m trying to import the following FBX animation into Roblox Studio using the animation editor’s “Import from FBX” feature. »
 
-## Candidat (48)
+## Candidat (49)
 
 - [[animation/bc5d173890e9-animation-blending-issue|Animation Blending Issue]] — niv. 1 · conf. faible — « You need to change the animation track’s priority via Enum.AnimationPriority »
 - [[animation/96da2f2efb24-class-animator|Class: Animator]] — niv. 1 · conf. faible — « See [Animation in Roblox](/docs/en-us/animation.md) to learn how to create and add »
@@ -47,6 +47,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/fb9fb728a09f-setting-the-animation-priority-of-a-single-keyfram|Setting the animation priority of a single keyframe]] — niv. 1 · conf. faible — « Thus, is there a way to set the animation priority of a single keyframe (e.g. »
 - [[animation/bd4862e0125e-tutorials|Tutorials]] — niv. 1 · conf. faible — « [<h5>Import into Studio</h5>](/docs/en-us/art/accessories/creating-rigid/importing.md) »
 - [[animation/0b316a523626-work-with-the-animation-editor|Work with the Animation Editor]] — niv. 1 · conf. faible — « description: "Explains how to work with the Animation Editor to create a custom animation." »
+- [[animation/d4b50b016657-a-animation-event-and-face-editor-tutorial|A Animation Event and Face editor Tutorial]] — niv. 2 · conf. faible — « If you have a model with a live head, you can import the model into Studio, equip face accessories, and create and save animations. »
 - [[animation/cce01531011d-animating-fps-viewmodel-arms|Animating fps viewmodel arms]] — niv. 2 · conf. faible — « I always make every element of my viewmodels anchored and only move the model by :SetPrimaryPartCFrame() and animation utilizing AnimationCo… »
 - [[animation/d2d2f8df3bea-animation-editor-messing-up-on-import|Animation Editor messing up on import]] — niv. 2 · conf. faible — « The weird thing is that it plays fine in online mode, but hitting Play in the animator looks different (making me assume the import is faili… »
 - [[animation/f1e4af019b8c-animation-editor-settings-bug|Animation Editor settings bug]] — niv. 2 · conf. faible — « This has been an issue for me for some time now, thinking it was just on my end, but logging into another computer to use the animation edit… »

@@ -1,29 +1,28 @@
 {
-  "started_utc": "2026-11-30T03:28:22+00:00",
+  "started_utc": "2026-11-30T15:29:53+00:00",
   "version": "5.0",
   "queries": 1,
   "trials": 3,
-  "returned": 10,
-  "fetched": 7,
+  "returned": 9,
+  "fetched": 6,
   "accepted": 0,
   "created": 0,
   "updated": 0,
   "duplicates": 3,
-  "rejected": 7,
+  "rejected": 6,
   "errors": [],
   "rejection_reasons": {
     "pas assez de contenu technique": 5,
     "hors sujet": 2,
-    "bruit : titre : « looking for »": 1,
-    "aucun lien avec Roblox ou la chaîne Blender": 1
+    "bruit : titre : « looking for »": 1
   },
   "trials_detail": [
     {
       "provider": "roblox_docs",
       "topic": "movement",
       "origin": "relance",
-      "strategy": "facet",
-      "query": "custom character controller limit",
+      "strategy": "synonyms",
+      "query": "custom character controller tutorial",
       "returned": 4,
       "accepted": 0,
       "new": 0,
@@ -32,14 +31,14 @@
       "offtopic": 3,
       "error": null,
       "technical_mean": 0.027,
-      "duration_s": 3.26,
+      "duration_s": 3.42,
       "reward": 0.0
     },
     {
       "provider": "devforum",
       "topic": "movement",
       "origin": "relance",
-      "strategy": "terms",
+      "strategy": "facet",
       "query": "custom character controller settings",
       "returned": 4,
       "accepted": 0,
@@ -49,31 +48,31 @@
       "offtopic": 2,
       "error": null,
       "technical_mean": 0.02,
-      "duration_s": 2.76,
+      "duration_s": 2.77,
       "reward": 0.0
     },
     {
       "provider": "github",
       "topic": "movement",
       "origin": "relance",
-      "strategy": "facet",
-      "query": "custom character controller limit",
-      "returned": 2,
+      "strategy": "terms",
+      "query": "custom character controller tutorial",
+      "returned": 1,
       "accepted": 0,
       "new": 0,
       "updated": 0,
       "duplicates": 0,
-      "offtopic": 2,
+      "offtopic": 1,
       "error": null,
-      "technical_mean": 0.56,
-      "duration_s": 3.23,
-      "reward": 0.024
+      "technical_mean": 0.8,
+      "duration_s": 2.26,
+      "reward": 0.12
     }
   ],
   "created_notes": [],
   "rejected_candidates": [
     {
-      "topical": 1.0,
+      "topical": 0.875,
       "technical": 0.0,
       "roblox": true,
       "noise": [],
@@ -82,7 +81,7 @@
       ]
     },
     {
-      "topical": 1.0,
+      "topical": 0.875,
       "technical": 0.08,
       "roblox": true,
       "noise": [],
@@ -91,7 +90,7 @@
       ]
     },
     {
-      "topical": 1.0,
+      "topical": 0.875,
       "technical": 0.0,
       "roblox": true,
       "noise": [],
@@ -110,12 +109,12 @@
       ]
     },
     {
-      "topical": 0.375,
+      "topical": 0.25,
       "technical": 0.04,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.375 < 0.5)",
+        "hors sujet (pertinence 0.25 < 0.5)",
         "pas assez de contenu technique (0.04)"
       ]
     },
@@ -129,15 +128,6 @@
       "reasons": [
         "bruit : titre : « looking for »"
       ]
-    },
-    {
-      "topical": 0.5,
-      "technical": 0.32,
-      "roblox": false,
-      "noise": [],
-      "reasons": [
-        "aucun lien avec Roblox ou la chaîne Blender"
-      ]
     }
   ],
   "providers": [
@@ -145,5 +135,5 @@
     "devforum",
     "github"
   ],
-  "finished_utc": "2026-11-30T03:28:32+00:00"
+  "finished_utc": "2026-11-30T15:30:02+00:00"
 }

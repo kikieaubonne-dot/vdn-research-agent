@@ -1,60 +1,102 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-11-30T03:27:51+00:00",
-  "finished": "2026-11-30T03:28:32+00:00",
+  "started": "2026-11-30T15:29:29+00:00",
+  "finished": "2026-11-30T15:30:02+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "Animation Editor import settings",
+      "query": "Animation Editor import tutorial",
       "topic": "blender_animation",
       "depth": 1,
       "origin": "relance",
       "status": "done",
-      "created": 4,
+      "created": 1,
       "rejected": 3,
-      "duplicates": 4,
-      "fetched": 7,
+      "duplicates": 5,
+      "fetched": 4,
       "notes": [
         {
-          "id": "vdn-f1e4af019b8c",
-          "path": "knowledge/animation/f1e4af019b8c-animation-editor-settings-bug.md",
+          "id": "vdn-d4b50b016657",
+          "path": "knowledge/animation/d4b50b016657-a-animation-event-and-face-editor-tutorial.md",
           "status": "candidat",
           "topic": "blender_animation",
-          "query": "Animation Editor import settings",
-          "url": "https://devforum.roblox.com/t/126122",
+          "query": "Animation Editor import tutorial",
+          "url": "https://devforum.roblox.com/t/3066661",
           "missing": [
             "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee",
+            "aucune etape exploitable"
+          ]
+        }
+      ],
+      "followups": [
+        {
+          "query": "Animation Editor import tutorial step by step implementation tutorial code",
+          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+          "topic": "blender_animation"
+        },
+        {
+          "query": "Animation Editor import tutorial Roblox Studio implementation compatibility",
+          "reason": "compatibilite Roblox non etablie",
+          "topic": "blender_animation"
+        }
+      ]
+    },
+    {
+      "query": "Blender export Roblox settings",
+      "topic": "rendering",
+      "depth": 1,
+      "origin": "relance",
+      "status": "done",
+      "created": 4,
+      "rejected": 2,
+      "duplicates": 6,
+      "fetched": 6,
+      "notes": [
+        {
+          "id": "vdn-bc5bf5b20ed9",
+          "path": "knowledge/rendering/bc5bf5b20ed9-aj-phillips-blender-timelapse-tool-create-stunning.md",
+          "status": "candidat",
+          "topic": "rendering",
+          "query": "Blender export Roblox settings",
+          "url": "https://github.com/aj-phillips/blender-timelapse-tool",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee",
             "aucune etape exploitable"
           ]
         },
         {
-          "id": "vdn-3098dc8294e9",
-          "path": "knowledge/animation/3098dc8294e9-new-settings-available-in-the-animation-editor.md",
+          "id": "vdn-247b4eaae7dd",
+          "path": "knowledge/rendering/247b4eaae7dd-codec-xyz-game-export-configure-settings-and-expor.md",
           "status": "candidat",
-          "topic": "blender_animation",
-          "query": "Animation Editor import settings",
-          "url": "https://devforum.roblox.com/t/1489673",
+          "topic": "rendering",
+          "query": "Blender export Roblox settings",
+          "url": "https://github.com/codec-xyz/game_export",
           "missing": [
             "aucun parametre chiffre dans la source",
-            "aucune etape exploitable"
+            "aucune limite Roblox citee"
           ]
         },
         {
-          "id": "vdn-71e8e0979263",
-          "path": "knowledge/animation/71e8e0979263-import-3d-tool-does-not-always-reflect-changes-to.md",
-          "status": "documente",
-          "topic": "blender_animation",
-          "query": "Animation Editor import settings",
-          "url": "https://devforum.roblox.com/t/2794614",
-          "missing": []
+          "id": "vdn-a436cae7fb7a",
+          "path": "knowledge/rendering/a436cae7fb7a-elyeskacem-blender-forgetools-blender-add-on-for-e.md",
+          "status": "candidat",
+          "topic": "rendering",
+          "query": "Blender export Roblox settings",
+          "url": "https://github.com/elyeskacem/blender-forgetools",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee"
+          ]
         },
         {
-          "id": "vdn-982ad02ea496",
-          "path": "knowledge/animation/982ad02ea496-asieh-daneshi-fixanimationsautomatically-unity-edi.md",
+          "id": "vdn-7d8d5c488b1d",
+          "path": "knowledge/rendering/7d8d5c488b1d-forestrf-custom-blender-unity-import-settings-indi.md",
           "status": "candidat",
-          "topic": "blender_animation",
-          "query": "Animation Editor import settings",
-          "url": "https://github.com/asieh-daneshi/fixanimationsautomatically",
+          "topic": "rendering",
+          "query": "Blender export Roblox settings",
+          "url": "https://github.com/forestrf/custom-blender-unity-import-settings",
           "missing": [
             "aucun parametre chiffre dans la source",
             "aucune limite Roblox citee"
@@ -63,198 +105,77 @@
       ],
       "followups": [
         {
-          "query": "Animation Editor import settings step by step implementation tutorial code",
-          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-          "topic": "blender_animation"
-        },
-        {
-          "query": "Animation Editor import settings Roblox Studio implementation compatibility",
-          "reason": "compatibilite Roblox non etablie",
-          "topic": "blender_animation"
-        }
-      ]
-    },
-    {
-      "query": "normal map baking tutorial",
-      "topic": "rendering",
-      "depth": 1,
-      "origin": "relance",
-      "status": "done",
-      "created": 0,
-      "rejected": 8,
-      "duplicates": 3,
-      "fetched": 8,
-      "notes": [],
-      "followups": [
-        {
-          "query": "normal map baking tutorial step by step implementation tutorial code",
-          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-          "topic": "rendering"
-        },
-        {
-          "query": "normal map baking tutorial Roblox Studio implementation compatibility",
-          "reason": "compatibilite Roblox non etablie",
+          "query": "Blender export Roblox tutorial",
+          "reason": "lacune : aucune etape exploitable (vdn-bc5bf5b20ed9)",
           "topic": "rendering"
         }
       ]
     },
     {
-      "query": "terrain texture realistic tutorial",
+      "query": "terrain texture realistic settings",
       "topic": "terrain",
       "depth": 1,
       "origin": "relance",
       "status": "done",
-      "created": 6,
-      "rejected": 1,
+      "created": 1,
+      "rejected": 2,
       "duplicates": 5,
-      "fetched": 7,
+      "fetched": 3,
       "notes": [
         {
-          "id": "vdn-b92d00c6821d",
-          "path": "knowledge/terrain/b92d00c6821d-materialvariant-does-not-look-like-texture.md",
-          "status": "documente",
-          "topic": "terrain",
-          "query": "terrain texture realistic tutorial",
-          "url": "https://devforum.roblox.com/t/1873837",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee"
-          ]
-        },
-        {
-          "id": "vdn-b6c42370366e",
-          "path": "knowledge/terrain/b6c42370366e-change-materialvariant-s-textures.md",
-          "status": "documente",
-          "topic": "terrain",
-          "query": "terrain texture realistic tutorial",
-          "url": "https://devforum.roblox.com/t/2632000",
-          "missing": [
-            "aucune limite Roblox citee"
-          ]
-        },
-        {
-          "id": "vdn-d4a353c10875",
-          "path": "knowledge/terrain/d4a353c10875-does-anyone-have-a-tutorial-on-how-to-make-texture.md",
+          "id": "vdn-54e585f81dd3",
+          "path": "knowledge/terrain/54e585f81dd3-kenney-s-prototype-textures-materialvariants.md",
           "status": "candidat",
           "topic": "terrain",
-          "query": "terrain texture realistic tutorial",
-          "url": "https://devforum.roblox.com/t/1643662",
+          "query": "terrain texture realistic settings",
+          "url": "https://devforum.roblox.com/t/2966014",
           "missing": [
-            "aucune limite Roblox citee",
+            "aucun parametre chiffre dans la source",
             "aucune etape exploitable"
-          ]
-        },
-        {
-          "id": "vdn-8a1d1375b332",
-          "path": "knowledge/terrain/8a1d1375b332-minapecheux-unitytutorials-noisesproceduralgenerat.md",
-          "status": "candidat",
-          "topic": "terrain",
-          "query": "terrain texture realistic tutorial",
-          "url": "https://github.com/minapecheux/unitytutorials-noisesproceduralgeneration",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee"
-          ]
-        },
-        {
-          "id": "vdn-0bd6ce1fe6d5",
-          "path": "knowledge/terrain/0bd6ce1fe6d5-trentsterling-terrainarray-bit-packed-splat-maps-i.md",
-          "status": "candidat",
-          "topic": "terrain",
-          "query": "terrain texture realistic tutorial",
-          "url": "https://github.com/trentsterling/terrainarray",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee",
-            "aucune etape exploitable"
-          ]
-        },
-        {
-          "id": "vdn-07ce78cea58d",
-          "path": "knowledge/terrain/07ce78cea58d-omarvision-procedural-terrain-generation-find-out.md",
-          "status": "candidat",
-          "topic": "terrain",
-          "query": "terrain texture realistic tutorial",
-          "url": "https://github.com/omarvision/procedural-terrain-generation",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee"
           ]
         }
       ],
       "followups": []
     },
     {
-      "query": "custom character controller settings",
+      "query": "custom character controller tutorial",
       "topic": "movement",
       "depth": 1,
       "origin": "relance",
       "status": "done",
       "created": 0,
-      "rejected": 7,
+      "rejected": 6,
       "duplicates": 3,
-      "fetched": 7,
+      "fetched": 6,
       "notes": [],
-      "followups": [
-        {
-          "query": "custom character controller settings step by step implementation tutorial code",
-          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-          "topic": "movement"
-        },
-        {
-          "query": "custom character controller settings Roblox Studio implementation compatibility",
-          "reason": "compatibilite Roblox non etablie",
-          "topic": "movement"
-        }
-      ]
+      "followups": []
     }
   ],
-  "created": 10,
-  "fetched": 29,
-  "rejected": 19,
-  "followups_added": 6,
+  "created": 6,
+  "fetched": 19,
+  "rejected": 13,
+  "followups_added": 3,
   "seeded": 0,
   "recovered": 0,
   "errors": [],
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 89,
+      "pending": 88,
       "running": 0,
-      "done": 178,
+      "done": 182,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
       "date": "2026-11-30",
-      "items": 4,
-      "fetch": 29
+      "items": 8,
+      "fetch": 48
     },
     "next": [
       {
-        "query": "Animation Editor import tutorial",
+        "query": "KeyframeSequence tutorial",
         "topic": "blender_animation",
-        "priority": 7.5,
-        "depth": 1,
-        "origin": "relance"
-      },
-      {
-        "query": "Blender export Roblox settings",
-        "topic": "rendering",
-        "priority": 7.5,
-        "depth": 1,
-        "origin": "relance"
-      },
-      {
-        "query": "terrain texture realistic settings",
-        "topic": "terrain",
-        "priority": 7.5,
-        "depth": 1,
-        "origin": "relance"
-      },
-      {
-        "query": "custom character controller tutorial",
-        "topic": "movement",
         "priority": 7.5,
         "depth": 1,
         "origin": "relance"
@@ -262,6 +183,27 @@
       {
         "query": "Workspace StreamingEnabled",
         "topic": "performance",
+        "priority": 7.5,
+        "depth": 1,
+        "origin": "relance"
+      },
+      {
+        "query": "SurfaceAppearance settings",
+        "topic": "rendering",
+        "priority": 7.5,
+        "depth": 1,
+        "origin": "relance"
+      },
+      {
+        "query": "terrain decoration grass settings",
+        "topic": "terrain",
+        "priority": 7.5,
+        "depth": 1,
+        "origin": "relance"
+      },
+      {
+        "query": "vault mantle system tutorial",
+        "topic": "movement",
         "priority": 7.5,
         "depth": 1,
         "origin": "relance"
