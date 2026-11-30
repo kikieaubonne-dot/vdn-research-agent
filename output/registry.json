@@ -1407,6 +1407,46 @@
   "https://github.com/syncpoint/terrain-rgb": {
    "id": "vdn-87e6c523cd83",
    "path": "knowledge/terrain/87e6c523cd83-syncpoint-terrain-rgb-a-detailed-tutorial-about-ho.md"
+  },
+  "https://devforum.roblox.com/t/126122": {
+   "id": "vdn-f1e4af019b8c",
+   "path": "knowledge/animation/f1e4af019b8c-animation-editor-settings-bug.md"
+  },
+  "https://devforum.roblox.com/t/1489673": {
+   "id": "vdn-3098dc8294e9",
+   "path": "knowledge/animation/3098dc8294e9-new-settings-available-in-the-animation-editor.md"
+  },
+  "https://devforum.roblox.com/t/2794614": {
+   "id": "vdn-71e8e0979263",
+   "path": "knowledge/animation/71e8e0979263-import-3d-tool-does-not-always-reflect-changes-to.md"
+  },
+  "https://github.com/asieh-daneshi/fixanimationsautomatically": {
+   "id": "vdn-982ad02ea496",
+   "path": "knowledge/animation/982ad02ea496-asieh-daneshi-fixanimationsautomatically-unity-edi.md"
+  },
+  "https://devforum.roblox.com/t/1873837": {
+   "id": "vdn-b92d00c6821d",
+   "path": "knowledge/terrain/b92d00c6821d-materialvariant-does-not-look-like-texture.md"
+  },
+  "https://devforum.roblox.com/t/2632000": {
+   "id": "vdn-b6c42370366e",
+   "path": "knowledge/terrain/b6c42370366e-change-materialvariant-s-textures.md"
+  },
+  "https://devforum.roblox.com/t/1643662": {
+   "id": "vdn-d4a353c10875",
+   "path": "knowledge/terrain/d4a353c10875-does-anyone-have-a-tutorial-on-how-to-make-texture.md"
+  },
+  "https://github.com/minapecheux/unitytutorials-noisesproceduralgeneration": {
+   "id": "vdn-8a1d1375b332",
+   "path": "knowledge/terrain/8a1d1375b332-minapecheux-unitytutorials-noisesproceduralgenerat.md"
+  },
+  "https://github.com/trentsterling/terrainarray": {
+   "id": "vdn-0bd6ce1fe6d5",
+   "path": "knowledge/terrain/0bd6ce1fe6d5-trentsterling-terrainarray-bit-packed-splat-maps-i.md"
+  },
+  "https://github.com/omarvision/procedural-terrain-generation": {
+   "id": "vdn-07ce78cea58d",
+   "path": "knowledge/terrain/07ce78cea58d-omarvision-procedural-terrain-generation-find-out.md"
   }
  },
  "fingerprints": {
@@ -3001,6 +3041,30 @@
   "e834db11b5ad0048": "vdn-87e6c523cd83",
   "0ec2425a295f7292": "vdn-48bdd01a151a",
   "4c583bc246cda252": "vdn-2713b5e0e57f",
-  "c474c4760b37bcba": "vdn-2713b5e0e57f"
+  "c474c4760b37bcba": "vdn-2713b5e0e57f",
+  "30b896cac68c076d": "vdn-f1e4af019b8c",
+  "2f425de94e3e8534": "vdn-3098dc8294e9",
+  "1e500a36d8abd1b0": "vdn-3098dc8294e9",
+  "3e2bbacef0816cb5": "vdn-3098dc8294e9",
+  "55280fb17d59b0b5": "vdn-3098dc8294e9",
+  "f127b96ae850fcec": "vdn-ede0e572400c",
+  "1e38ab701046fa61": "vdn-71e8e0979263",
+  "6e9a3a599fb47274": "vdn-71e8e0979263",
+  "be79c76d95ac8f3c": "vdn-71e8e0979263",
+  "2fb2711b9e5fc8c6": "vdn-71e8e0979263",
+  "589b4d1b3a9c2d59": "vdn-71e8e0979263",
+  "1b18b71c9b54a72c": "vdn-2cce114f1d2f",
+  "c8fedc82e7e2d39c": "vdn-2cce114f1d2f",
+  "69514fe8262d0d17": "vdn-982ad02ea496",
+  "cc14549275d2cbcb": "vdn-10909f917fa8",
+  "4190ed4fe9143751": "vdn-10909f917fa8",
+  "0c9d6c0e2cf23d9d": "vdn-b92d00c6821d",
+  "521549323580212b": "vdn-b92d00c6821d",
+  "82356b8ce30b7e90": "vdn-538983eda158",
+  "1fbd7b02cc9ae583": "vdn-b6c42370366e",
+  "2b1d3a1c7052763e": "vdn-b6c42370366e",
+  "00808a071c0b1a52": "vdn-b6c42370366e",
+  "9f24a966775cfaa2": "vdn-8a1d1375b332",
+  "7019dbfe8b4e4d43": "vdn-07ce78cea58d"
  }
 }

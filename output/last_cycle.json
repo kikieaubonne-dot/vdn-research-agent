@@ -1,65 +1,168 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-11-29T21:46:10+00:00",
-  "finished": "2026-11-29T21:46:48+00:00",
+  "started": "2026-11-30T03:27:51+00:00",
+  "finished": "2026-11-30T03:28:32+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "Animation Editor import fbx step by step implementation tutorial code",
+      "query": "Animation Editor import settings",
       "topic": "blender_animation",
       "depth": 1,
-      "origin": "relance_lacune",
+      "origin": "relance",
       "status": "done",
-      "created": 1,
-      "rejected": 1,
-      "duplicates": 7,
-      "fetched": 2,
+      "created": 4,
+      "rejected": 3,
+      "duplicates": 4,
+      "fetched": 7,
       "notes": [
         {
-          "id": "vdn-86134768c90b",
-          "path": "knowledge/animation/86134768c90b-import-multiple-fbx-animations.md",
+          "id": "vdn-f1e4af019b8c",
+          "path": "knowledge/animation/f1e4af019b8c-animation-editor-settings-bug.md",
+          "status": "candidat",
+          "topic": "blender_animation",
+          "query": "Animation Editor import settings",
+          "url": "https://devforum.roblox.com/t/126122",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune etape exploitable"
+          ]
+        },
+        {
+          "id": "vdn-3098dc8294e9",
+          "path": "knowledge/animation/3098dc8294e9-new-settings-available-in-the-animation-editor.md",
+          "status": "candidat",
+          "topic": "blender_animation",
+          "query": "Animation Editor import settings",
+          "url": "https://devforum.roblox.com/t/1489673",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune etape exploitable"
+          ]
+        },
+        {
+          "id": "vdn-71e8e0979263",
+          "path": "knowledge/animation/71e8e0979263-import-3d-tool-does-not-always-reflect-changes-to.md",
           "status": "documente",
           "topic": "blender_animation",
-          "query": "Animation Editor import fbx step by step implementation tutorial code",
-          "url": "https://devforum.roblox.com/t/982247",
+          "query": "Animation Editor import settings",
+          "url": "https://devforum.roblox.com/t/2794614",
+          "missing": []
+        },
+        {
+          "id": "vdn-982ad02ea496",
+          "path": "knowledge/animation/982ad02ea496-asieh-daneshi-fixanimationsautomatically-unity-edi.md",
+          "status": "candidat",
+          "topic": "blender_animation",
+          "query": "Animation Editor import settings",
+          "url": "https://github.com/asieh-daneshi/fixanimationsautomatically",
           "missing": [
-            "aucun parametre chiffre dans la source"
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee"
           ]
         }
       ],
-      "followups": []
+      "followups": [
+        {
+          "query": "Animation Editor import settings step by step implementation tutorial code",
+          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+          "topic": "blender_animation"
+        },
+        {
+          "query": "Animation Editor import settings Roblox Studio implementation compatibility",
+          "reason": "compatibilite Roblox non etablie",
+          "topic": "blender_animation"
+        }
+      ]
     },
     {
-      "query": "normal map baking settings",
+      "query": "normal map baking tutorial",
       "topic": "rendering",
       "depth": 1,
       "origin": "relance",
       "status": "done",
       "created": 0,
       "rejected": 8,
-      "duplicates": 4,
+      "duplicates": 3,
       "fetched": 8,
       "notes": [],
-      "followups": []
+      "followups": [
+        {
+          "query": "normal map baking tutorial step by step implementation tutorial code",
+          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+          "topic": "rendering"
+        },
+        {
+          "query": "normal map baking tutorial Roblox Studio implementation compatibility",
+          "reason": "compatibilite Roblox non etablie",
+          "topic": "rendering"
+        }
+      ]
     },
     {
-      "query": "terrain texture realistic step by step implementation tutorial code",
+      "query": "terrain texture realistic tutorial",
       "topic": "terrain",
       "depth": 1,
-      "origin": "relance_lacune",
+      "origin": "relance",
       "status": "done",
-      "created": 3,
-      "rejected": 5,
-      "duplicates": 4,
-      "fetched": 8,
+      "created": 6,
+      "rejected": 1,
+      "duplicates": 5,
+      "fetched": 7,
       "notes": [
         {
-          "id": "vdn-28c2674f4d8a",
-          "path": "knowledge/terrain/28c2674f4d8a-llamacademy-get-terrain-texture-sing-this-tutorial.md",
+          "id": "vdn-b92d00c6821d",
+          "path": "knowledge/terrain/b92d00c6821d-materialvariant-does-not-look-like-texture.md",
+          "status": "documente",
+          "topic": "terrain",
+          "query": "terrain texture realistic tutorial",
+          "url": "https://devforum.roblox.com/t/1873837",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee"
+          ]
+        },
+        {
+          "id": "vdn-b6c42370366e",
+          "path": "knowledge/terrain/b6c42370366e-change-materialvariant-s-textures.md",
+          "status": "documente",
+          "topic": "terrain",
+          "query": "terrain texture realistic tutorial",
+          "url": "https://devforum.roblox.com/t/2632000",
+          "missing": [
+            "aucune limite Roblox citee"
+          ]
+        },
+        {
+          "id": "vdn-d4a353c10875",
+          "path": "knowledge/terrain/d4a353c10875-does-anyone-have-a-tutorial-on-how-to-make-texture.md",
           "status": "candidat",
           "topic": "terrain",
-          "query": "terrain texture realistic step by step implementation tutorial code",
-          "url": "https://github.com/llamacademy/get-terrain-texture",
+          "query": "terrain texture realistic tutorial",
+          "url": "https://devforum.roblox.com/t/1643662",
+          "missing": [
+            "aucune limite Roblox citee",
+            "aucune etape exploitable"
+          ]
+        },
+        {
+          "id": "vdn-8a1d1375b332",
+          "path": "knowledge/terrain/8a1d1375b332-minapecheux-unitytutorials-noisesproceduralgenerat.md",
+          "status": "candidat",
+          "topic": "terrain",
+          "query": "terrain texture realistic tutorial",
+          "url": "https://github.com/minapecheux/unitytutorials-noisesproceduralgeneration",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee"
+          ]
+        },
+        {
+          "id": "vdn-0bd6ce1fe6d5",
+          "path": "knowledge/terrain/0bd6ce1fe6d5-trentsterling-terrainarray-bit-packed-splat-maps-i.md",
+          "status": "candidat",
+          "topic": "terrain",
+          "query": "terrain texture realistic tutorial",
+          "url": "https://github.com/trentsterling/terrainarray",
           "missing": [
             "aucun parametre chiffre dans la source",
             "aucune limite Roblox citee",
@@ -67,25 +170,12 @@
           ]
         },
         {
-          "id": "vdn-72d8988cb9a0",
-          "path": "knowledge/terrain/72d8988cb9a0-wybiral-terrain-create-a-3d-terrain-with-webgl.md",
+          "id": "vdn-07ce78cea58d",
+          "path": "knowledge/terrain/07ce78cea58d-omarvision-procedural-terrain-generation-find-out.md",
           "status": "candidat",
           "topic": "terrain",
-          "query": "terrain texture realistic step by step implementation tutorial code",
-          "url": "https://github.com/wybiral/terrain",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee",
-            "aucune etape exploitable"
-          ]
-        },
-        {
-          "id": "vdn-87e6c523cd83",
-          "path": "knowledge/terrain/87e6c523cd83-syncpoint-terrain-rgb-a-detailed-tutorial-about-ho.md",
-          "status": "candidat",
-          "topic": "terrain",
-          "query": "terrain texture realistic step by step implementation tutorial code",
-          "url": "https://github.com/syncpoint/terrain-rgb",
+          "query": "terrain texture realistic tutorial",
+          "url": "https://github.com/omarvision/procedural-terrain-generation",
           "missing": [
             "aucun parametre chiffre dans la source",
             "aucune limite Roblox citee"
@@ -95,10 +185,10 @@
       "followups": []
     },
     {
-      "query": "custom character controller step by step implementation tutorial code",
+      "query": "custom character controller settings",
       "topic": "movement",
       "depth": 1,
-      "origin": "relance_lacune",
+      "origin": "relance",
       "status": "done",
       "created": 0,
       "rejected": 7,
@@ -107,58 +197,63 @@
       "notes": [],
       "followups": [
         {
-          "query": "custom character controller step by step implementation tutorial code Roblox Studio implementation compatibility",
+          "query": "custom character controller settings step by step implementation tutorial code",
+          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+          "topic": "movement"
+        },
+        {
+          "query": "custom character controller settings Roblox Studio implementation compatibility",
           "reason": "compatibilite Roblox non etablie",
           "topic": "movement"
         }
       ]
     }
   ],
-  "created": 4,
-  "fetched": 25,
-  "rejected": 21,
-  "followups_added": 1,
+  "created": 10,
+  "fetched": 29,
+  "rejected": 19,
+  "followups_added": 6,
   "seeded": 0,
   "recovered": 0,
   "errors": [],
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 87,
+      "pending": 89,
       "running": 0,
-      "done": 174,
+      "done": 178,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
-      "date": "2026-11-29",
-      "items": 12,
-      "fetch": 77
+      "date": "2026-11-30",
+      "items": 4,
+      "fetch": 29
     },
     "next": [
       {
-        "query": "Animation Editor import settings",
+        "query": "Animation Editor import tutorial",
         "topic": "blender_animation",
         "priority": 7.5,
         "depth": 1,
         "origin": "relance"
       },
       {
-        "query": "normal map baking tutorial",
+        "query": "Blender export Roblox settings",
         "topic": "rendering",
         "priority": 7.5,
         "depth": 1,
         "origin": "relance"
       },
       {
-        "query": "terrain texture realistic tutorial",
+        "query": "terrain texture realistic settings",
         "topic": "terrain",
         "priority": 7.5,
         "depth": 1,
         "origin": "relance"
       },
       {
-        "query": "custom character controller settings",
+        "query": "custom character controller tutorial",
         "topic": "movement",
         "priority": 7.5,
         "depth": 1,

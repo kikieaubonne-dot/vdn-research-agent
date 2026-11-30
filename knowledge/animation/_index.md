@@ -2,7 +2,7 @@
 
 Classement : statut, puis confiance, puis niveau de la source (1 = doc officielle). Les fiches rejetées sont en bas, gardées pour l'historique.
 
-## Documenté (23)
+## Documenté (24)
 
 - [[animation/c5e3853e32ee-animation-editor|Animation Editor]] — niv. 1 · conf. moyenne — « You can move these joints to [create poses](#create-poses) and then smoothly animate the rig from pose to pose. »
 - [[animation/901178697d43-animation-graph-editor|Animation Graph Editor]] — niv. 1 · conf. moyenne — « - **Animation Graph Editor**: Use this tool to take those clips and organize them into a logic tree to drive sophisticated gameplay behavior… »
@@ -25,10 +25,11 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/2b0a19448bca-how-export-this-animation-from-blender-to-roblox|How export this *** animation from blender to roblox]] — niv. 2 · conf. faible — « So , i have no idea how export thoses animations from blender to roblox, i somehow made one time for died animation but i dont know what i d… »
 - [[animation/6b1aec16f010-how-to-export-from-blender-with-color|How to export from blender with color?]] — niv. 2 · conf. faible — « I was wondering how I can color a mesh in blender with multiple colors, and be able to import it into roblox studio. »
 - [[animation/b69331a599eb-how-to-export-textures-from-blender|How to export textures from blender?]] — niv. 2 · conf. faible — « He doesn’t have roblox studio so I have to export the textures. »
+- [[animation/71e8e0979263-import-3d-tool-does-not-always-reflect-changes-to|Import 3D tool does not always reflect changes to import settings]] — niv. 2 · conf. faible — « When importing an object via the Import 3D tool: »
 - [[animation/86134768c90b-import-multiple-fbx-animations|Import Multiple FBX Animations]] — niv. 2 · conf. faible — « I want to import all of the animations from an FBX file into the animation editor in studio. »
 - [[animation/e661209abb7c-issue-with-fbx-animation-import|Issue with FBX Animation Import]] — niv. 2 · conf. faible — « I’m trying to import the following FBX animation into Roblox Studio using the animation editor’s “Import from FBX” feature. »
 
-## Candidat (45)
+## Candidat (48)
 
 - [[animation/bc5d173890e9-animation-blending-issue|Animation Blending Issue]] — niv. 1 · conf. faible — « You need to change the animation track’s priority via Enum.AnimationPriority »
 - [[animation/96da2f2efb24-class-animator|Class: Animator]] — niv. 1 · conf. faible — « See [Animation in Roblox](/docs/en-us/animation.md) to learn how to create and add »
@@ -39,6 +40,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/0a9d12ab6395-export-animations|Export animations]] — niv. 1 · conf. faible — « To use the animation, it will need to be exported from the animation editor to the Roblox platform. »
 - [[animation/3415f7f6d341-intro-to-animation|Intro to animation]] — niv. 1 · conf. faible — « As you follow each chapter, you will learn how to create keyframes for various poses, then loop them into a swimming animation that you can … »
 - [[animation/a1e8285a8e0c-is-it-possible-to-set-animation-priority-in-moon-a|Is it possible to set animation priority in moon animator?]] — niv. 1 · conf. faible — « So just asking if I can set animation priority in it »
+- [[animation/3098dc8294e9-new-settings-available-in-the-animation-editor|New Settings Available in the Animation Editor]] — niv. 1 · conf. faible — « I would seriously like to see more improvements with the animation editor to help newer animators to get into a better use of the default an… »
 - [[animation/c4ec9a89a5d5-next-steps|Next steps]] — niv. 1 · conf. faible — « - [Animation lesson](/docs/en-us/tutorials/curriculums/animator.md) — Learn how to **create keyframes for various poses**, then loop them in… »
 - [[animation/bbdbb4ec4598-play-your-animation|Play your animation]] — niv. 1 · conf. faible — « description: "Explains how to export and replace a default character animation with your custom animation." »
 - [[animation/05f8cbcbe632-setting-animation-priority-doesn-t-do-anything|Setting Animation Priority doesn't do anything]] — niv. 1 · conf. faible — « > AT = workspace.Humanoid:LoadAnimation(workspace.Animation) »
@@ -47,6 +49,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/0b316a523626-work-with-the-animation-editor|Work with the Animation Editor]] — niv. 1 · conf. faible — « description: "Explains how to work with the Animation Editor to create a custom animation." »
 - [[animation/cce01531011d-animating-fps-viewmodel-arms|Animating fps viewmodel arms]] — niv. 2 · conf. faible — « I always make every element of my viewmodels anchored and only move the model by :SetPrimaryPartCFrame() and animation utilizing AnimationCo… »
 - [[animation/d2d2f8df3bea-animation-editor-messing-up-on-import|Animation Editor messing up on import]] — niv. 2 · conf. faible — « The weird thing is that it plays fine in online mode, but hitting Play in the animator looks different (making me assume the import is faili… »
+- [[animation/f1e4af019b8c-animation-editor-settings-bug|Animation Editor settings bug]] — niv. 2 · conf. faible — « This has been an issue for me for some time now, thinking it was just on my end, but logging into another computer to use the animation edit… »
 - [[animation/e5c1be2df836-blender-export-failed|Blender export failed]] — niv. 2 · conf. faible — « That’s probably because your character model is far away from the center point in Studio—to fix this, import the model again and go to the t… »
 - [[traversal/8650ce849d209e7acff7-building-a-parkour-system-cuz-i-m-bored-devlo|Building a parkour system cuz i'm bored(devlog)]] — niv. 2 · conf. faible
 - [[animation/568688d300f3-crash-when-setting-animation-priority|Crash when setting animation priority]] — niv. 2 · conf. faible — « Or are you seeing this also happen if you tried to change priority in the beta animation editor or manually via script? »
@@ -69,6 +72,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/27fdc1723b52-viewmodel-animation-problem|ViewModel Animation Problem]] — niv. 2 · conf. faible — « Hello Developers, I have been trying to make a viewmodel and I’m having some trouble, the way i set this viewmodel up is by cloning the view… »
 - [[animation/f026370cfc52-viewmodel-animations-how-do-i-do-it|Viewmodel Animations; How do I do it?]] — niv. 2 · conf. faible — « To fix this I just copy and pasted the in game viewmodel and animated the rig from there. »
 - [[animation/25c3adc09550-you-can-no-longer-import-by-animation-id-in-the-ed|You can no longer import by Animation ID in the editor.]] — niv. 2 · conf. faible — « You can no longer import by Animation ID in the editor. »
+- [[animation/982ad02ea496-asieh-daneshi-fixanimationsautomatically-unity-edi|Asieh-Daneshi/FixAnimationsAutomatically — Unity editor scripts (C#) that fix FBX import settings and set up animator conditions and humanoid rigs automatically]] — niv. 3 · conf. faible — « Unity editor scripts (C#) that fix FBX import settings and set up animator conditions and humanoid rigs automatically. »
 - [[animation/0c93fca2be8e-godlander-objmc-a-tool-to-bypass-minecraft-java-ed|Godlander/objmc — A tool to bypass Minecraft Java Edition model limits by baking vertex data into texture.]] — niv. 3 · conf. faible — « these must have same number of vertices if used in same animation. »
 - [[animation/1f830f8d303a-jim-kroovy-mr-mannequins-tools-install-the-latest|Jim-Kroovy/mr_mannequins_tools — Install the latest release for intuitive Blender imports and easy Unreal exports!]] — niv. 3 · conf. faible — « Alongside the core Manny and Quinn import/export workflow, you'll find tools for: »
 - [[animation/cbba47158be6-pherakki-blender-tools-for-dscs-this-repository-pr|Pherakki/Blender-Tools-for-DSCS — This repository provides a work-in-progress addon for Blender 2.8 that can (to some degree) import model files from the PC ver]] — niv. 3 · conf. faible — « This repository provides a work-in-progress addon for Blender 2.8 that can (to some degree) import model files from the PC version of Digimo… »

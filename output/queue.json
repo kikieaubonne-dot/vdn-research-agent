@@ -5316,11 +5316,31 @@
       "depth": 1,
       "parent": "a12910e1f9d69453",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-901178697d43)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-24T15:55:27+00:00",
-      "updated": "2026-11-24T15:55:27+00:00",
-      "result": null
+      "updated": "2026-11-30T03:28:01+00:00",
+      "result": {
+        "returned": 11,
+        "fetched": 7,
+        "created": 4,
+        "rejected": 3,
+        "duplicates": 4,
+        "updated": 0,
+        "notes": [
+          "vdn-f1e4af019b8c",
+          "vdn-3098dc8294e9",
+          "vdn-71e8e0979263",
+          "vdn-982ad02ea496"
+        ],
+        "followups": [
+          "Animation Editor import settings step by step implementation tutorial code",
+          "Animation Editor import settings Roblox Studio implementation compatibility"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1796009271.171179,
+      "finished_ts": 1796009281.3888755
     },
     "6a4cbb07f2c0c1ae": {
       "key": "6a4cbb07f2c0c1ae",
@@ -5742,11 +5762,26 @@
       "depth": 1,
       "parent": "b5b8432e62745841",
       "reason": "lacune : aucune etape exploitable (vdn-18dfaa91718a)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-25T19:57:50+00:00",
-      "updated": "2026-11-25T19:57:50+00:00",
-      "result": null
+      "updated": "2026-11-30T03:28:12+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 0,
+        "rejected": 8,
+        "duplicates": 3,
+        "updated": 0,
+        "notes": [],
+        "followups": [
+          "normal map baking tutorial step by step implementation tutorial code",
+          "normal map baking tutorial Roblox Studio implementation compatibility"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1796009281.3954475,
+      "finished_ts": 1796009292.7273846
     },
     "39424125d2a3afab": {
       "key": "39424125d2a3afab",
@@ -5818,11 +5853,30 @@
       "depth": 1,
       "parent": "ced05002fb282f60",
       "reason": "lacune : aucune etape exploitable (vdn-c42cb917d054)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-26T02:52:49+00:00",
-      "updated": "2026-11-26T02:52:49+00:00",
-      "result": null
+      "updated": "2026-11-30T03:28:22+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 7,
+        "created": 6,
+        "rejected": 1,
+        "duplicates": 5,
+        "updated": 0,
+        "notes": [
+          "vdn-b92d00c6821d",
+          "vdn-b6c42370366e",
+          "vdn-d4a353c10875",
+          "vdn-8a1d1375b332",
+          "vdn-0bd6ce1fe6d5",
+          "vdn-07ce78cea58d"
+        ],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1796009292.7340646,
+      "finished_ts": 1796009302.978914
     },
     "0748b52288159ef8": {
       "key": "0748b52288159ef8",
@@ -5864,11 +5918,26 @@
       "depth": 1,
       "parent": "d0e4428b919a818d",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-cf52e612683e)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-26T12:38:05+00:00",
-      "updated": "2026-11-26T12:38:05+00:00",
-      "result": null
+      "updated": "2026-11-30T03:28:32+00:00",
+      "result": {
+        "returned": 10,
+        "fetched": 7,
+        "created": 0,
+        "rejected": 7,
+        "duplicates": 3,
+        "updated": 0,
+        "notes": [],
+        "followups": [
+          "custom character controller settings step by step implementation tutorial code",
+          "custom character controller settings Roblox Studio implementation compatibility"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1796009302.9855857,
+      "finished_ts": 1796009312.2694874
     },
     "f0ab0d2212aca046": {
       "key": "f0ab0d2212aca046",
@@ -6633,11 +6702,101 @@
       "created": "2026-11-29T21:46:48+00:00",
       "updated": "2026-11-29T21:46:48+00:00",
       "result": null
+    },
+    "6cd4d9fbe2c82f53": {
+      "key": "6cd4d9fbe2c82f53",
+      "topic": "blender_animation",
+      "query": "Animation Editor import settings step by step implementation tutorial code",
+      "priority": 7.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "73196a8361f8fc3e",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-11-30T03:28:01+00:00",
+      "updated": "2026-11-30T03:28:01+00:00",
+      "result": null
+    },
+    "843a3f5ea996e46c": {
+      "key": "843a3f5ea996e46c",
+      "topic": "blender_animation",
+      "query": "Animation Editor import settings Roblox Studio implementation compatibility",
+      "priority": 7.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "73196a8361f8fc3e",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-11-30T03:28:01+00:00",
+      "updated": "2026-11-30T03:28:01+00:00",
+      "result": null
+    },
+    "8ac7bf7837a95a88": {
+      "key": "8ac7bf7837a95a88",
+      "topic": "rendering",
+      "query": "normal map baking tutorial step by step implementation tutorial code",
+      "priority": 7.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "e76781c469fdac3c",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-11-30T03:28:12+00:00",
+      "updated": "2026-11-30T03:28:12+00:00",
+      "result": null
+    },
+    "9978847a3e734f06": {
+      "key": "9978847a3e734f06",
+      "topic": "rendering",
+      "query": "normal map baking tutorial Roblox Studio implementation compatibility",
+      "priority": 7.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "e76781c469fdac3c",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-11-30T03:28:12+00:00",
+      "updated": "2026-11-30T03:28:12+00:00",
+      "result": null
+    },
+    "449c37dd955d4251": {
+      "key": "449c37dd955d4251",
+      "topic": "movement",
+      "query": "custom character controller settings step by step implementation tutorial code",
+      "priority": 7.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "747cb18fd09d886d",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-11-30T03:28:32+00:00",
+      "updated": "2026-11-30T03:28:32+00:00",
+      "result": null
+    },
+    "d2d04b20cc60c264": {
+      "key": "d2d04b20cc60c264",
+      "topic": "movement",
+      "query": "custom character controller settings Roblox Studio implementation compatibility",
+      "priority": 7.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "747cb18fd09d886d",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-11-30T03:28:32+00:00",
+      "updated": "2026-11-30T03:28:32+00:00",
+      "result": null
     }
   },
   "daily": {
-    "date": "2026-11-29",
-    "items": 12,
-    "fetch": 77
+    "date": "2026-11-30",
+    "items": 4,
+    "fetch": 29
   }
 }
