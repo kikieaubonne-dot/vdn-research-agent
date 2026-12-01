@@ -2,27 +2,33 @@
 
 Classement : statut, puis confiance, puis niveau de la source (1 = doc officielle). Les fiches rejetées sont en bas, gardées pour l'historique.
 
-## Documenté (13)
+## Documenté (16)
 
 - [[performance/06fe4174654e-instance-streaming|Instance streaming]] — niv. 1 · conf. moyenne — « Instance streaming is controlled through the `Class.Workspace.StreamingEnabled` property, enabled by default for new places created in Studi… »
 - [[performance/4fdb86f27e83-microprofiler-walkthrough|MicroProfiler walkthrough]] — niv. 1 · conf. moyenne — « url: /docs/en-us/performance-optimization/microprofiler/use-microprofiler »
 - [[performance/56f63407c909-slim|SLIM]] — niv. 1 · conf. moyenne — « SLIM works best on models that represent **static world geometry** — buildings, props, vehicles, terrain features, and other environment obj… »
+- [[performance/596ab6df0adc-3d-workspace|3D workspace]] — niv. 1 · conf. faible — « You typically create meshes using third-party software such as [Blender](https://www.blender.org) or [Maya](https://www.autodesk.com/product… »
 - [[performance/203abcb9f990-instance-streaming-issue-with-a-locker-system|Instance Streaming issue with a locker system]] — niv. 1 · conf. faible — « I’ve tried with and without streaming ON, and it only works when it’s OFF. »
+- [[performance/c628acc37acf-parts|Parts]] — niv. 1 · conf. faible — « For advanced and intricate 3D models, you can also import third-party model files as `Class.MeshPart|MeshParts` as outlined in [Meshes](/doc… »
 - [[performance/4262958e24ac-different-triangle-count|Different triangle count?]] — niv. 2 · conf. faible — « My object mode and edit mode triangle count is different, if the object mode is the triangle count that will actually import into roblox, is… »
 - [[performance/d50c027e54d0-draw-calls-increased-by-5x|Draw calls increased by 5x]] — niv. 2 · conf. faible — « FWIW a proper solution to this problem has been found (other than turning the feature off.) And this new solution coincidentally also improv… »
 - [[performance/69741c3a1232-how-do-i-reduce-triangle-count|How do I reduce triangle count?]] — niv. 2 · conf. faible — « Im trying to import this bed model into studio from blender and it says triangle count is to high, ive already decimated it and tried import… »
 - [[performance/f7ab1540a68b-is-renderfidelity-performance-actually-draw-call-p|Is RenderFidelity = Performance actually draw-call performant?]] — niv. 2 · conf. faible — « I just wanted to get some clarification on how RenderFidelity set to “Performance” works with draw calls. »
 - [[performance/6714a9b2cd01-shadow-draw-calls-are-broken|Shadow Draw Calls are broken]] — niv. 2 · conf. faible — « Recently, during the summer, I asked a colleague to create a post regarding severe FPS drops in games caused by an excessive number of “Draw… »
+- [[performance/be42749dccd0-streamingenabled-and-terrain|StreamingEnabled and Terrain]] — niv. 2 · conf. faible — « I’m building a large terrain map and want the player to only load in chunks of terrain near to them. »
 - [[performance/a4b4bd37eed3-sudden-horrible-performance-in-all-experiences-rel|Sudden horrible performance in all experiences related to rendering]] — niv. 2 · conf. faible — « If I remove all lights, particles, terrain, transparent parts, and change everything to smooth plastic, In my game the best I can manage is … »
 - [[performance/9da37f93da9f-vertex-painting-and-rendering-in-blender-tutorial|Vertex Painting and Rendering in Blender - Tutorial]] — niv. 2 · conf. faible — « - Vertex Paint - What is it for and why do you use it? »
 - [[performance/d261dc0cba32-what-is-a-good-triangle-count-for-a-mesh|What is a good triangle count for a mesh?]] — niv. 2 · conf. faible — « CSG parts are now limited to 5k triangles (instead of the old limit of 3k). »
 - [[performance/fc8ba15fa1f6-why-does-the-same-mesh-use-more-than-1-draw-call-w|Why does the same mesh use more than 1 draw call when duped a lot?]] — niv. 2 · conf. faible — « When set to Vulkan, on the 74 instances i had 2 draw calls, on 147 i had 3, on 220 4, thats new draw call each 73 instances. »
 
-## Candidat (18)
+## Candidat (21)
 
+- [[performance/730fb12db4aa-class-workspace|Class: Workspace]] — niv. 1 · conf. faible — « [Workspace.Terrain](/docs/reference/engine/classes/Workspace.md) property. »
 - [[performance/ecfc9381818e-performance|Performance]] — niv. 1 · conf. faible — « To access the performance dashboard, you must either be the game owner or have [analytics group permissions](/docs/en-us/production/analytic… »
+- [[performance/688fcd7abef6-changing-streamingenabled-distance|Changing StreamingEnabled distance?]] — niv. 2 · conf. faible — « It’s not possible to change StreamingEnabled properties at runtime, so you would probably have to create your own un-rendering function usin… »
 - [[performance/429655fffbe0-foveated-vr-rendering|Foveated VR Rendering]] — niv. 2 · conf. faible — « Whereas, eye tracked foveated rendering not only delivers a greater performance gain (since a smaller area has to be rendered because it mov… »
 - [[performance/2736f67dee2b-i-need-help-about-rendering-distance|I need help about rendering distance]] — niv. 2 · conf. faible — « also its bright ahead because you probably disable shadows on 1 of the parts properties. »
+- [[performance/f3819428a80f-is-streamingenabled-good-best-ways-for-optimizatio|Is StreamingEnabled good? Best ways for optimization?]] — niv. 2 · conf. faible — « Hey, I am working on a large terrain map (4684 x 6220 studs, estimated 60-70% is going to be full city), and me and my team are now working … »
 - [[performance/bcef67c0cd8d-microprofiler-high-network-verbosity-setting-for-s|MicroProfiler: High Network Verbosity setting for server profiler]] — niv. 2 · conf. faible — « EDIT: I realized that what I was precisely asking for, is to allow the server microprofiler to be set to “High Verbosity” as you can do on t… »
 - [[performance/3b5c7e612d30-performance-regression-for-text-rendering|Performance regression for text rendering]] — niv. 2 · conf. faible — « There was a recent release or flag change which introduced a performance regression for text rendering. »
 - [[performance/958014afbc25-roblox-terrain-draw-call-optimization|Roblox terrain draw call optimization]] — niv. 2 · conf. faible — « The issue: On my 3k X 2k stud island the terrain alone consumes about 500 draw calls that’s the max recommended draw calls for the ENTIRE ma… »

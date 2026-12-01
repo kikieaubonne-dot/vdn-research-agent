@@ -5383,11 +5383,25 @@
       "depth": 1,
       "parent": "a12910e1f9d69453",
       "reason": "lacune : aucune etape exploitable (vdn-21ce8aee4188)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-24T15:55:27+00:00",
-      "updated": "2026-11-24T15:55:27+00:00",
-      "result": null
+      "updated": "2026-12-01T06:54:25+00:00",
+      "result": {
+        "returned": 8,
+        "fetched": 4,
+        "created": 0,
+        "rejected": 4,
+        "duplicates": 4,
+        "updated": 0,
+        "notes": [],
+        "followups": [
+          "KeyframeSequence tutorial step by step implementation tutorial code"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1796108058.852301,
+      "finished_ts": 1796108065.0134614
     },
     "94f01012435661ff": {
       "key": "94f01012435661ff",
@@ -6054,11 +6068,36 @@
       "depth": 1,
       "parent": "d9e7846fb1a3799d",
       "reason": "API citee par la source : Workspace.StreamingEnabled (vdn-06fe4174654e)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-26T12:38:17+00:00",
-      "updated": "2026-11-26T12:38:17+00:00",
-      "result": null
+      "updated": "2026-12-01T06:54:35+00:00",
+      "result": {
+        "returned": 8,
+        "fetched": 8,
+        "created": 6,
+        "rejected": 2,
+        "duplicates": 0,
+        "updated": 0,
+        "notes": [
+          "vdn-596ab6df0adc",
+          "vdn-730fb12db4aa",
+          "vdn-c628acc37acf",
+          "vdn-be42749dccd0",
+          "vdn-f3819428a80f",
+          "vdn-688fcd7abef6"
+        ],
+        "followups": [
+          "MeshPart settings",
+          "MeshPart limitations",
+          "Workspace StreamingEnabled tutorial",
+          "Material Neon",
+          "Workspace StreamingEnabled step by step implementation tutorial code"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1796108065.0219128,
+      "finished_ts": 1796108075.5768445
     },
     "818cd08188f8cd99": {
       "key": "818cd08188f8cd99",
@@ -6144,11 +6183,27 @@
       "depth": 1,
       "parent": "e1149e4177ccdd55",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-0ac56bac073b)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-26T12:38:28+00:00",
-      "updated": "2026-11-26T12:38:28+00:00",
-      "result": null
+      "updated": "2026-12-01T06:54:48+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 7,
+        "created": 1,
+        "rejected": 6,
+        "duplicates": 5,
+        "updated": 0,
+        "notes": [
+          "vdn-ff27e74c6764"
+        ],
+        "followups": [
+          "SurfaceAppearance settings Roblox Studio implementation compatibility"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1796108075.5852911,
+      "finished_ts": 1796108088.5620914
     },
     "03bd14433a5c11ed": {
       "key": "03bd14433a5c11ed",
@@ -6174,11 +6229,29 @@
       "depth": 1,
       "parent": "e9bbb564405d01c5",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-b88229b7be8a)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-26T12:38:41+00:00",
-      "updated": "2026-11-26T12:38:41+00:00",
-      "result": null
+      "updated": "2026-12-01T06:55:00+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 6,
+        "created": 2,
+        "rejected": 4,
+        "duplicates": 6,
+        "updated": 0,
+        "notes": [
+          "vdn-35ede9f74c83",
+          "vdn-d40876596e57"
+        ],
+        "followups": [
+          "terrain decoration grass tutorial",
+          "terrain decoration grass settings step by step implementation tutorial code"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1796108088.5705862,
+      "finished_ts": 1796108100.724052
     },
     "c2071d36f3279e51": {
       "key": "c2071d36f3279e51",
@@ -6899,11 +6972,146 @@
       "created": "2026-11-30T15:29:48+00:00",
       "updated": "2026-11-30T15:29:48+00:00",
       "result": null
+    },
+    "ce02d79b81667dda": {
+      "key": "ce02d79b81667dda",
+      "topic": "blender_animation",
+      "query": "KeyframeSequence tutorial step by step implementation tutorial code",
+      "priority": 7.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "dbe88d05e5f4e373",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-01T06:54:25+00:00",
+      "updated": "2026-12-01T06:54:25+00:00",
+      "result": null
+    },
+    "27f2f06a4662534d": {
+      "key": "27f2f06a4662534d",
+      "topic": "rendering",
+      "query": "MeshPart settings",
+      "priority": 7.0,
+      "origin": "relance",
+      "depth": 2,
+      "parent": "263412e85c3d11a3",
+      "reason": "lacune : aucun parametre chiffre dans la source (vdn-596ab6df0adc)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-01T06:54:35+00:00",
+      "updated": "2026-12-01T06:54:35+00:00",
+      "result": null
+    },
+    "ac7f8f592c7452ba": {
+      "key": "ac7f8f592c7452ba",
+      "topic": "rendering",
+      "query": "MeshPart limitations",
+      "priority": 7.0,
+      "origin": "relance",
+      "depth": 2,
+      "parent": "263412e85c3d11a3",
+      "reason": "lacune : aucune limite Roblox citee (vdn-596ab6df0adc)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-01T06:54:35+00:00",
+      "updated": "2026-12-01T06:54:35+00:00",
+      "result": null
+    },
+    "8b6b0b61f6aed077": {
+      "key": "8b6b0b61f6aed077",
+      "topic": "traversal",
+      "query": "Workspace StreamingEnabled tutorial",
+      "priority": 7.0,
+      "origin": "relance",
+      "depth": 2,
+      "parent": "263412e85c3d11a3",
+      "reason": "lacune : aucune etape exploitable (vdn-730fb12db4aa)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-01T06:54:35+00:00",
+      "updated": "2026-12-01T06:54:35+00:00",
+      "result": null
+    },
+    "9dbaac6b8168a44b": {
+      "key": "9dbaac6b8168a44b",
+      "topic": "snow",
+      "query": "Material Neon",
+      "priority": 7.0,
+      "origin": "relance",
+      "depth": 2,
+      "parent": "263412e85c3d11a3",
+      "reason": "API citee par la source : Material.Neon (vdn-c628acc37acf)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-01T06:54:35+00:00",
+      "updated": "2026-12-01T06:54:35+00:00",
+      "result": null
+    },
+    "7ed0309acb4a6317": {
+      "key": "7ed0309acb4a6317",
+      "topic": "traversal",
+      "query": "Workspace StreamingEnabled step by step implementation tutorial code",
+      "priority": 7.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "263412e85c3d11a3",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-01T06:54:35+00:00",
+      "updated": "2026-12-01T06:54:35+00:00",
+      "result": null
+    },
+    "36d737be8914b6d8": {
+      "key": "36d737be8914b6d8",
+      "topic": "rendering",
+      "query": "SurfaceAppearance settings Roblox Studio implementation compatibility",
+      "priority": 7.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "03959f6f58a1af23",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-01T06:54:48+00:00",
+      "updated": "2026-12-01T06:54:48+00:00",
+      "result": null
+    },
+    "ebe79c00b209f72b": {
+      "key": "ebe79c00b209f72b",
+      "topic": "terrain",
+      "query": "terrain decoration grass tutorial",
+      "priority": 7.0,
+      "origin": "relance",
+      "depth": 2,
+      "parent": "53d3dbaa91a31695",
+      "reason": "lacune : aucune etape exploitable (vdn-35ede9f74c83)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-01T06:55:00+00:00",
+      "updated": "2026-12-01T06:55:00+00:00",
+      "result": null
+    },
+    "3cc6c964c557c1f9": {
+      "key": "3cc6c964c557c1f9",
+      "topic": "terrain",
+      "query": "terrain decoration grass settings step by step implementation tutorial code",
+      "priority": 7.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "53d3dbaa91a31695",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-01T06:55:00+00:00",
+      "updated": "2026-12-01T06:55:00+00:00",
+      "result": null
     }
   },
   "daily": {
-    "date": "2026-11-30",
-    "items": 8,
-    "fetch": 48
+    "date": "2026-12-01",
+    "items": 4,
+    "fetch": 25
   }
 }

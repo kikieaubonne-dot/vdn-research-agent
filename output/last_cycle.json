@@ -1,205 +1,265 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-11-30T15:29:29+00:00",
-  "finished": "2026-11-30T15:30:02+00:00",
+  "started": "2026-12-01T06:54:18+00:00",
+  "finished": "2026-12-01T06:55:01+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "Animation Editor import tutorial",
+      "query": "KeyframeSequence tutorial",
       "topic": "blender_animation",
       "depth": 1,
       "origin": "relance",
       "status": "done",
-      "created": 1,
-      "rejected": 3,
-      "duplicates": 5,
+      "created": 0,
+      "rejected": 4,
+      "duplicates": 4,
       "fetched": 4,
-      "notes": [
-        {
-          "id": "vdn-d4b50b016657",
-          "path": "knowledge/animation/d4b50b016657-a-animation-event-and-face-editor-tutorial.md",
-          "status": "candidat",
-          "topic": "blender_animation",
-          "query": "Animation Editor import tutorial",
-          "url": "https://devforum.roblox.com/t/3066661",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee",
-            "aucune etape exploitable"
-          ]
-        }
-      ],
+      "notes": [],
       "followups": [
         {
-          "query": "Animation Editor import tutorial step by step implementation tutorial code",
+          "query": "KeyframeSequence tutorial step by step implementation tutorial code",
           "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-          "topic": "blender_animation"
-        },
-        {
-          "query": "Animation Editor import tutorial Roblox Studio implementation compatibility",
-          "reason": "compatibilite Roblox non etablie",
           "topic": "blender_animation"
         }
       ]
     },
     {
-      "query": "Blender export Roblox settings",
-      "topic": "rendering",
+      "query": "Workspace StreamingEnabled",
+      "topic": "performance",
       "depth": 1,
       "origin": "relance",
       "status": "done",
-      "created": 4,
+      "created": 6,
       "rejected": 2,
-      "duplicates": 6,
-      "fetched": 6,
+      "duplicates": 0,
+      "fetched": 8,
       "notes": [
         {
-          "id": "vdn-bc5bf5b20ed9",
-          "path": "knowledge/rendering/bc5bf5b20ed9-aj-phillips-blender-timelapse-tool-create-stunning.md",
-          "status": "candidat",
-          "topic": "rendering",
-          "query": "Blender export Roblox settings",
-          "url": "https://github.com/aj-phillips/blender-timelapse-tool",
+          "id": "vdn-596ab6df0adc",
+          "path": "knowledge/performance/596ab6df0adc-3d-workspace.md",
+          "status": "documente",
+          "topic": "performance",
+          "query": "Workspace StreamingEnabled",
+          "url": "https://create.roblox.com/docs/workspace",
           "missing": [
             "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee",
+            "aucune limite Roblox citee"
+          ]
+        },
+        {
+          "id": "vdn-730fb12db4aa",
+          "path": "knowledge/performance/730fb12db4aa-class-workspace.md",
+          "status": "candidat",
+          "topic": "performance",
+          "query": "Workspace StreamingEnabled",
+          "url": "https://create.roblox.com/docs/reference/engine/classes/Workspace",
+          "missing": [
             "aucune etape exploitable"
           ]
         },
         {
-          "id": "vdn-247b4eaae7dd",
-          "path": "knowledge/rendering/247b4eaae7dd-codec-xyz-game-export-configure-settings-and-expor.md",
-          "status": "candidat",
-          "topic": "rendering",
-          "query": "Blender export Roblox settings",
-          "url": "https://github.com/codec-xyz/game_export",
+          "id": "vdn-c628acc37acf",
+          "path": "knowledge/performance/c628acc37acf-parts.md",
+          "status": "documente",
+          "topic": "performance",
+          "query": "Workspace StreamingEnabled",
+          "url": "https://create.roblox.com/docs/parts",
           "missing": [
             "aucun parametre chiffre dans la source",
             "aucune limite Roblox citee"
           ]
         },
         {
-          "id": "vdn-a436cae7fb7a",
-          "path": "knowledge/rendering/a436cae7fb7a-elyeskacem-blender-forgetools-blender-add-on-for-e.md",
+          "id": "vdn-be42749dccd0",
+          "path": "knowledge/performance/be42749dccd0-streamingenabled-and-terrain.md",
+          "status": "documente",
+          "topic": "performance",
+          "query": "Workspace StreamingEnabled",
+          "url": "https://devforum.roblox.com/t/1182357",
+          "missing": []
+        },
+        {
+          "id": "vdn-f3819428a80f",
+          "path": "knowledge/performance/f3819428a80f-is-streamingenabled-good-best-ways-for-optimizatio.md",
           "status": "candidat",
-          "topic": "rendering",
-          "query": "Blender export Roblox settings",
-          "url": "https://github.com/elyeskacem/blender-forgetools",
+          "topic": "performance",
+          "query": "Workspace StreamingEnabled",
+          "url": "https://devforum.roblox.com/t/625977",
           "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee"
+            "aucune etape exploitable"
           ]
         },
         {
-          "id": "vdn-7d8d5c488b1d",
-          "path": "knowledge/rendering/7d8d5c488b1d-forestrf-custom-blender-unity-import-settings-indi.md",
+          "id": "vdn-688fcd7abef6",
+          "path": "knowledge/performance/688fcd7abef6-changing-streamingenabled-distance.md",
           "status": "candidat",
-          "topic": "rendering",
-          "query": "Blender export Roblox settings",
-          "url": "https://github.com/forestrf/custom-blender-unity-import-settings",
+          "topic": "performance",
+          "query": "Workspace StreamingEnabled",
+          "url": "https://devforum.roblox.com/t/835426",
           "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee"
+            "aucune limite Roblox citee",
+            "aucune etape exploitable"
           ]
         }
       ],
       "followups": [
         {
-          "query": "Blender export Roblox tutorial",
-          "reason": "lacune : aucune etape exploitable (vdn-bc5bf5b20ed9)",
+          "query": "MeshPart settings",
+          "reason": "lacune : aucun parametre chiffre dans la source (vdn-596ab6df0adc)",
+          "topic": "rendering"
+        },
+        {
+          "query": "MeshPart limitations",
+          "reason": "lacune : aucune limite Roblox citee (vdn-596ab6df0adc)",
+          "topic": "rendering"
+        },
+        {
+          "query": "Workspace StreamingEnabled tutorial",
+          "reason": "lacune : aucune etape exploitable (vdn-730fb12db4aa)",
+          "topic": "traversal"
+        },
+        {
+          "query": "Material Neon",
+          "reason": "API citee par la source : Material.Neon (vdn-c628acc37acf)",
+          "topic": "snow"
+        },
+        {
+          "query": "Workspace StreamingEnabled step by step implementation tutorial code",
+          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+          "topic": "traversal"
+        }
+      ]
+    },
+    {
+      "query": "SurfaceAppearance settings",
+      "topic": "rendering",
+      "depth": 1,
+      "origin": "relance",
+      "status": "done",
+      "created": 1,
+      "rejected": 6,
+      "duplicates": 5,
+      "fetched": 7,
+      "notes": [
+        {
+          "id": "vdn-ff27e74c6764",
+          "path": "knowledge/rendering/ff27e74c6764-itscubetime-fastpbr-fast-pbr-viewport-render-is-a.md",
+          "status": "candidat",
+          "topic": "rendering",
+          "query": "SurfaceAppearance settings",
+          "url": "https://github.com/itscubetime/fastpbr",
+          "missing": []
+        }
+      ],
+      "followups": [
+        {
+          "query": "SurfaceAppearance settings Roblox Studio implementation compatibility",
+          "reason": "compatibilite Roblox non etablie",
           "topic": "rendering"
         }
       ]
     },
     {
-      "query": "terrain texture realistic settings",
+      "query": "terrain decoration grass settings",
       "topic": "terrain",
       "depth": 1,
       "origin": "relance",
       "status": "done",
-      "created": 1,
-      "rejected": 2,
-      "duplicates": 5,
-      "fetched": 3,
+      "created": 2,
+      "rejected": 4,
+      "duplicates": 6,
+      "fetched": 6,
       "notes": [
         {
-          "id": "vdn-54e585f81dd3",
-          "path": "knowledge/terrain/54e585f81dd3-kenney-s-prototype-textures-materialvariants.md",
+          "id": "vdn-35ede9f74c83",
+          "path": "knowledge/terrain/35ede9f74c83-tokisangames-terrain3d-a-high-performance-editable.md",
           "status": "candidat",
           "topic": "terrain",
-          "query": "terrain texture realistic settings",
-          "url": "https://devforum.roblox.com/t/2966014",
+          "query": "terrain decoration grass settings",
+          "url": "https://github.com/tokisangames/terrain3d",
           "missing": [
             "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee",
+            "aucune etape exploitable"
+          ]
+        },
+        {
+          "id": "vdn-d40876596e57",
+          "path": "knowledge/terrain/d40876596e57-r-barnes-richdem-high-performance-terrain-and-hydr.md",
+          "status": "candidat",
+          "topic": "terrain",
+          "query": "terrain decoration grass settings",
+          "url": "https://github.com/r-barnes/richdem",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee",
             "aucune etape exploitable"
           ]
         }
       ],
-      "followups": []
-    },
-    {
-      "query": "custom character controller tutorial",
-      "topic": "movement",
-      "depth": 1,
-      "origin": "relance",
-      "status": "done",
-      "created": 0,
-      "rejected": 6,
-      "duplicates": 3,
-      "fetched": 6,
-      "notes": [],
-      "followups": []
+      "followups": [
+        {
+          "query": "terrain decoration grass tutorial",
+          "reason": "lacune : aucune etape exploitable (vdn-35ede9f74c83)",
+          "topic": "terrain"
+        },
+        {
+          "query": "terrain decoration grass settings step by step implementation tutorial code",
+          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+          "topic": "terrain"
+        }
+      ]
     }
   ],
-  "created": 6,
-  "fetched": 19,
-  "rejected": 13,
-  "followups_added": 3,
+  "created": 9,
+  "fetched": 25,
+  "rejected": 16,
+  "followups_added": 9,
   "seeded": 0,
   "recovered": 0,
   "errors": [],
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 88,
+      "pending": 93,
       "running": 0,
-      "done": 182,
+      "done": 186,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
-      "date": "2026-11-30",
-      "items": 8,
-      "fetch": 48
+      "date": "2026-12-01",
+      "items": 4,
+      "fetch": 25
     },
     "next": [
       {
-        "query": "KeyframeSequence tutorial",
+        "query": "KeyframeSequence import settings",
         "topic": "blender_animation",
         "priority": 7.5,
         "depth": 1,
         "origin": "relance"
       },
       {
-        "query": "Workspace StreamingEnabled",
+        "query": "instance streaming level tutorial",
         "topic": "performance",
         "priority": 7.5,
         "depth": 1,
         "origin": "relance"
       },
       {
-        "query": "SurfaceAppearance settings",
+        "query": "SurfaceAppearance PBR textures tutorial",
         "topic": "rendering",
         "priority": 7.5,
         "depth": 1,
         "origin": "relance"
       },
       {
-        "query": "terrain decoration grass settings",
+        "query": "terrain decoration grass step by step implementation tutorial code",
         "topic": "terrain",
         "priority": 7.5,
         "depth": 1,
-        "origin": "relance"
+        "origin": "relance_lacune"
       },
       {
         "query": "vault mantle system tutorial",

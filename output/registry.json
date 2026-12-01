@@ -1471,6 +1471,42 @@
   "https://devforum.roblox.com/t/2966014": {
    "id": "vdn-54e585f81dd3",
    "path": "knowledge/terrain/54e585f81dd3-kenney-s-prototype-textures-materialvariants.md"
+  },
+  "https://create.roblox.com/docs/workspace": {
+   "id": "vdn-596ab6df0adc",
+   "path": "knowledge/performance/596ab6df0adc-3d-workspace.md"
+  },
+  "https://create.roblox.com/docs/reference/engine/classes/Workspace": {
+   "id": "vdn-730fb12db4aa",
+   "path": "knowledge/performance/730fb12db4aa-class-workspace.md"
+  },
+  "https://create.roblox.com/docs/parts": {
+   "id": "vdn-c628acc37acf",
+   "path": "knowledge/performance/c628acc37acf-parts.md"
+  },
+  "https://devforum.roblox.com/t/1182357": {
+   "id": "vdn-be42749dccd0",
+   "path": "knowledge/performance/be42749dccd0-streamingenabled-and-terrain.md"
+  },
+  "https://devforum.roblox.com/t/625977": {
+   "id": "vdn-f3819428a80f",
+   "path": "knowledge/performance/f3819428a80f-is-streamingenabled-good-best-ways-for-optimizatio.md"
+  },
+  "https://devforum.roblox.com/t/835426": {
+   "id": "vdn-688fcd7abef6",
+   "path": "knowledge/performance/688fcd7abef6-changing-streamingenabled-distance.md"
+  },
+  "https://github.com/itscubetime/fastpbr": {
+   "id": "vdn-ff27e74c6764",
+   "path": "knowledge/rendering/ff27e74c6764-itscubetime-fastpbr-fast-pbr-viewport-render-is-a.md"
+  },
+  "https://github.com/tokisangames/terrain3d": {
+   "id": "vdn-35ede9f74c83",
+   "path": "knowledge/terrain/35ede9f74c83-tokisangames-terrain3d-a-high-performance-editable.md"
+  },
+  "https://github.com/r-barnes/richdem": {
+   "id": "vdn-d40876596e57",
+   "path": "knowledge/terrain/d40876596e57-r-barnes-richdem-high-performance-terrain-and-hydr.md"
   }
  },
  "fingerprints": {
@@ -3109,6 +3145,50 @@
   "5292e7de9a9d121c": "vdn-7d8d5c488b1d",
   "44be1987e1132a23": "vdn-7d8d5c488b1d",
   "9d9d55a79109ec76": "vdn-7d8d5c488b1d",
-  "f65433ced3ef72cf": "vdn-54e585f81dd3"
+  "f65433ced3ef72cf": "vdn-54e585f81dd3",
+  "7898ea50054dda60": "vdn-596ab6df0adc",
+  "cb3b719b6f3ccb29": "vdn-596ab6df0adc",
+  "92acaf6cf1d86bd5": "vdn-730fb12db4aa",
+  "13af465949974c50": "vdn-730fb12db4aa",
+  "eeedeb11867eccc4": "vdn-730fb12db4aa",
+  "9c164771871e5d8c": "vdn-730fb12db4aa",
+  "4f1ffd1bb435398d": "vdn-730fb12db4aa",
+  "c1a09cfd08d8a939": "vdn-730fb12db4aa",
+  "195bc484e346b8c7": "vdn-730fb12db4aa",
+  "10be6962f18b39c8": "vdn-c628acc37acf",
+  "942baf7de3d34ad4": "vdn-c628acc37acf",
+  "ffa7369911b614d4": "vdn-be42749dccd0",
+  "52953caa07383721": "vdn-be42749dccd0",
+  "a00a487b1bfb6b4e": "vdn-f3819428a80f",
+  "3babfc4cbc9141f4": "vdn-f3819428a80f",
+  "7925250c51fc82b5": "vdn-f3819428a80f",
+  "d83b56b6625427dd": "vdn-f3819428a80f",
+  "a661456020700c2f": "vdn-688fcd7abef6",
+  "6f2cd1d76b5dee5f": "vdn-1abe61abc4b9",
+  "0c8f7fb059740688": "vdn-67f069f22c87",
+  "8c94009cf2264fae": "vdn-67f069f22c87",
+  "871ee21cba90b7b1": "vdn-ff27e74c6764",
+  "d64985ed0781baf6": "vdn-ff27e74c6764",
+  "07eaa931316017f4": "vdn-ff27e74c6764",
+  "5ac0a28c3fbf0ca8": "vdn-ff27e74c6764",
+  "a7ab9d289751633b": "vdn-ff27e74c6764",
+  "1220a0d5e26302b4": "vdn-ff27e74c6764",
+  "51980a22f1bcf8ed": "vdn-ff27e74c6764",
+  "93c8840b01263cee": "vdn-ff27e74c6764",
+  "2471101657171662": "vdn-0c8ed9e23eb1",
+  "6a1fa2e04e344263": "vdn-2d5bb5712776",
+  "e5a6ad932c0cabc7": "vdn-2d5bb5712776",
+  "a924d3824d1af27c": "vdn-2d5bb5712776",
+  "14718f23fb2ce7bb": "vdn-2d5bb5712776",
+  "5265e7e699d3509e": "vdn-2d5bb5712776",
+  "13f1be00fbe37453": "vdn-2d5bb5712776",
+  "c54fff04379c4324": "vdn-2d5bb5712776",
+  "7da6de5cdac3a6c2": "vdn-2d5bb5712776",
+  "d5f1183c4785affe": "vdn-35ede9f74c83",
+  "c569947b16d12723": "vdn-d40876596e57",
+  "ba092b0f672b0239": "vdn-b8be1e3622dd",
+  "3c9c55b371e65cdf": "vdn-5a84824ee88f",
+  "8523795d83005cc4": "vdn-5a84824ee88f",
+  "44ff9ac91215ebfd": "vdn-5a84824ee88f"
  }
 }
