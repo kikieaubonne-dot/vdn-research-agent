@@ -1,28 +1,61 @@
 {
-  "started_utc": "2026-12-01T06:54:48+00:00",
+  "started_utc": "2026-12-02T04:32:03+00:00",
   "version": "5.0",
   "queries": 1,
   "trials": 3,
   "returned": 12,
-  "fetched": 6,
-  "accepted": 2,
-  "created": 2,
+  "fetched": 2,
+  "accepted": 0,
+  "created": 0,
   "updated": 0,
-  "duplicates": 6,
-  "rejected": 4,
+  "duplicates": 10,
+  "rejected": 2,
   "errors": [],
   "rejection_reasons": {
-    "bruit : début du texte : « looking for »": 1,
-    "pas assez de contenu technique": 1,
-    "hors sujet": 2
+    "hors sujet": 1,
+    "pas assez de contenu technique": 2
   },
   "trials_detail": [
     {
       "provider": "roblox_docs",
       "topic": "terrain",
-      "origin": "relance",
+      "origin": "relance_lacune",
+      "strategy": "facet",
+      "query": "terrain decoration grass limit",
+      "returned": 4,
+      "accepted": 0,
+      "new": 0,
+      "updated": 0,
+      "duplicates": 3,
+      "offtopic": 1,
+      "error": null,
+      "technical_mean": 0.0,
+      "duration_s": 1.06,
+      "reward": 0.0
+    },
+    {
+      "provider": "devforum",
+      "topic": "terrain",
+      "origin": "relance_lacune",
       "strategy": "terms",
-      "query": "terrain decoration grass settings",
+      "query": "terrain decoration grass step",
+      "returned": 4,
+      "accepted": 0,
+      "new": 0,
+      "updated": 0,
+      "duplicates": 3,
+      "offtopic": 1,
+      "error": null,
+      "technical_mean": 0.12,
+      "duration_s": 1.77,
+      "reward": 0.0
+    },
+    {
+      "provider": "github",
+      "topic": "terrain",
+      "origin": "relance_lacune",
+      "strategy": "terms",
+      "query": "terrain decoration grass step",
       "returned": 4,
       "accepted": 0,
       "new": 0,
@@ -31,99 +64,29 @@
       "offtopic": 0,
       "error": null,
       "technical_mean": 0.0,
-      "duration_s": 0.02,
+      "duration_s": 1.34,
       "reward": 0.0
-    },
-    {
-      "provider": "devforum",
-      "topic": "terrain",
-      "origin": "relance",
-      "strategy": "synonyms",
-      "query": "materialvariant decoration grass settings",
-      "returned": 4,
-      "accepted": 0,
-      "new": 0,
-      "updated": 0,
-      "duplicates": 2,
-      "offtopic": 2,
-      "error": null,
-      "technical_mean": 0.12,
-      "duration_s": 2.82,
-      "reward": 0.0
-    },
-    {
-      "provider": "github",
-      "topic": "terrain",
-      "origin": "relance",
-      "strategy": "facet",
-      "query": "terrain decoration grass performance",
-      "returned": 4,
-      "accepted": 2,
-      "new": 2,
-      "updated": 0,
-      "duplicates": 0,
-      "offtopic": 2,
-      "error": null,
-      "technical_mean": 0.38,
-      "duration_s": 9.27,
-      "reward": 0.352
     }
   ],
-  "created_notes": [
-    {
-      "id": "vdn-35ede9f74c83",
-      "path": "knowledge/terrain/35ede9f74c83-tokisangames-terrain3d-a-high-performance-editable.md",
-      "status": "candidat",
-      "topic": "terrain",
-      "query": "terrain decoration grass settings",
-      "url": "https://github.com/tokisangames/terrain3d"
-    },
-    {
-      "id": "vdn-d40876596e57",
-      "path": "knowledge/terrain/d40876596e57-r-barnes-richdem-high-performance-terrain-and-hydr.md",
-      "status": "candidat",
-      "topic": "terrain",
-      "query": "terrain decoration grass settings",
-      "url": "https://github.com/r-barnes/richdem"
-    }
-  ],
+  "created_notes": [],
   "rejected_candidates": [
     {
-      "topical": 0.625,
-      "technical": 0.2,
-      "roblox": true,
-      "noise": [
-        "début du texte : « looking for »"
-      ],
-      "reasons": [
-        "bruit : début du texte : « looking for »"
-      ]
-    },
-    {
-      "topical": 1.0,
-      "technical": 0.04,
+      "topical": 0.333,
+      "technical": 0.0,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "pas assez de contenu technique (0.04)"
+        "hors sujet (pertinence 0.333 < 0.5)",
+        "pas assez de contenu technique (0.0)"
       ]
     },
     {
-      "topical": 0.375,
-      "technical": 0.2,
+      "topical": 0.75,
+      "technical": 0.12,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.375 < 0.5)"
-      ]
-    },
-    {
-      "topical": 0.375,
-      "technical": 0.64,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.375 < 0.5)"
+        "pas assez de contenu technique (0.12)"
       ]
     }
   ],
@@ -132,5 +95,5 @@
     "devforum",
     "github"
   ],
-  "finished_utc": "2026-12-01T06:55:00+00:00"
+  "finished_utc": "2026-12-02T04:32:07+00:00"
 }

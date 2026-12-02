@@ -2,7 +2,7 @@
 
 Classement : statut, puis confiance, puis niveau de la source (1 = doc officielle). Les fiches rejetées sont en bas, gardées pour l'historique.
 
-## Documenté (20)
+## Documenté (22)
 
 - [[rendering/326d0bf06b35-export-from-blender|Export from Blender]] — niv. 1 · conf. moyenne — « description: "Use Blender's .fbx exporter with the correct settings to create a Studio-ready asset." »
 - [[rendering/1fe0732cf23a-export-textures|Export textures]] — niv. 1 · conf. moyenne — « url: /docs/en-us/art/characters/creating/export-textures »
@@ -23,14 +23,17 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[rendering/f7dfa278922f-how-would-i-export-this-texture|How would I export this texture?]] — niv. 2 · conf. faible — « Hello, I’m currently trying to find out how to export my mesh and this texture but it just exports itself as a grey mesh. »
 - [[rendering/9fb309e3452b-layered-pbr-surfaceappearance|Layered PBR SurfaceAppearance]] — niv. 2 · conf. faible — « You may currently only apply one set of PBR textures to a mesh. »
 - [[rendering/9cba45e13151-pbr-textures-help|PBR Textures Help]] — niv. 2 · conf. faible — « I am working on a game right now and want to use PBR textures, I have imported a couple, however, they aren’t working on meshes for some rea… »
+- [[rendering/1ddd05559e23-recolorable-pbr-textures-surfaceappearance|Recolorable PBR Textures - SurfaceAppearance]] — niv. 2 · conf. faible — « Although this does achieve the effect, once a device has their graphics set at 1 or 2, it no longer renders Normal, Roughness, or Metalness … »
 - [[rendering/b67efd4fc571-renderfidelity-update-for-meshparts-broke-obj-expo|RenderFidelity update for Meshparts broke .obj export]] — niv. 2 · conf. faible — « How do you export an obj file, by right-click on meshPart and choosing “Export Selection…”? »
+- [[rendering/b448eeefc60c-substance-painter-to-studio-tutorial-surfaceappear|Substance Painter to Studio Tutorial | SurfaceAppearance PBR]] — niv. 2 · conf. faible — « We’ll cover exporting from Substance Painter to Blender, applying textures to your mesh there and then exporting the mesh as an .FBX for use… »
 
-## Candidat (17)
+## Candidat (18)
 
 - [[rendering/5bc3a24df7c6-align-editableimage-size-limit-with-the-new-high-t|Align EditableImage Size Limit with the new High Texture Resolution update]] — niv. 2 · conf. faible — « I feel like it is much needed for EditableImages to have a higher Size limit, especially after the High Texture Resolution update for access… »
 - [[rendering/b6d15099418e-best-albedo-for-pbr-surfaceappearance|Best albedo for PBR surfaceAppearance]] — niv. 2 · conf. faible — « This is technically correct - the texture is meant to be uniform color, with only normals, metallic, and roughness being differentiated. »
 - [[rendering/d03d2ba87091-editableimage-higher-resolution-and-memory-limit|EditableImage higher resolution and memory limit]] — niv. 2 · conf. faible — « Having 4096x4096 resolution and a 128MB limit should be the minimum, but I would be fine seeing any higher resolution/memory limits being ad… »
 - [[rendering/ad23edd62d3f-pbr-textures-help|PBR Textures Help]] — niv. 2 · conf. faible — « Only the diffuse image (in this case the albedoI think) goes into colormap, normal into normalmap and roughness into the roughness map. »
+- [[rendering/e13472f38b81-possible-to-animate-pbr-surfaceappearance-textures|Possible to animate PBR (SurfaceAppearance) textures?]] — niv. 2 · conf. faible — « If I wanted to create an animated weapon camo, but my meshes use PBR textures, is this possible to achieve in Roblox? »
 - [[rendering/18dfaa91718a-roblox-and-normal-maps-a-guide-to-baking-and-hacks|Roblox and normal maps: a guide to baking and hacks for 3D modeling]] — niv. 2 · conf. faible
 - [[rendering/1e603e723691-weird-meshpart-shading-on-renderfidelity-performan|Weird meshpart shading on RenderFidelity: Performance]] — niv. 2 · conf. faible — « Have you tried setting RenderFidelity to Precise instead? »
 - [[rendering/bc967cab2c1e-classoutside-bakers-assistant-blender-add-on-to-as|ClassOutside/Bakers-Assistant — Blender add-on to assist with baking and saving diffuse and normal maps using a cage.]] — niv. 3 · conf. faible — « Create a new material for the destination mesh »

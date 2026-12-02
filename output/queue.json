@@ -5602,11 +5602,23 @@
       "depth": 1,
       "parent": "abcdc6487f350b33",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-30313273c7d0)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-25T09:53:04+00:00",
-      "updated": "2026-11-25T09:53:04+00:00",
-      "result": null
+      "updated": "2026-12-02T04:31:48+00:00",
+      "result": {
+        "returned": 8,
+        "fetched": 1,
+        "created": 0,
+        "rejected": 1,
+        "duplicates": 7,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1796185905.7269902,
+      "finished_ts": 1796185908.353524
     },
     "866375bb181717de": {
       "key": "866375bb181717de",
@@ -6138,11 +6150,25 @@
       "depth": 1,
       "parent": "d9e7846fb1a3799d",
       "reason": "lacune : aucune etape exploitable (vdn-c10b1fdbc126)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-26T12:38:17+00:00",
-      "updated": "2026-11-26T12:38:17+00:00",
-      "result": null
+      "updated": "2026-12-02T04:31:54+00:00",
+      "result": {
+        "returned": 9,
+        "fetched": 4,
+        "created": 0,
+        "rejected": 4,
+        "duplicates": 5,
+        "updated": 0,
+        "notes": [],
+        "followups": [
+          "instance streaming level tutorial step by step implementation tutorial code"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1796185908.3640645,
+      "finished_ts": 1796185914.654716
     },
     "a397aa22f46fa6c9": {
       "key": "a397aa22f46fa6c9",
@@ -6214,11 +6240,30 @@
       "depth": 1,
       "parent": "e1149e4177ccdd55",
       "reason": "lacune : aucune etape exploitable (vdn-b6d15099418e)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-26T12:38:28+00:00",
-      "updated": "2026-11-26T12:38:28+00:00",
-      "result": null
+      "updated": "2026-12-02T04:32:03+00:00",
+      "result": {
+        "returned": 9,
+        "fetched": 6,
+        "created": 3,
+        "rejected": 3,
+        "duplicates": 3,
+        "updated": 0,
+        "notes": [
+          "vdn-b448eeefc60c",
+          "vdn-1ddd05559e23",
+          "vdn-e13472f38b81"
+        ],
+        "followups": [
+          "SurfaceAppearance PBR textures tutorial step by step implementation tutorial code",
+          "SurfaceAppearance PBR textures tutorial Roblox Studio implementation compatibility"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1796185914.665014,
+      "finished_ts": 1796185923.2592766
     },
     "53d3dbaa91a31695": {
       "key": "53d3dbaa91a31695",
@@ -6262,11 +6307,23 @@
       "depth": 1,
       "parent": "e9bbb564405d01c5",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-26T12:38:41+00:00",
-      "updated": "2026-11-26T12:38:41+00:00",
-      "result": null
+      "updated": "2026-12-02T04:32:07+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 2,
+        "created": 0,
+        "rejected": 2,
+        "duplicates": 10,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1796185923.2696736,
+      "finished_ts": 1796185927.4798775
     },
     "9ad29bd020a4a7b3": {
       "key": "9ad29bd020a4a7b3",
@@ -7107,11 +7164,56 @@
       "created": "2026-12-01T06:55:00+00:00",
       "updated": "2026-12-01T06:55:00+00:00",
       "result": null
+    },
+    "64ff1e715ddedd70": {
+      "key": "64ff1e715ddedd70",
+      "topic": "performance",
+      "query": "instance streaming level tutorial step by step implementation tutorial code",
+      "priority": 7.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "3c602d39ae37ac74",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-02T04:31:54+00:00",
+      "updated": "2026-12-02T04:31:54+00:00",
+      "result": null
+    },
+    "6f1a2a5878cfbf69": {
+      "key": "6f1a2a5878cfbf69",
+      "topic": "rendering",
+      "query": "SurfaceAppearance PBR textures tutorial step by step implementation tutorial code",
+      "priority": 7.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "03bd14433a5c11ed",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-02T04:32:03+00:00",
+      "updated": "2026-12-02T04:32:03+00:00",
+      "result": null
+    },
+    "a4b53eae167994c2": {
+      "key": "a4b53eae167994c2",
+      "topic": "rendering",
+      "query": "SurfaceAppearance PBR textures tutorial Roblox Studio implementation compatibility",
+      "priority": 7.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "03bd14433a5c11ed",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-02T04:32:03+00:00",
+      "updated": "2026-12-02T04:32:03+00:00",
+      "result": null
     }
   },
   "daily": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "items": 4,
-    "fetch": 25
+    "fetch": 13
   }
 }

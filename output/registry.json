@@ -1507,6 +1507,18 @@
   "https://github.com/r-barnes/richdem": {
    "id": "vdn-d40876596e57",
    "path": "knowledge/terrain/d40876596e57-r-barnes-richdem-high-performance-terrain-and-hydr.md"
+  },
+  "https://devforum.roblox.com/t/866962": {
+   "id": "vdn-b448eeefc60c",
+   "path": "knowledge/rendering/b448eeefc60c-substance-painter-to-studio-tutorial-surfaceappear.md"
+  },
+  "https://devforum.roblox.com/t/1133067": {
+   "id": "vdn-1ddd05559e23",
+   "path": "knowledge/rendering/1ddd05559e23-recolorable-pbr-textures-surfaceappearance.md"
+  },
+  "https://devforum.roblox.com/t/3167812": {
+   "id": "vdn-e13472f38b81",
+   "path": "knowledge/rendering/e13472f38b81-possible-to-animate-pbr-surfaceappearance-textures.md"
   }
  },
  "fingerprints": {
@@ -3189,6 +3201,25 @@
   "ba092b0f672b0239": "vdn-b8be1e3622dd",
   "3c9c55b371e65cdf": "vdn-5a84824ee88f",
   "8523795d83005cc4": "vdn-5a84824ee88f",
-  "44ff9ac91215ebfd": "vdn-5a84824ee88f"
+  "44ff9ac91215ebfd": "vdn-5a84824ee88f",
+  "e7e9bc9c4203913b": "vdn-b448eeefc60c",
+  "0487c9918e49dade": "vdn-b448eeefc60c",
+  "5551cc1e5c83b423": "vdn-b448eeefc60c",
+  "bfcf6d4192ec7ff6": "vdn-b448eeefc60c",
+  "a0265097f8d804e9": "vdn-b448eeefc60c",
+  "2d3620ce59414012": "vdn-b448eeefc60c",
+  "c8494c5c1533e1de": "vdn-b448eeefc60c",
+  "f801c38679181d24": "vdn-b448eeefc60c",
+  "14568f1f2f7cb7b8": "vdn-1ddd05559e23",
+  "2754b3e5fc5038b5": "vdn-1ddd05559e23",
+  "12a6db6a51c8e8a2": "vdn-1ddd05559e23",
+  "364e0bcf69578cf5": "vdn-1ddd05559e23",
+  "ae57f6f15516aa80": "vdn-1ddd05559e23",
+  "99adf6fe8e55447f": "vdn-1ddd05559e23",
+  "cb1370bfbff52033": "vdn-1ddd05559e23",
+  "95daa45a92b36966": "vdn-1ddd05559e23",
+  "fd547ff2d8cf2a72": "vdn-e13472f38b81",
+  "7ac9d33527daf7ec": "vdn-e48bc7deb7f7",
+  "ae7fbd6e6a7c8d87": "vdn-e48bc7deb7f7"
  }
 }
