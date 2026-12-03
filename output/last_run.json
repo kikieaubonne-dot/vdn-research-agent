@@ -1,92 +1,148 @@
 {
-  "started_utc": "2026-12-02T04:32:03+00:00",
+  "started_utc": "2026-12-03T05:04:48+00:00",
   "version": "5.0",
   "queries": 1,
   "trials": 3,
   "returned": 12,
-  "fetched": 2,
-  "accepted": 0,
-  "created": 0,
+  "fetched": 8,
+  "accepted": 1,
+  "created": 1,
   "updated": 0,
-  "duplicates": 10,
-  "rejected": 2,
+  "duplicates": 0,
+  "rejected": 7,
   "errors": [],
   "rejection_reasons": {
-    "hors sujet": 1,
-    "pas assez de contenu technique": 2
+    "hors sujet": 4,
+    "pas assez de contenu technique": 6
   },
   "trials_detail": [
     {
       "provider": "roblox_docs",
-      "topic": "terrain",
-      "origin": "relance_lacune",
-      "strategy": "facet",
-      "query": "terrain decoration grass limit",
+      "topic": "movement",
+      "origin": "relance",
+      "strategy": "terms",
+      "query": "vault mantle system tutorial",
       "returned": 4,
       "accepted": 0,
       "new": 0,
       "updated": 0,
-      "duplicates": 3,
-      "offtopic": 1,
+      "duplicates": 0,
+      "offtopic": 4,
       "error": null,
-      "technical_mean": 0.0,
-      "duration_s": 1.06,
+      "technical_mean": 0.25,
+      "duration_s": 4.9,
       "reward": 0.0
     },
     {
       "provider": "devforum",
-      "topic": "terrain",
-      "origin": "relance_lacune",
-      "strategy": "terms",
-      "query": "terrain decoration grass step",
+      "topic": "movement",
+      "origin": "relance",
+      "strategy": "synonyms",
+      "query": "ledge mantle system tutorial",
       "returned": 4,
-      "accepted": 0,
-      "new": 0,
+      "accepted": 1,
+      "new": 1,
       "updated": 0,
-      "duplicates": 3,
-      "offtopic": 1,
+      "duplicates": 0,
+      "offtopic": 3,
       "error": null,
-      "technical_mean": 0.12,
-      "duration_s": 1.77,
-      "reward": 0.0
+      "technical_mean": 0.11,
+      "duration_s": 5.38,
+      "reward": 0.044
     },
     {
       "provider": "github",
-      "topic": "terrain",
-      "origin": "relance_lacune",
-      "strategy": "terms",
-      "query": "terrain decoration grass step",
+      "topic": "movement",
+      "origin": "relance",
+      "strategy": "synonyms",
+      "query": "ledge mantle system tutorial",
       "returned": 4,
       "accepted": 0,
       "new": 0,
       "updated": 0,
-      "duplicates": 4,
+      "duplicates": 0,
       "offtopic": 0,
       "error": null,
       "technical_mean": 0.0,
-      "duration_s": 1.34,
+      "duration_s": 1.99,
       "reward": 0.0
     }
   ],
-  "created_notes": [],
+  "created_notes": [
+    {
+      "id": "vdn-d0f053225087",
+      "path": "knowledge/gameplay/d0f053225087-ledge-system-help.md",
+      "status": "candidat",
+      "topic": "movement",
+      "query": "vault mantle system tutorial",
+      "url": "https://devforum.roblox.com/t/4300804"
+    }
+  ],
   "rejected_candidates": [
     {
-      "topical": 0.333,
+      "topical": 0.125,
       "technical": 0.0,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.333 < 0.5)",
+        "hors sujet (pertinence 0.125 < 0.5)",
+        "pas assez de contenu technique (0.0)"
+      ]
+    },
+    {
+      "topical": 0.125,
+      "technical": 1.0,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.125 < 0.5)"
+      ]
+    },
+    {
+      "topical": 0.125,
+      "technical": 0.0,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.125 < 0.5)",
+        "pas assez de contenu technique (0.0)"
+      ]
+    },
+    {
+      "topical": 0.125,
+      "technical": 0.0,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.125 < 0.5)",
+        "pas assez de contenu technique (0.0)"
+      ]
+    },
+    {
+      "topical": 0.875,
+      "technical": 0.04,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "pas assez de contenu technique (0.04)"
+      ]
+    },
+    {
+      "topical": 0.625,
+      "technical": 0.0,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
         "pas assez de contenu technique (0.0)"
       ]
     },
     {
       "topical": 0.75,
-      "technical": 0.12,
+      "technical": 0.0,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "pas assez de contenu technique (0.12)"
+        "pas assez de contenu technique (0.0)"
       ]
     }
   ],
@@ -95,5 +151,5 @@
     "devforum",
     "github"
   ],
-  "finished_utc": "2026-12-02T04:32:07+00:00"
+  "finished_utc": "2026-12-03T05:05:00+00:00"
 }

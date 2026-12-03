@@ -29,7 +29,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/86134768c90b-import-multiple-fbx-animations|Import Multiple FBX Animations]] — niv. 2 · conf. faible — « I want to import all of the animations from an FBX file into the animation editor in studio. »
 - [[animation/e661209abb7c-issue-with-fbx-animation-import|Issue with FBX Animation Import]] — niv. 2 · conf. faible — « I’m trying to import the following FBX animation into Roblox Studio using the animation editor’s “Import from FBX” feature. »
 
-## Candidat (49)
+## Candidat (50)
 
 - [[animation/bc5d173890e9-animation-blending-issue|Animation Blending Issue]] — niv. 1 · conf. faible — « You need to change the animation track’s priority via Enum.AnimationPriority »
 - [[animation/96da2f2efb24-class-animator|Class: Animator]] — niv. 1 · conf. faible — « See [Animation in Roblox](/docs/en-us/animation.md) to learn how to create and add »
@@ -41,6 +41,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/3415f7f6d341-intro-to-animation|Intro to animation]] — niv. 1 · conf. faible — « As you follow each chapter, you will learn how to create keyframes for various poses, then loop them into a swimming animation that you can … »
 - [[animation/a1e8285a8e0c-is-it-possible-to-set-animation-priority-in-moon-a|Is it possible to set animation priority in moon animator?]] — niv. 1 · conf. faible — « So just asking if I can set animation priority in it »
 - [[animation/3098dc8294e9-new-settings-available-in-the-animation-editor|New Settings Available in the Animation Editor]] — niv. 1 · conf. faible — « I would seriously like to see more improvements with the animation editor to help newer animators to get into a better use of the default an… »
+- [[animation/54e55ed30ffd-next-steps|Next steps]] — niv. 1 · conf. faible — « The basic **Animation Editor** tools are an excellent start while learning to create animations, but Studio offers many additional animation… »
 - [[animation/c4ec9a89a5d5-next-steps|Next steps]] — niv. 1 · conf. faible — « - [Animation lesson](/docs/en-us/tutorials/curriculums/animator.md) — Learn how to **create keyframes for various poses**, then loop them in… »
 - [[animation/bbdbb4ec4598-play-your-animation|Play your animation]] — niv. 1 · conf. faible — « description: "Explains how to export and replace a default character animation with your custom animation." »
 - [[animation/05f8cbcbe632-setting-animation-priority-doesn-t-do-anything|Setting Animation Priority doesn't do anything]] — niv. 1 · conf. faible — « > AT = workspace.Humanoid:LoadAnimation(workspace.Animation) »

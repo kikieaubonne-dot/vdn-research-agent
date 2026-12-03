@@ -5674,11 +5674,27 @@
       "depth": 1,
       "parent": "abcdc6487f350b33",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-25T09:53:04+00:00",
-      "updated": "2026-11-25T09:53:04+00:00",
-      "result": null
+      "updated": "2026-12-03T05:04:34+00:00",
+      "result": {
+        "returned": 8,
+        "fetched": 4,
+        "created": 1,
+        "rejected": 3,
+        "duplicates": 4,
+        "updated": 0,
+        "notes": [
+          "vdn-54e55ed30ffd"
+        ],
+        "followups": [
+          "KeyframeSequence import step settings"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1796274268.0111606,
+      "finished_ts": 1796274274.6696777
     },
     "ed01c673a022ee0d": {
       "key": "ed01c673a022ee0d",
@@ -6120,11 +6136,34 @@
       "depth": 1,
       "parent": "d9e7846fb1a3799d",
       "reason": "API citee par la source : Model.LevelOfDetail (vdn-06fe4174654e)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-26T12:38:17+00:00",
-      "updated": "2026-11-26T12:38:17+00:00",
-      "result": null
+      "updated": "2026-12-03T05:04:45+00:00",
+      "result": {
+        "returned": 9,
+        "fetched": 8,
+        "created": 6,
+        "rejected": 2,
+        "duplicates": 0,
+        "updated": 0,
+        "notes": [
+          "vdn-02840352af76",
+          "vdn-1b58a3cbfd9c",
+          "vdn-5de819baa888",
+          "vdn-cf548be06a65",
+          "vdn-ac1de9cd8865",
+          "vdn-04dc8f1dc0df"
+        ],
+        "followups": [
+          "Model LevelOfDetail settings",
+          "Model LevelOfDetail tutorial",
+          "Terrain settings"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1796274274.6780767,
+      "finished_ts": 1796274285.2528806
     },
     "9b7b1d72f2da03f9": {
       "key": "9b7b1d72f2da03f9",
@@ -6194,11 +6233,25 @@
       "depth": 1,
       "parent": "e1149e4177ccdd55",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-96452caa5ebb)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-26T12:38:28+00:00",
-      "updated": "2026-11-26T12:38:28+00:00",
-      "result": null
+      "updated": "2026-12-03T05:04:48+00:00",
+      "result": {
+        "returned": 8,
+        "fetched": 1,
+        "created": 0,
+        "rejected": 1,
+        "duplicates": 7,
+        "updated": 0,
+        "notes": [],
+        "followups": [
+          "SurfaceAppearance PBR textures settings step by step implementation tutorial code"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1796274285.2615988,
+      "finished_ts": 1796274288.0987165
     },
     "03959f6f58a1af23": {
       "key": "03959f6f58a1af23",
@@ -6379,11 +6432,25 @@
       "depth": 1,
       "parent": "ee4bfdf6484967d2",
       "reason": "lacune : aucune etape exploitable (vdn-26e4159f41cf)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-26T22:22:44+00:00",
-      "updated": "2026-11-26T22:22:44+00:00",
-      "result": null
+      "updated": "2026-12-03T05:05:00+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 1,
+        "rejected": 7,
+        "duplicates": 0,
+        "updated": 0,
+        "notes": [
+          "vdn-d0f053225087"
+        ],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1796274288.1075647,
+      "finished_ts": 1796274300.4046924
     },
     "dbb8d5bde028acc2": {
       "key": "dbb8d5bde028acc2",
@@ -7209,11 +7276,86 @@
       "created": "2026-12-02T04:32:03+00:00",
       "updated": "2026-12-02T04:32:03+00:00",
       "result": null
+    },
+    "5bc64a3fd94a8420": {
+      "key": "5bc64a3fd94a8420",
+      "topic": "blender_animation",
+      "query": "KeyframeSequence import step settings",
+      "priority": 7.0,
+      "origin": "relance",
+      "depth": 2,
+      "parent": "3a30f3c5ad4d3307",
+      "reason": "lacune : aucun parametre chiffre dans la source (vdn-54e55ed30ffd)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-03T05:04:34+00:00",
+      "updated": "2026-12-03T05:04:34+00:00",
+      "result": null
+    },
+    "3faed9b4e84cb790": {
+      "key": "3faed9b4e84cb790",
+      "topic": "performance",
+      "query": "Model LevelOfDetail settings",
+      "priority": 7.0,
+      "origin": "relance",
+      "depth": 2,
+      "parent": "818cd08188f8cd99",
+      "reason": "lacune : aucun parametre chiffre dans la source (vdn-1b58a3cbfd9c)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-03T05:04:45+00:00",
+      "updated": "2026-12-03T05:04:45+00:00",
+      "result": null
+    },
+    "81d05cf0659920b3": {
+      "key": "81d05cf0659920b3",
+      "topic": "traversal",
+      "query": "Model LevelOfDetail tutorial",
+      "priority": 7.0,
+      "origin": "relance",
+      "depth": 2,
+      "parent": "818cd08188f8cd99",
+      "reason": "lacune : aucune etape exploitable (vdn-1b58a3cbfd9c)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-03T05:04:45+00:00",
+      "updated": "2026-12-03T05:04:45+00:00",
+      "result": null
+    },
+    "bd00bb6ad4926082": {
+      "key": "bd00bb6ad4926082",
+      "topic": "forest",
+      "query": "Terrain settings",
+      "priority": 7.0,
+      "origin": "relance",
+      "depth": 2,
+      "parent": "818cd08188f8cd99",
+      "reason": "lacune : aucun parametre chiffre dans la source (vdn-5de819baa888)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-03T05:04:45+00:00",
+      "updated": "2026-12-03T05:04:45+00:00",
+      "result": null
+    },
+    "aa42f282a36a18fd": {
+      "key": "aa42f282a36a18fd",
+      "topic": "rendering",
+      "query": "SurfaceAppearance PBR textures settings step by step implementation tutorial code",
+      "priority": 7.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "711f4ed7e7792197",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-03T05:04:48+00:00",
+      "updated": "2026-12-03T05:04:48+00:00",
+      "result": null
     }
   },
   "daily": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "items": 4,
-    "fetch": 13
+    "fetch": 21
   }
 }

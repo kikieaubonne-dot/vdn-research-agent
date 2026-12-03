@@ -2,10 +2,12 @@
 
 Classement : statut, puis confiance, puis niveau de la source (1 = doc officielle). Les fiches rejetées sont en bas, gardées pour l'historique.
 
-## Documenté (16)
+## Documenté (18)
 
+- [[performance/5de819baa888-data-model|Data model]] — niv. 1 · conf. moyenne — « While you can theoretically create a fully functional Roblox game using just simple parts, you'll most likely import [meshes](/docs/en-us/pa… »
 - [[performance/06fe4174654e-instance-streaming|Instance streaming]] — niv. 1 · conf. moyenne — « Instance streaming is controlled through the `Class.Workspace.StreamingEnabled` property, enabled by default for new places created in Studi… »
 - [[performance/4fdb86f27e83-microprofiler-walkthrough|MicroProfiler walkthrough]] — niv. 1 · conf. moyenne — « url: /docs/en-us/performance-optimization/microprofiler/use-microprofiler »
+- [[performance/02840352af76-models|Models]] — niv. 1 · conf. moyenne — « For example, a model set to [Persistent](/docs/en-us/workspace/streaming.md#persistent) will never stream out, or a model set to [Atomic](/d… »
 - [[performance/56f63407c909-slim|SLIM]] — niv. 1 · conf. moyenne — « SLIM works best on models that represent **static world geometry** — buildings, props, vehicles, terrain features, and other environment obj… »
 - [[performance/596ab6df0adc-3d-workspace|3D workspace]] — niv. 1 · conf. faible — « You typically create meshes using third-party software such as [Blender](https://www.blender.org) or [Maya](https://www.autodesk.com/product… »
 - [[performance/203abcb9f990-instance-streaming-issue-with-a-locker-system|Instance Streaming issue with a locker system]] — niv. 1 · conf. faible — « I’ve tried with and without streaming ON, and it only works when it’s OFF. »
@@ -21,15 +23,19 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[performance/d261dc0cba32-what-is-a-good-triangle-count-for-a-mesh|What is a good triangle count for a mesh?]] — niv. 2 · conf. faible — « CSG parts are now limited to 5k triangles (instead of the old limit of 3k). »
 - [[performance/fc8ba15fa1f6-why-does-the-same-mesh-use-more-than-1-draw-call-w|Why does the same mesh use more than 1 draw call when duped a lot?]] — niv. 2 · conf. faible — « When set to Vulkan, on the 74 instances i had 2 draw calls, on 147 i had 3, on 220 4, thats new draw call each 73 instances. »
 
-## Candidat (21)
+## Candidat (25)
 
+- [[performance/1b58a3cbfd9c-class-model|Class: Model]] — niv. 1 · conf. faible — « imposter meshes do not support physics, collision detection, or »
 - [[performance/730fb12db4aa-class-workspace|Class: Workspace]] — niv. 1 · conf. faible — « [Workspace.Terrain](/docs/reference/engine/classes/Workspace.md) property. »
+- [[performance/04dc8f1dc0df-model-performance-and-model-mapping-help|Model performance and Model Mapping Help!]] — niv. 1 · conf. faible — « I found a decent solution where I created a PBR Texture in the design of a shipping container where I just duplicated regular parts and left… »
 - [[performance/ecfc9381818e-performance|Performance]] — niv. 1 · conf. faible — « To access the performance dashboard, you must either be the game owner or have [analytics group permissions](/docs/en-us/production/analytic… »
+- [[performance/cf548be06a65-procedural-models|Procedural models]] — niv. 1 · conf. faible — « - Keep performance high, with models behaving like standard objects until their parameters change. »
 - [[performance/688fcd7abef6-changing-streamingenabled-distance|Changing StreamingEnabled distance?]] — niv. 2 · conf. faible — « It’s not possible to change StreamingEnabled properties at runtime, so you would probably have to create your own un-rendering function usin… »
 - [[performance/429655fffbe0-foveated-vr-rendering|Foveated VR Rendering]] — niv. 2 · conf. faible — « Whereas, eye tracked foveated rendering not only delivers a greater performance gain (since a smaller area has to be rendered because it mov… »
 - [[performance/2736f67dee2b-i-need-help-about-rendering-distance|I need help about rendering distance]] — niv. 2 · conf. faible — « also its bright ahead because you probably disable shadows on 1 of the parts properties. »
 - [[performance/f3819428a80f-is-streamingenabled-good-best-ways-for-optimizatio|Is StreamingEnabled good? Best ways for optimization?]] — niv. 2 · conf. faible — « Hey, I am working on a large terrain map (4684 x 6220 studs, estimated 60-70% is going to be full city), and me and my team are now working … »
 - [[performance/bcef67c0cd8d-microprofiler-high-network-verbosity-setting-for-s|MicroProfiler: High Network Verbosity setting for server profiler]] — niv. 2 · conf. faible — « EDIT: I realized that what I was precisely asking for, is to allow the server microprofiler to be set to “High Verbosity” as you can do on t… »
+- [[performance/ac1de9cd8865-models-that-do-not-have-streamingmesh-levelofdetai|Models that do not have StreamingMesh LevelOfDetail property are being loaded as a StreamingMesh and never render correctly]] — niv. 2 · conf. faible
 - [[performance/3b5c7e612d30-performance-regression-for-text-rendering|Performance regression for text rendering]] — niv. 2 · conf. faible — « There was a recent release or flag change which introduced a performance regression for text rendering. »
 - [[performance/958014afbc25-roblox-terrain-draw-call-optimization|Roblox terrain draw call optimization]] — niv. 2 · conf. faible — « The issue: On my 3k X 2k stud island the terrain alone consumes about 500 draw calls that’s the max recommended draw calls for the ENTIRE ma… »
 - [[performance/279d35a99b0e-setting-a-rendering-distance-limit|Setting a rendering distance limit?]] — niv. 2 · conf. faible — « I would like my game not to render any parts that are more than 800 studs away from the player, as my game currently suffers from minor lag. »

@@ -8,7 +8,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[gameplay/0e2647f71d95-custom-characters|Custom characters]] — niv. 1 · conf. moyenne — « You can import custom meshes to create everything from NPCs to an animated cloth of a sail boat. »
 - [[gameplay/65401376af00-create-your-first-game|Create your first game]] — niv. 1 · conf. faible — « Change the third projectile's material to have the right amount of mass to travel to your third platform's targets. »
 
-## Candidat (18)
+## Candidat (19)
 
 - [[gameplay/76a9d2233147-animation-smoothing|Animation smoothing]] — niv. 1 · conf. faible — « animTable[name][idx].anim = Instance.new("Animation") »
 - [[gameplay/eb19a9fed396-class-camera|Class: Camera]] — niv. 1 · conf. faible — « The camera's render [CFrame](/docs/reference/engine/datatypes/CFrame.md) will only be changed to account for »
@@ -22,6 +22,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[gameplay/3fe122d267fa-how-can-i-attach-my-characters-joints-to-the-camer|How can I attach my characters joints to the camera with CFrame and make animations still work?]] — niv. 2 · conf. faible — « local animationcf = LeftShoulder.Transform -- cframe value of the changing offset caused by a playing animation »
 - [[gameplay/61a66cca6497-how-do-i-make-the-camera-follow-the-head-in-first|How do I make the camera follow the head in first person animation?]] — niv. 2 · conf. faible — « local animation = Instance.new("Animation") »
 - [[gameplay/26e4159f41cf-how-would-i-make-a-vault-system|How would I make a vault system?]] — niv. 2 · conf. faible — « local result = workspace:Raycast(rayOrigin,dir,params) »
+- [[gameplay/d0f053225087-ledge-system-help|Ledge System Help]] — niv. 2 · conf. faible — « If they aren’t using inputs then why use raycast. »
 - [[gameplay/861abcc4858c-scope-sway-camera|Scope sway (Camera)]] — niv. 2 · conf. faible — « a way this can work is by setting the idle animation to one with movement so a player cannot steady movement, »
 - [[gameplay/abfb1e76db63-jonathankwak-r6-viewmodel-arms-in-a-default-roblox|JonathanKwak/R6-viewmodel-arms — In a default ROBLOX game, your character's arms will not follow your camera like a first person shooter's viewmodel would. This]] — niv. 3 · conf. faible — « Import the `spring.lua` code into a ModuleScript, and place it under the LocalScript »
 - [[gameplay/c709010a06d9-k7oky-ucsourcecharacter-a-behavioural-replica-of-c|K7oky/UCSourceCharacter — A behavioural replica of CS:GO player movement in Unreal Engine 5.6 — a line-by-line port of Source's CGameMovement/CCSGameMovement. B]] — niv. 3 · conf. faible — « A fresh clone therefore opens to an empty level: create or import one, »

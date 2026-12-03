@@ -1519,6 +1519,38 @@
   "https://devforum.roblox.com/t/3167812": {
    "id": "vdn-e13472f38b81",
    "path": "knowledge/rendering/e13472f38b81-possible-to-animate-pbr-surfaceappearance-textures.md"
+  },
+  "https://create.roblox.com/docs/tutorials/curriculums/animator/next-steps": {
+   "id": "vdn-54e55ed30ffd",
+   "path": "knowledge/animation/54e55ed30ffd-next-steps.md"
+  },
+  "https://create.roblox.com/docs/parts/models": {
+   "id": "vdn-02840352af76",
+   "path": "knowledge/performance/02840352af76-models.md"
+  },
+  "https://create.roblox.com/docs/reference/engine/classes/Model": {
+   "id": "vdn-1b58a3cbfd9c",
+   "path": "knowledge/performance/1b58a3cbfd9c-class-model.md"
+  },
+  "https://create.roblox.com/docs/projects/data-model": {
+   "id": "vdn-5de819baa888",
+   "path": "knowledge/performance/5de819baa888-data-model.md"
+  },
+  "https://create.roblox.com/docs/parts/procedural-models": {
+   "id": "vdn-cf548be06a65",
+   "path": "knowledge/performance/cf548be06a65-procedural-models.md"
+  },
+  "https://devforum.roblox.com/t/2850468": {
+   "id": "vdn-ac1de9cd8865",
+   "path": "knowledge/performance/ac1de9cd8865-models-that-do-not-have-streamingmesh-levelofdetai.md"
+  },
+  "https://devforum.roblox.com/t/3918694": {
+   "id": "vdn-04dc8f1dc0df",
+   "path": "knowledge/performance/04dc8f1dc0df-model-performance-and-model-mapping-help.md"
+  },
+  "https://devforum.roblox.com/t/4300804": {
+   "id": "vdn-d0f053225087",
+   "path": "knowledge/gameplay/d0f053225087-ledge-system-help.md"
   }
  },
  "fingerprints": {
@@ -3220,6 +3252,23 @@
   "95daa45a92b36966": "vdn-1ddd05559e23",
   "fd547ff2d8cf2a72": "vdn-e13472f38b81",
   "7ac9d33527daf7ec": "vdn-e48bc7deb7f7",
-  "ae7fbd6e6a7c8d87": "vdn-e48bc7deb7f7"
+  "ae7fbd6e6a7c8d87": "vdn-e48bc7deb7f7",
+  "cbe3c415df8e230a": "vdn-02840352af76",
+  "799f5a9b74dea903": "vdn-02840352af76",
+  "c142a6248b1f1167": "vdn-02840352af76",
+  "155e9fd86dc7ce2b": "vdn-02840352af76",
+  "de54bf0331a3a029": "vdn-02840352af76",
+  "decccfcad46523a9": "vdn-1b58a3cbfd9c",
+  "49f4978679353d84": "vdn-1b58a3cbfd9c",
+  "51a9b668e839c9ca": "vdn-5de819baa888",
+  "612ebfeb4b592cb5": "vdn-5de819baa888",
+  "3e740b03623e5d50": "vdn-5de819baa888",
+  "94db37109df505b0": "vdn-cf548be06a65",
+  "8013aafd6a47a417": "vdn-cf548be06a65",
+  "6b6363cd20ffeabd": "vdn-04dc8f1dc0df",
+  "5db26c5150937b93": "vdn-f440e847742e",
+  "27e4fa64b0f11058": "vdn-d0f053225087",
+  "87b4b186fcda74f0": "vdn-d0f053225087",
+  "ef2aa4be79dbc9e9": "vdn-d0f053225087"
  }
 }
