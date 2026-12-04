@@ -1,83 +1,76 @@
 {
-  "started_utc": "2026-12-03T05:04:48+00:00",
+  "started_utc": "2026-12-04T05:59:11+00:00",
   "version": "5.0",
   "queries": 1,
   "trials": 3,
   "returned": 12,
   "fetched": 8,
-  "accepted": 1,
-  "created": 1,
+  "accepted": 0,
+  "created": 0,
   "updated": 0,
-  "duplicates": 0,
-  "rejected": 7,
+  "duplicates": 3,
+  "rejected": 8,
   "errors": [],
   "rejection_reasons": {
-    "hors sujet": 4,
-    "pas assez de contenu technique": 6
+    "hors sujet": 7,
+    "pas assez de contenu technique": 4,
+    "aucun lien avec Roblox ou la chaîne Blender": 2,
+    "bruit : titre : « skills »": 1
   },
   "trials_detail": [
     {
       "provider": "roblox_docs",
-      "topic": "movement",
+      "topic": "fp_hands",
       "origin": "relance",
-      "strategy": "terms",
-      "query": "vault mantle system tutorial",
+      "strategy": "facet",
+      "query": "first person arms performance",
       "returned": 4,
       "accepted": 0,
       "new": 0,
       "updated": 0,
-      "duplicates": 0,
-      "offtopic": 4,
+      "duplicates": 2,
+      "offtopic": 2,
       "error": null,
-      "technical_mean": 0.25,
-      "duration_s": 4.9,
+      "technical_mean": 0.14,
+      "duration_s": 2.38,
       "reward": 0.0
     },
     {
       "provider": "devforum",
-      "topic": "movement",
+      "topic": "fp_hands",
       "origin": "relance",
-      "strategy": "synonyms",
-      "query": "ledge mantle system tutorial",
+      "strategy": "terms",
+      "query": "first person arms tutorial",
       "returned": 4,
-      "accepted": 1,
-      "new": 1,
+      "accepted": 0,
+      "new": 0,
       "updated": 0,
-      "duplicates": 0,
+      "duplicates": 1,
       "offtopic": 3,
       "error": null,
-      "technical_mean": 0.11,
-      "duration_s": 5.38,
-      "reward": 0.044
+      "technical_mean": 0.133,
+      "duration_s": 4.33,
+      "reward": 0.0
     },
     {
       "provider": "github",
-      "topic": "movement",
+      "topic": "fp_hands",
       "origin": "relance",
-      "strategy": "synonyms",
-      "query": "ledge mantle system tutorial",
+      "strategy": "facet",
+      "query": "first person arms performance",
       "returned": 4,
       "accepted": 0,
       "new": 0,
       "updated": 0,
       "duplicates": 0,
-      "offtopic": 0,
+      "offtopic": 3,
       "error": null,
-      "technical_mean": 0.0,
-      "duration_s": 1.99,
-      "reward": 0.0
+      "technical_mean": 0.48,
+      "duration_s": 5.64,
+      "reward": 0.042
     }
   ],
-  "created_notes": [
-    {
-      "id": "vdn-d0f053225087",
-      "path": "knowledge/gameplay/d0f053225087-ledge-system-help.md",
-      "status": "candidat",
-      "topic": "movement",
-      "query": "vault mantle system tutorial",
-      "url": "https://devforum.roblox.com/t/4300804"
-    }
-  ],
+  "created_notes": [],
   "rejected_candidates": [
     {
       "topical": 0.125,
@@ -90,59 +83,73 @@
       ]
     },
     {
-      "topical": 0.125,
-      "technical": 1.0,
+      "topical": 0.25,
+      "technical": 0.28,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.125 < 0.5)"
+        "hors sujet (pertinence 0.25 < 0.5)"
       ]
     },
     {
-      "topical": 0.125,
+      "topical": 1.0,
       "technical": 0.0,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.125 < 0.5)",
         "pas assez de contenu technique (0.0)"
       ]
     },
     {
-      "topical": 0.125,
+      "topical": 0.375,
+      "technical": 0.4,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.375 < 0.5)"
+      ]
+    },
+    {
+      "topical": 0.25,
       "technical": 0.0,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.125 < 0.5)",
+        "hors sujet (pertinence 0.25 < 0.5)",
         "pas assez de contenu technique (0.0)"
       ]
     },
     {
-      "topical": 0.875,
+      "topical": 0.375,
       "technical": 0.04,
-      "roblox": true,
+      "roblox": false,
       "noise": [],
       "reasons": [
+        "hors sujet (pertinence 0.375 < 0.5)",
+        "aucun lien avec Roblox ou la chaîne Blender",
         "pas assez de contenu technique (0.04)"
       ]
     },
     {
-      "topical": 0.625,
-      "technical": 0.0,
-      "roblox": true,
-      "noise": [],
+      "topical": 0.375,
+      "technical": 0.84,
+      "roblox": false,
+      "noise": [
+        "titre : « skills »"
+      ],
       "reasons": [
-        "pas assez de contenu technique (0.0)"
+        "hors sujet (pertinence 0.375 < 0.5)",
+        "aucun lien avec Roblox ou la chaîne Blender",
+        "bruit : titre : « skills »"
       ]
     },
     {
-      "topical": 0.75,
-      "technical": 0.0,
+      "topical": 0.375,
+      "technical": 0.56,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "pas assez de contenu technique (0.0)"
+        "hors sujet (pertinence 0.375 < 0.5)"
       ]
     }
   ],
@@ -151,5 +158,5 @@
     "devforum",
     "github"
   ],
-  "finished_utc": "2026-12-03T05:05:00+00:00"
+  "finished_utc": "2026-12-04T05:59:23+00:00"
 }

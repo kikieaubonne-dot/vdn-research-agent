@@ -1,237 +1,166 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-03T05:04:28+00:00",
-  "finished": "2026-12-03T05:05:01+00:00",
+  "started": "2026-12-04T05:58:34+00:00",
+  "finished": "2026-12-04T05:59:24+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "KeyframeSequence import step by step implementation tutorial code",
+      "query": "Animation settings",
       "topic": "blender_animation",
       "depth": 1,
-      "origin": "relance_lacune",
+      "origin": "relance",
       "status": "done",
-      "created": 1,
-      "rejected": 3,
+      "created": 0,
+      "rejected": 8,
       "duplicates": 4,
-      "fetched": 4,
-      "notes": [
-        {
-          "id": "vdn-54e55ed30ffd",
-          "path": "knowledge/animation/54e55ed30ffd-next-steps.md",
-          "status": "candidat",
-          "topic": "blender_animation",
-          "query": "KeyframeSequence import step by step implementation tutorial code",
-          "url": "https://create.roblox.com/docs/tutorials/curriculums/animator/next-steps",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee",
-            "aucune etape exploitable"
-          ]
-        }
-      ],
+      "fetched": 8,
+      "notes": [],
       "followups": [
         {
-          "query": "KeyframeSequence import step settings",
-          "reason": "lacune : aucun parametre chiffre dans la source (vdn-54e55ed30ffd)",
+          "query": "Animation settings step by step implementation tutorial code",
+          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+          "topic": "traversal"
+        },
+        {
+          "query": "Animation settings Roblox Studio implementation compatibility",
+          "reason": "compatibilite Roblox non etablie",
           "topic": "blender_animation"
         }
       ]
     },
     {
-      "query": "Model LevelOfDetail",
+      "query": "instance streaming level settings",
       "topic": "performance",
       "depth": 1,
       "origin": "relance",
       "status": "done",
-      "created": 6,
-      "rejected": 2,
-      "duplicates": 0,
+      "created": 3,
+      "rejected": 5,
+      "duplicates": 2,
       "fetched": 8,
       "notes": [
         {
-          "id": "vdn-02840352af76",
-          "path": "knowledge/performance/02840352af76-models.md",
+          "id": "vdn-fe09a70aaca2",
+          "path": "knowledge/performance/fe09a70aaca2-add-lod-level-of-detail-to-meshparts.md",
+          "status": "candidat",
+          "topic": "performance",
+          "query": "instance streaming level settings",
+          "url": "https://devforum.roblox.com/t/61027",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee",
+            "aucune etape exploitable"
+          ]
+        },
+        {
+          "id": "vdn-48fdb5967f18",
+          "path": "knowledge/performance/48fdb5967f18-improvements-to-model-level-of-detail-lod.md",
           "status": "documente",
           "topic": "performance",
-          "query": "Model LevelOfDetail",
-          "url": "https://create.roblox.com/docs/parts/models",
-          "missing": [
-            "aucune limite Roblox citee"
-          ]
+          "query": "instance streaming level settings",
+          "url": "https://devforum.roblox.com/t/2204938",
+          "missing": []
         },
         {
-          "id": "vdn-1b58a3cbfd9c",
-          "path": "knowledge/performance/1b58a3cbfd9c-class-model.md",
-          "status": "candidat",
-          "topic": "performance",
-          "query": "Model LevelOfDetail",
-          "url": "https://create.roblox.com/docs/reference/engine/classes/Model",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee",
-            "aucune etape exploitable"
-          ]
-        },
-        {
-          "id": "vdn-5de819baa888",
-          "path": "knowledge/performance/5de819baa888-data-model.md",
+          "id": "vdn-99510c6159db",
+          "path": "knowledge/performance/99510c6159db-level-of-detail-lod-scripting-advice-needed.md",
           "status": "documente",
           "topic": "performance",
-          "query": "Model LevelOfDetail",
-          "url": "https://create.roblox.com/docs/projects/data-model",
-          "missing": [
-            "aucun parametre chiffre dans la source"
-          ]
-        },
-        {
-          "id": "vdn-cf548be06a65",
-          "path": "knowledge/performance/cf548be06a65-procedural-models.md",
-          "status": "candidat",
-          "topic": "performance",
-          "query": "Model LevelOfDetail",
-          "url": "https://create.roblox.com/docs/parts/procedural-models",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee",
-            "aucune etape exploitable"
-          ]
-        },
-        {
-          "id": "vdn-ac1de9cd8865",
-          "path": "knowledge/performance/ac1de9cd8865-models-that-do-not-have-streamingmesh-levelofdetai.md",
-          "status": "candidat",
-          "topic": "performance",
-          "query": "Model LevelOfDetail",
-          "url": "https://devforum.roblox.com/t/2850468",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee",
-            "aucune etape exploitable"
-          ]
-        },
-        {
-          "id": "vdn-04dc8f1dc0df",
-          "path": "knowledge/performance/04dc8f1dc0df-model-performance-and-model-mapping-help.md",
-          "status": "candidat",
-          "topic": "performance",
-          "query": "Model LevelOfDetail",
-          "url": "https://devforum.roblox.com/t/3918694",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee",
-            "aucune etape exploitable"
-          ]
+          "query": "instance streaming level settings",
+          "url": "https://devforum.roblox.com/t/430910",
+          "missing": []
         }
       ],
       "followups": [
         {
-          "query": "Model LevelOfDetail settings",
-          "reason": "lacune : aucun parametre chiffre dans la source (vdn-1b58a3cbfd9c)",
+          "query": "instance streaming level settings step by step implementation tutorial code",
+          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
           "topic": "performance"
         },
         {
-          "query": "Model LevelOfDetail tutorial",
-          "reason": "lacune : aucune etape exploitable (vdn-1b58a3cbfd9c)",
-          "topic": "traversal"
-        },
-        {
-          "query": "Terrain settings",
-          "reason": "lacune : aucun parametre chiffre dans la source (vdn-5de819baa888)",
-          "topic": "forest"
+          "query": "instance streaming level settings Roblox Studio implementation compatibility",
+          "reason": "compatibilite Roblox non etablie",
+          "topic": "performance"
         }
       ]
     },
     {
-      "query": "SurfaceAppearance PBR textures settings",
-      "topic": "rendering",
+      "query": "vault mantle system step by step implementation tutorial code",
+      "topic": "movement",
+      "depth": 1,
+      "origin": "relance_lacune",
+      "status": "done",
+      "created": 0,
+      "rejected": 8,
+      "duplicates": 4,
+      "fetched": 8,
+      "notes": [],
+      "followups": [
+        {
+          "query": "vault mantle system step by step implementation tutorial code Roblox Studio implementation compatibility",
+          "reason": "compatibilite Roblox non etablie",
+          "topic": "movement"
+        }
+      ]
+    },
+    {
+      "query": "first person arms tutorial",
+      "topic": "fp_hands",
       "depth": 1,
       "origin": "relance",
       "status": "done",
       "created": 0,
-      "rejected": 1,
-      "duplicates": 7,
-      "fetched": 1,
+      "rejected": 8,
+      "duplicates": 3,
+      "fetched": 8,
       "notes": [],
       "followups": [
         {
-          "query": "SurfaceAppearance PBR textures settings step by step implementation tutorial code",
+          "query": "first person arms tutorial step by step implementation tutorial code",
           "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-          "topic": "rendering"
+          "topic": "fp_hands"
         }
       ]
-    },
-    {
-      "query": "vault mantle system tutorial",
-      "topic": "movement",
-      "depth": 1,
-      "origin": "relance",
-      "status": "done",
-      "created": 1,
-      "rejected": 7,
-      "duplicates": 0,
-      "fetched": 8,
-      "notes": [
-        {
-          "id": "vdn-d0f053225087",
-          "path": "knowledge/gameplay/d0f053225087-ledge-system-help.md",
-          "status": "candidat",
-          "topic": "movement",
-          "query": "vault mantle system tutorial",
-          "url": "https://devforum.roblox.com/t/4300804",
-          "missing": [
-            "aucune limite Roblox citee",
-            "aucune etape exploitable"
-          ]
-        }
-      ],
-      "followups": []
     }
   ],
-  "created": 8,
-  "fetched": 21,
-  "rejected": 13,
-  "followups_added": 5,
+  "created": 3,
+  "fetched": 32,
+  "rejected": 29,
+  "followups_added": 6,
   "seeded": 0,
   "recovered": 0,
   "errors": [],
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 93,
+      "pending": 95,
       "running": 0,
-      "done": 194,
+      "done": 198,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "items": 4,
-      "fetch": 21
+      "fetch": 32
     },
     "next": [
       {
-        "query": "Animation settings",
+        "query": "KeyframeSequence import tutorial",
         "topic": "blender_animation",
         "priority": 7.5,
         "depth": 1,
         "origin": "relance"
       },
       {
-        "query": "instance streaming level settings",
+        "query": "instance streaming level detail step by step implementation tutorial code",
         "topic": "performance",
-        "priority": 7.5,
-        "depth": 1,
-        "origin": "relance"
-      },
-      {
-        "query": "vault mantle system step by step implementation tutorial code",
-        "topic": "movement",
         "priority": 7.5,
         "depth": 1,
         "origin": "relance_lacune"
       },
       {
-        "query": "first person arms tutorial",
+        "query": "first person arms settings",
         "topic": "fp_hands",
         "priority": 7.5,
         "depth": 1,
@@ -242,6 +171,13 @@
         "topic": "rendering",
         "priority": 7.5,
         "depth": 1,
+        "origin": "relance"
+      },
+      {
+        "query": "terrain MaterialVariant custom tutorial",
+        "topic": "terrain",
+        "priority": 7.0,
+        "depth": 2,
         "origin": "relance"
       }
     ]

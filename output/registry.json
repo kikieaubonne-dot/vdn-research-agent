@@ -1551,6 +1551,18 @@
   "https://devforum.roblox.com/t/4300804": {
    "id": "vdn-d0f053225087",
    "path": "knowledge/gameplay/d0f053225087-ledge-system-help.md"
+  },
+  "https://devforum.roblox.com/t/61027": {
+   "id": "vdn-fe09a70aaca2",
+   "path": "knowledge/performance/fe09a70aaca2-add-lod-level-of-detail-to-meshparts.md"
+  },
+  "https://devforum.roblox.com/t/2204938": {
+   "id": "vdn-48fdb5967f18",
+   "path": "knowledge/performance/48fdb5967f18-improvements-to-model-level-of-detail-lod.md"
+  },
+  "https://devforum.roblox.com/t/430910": {
+   "id": "vdn-99510c6159db",
+   "path": "knowledge/performance/99510c6159db-level-of-detail-lod-scripting-advice-needed.md"
   }
  },
  "fingerprints": {
@@ -3269,6 +3281,34 @@
   "5db26c5150937b93": "vdn-f440e847742e",
   "27e4fa64b0f11058": "vdn-d0f053225087",
   "87b4b186fcda74f0": "vdn-d0f053225087",
-  "ef2aa4be79dbc9e9": "vdn-d0f053225087"
+  "ef2aa4be79dbc9e9": "vdn-d0f053225087",
+  "c4189c8177492389": "vdn-62211a3ff032",
+  "5f1850f5d13df079": "vdn-62211a3ff032",
+  "e116bd32a7b54f11": "vdn-fe09a70aaca2",
+  "1ee3e90cbe50198f": "vdn-48fdb5967f18",
+  "69d841b8e16c5201": "vdn-48fdb5967f18",
+  "8b98be1e281b24b2": "vdn-48fdb5967f18",
+  "43f5aebfce220287": "vdn-48fdb5967f18",
+  "052f9c0b387bc0de": "vdn-48fdb5967f18",
+  "a920f98ff5bc161b": "vdn-48fdb5967f18",
+  "7eb54f766773d61f": "vdn-48fdb5967f18",
+  "a38c73342997807a": "vdn-99510c6159db",
+  "50933c694e968b87": "vdn-99510c6159db",
+  "9995d5ec0ed766da": "vdn-99510c6159db",
+  "486886371bf359d8": "vdn-99510c6159db",
+  "08b2d256e3f1f1c6": "vdn-99510c6159db",
+  "f1ed6d6ae1a38087": "vdn-6b8b91a6a9e9",
+  "c3d90a27b5bdb07d": "vdn-691ec4f59300",
+  "01e57a2f9599ec55": "vdn-691ec4f59300",
+  "b722d3378264ea5c": "vdn-ea4e4af2752c",
+  "8019a4858c6499d6": "vdn-ea4e4af2752c",
+  "6f0847ece729dd0e": "vdn-ea4e4af2752c",
+  "a08abfc1ba7576ab": "vdn-ea4e4af2752c",
+  "d80c6f2934588a69": "vdn-ea4e4af2752c",
+  "75226d0e67c740c8": "vdn-ea4e4af2752c",
+  "8cb4f92231fde053": "vdn-1cda5cc2086a",
+  "8d604faed74df921": "vdn-1cda5cc2086a",
+  "a0fdb11e0f46e95a": "vdn-1cda5cc2086a",
+  "4f33be1381008e2f": "vdn-1cda5cc2086a"
  }
 }

@@ -2,9 +2,10 @@
 
 Classement : statut, puis confiance, puis niveau de la source (1 = doc officielle). Les fiches rejetées sont en bas, gardées pour l'historique.
 
-## Documenté (18)
+## Documenté (20)
 
 - [[performance/5de819baa888-data-model|Data model]] — niv. 1 · conf. moyenne — « While you can theoretically create a fully functional Roblox game using just simple parts, you'll most likely import [meshes](/docs/en-us/pa… »
+- [[performance/48fdb5967f18-improvements-to-model-level-of-detail-lod|Improvements to Model Level Of Detail (LOD)]] — niv. 1 · conf. moyenne — « Check StreamingEnabled under Workspace Property->Streaming »
 - [[performance/06fe4174654e-instance-streaming|Instance streaming]] — niv. 1 · conf. moyenne — « Instance streaming is controlled through the `Class.Workspace.StreamingEnabled` property, enabled by default for new places created in Studi… »
 - [[performance/4fdb86f27e83-microprofiler-walkthrough|MicroProfiler walkthrough]] — niv. 1 · conf. moyenne — « url: /docs/en-us/performance-optimization/microprofiler/use-microprofiler »
 - [[performance/02840352af76-models|Models]] — niv. 1 · conf. moyenne — « For example, a model set to [Persistent](/docs/en-us/workspace/streaming.md#persistent) will never stream out, or a model set to [Atomic](/d… »
@@ -16,6 +17,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[performance/d50c027e54d0-draw-calls-increased-by-5x|Draw calls increased by 5x]] — niv. 2 · conf. faible — « FWIW a proper solution to this problem has been found (other than turning the feature off.) And this new solution coincidentally also improv… »
 - [[performance/69741c3a1232-how-do-i-reduce-triangle-count|How do I reduce triangle count?]] — niv. 2 · conf. faible — « Im trying to import this bed model into studio from blender and it says triangle count is to high, ive already decimated it and tried import… »
 - [[performance/f7ab1540a68b-is-renderfidelity-performance-actually-draw-call-p|Is RenderFidelity = Performance actually draw-call performant?]] — niv. 2 · conf. faible — « I just wanted to get some clarification on how RenderFidelity set to “Performance” works with draw calls. »
+- [[performance/99510c6159db-level-of-detail-lod-scripting-advice-needed|Level of Detail (LOD) - Scripting Advice Needed]] — niv. 2 · conf. faible — « The issue here is that I want to craft the best possible LOD system for my games that would actually reduce server strain noticeably and be … »
 - [[performance/6714a9b2cd01-shadow-draw-calls-are-broken|Shadow Draw Calls are broken]] — niv. 2 · conf. faible — « Recently, during the summer, I asked a colleague to create a post regarding severe FPS drops in games caused by an excessive number of “Draw… »
 - [[performance/be42749dccd0-streamingenabled-and-terrain|StreamingEnabled and Terrain]] — niv. 2 · conf. faible — « I’m building a large terrain map and want the player to only load in chunks of terrain near to them. »
 - [[performance/a4b4bd37eed3-sudden-horrible-performance-in-all-experiences-rel|Sudden horrible performance in all experiences related to rendering]] — niv. 2 · conf. faible — « If I remove all lights, particles, terrain, transparent parts, and change everything to smooth plastic, In my game the best I can manage is … »
@@ -23,8 +25,9 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[performance/d261dc0cba32-what-is-a-good-triangle-count-for-a-mesh|What is a good triangle count for a mesh?]] — niv. 2 · conf. faible — « CSG parts are now limited to 5k triangles (instead of the old limit of 3k). »
 - [[performance/fc8ba15fa1f6-why-does-the-same-mesh-use-more-than-1-draw-call-w|Why does the same mesh use more than 1 draw call when duped a lot?]] — niv. 2 · conf. faible — « When set to Vulkan, on the 74 instances i had 2 draw calls, on 147 i had 3, on 220 4, thats new draw call each 73 instances. »
 
-## Candidat (25)
+## Candidat (26)
 
+- [[performance/fe09a70aaca2-add-lod-level-of-detail-to-meshparts|Add LOD (Level of Detail) to MeshParts]] — niv. 1 · conf. faible — « Will the LOD models be generated automatically or will developers have the ability to set their own render models? »
 - [[performance/1b58a3cbfd9c-class-model|Class: Model]] — niv. 1 · conf. faible — « imposter meshes do not support physics, collision detection, or »
 - [[performance/730fb12db4aa-class-workspace|Class: Workspace]] — niv. 1 · conf. faible — « [Workspace.Terrain](/docs/reference/engine/classes/Workspace.md) property. »
 - [[performance/04dc8f1dc0df-model-performance-and-model-mapping-help|Model performance and Model Mapping Help!]] — niv. 1 · conf. faible — « I found a decent solution where I created a PBR Texture in the design of a shipping container where I just duplicated regular parts and left… »

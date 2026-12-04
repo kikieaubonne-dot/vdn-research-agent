@@ -5644,11 +5644,26 @@
       "depth": 1,
       "parent": "abcdc6487f350b33",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-8a2ae33e44e7)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-25T09:53:04+00:00",
-      "updated": "2026-11-25T09:53:04+00:00",
-      "result": null
+      "updated": "2026-12-04T05:58:47+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 0,
+        "rejected": 8,
+        "duplicates": 4,
+        "updated": 0,
+        "notes": [],
+        "followups": [
+          "Animation settings step by step implementation tutorial code",
+          "Animation settings Roblox Studio implementation compatibility"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1796363914.3758314,
+      "finished_ts": 1796363927.211149
     },
     "a6b8b600c27ce95d": {
       "key": "a6b8b600c27ce95d",
@@ -6174,11 +6189,30 @@
       "depth": 1,
       "parent": "d9e7846fb1a3799d",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-c10b1fdbc126)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-26T12:38:17+00:00",
-      "updated": "2026-11-26T12:38:17+00:00",
-      "result": null
+      "updated": "2026-12-04T05:58:59+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 3,
+        "rejected": 5,
+        "duplicates": 2,
+        "updated": 0,
+        "notes": [
+          "vdn-fe09a70aaca2",
+          "vdn-48fdb5967f18",
+          "vdn-99510c6159db"
+        ],
+        "followups": [
+          "instance streaming level settings step by step implementation tutorial code",
+          "instance streaming level settings Roblox Studio implementation compatibility"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1796363927.2217462,
+      "finished_ts": 1796363939.0097127
     },
     "3c602d39ae37ac74": {
       "key": "3c602d39ae37ac74",
@@ -6461,11 +6495,25 @@
       "depth": 1,
       "parent": "ee4bfdf6484967d2",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-26T22:22:44+00:00",
-      "updated": "2026-11-26T22:22:44+00:00",
-      "result": null
+      "updated": "2026-12-04T05:59:11+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 0,
+        "rejected": 8,
+        "duplicates": 4,
+        "updated": 0,
+        "notes": [],
+        "followups": [
+          "vault mantle system step by step implementation tutorial code Roblox Studio implementation compatibility"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1796363939.0208726,
+      "finished_ts": 1796363951.5779057
     },
     "031b31377a919a0f": {
       "key": "031b31377a919a0f",
@@ -6491,11 +6539,25 @@
       "depth": 1,
       "parent": "f266a170010bde36",
       "reason": "lacune : aucune etape exploitable (vdn-f539071d8938)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-26T22:22:54+00:00",
-      "updated": "2026-11-26T22:22:54+00:00",
-      "result": null
+      "updated": "2026-12-04T05:59:24+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 0,
+        "rejected": 8,
+        "duplicates": 3,
+        "updated": 0,
+        "notes": [],
+        "followups": [
+          "first person arms tutorial step by step implementation tutorial code"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1796363951.5885537,
+      "finished_ts": 1796363964.00105
     },
     "7351ba8fe3e5a12c": {
       "key": "7351ba8fe3e5a12c",
@@ -7351,11 +7413,101 @@
       "created": "2026-12-03T05:04:48+00:00",
       "updated": "2026-12-03T05:04:48+00:00",
       "result": null
+    },
+    "77631d2c832d6265": {
+      "key": "77631d2c832d6265",
+      "topic": "traversal",
+      "query": "Animation settings step by step implementation tutorial code",
+      "priority": 7.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "7f2513ae5d129706",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-04T05:58:47+00:00",
+      "updated": "2026-12-04T05:58:47+00:00",
+      "result": null
+    },
+    "3b4a59a9b7d930eb": {
+      "key": "3b4a59a9b7d930eb",
+      "topic": "blender_animation",
+      "query": "Animation settings Roblox Studio implementation compatibility",
+      "priority": 7.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "7f2513ae5d129706",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-04T05:58:47+00:00",
+      "updated": "2026-12-04T05:58:47+00:00",
+      "result": null
+    },
+    "54a6e9f9dc2c170a": {
+      "key": "54a6e9f9dc2c170a",
+      "topic": "performance",
+      "query": "instance streaming level settings step by step implementation tutorial code",
+      "priority": 7.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "9b7b1d72f2da03f9",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-04T05:58:59+00:00",
+      "updated": "2026-12-04T05:58:59+00:00",
+      "result": null
+    },
+    "88aa86cd76c9393d": {
+      "key": "88aa86cd76c9393d",
+      "topic": "performance",
+      "query": "instance streaming level settings Roblox Studio implementation compatibility",
+      "priority": 7.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "9b7b1d72f2da03f9",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-04T05:58:59+00:00",
+      "updated": "2026-12-04T05:58:59+00:00",
+      "result": null
+    },
+    "b2c1896092ce0091": {
+      "key": "b2c1896092ce0091",
+      "topic": "movement",
+      "query": "vault mantle system step by step implementation tutorial code Roblox Studio implementation compatibility",
+      "priority": 7.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "dbb8d5bde028acc2",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-04T05:59:11+00:00",
+      "updated": "2026-12-04T05:59:11+00:00",
+      "result": null
+    },
+    "4304525faabc5985": {
+      "key": "4304525faabc5985",
+      "topic": "fp_hands",
+      "query": "first person arms tutorial step by step implementation tutorial code",
+      "priority": 7.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "0055c03ab4a18c9e",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-04T05:59:24+00:00",
+      "updated": "2026-12-04T05:59:24+00:00",
+      "result": null
     }
   },
   "daily": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "items": 4,
-    "fetch": 21
+    "fetch": 32
   }
 }
