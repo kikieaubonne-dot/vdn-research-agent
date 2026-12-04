@@ -5686,11 +5686,35 @@
       "depth": 1,
       "parent": "abcdc6487f350b33",
       "reason": "lacune : aucune limite Roblox citee (vdn-8a2ae33e44e7)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-25T09:53:04+00:00",
-      "updated": "2026-11-25T09:53:04+00:00",
-      "result": null
+      "updated": "2026-12-04T22:31:43+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 7,
+        "rejected": 1,
+        "duplicates": 1,
+        "updated": 0,
+        "notes": [
+          "vdn-0d00c8d38dfc",
+          "vdn-5d7b122ad575",
+          "vdn-49bb7932b65f",
+          "vdn-053086eb1f54",
+          "vdn-817b9d973016",
+          "vdn-5202c19072b5",
+          "vdn-b39a02587ae2"
+        ],
+        "followups": [
+          "Animation tutorial",
+          "Animation AnimationId",
+          "Animation limitations Roblox Studio implementation compatibility"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1796423492.0866058,
+      "finished_ts": 1796423503.3288805
     },
     "3a30f3c5ad4d3307": {
       "key": "3a30f3c5ad4d3307",
@@ -6477,11 +6501,23 @@
       "depth": 1,
       "parent": "dc7f783368a90c35",
       "reason": "compatibilite Roblox non etablie",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-26T22:22:32+00:00",
-      "updated": "2026-11-26T22:22:32+00:00",
-      "result": null
+      "updated": "2026-12-04T22:31:54+00:00",
+      "result": {
+        "returned": 10,
+        "fetched": 8,
+        "created": 0,
+        "rejected": 8,
+        "duplicates": 2,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1796423503.3401144,
+      "finished_ts": 1796423514.3311732
     },
     "25ad6c299269545d": {
       "key": "25ad6c299269545d",
@@ -6626,11 +6662,25 @@
       "depth": 1,
       "parent": "f266a170010bde36",
       "reason": "compatibilite Roblox non etablie",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-26T22:22:54+00:00",
-      "updated": "2026-11-26T22:22:54+00:00",
-      "result": null
+      "updated": "2026-12-04T22:32:04+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 6,
+        "created": 0,
+        "rejected": 6,
+        "duplicates": 6,
+        "updated": 0,
+        "notes": [],
+        "followups": [
+          "first person arms rig Roblox Studio implementation compatibility step by step implementation tutorial code"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1796423514.3431149,
+      "finished_ts": 1796423524.303841
     },
     "c1bfa1d3f83b9be8": {
       "key": "c1bfa1d3f83b9be8",
@@ -6641,11 +6691,28 @@
       "depth": 1,
       "parent": "fa55108933f4501e",
       "reason": "lacune : aucune etape exploitable (vdn-1e603e723691)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-26T22:23:02+00:00",
-      "updated": "2026-11-26T22:23:02+00:00",
-      "result": null
+      "updated": "2026-12-04T22:32:11+00:00",
+      "result": {
+        "returned": 8,
+        "fetched": 5,
+        "created": 2,
+        "rejected": 3,
+        "duplicates": 3,
+        "updated": 0,
+        "notes": [
+          "vdn-76fa1967b2f9",
+          "vdn-471ecbc0aaef"
+        ],
+        "followups": [
+          "MeshPart RenderFidelity tutorial settings"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1796423524.3145723,
+      "finished_ts": 1796423531.3403597
     },
     "88b605ea162621c0": {
       "key": "88b605ea162621c0",
@@ -7622,11 +7689,86 @@
       "created": "2026-12-04T14:53:39+00:00",
       "updated": "2026-12-04T14:53:39+00:00",
       "result": null
+    },
+    "a2587bcc9cf00cde": {
+      "key": "a2587bcc9cf00cde",
+      "topic": "traversal",
+      "query": "Animation tutorial",
+      "priority": 7.0,
+      "origin": "relance",
+      "depth": 2,
+      "parent": "a6b8b600c27ce95d",
+      "reason": "lacune : aucune etape exploitable (vdn-0d00c8d38dfc)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-04T22:31:43+00:00",
+      "updated": "2026-12-04T22:31:43+00:00",
+      "result": null
+    },
+    "1f47caa5bf85bcdb": {
+      "key": "1f47caa5bf85bcdb",
+      "topic": "blender_animation",
+      "query": "Animation AnimationId",
+      "priority": 7.0,
+      "origin": "relance",
+      "depth": 2,
+      "parent": "a6b8b600c27ce95d",
+      "reason": "API citee par la source : Animation.AnimationId (vdn-0d00c8d38dfc)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-04T22:31:43+00:00",
+      "updated": "2026-12-04T22:31:43+00:00",
+      "result": null
+    },
+    "b152365e6823e24e": {
+      "key": "b152365e6823e24e",
+      "topic": "blender_animation",
+      "query": "Animation limitations Roblox Studio implementation compatibility",
+      "priority": 7.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "a6b8b600c27ce95d",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-04T22:31:43+00:00",
+      "updated": "2026-12-04T22:31:43+00:00",
+      "result": null
+    },
+    "f0707789936fb91a": {
+      "key": "f0707789936fb91a",
+      "topic": "fp_hands",
+      "query": "first person arms rig Roblox Studio implementation compatibility step by step implementation tutorial code",
+      "priority": 7.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "07857fb5bcfcc709",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-04T22:32:04+00:00",
+      "updated": "2026-12-04T22:32:04+00:00",
+      "result": null
+    },
+    "6178ac7a815eaa38": {
+      "key": "6178ac7a815eaa38",
+      "topic": "rendering",
+      "query": "MeshPart RenderFidelity tutorial settings",
+      "priority": 7.0,
+      "origin": "relance",
+      "depth": 2,
+      "parent": "c1bfa1d3f83b9be8",
+      "reason": "lacune : aucun parametre chiffre dans la source (vdn-471ecbc0aaef)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-04T22:32:11+00:00",
+      "updated": "2026-12-04T22:32:11+00:00",
+      "result": null
     }
   },
   "daily": {
     "date": "2026-12-04",
-    "items": 8,
-    "fetch": 53
+    "items": 12,
+    "fetch": 80
   }
 }

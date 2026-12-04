@@ -2,7 +2,7 @@
 
 Classement : statut, puis confiance, puis niveau de la source (1 = doc officielle). Les fiches rejetées sont en bas, gardées pour l'historique.
 
-## Documenté (23)
+## Documenté (25)
 
 - [[rendering/edbf244790f4-class-meshpart|Class: MeshPart]] — niv. 1 · conf. moyenne — « This property determines whether to render both faces of polygons in the »
 - [[rendering/326d0bf06b35-export-from-blender|Export from Blender]] — niv. 1 · conf. moyenne — « description: "Use Blender's .fbx exporter with the correct settings to create a Studio-ready asset." »
@@ -23,8 +23,10 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[rendering/c73ed30815b8-how-do-i-export-objects-separately-in-blender|How do I export objects separately in blender?]] — niv. 2 · conf. faible — « How do I export the the wheels, tail-lights, brake-lights, head-lights, windshield, car body, and maybe the car doors at some point separate… »
 - [[rendering/f7dfa278922f-how-would-i-export-this-texture|How would I export this texture?]] — niv. 2 · conf. faible — « Hello, I’m currently trying to find out how to export my mesh and this texture but it just exports itself as a grey mesh. »
 - [[rendering/9fb309e3452b-layered-pbr-surfaceappearance|Layered PBR SurfaceAppearance]] — niv. 2 · conf. faible — « You may currently only apply one set of PBR textures to a mesh. »
+- [[rendering/76fa1967b2f9-more-renderfidelity-options|More RenderFidelity options]] — niv. 2 · conf. faible — « As a Roblox developer, it is currently too awkward to use RenderFidelity Automatic in a large world. »
 - [[rendering/9cba45e13151-pbr-textures-help|PBR Textures Help]] — niv. 2 · conf. faible — « I am working on a game right now and want to use PBR textures, I have imported a couple, however, they aren’t working on meshes for some rea… »
 - [[rendering/1ddd05559e23-recolorable-pbr-textures-surfaceappearance|Recolorable PBR Textures - SurfaceAppearance]] — niv. 2 · conf. faible — « Although this does achieve the effect, once a device has their graphics set at 1 or 2, it no longer renders Normal, Roughness, or Metalness … »
+- [[rendering/471ecbc0aaef-renderfidelity-not-functioning|RenderFidelity not functioning]] — niv. 2 · conf. faible — « Ever since beginning of june i had an issue where Render Fidelity has not worked at all despite meshes being set to Performance or Automatic… »
 - [[rendering/b67efd4fc571-renderfidelity-update-for-meshparts-broke-obj-expo|RenderFidelity update for Meshparts broke .obj export]] — niv. 2 · conf. faible — « How do you export an obj file, by right-click on meshPart and choosing “Export Selection…”? »
 - [[rendering/b448eeefc60c-substance-painter-to-studio-tutorial-surfaceappear|Substance Painter to Studio Tutorial | SurfaceAppearance PBR]] — niv. 2 · conf. faible — « We’ll cover exporting from Substance Painter to Blender, applying textures to your mesh there and then exporting the mesh as an .FBX for use… »
 

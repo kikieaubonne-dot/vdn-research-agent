@@ -1571,6 +1571,42 @@
   "https://create.roblox.com/docs/reference/engine/classes/MeshPart": {
    "id": "vdn-edbf244790f4",
    "path": "knowledge/rendering/edbf244790f4-class-meshpart.md"
+  },
+  "https://create.roblox.com/docs/animation/using": {
+   "id": "vdn-0d00c8d38dfc",
+   "path": "knowledge/animation/0d00c8d38dfc-use-animations.md"
+  },
+  "https://create.roblox.com/docs/animation/procedural-animation": {
+   "id": "vdn-5d7b122ad575",
+   "path": "knowledge/animation/5d7b122ad575-procedural-animation.md"
+  },
+  "https://create.roblox.com/docs/animation/events": {
+   "id": "vdn-49bb7932b65f",
+   "path": "knowledge/animation/49bb7932b65f-animation-events.md"
+  },
+  "https://devforum.roblox.com/t/3230540": {
+   "id": "vdn-053086eb1f54",
+   "path": "knowledge/animation/053086eb1f54-animator-plus-custom-animator.md"
+  },
+  "https://devforum.roblox.com/t/560516": {
+   "id": "vdn-817b9d973016",
+   "path": "knowledge/animation/817b9d973016-what-do-you-use-for-animators.md"
+  },
+  "https://devforum.roblox.com/t/868651": {
+   "id": "vdn-5202c19072b5",
+   "path": "knowledge/animation/5202c19072b5-help-with-animator.md"
+  },
+  "https://devforum.roblox.com/t/913717": {
+   "id": "vdn-b39a02587ae2",
+   "path": "knowledge/animation/b39a02587ae2-how-to-use-animator.md"
+  },
+  "https://devforum.roblox.com/t/460741": {
+   "id": "vdn-76fa1967b2f9",
+   "path": "knowledge/rendering/76fa1967b2f9-more-renderfidelity-options.md"
+  },
+  "https://devforum.roblox.com/t/1833657": {
+   "id": "vdn-471ecbc0aaef",
+   "path": "knowledge/rendering/471ecbc0aaef-renderfidelity-not-functioning.md"
   }
  },
  "fingerprints": {
@@ -3333,6 +3369,31 @@
   "dfe37addb9f4c737": "vdn-1bf23667ceb5",
   "dcf9fce008bde60e": "vdn-1bf23667ceb5",
   "448e4a61b1fe7320": "vdn-530309a881a6",
-  "3ed017b04701f51e": "vdn-530309a881a6"
+  "3ed017b04701f51e": "vdn-530309a881a6",
+  "d27bf894e0cb1a12": "vdn-5d7b122ad575",
+  "861f5487029e032e": "vdn-053086eb1f54",
+  "babaed2e85a087a0": "vdn-817b9d973016",
+  "e9d799285fb6b8e5": "vdn-817b9d973016",
+  "f10ae8eef0e5265e": "vdn-5202c19072b5",
+  "c046c6c337f3d85d": "vdn-b39a02587ae2",
+  "329e071eb8b293a9": "vdn-b39a02587ae2",
+  "7ef48f8049a66fa3": "vdn-b39a02587ae2",
+  "aeabc110f4db64f7": "vdn-b39a02587ae2",
+  "2c5fcc28cfa7ea94": "vdn-b39a02587ae2",
+  "94c803817736b3ce": "vdn-472911281be4",
+  "cd869d45f5015874": "vdn-81f2decf7218",
+  "0bd5f28a7766d5b7": "vdn-81f2decf7218",
+  "06dd79c269c4f7cd": "vdn-0a7229eede69",
+  "a29a92ef6b507d8f": "vdn-a119eb9737a0",
+  "17e6e0af3a19abdf": "vdn-a119eb9737a0",
+  "5c9bb18629804942": "vdn-a119eb9737a0",
+  "d1e5dd6ef1ac98f2": "vdn-144cf7a098b4",
+  "16b84b7b26ea756f": "vdn-76fa1967b2f9",
+  "cd3c39e0b5ea6245": "vdn-76fa1967b2f9",
+  "18ea6368fe5362db": "vdn-76fa1967b2f9",
+  "d9bf45490e3c6f7f": "vdn-76fa1967b2f9",
+  "79df86a2dbb5c14b": "vdn-471ecbc0aaef",
+  "108d433da2a82723": "vdn-471ecbc0aaef",
+  "15f13e75c9674f39": "vdn-471ecbc0aaef"
  }
 }
