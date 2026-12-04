@@ -1,6 +1,6 @@
 # Benchmark VDN
 
-_2026-12-03T05:05:01+00:00 · jeux de test 5af458231264_
+_2026-12-04T04:36:00+00:00 · jeux de test 5af458231264_
 
 | Indicateur | Valeur |
 |---|---:|
