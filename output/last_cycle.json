@@ -1,132 +1,111 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-04T05:58:34+00:00",
-  "finished": "2026-12-04T05:59:24+00:00",
+  "started": "2026-12-04T14:53:06+00:00",
+  "finished": "2026-12-04T14:53:39+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "Animation settings",
+      "query": "KeyframeSequence import tutorial",
       "topic": "blender_animation",
       "depth": 1,
       "origin": "relance",
       "status": "done",
       "created": 0,
-      "rejected": 8,
+      "rejected": 2,
+      "duplicates": 6,
+      "fetched": 2,
+      "notes": [],
+      "followups": []
+    },
+    {
+      "query": "instance streaming level detail step by step implementation tutorial code",
+      "topic": "performance",
+      "depth": 1,
+      "origin": "relance_lacune",
+      "status": "done",
+      "created": 0,
+      "rejected": 6,
       "duplicates": 4,
-      "fetched": 8,
+      "fetched": 6,
       "notes": [],
       "followups": [
         {
-          "query": "Animation settings step by step implementation tutorial code",
-          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-          "topic": "traversal"
-        },
-        {
-          "query": "Animation settings Roblox Studio implementation compatibility",
+          "query": "instance streaming level detail step by step implementation tutorial code Roblox Studio implementation compatibility",
           "reason": "compatibilite Roblox non etablie",
-          "topic": "blender_animation"
+          "topic": "performance"
         }
       ]
     },
     {
-      "query": "instance streaming level settings",
-      "topic": "performance",
+      "query": "first person arms settings",
+      "topic": "fp_hands",
       "depth": 1,
       "origin": "relance",
       "status": "done",
-      "created": 3,
-      "rejected": 5,
-      "duplicates": 2,
+      "created": 1,
+      "rejected": 4,
+      "duplicates": 4,
+      "fetched": 5,
+      "notes": [
+        {
+          "id": "vdn-4c01cb4a85c6",
+          "path": "knowledge/animation/4c01cb4a85c6-set-first-person-arms-transparency-back-to-transpa.md",
+          "status": "documente",
+          "topic": "fp_hands",
+          "query": "first person arms settings",
+          "url": "https://devforum.roblox.com/t/2041507",
+          "missing": [
+            "aucune limite Roblox citee"
+          ]
+        }
+      ],
+      "followups": [
+        {
+          "query": "first person arms settings step by step implementation tutorial code",
+          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+          "topic": "fp_hands"
+        },
+        {
+          "query": "first person arms settings Roblox Studio implementation compatibility",
+          "reason": "compatibilite Roblox non etablie",
+          "topic": "fp_hands"
+        }
+      ]
+    },
+    {
+      "query": "MeshPart RenderFidelity settings",
+      "topic": "rendering",
+      "depth": 1,
+      "origin": "relance",
+      "status": "done",
+      "created": 1,
+      "rejected": 7,
+      "duplicates": 4,
       "fetched": 8,
       "notes": [
         {
-          "id": "vdn-fe09a70aaca2",
-          "path": "knowledge/performance/fe09a70aaca2-add-lod-level-of-detail-to-meshparts.md",
-          "status": "candidat",
-          "topic": "performance",
-          "query": "instance streaming level settings",
-          "url": "https://devforum.roblox.com/t/61027",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee",
-            "aucune etape exploitable"
-          ]
-        },
-        {
-          "id": "vdn-48fdb5967f18",
-          "path": "knowledge/performance/48fdb5967f18-improvements-to-model-level-of-detail-lod.md",
+          "id": "vdn-edbf244790f4",
+          "path": "knowledge/rendering/edbf244790f4-class-meshpart.md",
           "status": "documente",
-          "topic": "performance",
-          "query": "instance streaming level settings",
-          "url": "https://devforum.roblox.com/t/2204938",
-          "missing": []
-        },
-        {
-          "id": "vdn-99510c6159db",
-          "path": "knowledge/performance/99510c6159db-level-of-detail-lod-scripting-advice-needed.md",
-          "status": "documente",
-          "topic": "performance",
-          "query": "instance streaming level settings",
-          "url": "https://devforum.roblox.com/t/430910",
+          "topic": "rendering",
+          "query": "MeshPart RenderFidelity settings",
+          "url": "https://create.roblox.com/docs/reference/engine/classes/MeshPart",
           "missing": []
         }
       ],
       "followups": [
         {
-          "query": "instance streaming level settings step by step implementation tutorial code",
+          "query": "MeshPart RenderFidelity settings step by step implementation tutorial code",
           "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-          "topic": "performance"
-        },
-        {
-          "query": "instance streaming level settings Roblox Studio implementation compatibility",
-          "reason": "compatibilite Roblox non etablie",
-          "topic": "performance"
-        }
-      ]
-    },
-    {
-      "query": "vault mantle system step by step implementation tutorial code",
-      "topic": "movement",
-      "depth": 1,
-      "origin": "relance_lacune",
-      "status": "done",
-      "created": 0,
-      "rejected": 8,
-      "duplicates": 4,
-      "fetched": 8,
-      "notes": [],
-      "followups": [
-        {
-          "query": "vault mantle system step by step implementation tutorial code Roblox Studio implementation compatibility",
-          "reason": "compatibilite Roblox non etablie",
-          "topic": "movement"
-        }
-      ]
-    },
-    {
-      "query": "first person arms tutorial",
-      "topic": "fp_hands",
-      "depth": 1,
-      "origin": "relance",
-      "status": "done",
-      "created": 0,
-      "rejected": 8,
-      "duplicates": 3,
-      "fetched": 8,
-      "notes": [],
-      "followups": [
-        {
-          "query": "first person arms tutorial step by step implementation tutorial code",
-          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-          "topic": "fp_hands"
+          "topic": "rendering"
         }
       ]
     }
   ],
-  "created": 3,
-  "fetched": 32,
-  "rejected": 29,
-  "followups_added": 6,
+  "created": 2,
+  "fetched": 21,
+  "rejected": 19,
+  "followups_added": 4,
   "seeded": 0,
   "recovered": 0,
   "errors": [],
@@ -135,39 +114,39 @@
     "counts": {
       "pending": 95,
       "running": 0,
-      "done": 198,
+      "done": 202,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
       "date": "2026-12-04",
-      "items": 4,
-      "fetch": 32
+      "items": 8,
+      "fetch": 53
     },
     "next": [
       {
-        "query": "KeyframeSequence import tutorial",
+        "query": "Animation limitations",
         "topic": "blender_animation",
         "priority": 7.5,
         "depth": 1,
         "origin": "relance"
       },
       {
-        "query": "instance streaming level detail step by step implementation tutorial code",
+        "query": "mobile graphics performance Roblox Studio implementation compatibility",
         "topic": "performance",
         "priority": 7.5,
         "depth": 1,
         "origin": "relance_lacune"
       },
       {
-        "query": "first person arms settings",
+        "query": "first person arms rig Roblox Studio implementation compatibility",
         "topic": "fp_hands",
         "priority": 7.5,
         "depth": 1,
-        "origin": "relance"
+        "origin": "relance_lacune"
       },
       {
-        "query": "MeshPart RenderFidelity settings",
+        "query": "MeshPart RenderFidelity tutorial",
         "topic": "rendering",
         "priority": 7.5,
         "depth": 1,

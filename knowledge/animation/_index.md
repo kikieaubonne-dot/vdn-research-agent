@@ -2,7 +2,7 @@
 
 Classement : statut, puis confiance, puis niveau de la source (1 = doc officielle). Les fiches rejetées sont en bas, gardées pour l'historique.
 
-## Documenté (24)
+## Documenté (25)
 
 - [[animation/c5e3853e32ee-animation-editor|Animation Editor]] — niv. 1 · conf. moyenne — « You can move these joints to [create poses](#create-poses) and then smoothly animate the rig from pose to pose. »
 - [[animation/901178697d43-animation-graph-editor|Animation Graph Editor]] — niv. 1 · conf. moyenne — « - **Animation Graph Editor**: Use this tool to take those clips and organize them into a logic tree to drive sophisticated gameplay behavior… »
@@ -28,6 +28,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/71e8e0979263-import-3d-tool-does-not-always-reflect-changes-to|Import 3D tool does not always reflect changes to import settings]] — niv. 2 · conf. faible — « When importing an object via the Import 3D tool: »
 - [[animation/86134768c90b-import-multiple-fbx-animations|Import Multiple FBX Animations]] — niv. 2 · conf. faible — « I want to import all of the animations from an FBX file into the animation editor in studio. »
 - [[animation/e661209abb7c-issue-with-fbx-animation-import|Issue with FBX Animation Import]] — niv. 2 · conf. faible — « I’m trying to import the following FBX animation into Roblox Studio using the animation editor’s “Import from FBX” feature. »
+- [[animation/4c01cb4a85c6-set-first-person-arms-transparency-back-to-transpa|Set first person arms transparency back to transparent]] — niv. 2 · conf. faible — « bodyPart.LocalTransparencyModifier = bodyPart.Transparency »
 
 ## Candidat (50)
 

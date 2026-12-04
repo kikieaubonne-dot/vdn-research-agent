@@ -2,8 +2,9 @@
 
 Classement : statut, puis confiance, puis niveau de la source (1 = doc officielle). Les fiches rejetées sont en bas, gardées pour l'historique.
 
-## Documenté (22)
+## Documenté (23)
 
+- [[rendering/edbf244790f4-class-meshpart|Class: MeshPart]] — niv. 1 · conf. moyenne — « This property determines whether to render both faces of polygons in the »
 - [[rendering/326d0bf06b35-export-from-blender|Export from Blender]] — niv. 1 · conf. moyenne — « description: "Use Blender's .fbx exporter with the correct settings to create a Studio-ready asset." »
 - [[rendering/1fe0732cf23a-export-textures|Export textures]] — niv. 1 · conf. moyenne — « url: /docs/en-us/art/characters/creating/export-textures »
 - [[rendering/68e5ce93ec65-how-to-export-an-fbx-file-from-blender-into-roblox|How to export an fbx file from blender into roblox with colour]] — niv. 1 · conf. moyenne — « How to export an fbx file from blender into roblox with colour. »

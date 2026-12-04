@@ -1563,6 +1563,14 @@
   "https://devforum.roblox.com/t/430910": {
    "id": "vdn-99510c6159db",
    "path": "knowledge/performance/99510c6159db-level-of-detail-lod-scripting-advice-needed.md"
+  },
+  "https://devforum.roblox.com/t/2041507": {
+   "id": "vdn-4c01cb4a85c6",
+   "path": "knowledge/animation/4c01cb4a85c6-set-first-person-arms-transparency-back-to-transpa.md"
+  },
+  "https://create.roblox.com/docs/reference/engine/classes/MeshPart": {
+   "id": "vdn-edbf244790f4",
+   "path": "knowledge/rendering/edbf244790f4-class-meshpart.md"
   }
  },
  "fingerprints": {
@@ -3309,6 +3317,22 @@
   "8cb4f92231fde053": "vdn-1cda5cc2086a",
   "8d604faed74df921": "vdn-1cda5cc2086a",
   "a0fdb11e0f46e95a": "vdn-1cda5cc2086a",
-  "4f33be1381008e2f": "vdn-1cda5cc2086a"
+  "4f33be1381008e2f": "vdn-1cda5cc2086a",
+  "965d48b1a1606605": "vdn-e452dccf37d4",
+  "93e3318852512284": "vdn-e452dccf37d4",
+  "ee4ad2782882e906": "vdn-e452dccf37d4",
+  "ba0fa8a29e77daa4": "vdn-63158f6ee852",
+  "759606702a0c5db1": "vdn-edbf244790f4",
+  "2857a7f357b18aa4": "vdn-edbf244790f4",
+  "059cede6579270ca": "vdn-edbf244790f4",
+  "06049f1f48b0fa1a": "vdn-edbf244790f4",
+  "ad8508a5dc190c1f": "vdn-edbf244790f4",
+  "72c21b2b11c8d760": "vdn-edbf244790f4",
+  "c9ac3c581d52f0ec": "vdn-edbf244790f4",
+  "1d6494ddad43468d": "vdn-edbf244790f4",
+  "dfe37addb9f4c737": "vdn-1bf23667ceb5",
+  "dcf9fce008bde60e": "vdn-1bf23667ceb5",
+  "448e4a61b1fe7320": "vdn-530309a881a6",
+  "3ed017b04701f51e": "vdn-530309a881a6"
  }
 }

@@ -5629,11 +5629,23 @@
       "depth": 1,
       "parent": "abcdc6487f350b33",
       "reason": "lacune : aucune etape exploitable (vdn-30313273c7d0)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-25T09:53:04+00:00",
-      "updated": "2026-11-25T09:53:04+00:00",
-      "result": null
+      "updated": "2026-12-04T14:53:10+00:00",
+      "result": {
+        "returned": 8,
+        "fetched": 2,
+        "created": 0,
+        "rejected": 2,
+        "duplicates": 6,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1796395986.1581182,
+      "finished_ts": 1796395990.0954125
     },
     "7f2513ae5d129706": {
       "key": "7f2513ae5d129706",
@@ -6252,11 +6264,25 @@
       "depth": 1,
       "parent": "d9e7846fb1a3799d",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-26T12:38:17+00:00",
-      "updated": "2026-11-26T12:38:17+00:00",
-      "result": null
+      "updated": "2026-12-04T14:53:19+00:00",
+      "result": {
+        "returned": 10,
+        "fetched": 6,
+        "created": 0,
+        "rejected": 6,
+        "duplicates": 4,
+        "updated": 0,
+        "notes": [],
+        "followups": [
+          "instance streaming level detail step by step implementation tutorial code Roblox Studio implementation compatibility"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1796395990.1061313,
+      "finished_ts": 1796395999.0406308
     },
     "711f4ed7e7792197": {
       "key": "711f4ed7e7792197",
@@ -6524,11 +6550,28 @@
       "depth": 1,
       "parent": "f266a170010bde36",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-431b23ac4fb9)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-26T22:22:54+00:00",
-      "updated": "2026-11-26T22:22:54+00:00",
-      "result": null
+      "updated": "2026-12-04T14:53:26+00:00",
+      "result": {
+        "returned": 9,
+        "fetched": 5,
+        "created": 1,
+        "rejected": 4,
+        "duplicates": 4,
+        "updated": 0,
+        "notes": [
+          "vdn-4c01cb4a85c6"
+        ],
+        "followups": [
+          "first person arms settings step by step implementation tutorial code",
+          "first person arms settings Roblox Studio implementation compatibility"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1796395999.0537574,
+      "finished_ts": 1796396006.1640534
     },
     "0055c03ab4a18c9e": {
       "key": "0055c03ab4a18c9e",
@@ -6613,11 +6656,27 @@
       "depth": 1,
       "parent": "fa55108933f4501e",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-b67efd4fc571)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-26T22:23:02+00:00",
-      "updated": "2026-11-26T22:23:02+00:00",
-      "result": null
+      "updated": "2026-12-04T14:53:39+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 1,
+        "rejected": 7,
+        "duplicates": 4,
+        "updated": 0,
+        "notes": [
+          "vdn-edbf244790f4"
+        ],
+        "followups": [
+          "MeshPart RenderFidelity settings step by step implementation tutorial code"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1796396006.1775534,
+      "finished_ts": 1796396019.4704325
     },
     "959cee96bd719d92": {
       "key": "959cee96bd719d92",
@@ -7503,11 +7562,71 @@
       "created": "2026-12-04T05:59:24+00:00",
       "updated": "2026-12-04T05:59:24+00:00",
       "result": null
+    },
+    "93b0a32f3b7c7be4": {
+      "key": "93b0a32f3b7c7be4",
+      "topic": "performance",
+      "query": "instance streaming level detail step by step implementation tutorial code Roblox Studio implementation compatibility",
+      "priority": 7.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "a397aa22f46fa6c9",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-04T14:53:19+00:00",
+      "updated": "2026-12-04T14:53:19+00:00",
+      "result": null
+    },
+    "a80f6435c89b1721": {
+      "key": "a80f6435c89b1721",
+      "topic": "fp_hands",
+      "query": "first person arms settings step by step implementation tutorial code",
+      "priority": 7.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "031b31377a919a0f",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-04T14:53:26+00:00",
+      "updated": "2026-12-04T14:53:26+00:00",
+      "result": null
+    },
+    "e533466ceeadc0ac": {
+      "key": "e533466ceeadc0ac",
+      "topic": "fp_hands",
+      "query": "first person arms settings Roblox Studio implementation compatibility",
+      "priority": 7.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "031b31377a919a0f",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-04T14:53:26+00:00",
+      "updated": "2026-12-04T14:53:26+00:00",
+      "result": null
+    },
+    "d0a8a9b1dd81fce2": {
+      "key": "d0a8a9b1dd81fce2",
+      "topic": "rendering",
+      "query": "MeshPart RenderFidelity settings step by step implementation tutorial code",
+      "priority": 7.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "88b605ea162621c0",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-04T14:53:39+00:00",
+      "updated": "2026-12-04T14:53:39+00:00",
+      "result": null
     }
   },
   "daily": {
     "date": "2026-12-04",
-    "items": 4,
-    "fetch": 32
+    "items": 8,
+    "fetch": 53
   }
 }
