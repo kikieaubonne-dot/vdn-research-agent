@@ -6503,11 +6503,25 @@
       "depth": 1,
       "parent": "dc7f783368a90c35",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-26T22:22:32+00:00",
-      "updated": "2026-11-26T22:22:32+00:00",
-      "result": null
+      "updated": "2026-12-05T14:24:18+00:00",
+      "result": {
+        "returned": 10,
+        "fetched": 7,
+        "created": 0,
+        "rejected": 7,
+        "duplicates": 3,
+        "updated": 0,
+        "notes": [],
+        "followups": [
+          "mobile graphics performance step by step implementation tutorial code Roblox Studio implementation compatibility"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1796480648.8318484,
+      "finished_ts": 1796480658.6324043
     },
     "41cadcb66e88f881": {
       "key": "41cadcb66e88f881",
@@ -6785,11 +6799,25 @@
       "depth": 2,
       "parent": "1a43539e612fbf6a",
       "reason": "lacune : aucune etape exploitable (vdn-31039f3b0285)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-27T05:04:35+00:00",
-      "updated": "2026-11-27T05:04:35+00:00",
-      "result": null
+      "updated": "2026-12-05T14:24:30+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 1,
+        "rejected": 7,
+        "duplicates": 4,
+        "updated": 0,
+        "notes": [
+          "vdn-7d7a0742b01f"
+        ],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1796480658.6435933,
+      "finished_ts": 1796480670.6511707
     },
     "1eac12ebe3075fce": {
       "key": "1eac12ebe3075fce",
@@ -6829,11 +6857,23 @@
       "depth": 2,
       "parent": "3852d5ba0c10c7bd",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-27T05:04:47+00:00",
-      "updated": "2026-11-27T05:04:47+00:00",
-      "result": null
+      "updated": "2026-12-05T14:24:42+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 0,
+        "rejected": 8,
+        "duplicates": 2,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1796480670.6626291,
+      "finished_ts": 1796480682.1287882
     },
     "176ceba5dcc6a16b": {
       "key": "176ceba5dcc6a16b",
@@ -6916,11 +6956,23 @@
       "depth": 2,
       "parent": "27b56184be646af4",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-27T23:29:06+00:00",
-      "updated": "2026-11-27T23:29:06+00:00",
-      "result": null
+      "updated": "2026-12-05T14:24:44+00:00",
+      "result": {
+        "returned": 9,
+        "fetched": 1,
+        "created": 0,
+        "rejected": 1,
+        "duplicates": 8,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1796480682.1403966,
+      "finished_ts": 1796480684.1560118
     },
     "5867cee219c61be5": {
       "key": "5867cee219c61be5",
@@ -7836,11 +7888,26 @@
       "created": "2026-12-05T04:24:13+00:00",
       "updated": "2026-12-05T04:24:13+00:00",
       "result": null
+    },
+    "0fd01c831c586c6a": {
+      "key": "0fd01c831c586c6a",
+      "topic": "performance",
+      "query": "mobile graphics performance step by step implementation tutorial code Roblox Studio implementation compatibility",
+      "priority": 7.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "fe591c1a739d05c2",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-05T14:24:18+00:00",
+      "updated": "2026-12-05T14:24:18+00:00",
+      "result": null
     }
   },
   "daily": {
     "date": "2026-12-05",
-    "items": 4,
-    "fetch": 27
+    "items": 8,
+    "fetch": 51
   }
 }

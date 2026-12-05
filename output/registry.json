@@ -1623,6 +1623,10 @@
   "https://devforum.roblox.com/t/54578": {
    "id": "vdn-7724b2f0d570",
    "path": "knowledge/animation/7724b2f0d570-material-compatibility-with-meshes.md"
+  },
+  "https://github.com/tefmeister/blender-cubekit": {
+   "id": "vdn-7d7a0742b01f",
+   "path": "knowledge/animation/7d7a0742b01f-tefmeister-blender-cubekit-pixel-style-cube-voxel.md"
   }
  },
  "fingerprints": {
@@ -3426,6 +3430,17 @@
   "dce9fced35d4de96": "vdn-a60b8b8b3c09",
   "4201812a332a0eb5": "vdn-d28409cca004",
   "5a91d1da5a2acf01": "vdn-d28409cca004",
-  "78b54d5c3f030cdd": "vdn-c3163288980d"
+  "78b54d5c3f030cdd": "vdn-c3163288980d",
+  "2cf2f1bbe2d31591": "vdn-ccb0eb2d296b",
+  "065f15397740409d": "vdn-e4945b65b5d8",
+  "e0877896d201351c": "vdn-e4945b65b5d8",
+  "f9baad937000a0ff": "vdn-e4945b65b5d8",
+  "3023e4cd06807b2a": "vdn-e4945b65b5d8",
+  "6bc8f65f7e21b0fb": "vdn-e4945b65b5d8",
+  "44d449a057bc9fb7": "vdn-f664478d8080",
+  "bd473ad58c27b4b4": "vdn-7d7a0742b01f",
+  "fefb264874921a2a": "vdn-7d7a0742b01f",
+  "59f5ede27eb45788": "vdn-691e199d072d",
+  "b7296ee6ca58a336": "vdn-2fafe0d0dfdc"
  }
 }

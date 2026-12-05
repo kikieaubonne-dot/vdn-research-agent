@@ -33,7 +33,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/e661209abb7c-issue-with-fbx-animation-import|Issue with FBX Animation Import]] — niv. 2 · conf. faible — « I’m trying to import the following FBX animation into Roblox Studio using the animation editor’s “Import from FBX” feature. »
 - [[animation/4c01cb4a85c6-set-first-person-arms-transparency-back-to-transpa|Set first person arms transparency back to transparent]] — niv. 2 · conf. faible — « bodyPart.LocalTransparencyModifier = bodyPart.Transparency »
 
-## Candidat (56)
+## Candidat (57)
 
 - [[animation/bc5d173890e9-animation-blending-issue|Animation Blending Issue]] — niv. 1 · conf. faible — « You need to change the animation track’s priority via Enum.AnimationPriority »
 - [[animation/49bb7932b65f-animation-events|Animation events]] — niv. 1 · conf. faible — « You can define animation **event markers** across the timeline span and use `Class.AnimationTrack:GetMarkerReachedSignal()|GetMarkerReachedS… »
@@ -89,6 +89,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/1f830f8d303a-jim-kroovy-mr-mannequins-tools-install-the-latest|Jim-Kroovy/mr_mannequins_tools — Install the latest release for intuitive Blender imports and easy Unreal exports!]] — niv. 3 · conf. faible — « Alongside the core Manny and Quinn import/export workflow, you'll find tools for: »
 - [[animation/cbba47158be6-pherakki-blender-tools-for-dscs-this-repository-pr|Pherakki/Blender-Tools-for-DSCS — This repository provides a work-in-progress addon for Blender 2.8 that can (to some degree) import model files from the PC ver]] — niv. 3 · conf. faible — « This repository provides a work-in-progress addon for Blender 2.8 that can (to some degree) import model files from the PC version of Digimo… »
 - [[animation/ae116c82d070-skycoder42-qtmvvm-a-mvvm-oriented-library-for-qt-t|Skycoder42/QtMvvm — A mvvm oriented library for Qt, to create Projects for Widgets and Quick in parallel]] — niv. 3 · conf. faible — « - Easy file based import and exports, as well as a fronted for the local Network-Exchange »
+- [[animation/7d7a0742b01f-tefmeister-blender-cubekit-pixel-style-cube-voxel|TefMeister/blender-cubekit — Pixel-style cube (voxel) models for games, built in Blender by script: one cube size, named settings, pick any cube, stop-motion an]] — niv. 3 · conf. faible — « Pixel-style cube (voxel) models for games, built in Blender by script: one cube size, named settings, pick any cube, stop-motion animation, … »
 - [[animation/f539071d8938-aravkp-godot-dungeon-crawler-fps-first-person-acti|aravkp/godot-dungeon-crawler-fps — First-person action prototype in Godot 4.7.1: rigged arms viewmodel, wall running, destructible dungeon corridors and an enem]] — niv. 3 · conf. faible — « Only the texture pack's licence (CC0) and the sky panorama's restriction are »
 - [[animation/b7dd232478c4-recp-assetkit-blender-blender-extension-to-import|recp/assetkit-blender — Blender Extension to import/export assets via high performance AssetKit]] — niv. 3 · conf. faible — « Blender Extension to import/export assets via high performance AssetKit »
 

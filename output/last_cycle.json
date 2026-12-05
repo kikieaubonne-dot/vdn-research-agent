@@ -1,118 +1,83 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-05T04:24:00+00:00",
-  "finished": "2026-12-05T04:24:42+00:00",
+  "started": "2026-12-05T14:24:08+00:00",
+  "finished": "2026-12-05T14:24:44+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "mobile graphics performance tutorial",
+      "query": "mobile graphics performance step by step implementation tutorial code",
       "topic": "performance",
       "depth": 1,
-      "origin": "relance",
+      "origin": "relance_lacune",
       "status": "done",
-      "created": 2,
-      "rejected": 6,
-      "duplicates": 2,
-      "fetched": 8,
-      "notes": [
-        {
-          "id": "vdn-45bc4ef90b8e",
-          "path": "knowledge/performance/45bc4ef90b8e-graphics-tutorial-for-beginners-rendering-your-own.md",
-          "status": "candidat",
-          "topic": "performance",
-          "query": "mobile graphics performance tutorial",
-          "url": "https://devforum.roblox.com/t/235332",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee",
-            "aucune etape exploitable"
-          ]
-        },
-        {
-          "id": "vdn-e9840d592c3f",
-          "path": "knowledge/performance/e9840d592c3f-some-info-regarding-mesh-performance-on-mobile.md",
-          "status": "candidat",
-          "topic": "performance",
-          "query": "mobile graphics performance tutorial",
-          "url": "https://devforum.roblox.com/t/450151",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune etape exploitable"
-          ]
-        }
-      ],
+      "created": 0,
+      "rejected": 7,
+      "duplicates": 3,
+      "fetched": 7,
+      "notes": [],
       "followups": [
         {
-          "query": "mobile graphics performance settings",
-          "reason": "lacune : aucun parametre chiffre dans la source (vdn-45bc4ef90b8e)",
+          "query": "mobile graphics performance step by step implementation tutorial code Roblox Studio implementation compatibility",
+          "reason": "compatibilite Roblox non etablie",
           "topic": "performance"
         }
       ]
     },
     {
-      "query": "first person arms rig step by step implementation tutorial code",
-      "topic": "fp_hands",
-      "depth": 1,
-      "origin": "relance_lacune",
-      "status": "done",
-      "created": 1,
-      "rejected": 6,
-      "duplicates": 2,
-      "fetched": 7,
-      "notes": [
-        {
-          "id": "vdn-0390e6c7fe73",
-          "path": "knowledge/animation/0390e6c7fe73-first-person-animation.md",
-          "status": "documente",
-          "topic": "fp_hands",
-          "query": "first person arms rig step by step implementation tutorial code",
-          "url": "https://devforum.roblox.com/t/3142440",
-          "missing": []
-        }
-      ],
-      "followups": []
-    },
-    {
-      "query": "Keyframe settings Roblox Studio implementation compatibility",
+      "query": "Keyframe settings tutorial",
       "topic": "blender_animation",
       "depth": 2,
-      "origin": "relance_lacune",
+      "origin": "relance",
       "status": "done",
       "created": 1,
       "rejected": 7,
-      "duplicates": 2,
+      "duplicates": 4,
       "fetched": 8,
       "notes": [
         {
-          "id": "vdn-7724b2f0d570",
-          "path": "knowledge/animation/7724b2f0d570-material-compatibility-with-meshes.md",
-          "status": "documente",
+          "id": "vdn-7d7a0742b01f",
+          "path": "knowledge/animation/7d7a0742b01f-tefmeister-blender-cubekit-pixel-style-cube-voxel.md",
+          "status": "candidat",
           "topic": "blender_animation",
-          "query": "Keyframe settings Roblox Studio implementation compatibility",
-          "url": "https://devforum.roblox.com/t/54578",
+          "query": "Keyframe settings tutorial",
+          "url": "https://github.com/tefmeister/blender-cubekit",
           "missing": [
-            "aucun parametre chiffre dans la source"
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee"
           ]
         }
       ],
       "followups": []
     },
     {
-      "query": "terrain MaterialVariant custom tutorial",
-      "topic": "terrain",
+      "query": "hands flashlight animation settings step by step implementation tutorial code",
+      "topic": "fp_hands",
       "depth": 2,
-      "origin": "relance",
+      "origin": "relance_lacune",
       "status": "done",
       "created": 0,
-      "rejected": 4,
+      "rejected": 8,
+      "duplicates": 2,
+      "fetched": 8,
+      "notes": [],
+      "followups": []
+    },
+    {
+      "query": "terrain heightmap import settings step by step implementation tutorial code",
+      "topic": "terrain",
+      "depth": 2,
+      "origin": "relance_lacune",
+      "status": "done",
+      "created": 0,
+      "rejected": 1,
       "duplicates": 8,
-      "fetched": 4,
+      "fetched": 1,
       "notes": [],
       "followups": []
     }
   ],
-  "created": 4,
-  "fetched": 27,
+  "created": 1,
+  "fetched": 24,
   "rejected": 23,
   "followups_added": 1,
   "seeded": 0,
@@ -121,49 +86,49 @@
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 93,
+      "pending": 90,
       "running": 0,
-      "done": 210,
+      "done": 214,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
       "date": "2026-12-05",
-      "items": 4,
-      "fetch": 27
+      "items": 8,
+      "fetch": 51
     },
     "next": [
       {
-        "query": "mobile graphics performance step by step implementation tutorial code",
+        "query": "triangle count performance settings step by step implementation tutorial code",
         "topic": "performance",
-        "priority": 7.5,
-        "depth": 1,
+        "priority": 7.0,
+        "depth": 2,
         "origin": "relance_lacune"
       },
       {
-        "query": "Keyframe settings tutorial",
+        "query": "Keyframe tutorial step by step implementation tutorial code",
         "topic": "blender_animation",
+        "priority": 7.0,
+        "depth": 2,
+        "origin": "relance_lacune"
+      },
+      {
+        "query": "arms Motor6D viewmodel settings",
+        "topic": "fp_hands",
         "priority": 7.0,
         "depth": 2,
         "origin": "relance"
       },
       {
-        "query": "hands flashlight animation settings step by step implementation tutorial code",
-        "topic": "fp_hands",
-        "priority": 7.0,
-        "depth": 2,
-        "origin": "relance_lacune"
-      },
-      {
-        "query": "terrain heightmap import settings step by step implementation tutorial code",
-        "topic": "terrain",
-        "priority": 7.0,
-        "depth": 2,
-        "origin": "relance_lacune"
-      },
-      {
         "query": "crouch sprint stamina settings",
         "topic": "movement",
+        "priority": 7.0,
+        "depth": 2,
+        "origin": "relance"
+      },
+      {
+        "query": "Bone settings",
+        "topic": "spruce",
         "priority": 7.0,
         "depth": 2,
         "origin": "relance"
