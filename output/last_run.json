@@ -1,27 +1,44 @@
 {
-  "started_utc": "2026-12-04T22:32:04+00:00",
+  "started_utc": "2026-12-05T04:24:36+00:00",
   "version": "5.0",
   "queries": 1,
   "trials": 3,
-  "returned": 8,
-  "fetched": 5,
-  "accepted": 2,
-  "created": 2,
+  "returned": 12,
+  "fetched": 4,
+  "accepted": 0,
+  "created": 0,
   "updated": 0,
-  "duplicates": 3,
-  "rejected": 3,
+  "duplicates": 8,
+  "rejected": 4,
   "errors": [],
   "rejection_reasons": {
-    "hors sujet": 3,
-    "pas assez de contenu technique": 2
+    "hors sujet": 4,
+    "pas assez de contenu technique": 1
   },
   "trials_detail": [
     {
       "provider": "roblox_docs",
-      "topic": "rendering",
+      "topic": "terrain",
       "origin": "relance",
-      "strategy": "terms",
-      "query": "MeshPart RenderFidelity tutorial",
+      "strategy": "synonyms",
+      "query": "materialvariant MaterialVariant custom tutorial",
+      "returned": 4,
+      "accepted": 0,
+      "new": 0,
+      "updated": 0,
+      "duplicates": 1,
+      "offtopic": 3,
+      "error": null,
+      "technical_mean": 0.333,
+      "duration_s": 3.48,
+      "reward": 0.0
+    },
+    {
+      "provider": "devforum",
+      "topic": "terrain",
+      "origin": "relance",
+      "strategy": "synonyms",
+      "query": "materialvariant MaterialVariant custom tutorial",
       "returned": 4,
       "accepted": 0,
       "new": 0,
@@ -29,91 +46,65 @@
       "duplicates": 3,
       "offtopic": 1,
       "error": null,
-      "technical_mean": 0.12,
-      "duration_s": 1.09,
-      "reward": 0.0
-    },
-    {
-      "provider": "devforum",
-      "topic": "rendering",
-      "origin": "relance",
-      "strategy": "synonyms",
-      "query": "mesh RenderFidelity tutorial",
-      "returned": 4,
-      "accepted": 2,
-      "new": 2,
-      "updated": 0,
-      "duplicates": 0,
-      "offtopic": 2,
-      "error": null,
-      "technical_mean": 0.37,
-      "duration_s": 5.26,
-      "reward": 0.348
+      "technical_mean": 0.2,
+      "duration_s": 1.57,
+      "reward": 0.03
     },
     {
       "provider": "github",
-      "topic": "rendering",
+      "topic": "terrain",
       "origin": "relance",
-      "strategy": "terms",
-      "query": "MeshPart RenderFidelity tutorial",
-      "returned": 0,
+      "strategy": "facet",
+      "query": "terrain MaterialVariant custom settings",
+      "returned": 4,
       "accepted": 0,
       "new": 0,
       "updated": 0,
-      "duplicates": 0,
+      "duplicates": 4,
       "offtopic": 0,
       "error": null,
       "technical_mean": 0.0,
-      "duration_s": 0.61,
+      "duration_s": 1.56,
       "reward": 0.0
     }
   ],
-  "created_notes": [
-    {
-      "id": "vdn-76fa1967b2f9",
-      "path": "knowledge/rendering/76fa1967b2f9-more-renderfidelity-options.md",
-      "status": "documente",
-      "topic": "rendering",
-      "query": "MeshPart RenderFidelity tutorial",
-      "url": "https://devforum.roblox.com/t/460741"
-    },
-    {
-      "id": "vdn-471ecbc0aaef",
-      "path": "knowledge/rendering/471ecbc0aaef-renderfidelity-not-functioning.md",
-      "status": "documente",
-      "topic": "rendering",
-      "query": "MeshPart RenderFidelity tutorial",
-      "url": "https://devforum.roblox.com/t/1833657"
-    }
-  ],
+  "created_notes": [],
   "rejected_candidates": [
     {
-      "topical": 0.367,
-      "technical": 0.12,
+      "topical": 0.25,
+      "technical": 0.72,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.367 < 0.5)",
-        "pas assez de contenu technique (0.12)"
+        "hors sujet (pertinence 0.25 < 0.5)"
       ]
     },
     {
-      "topical": 0.367,
+      "topical": 0.125,
+      "technical": 0.28,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.125 < 0.5)"
+      ]
+    },
+    {
+      "topical": 0.125,
+      "technical": 0.0,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.125 < 0.5)",
+        "pas assez de contenu technique (0.0)"
+      ]
+    },
+    {
+      "topical": 0.25,
       "technical": 0.2,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.367 < 0.5)"
-      ]
-    },
-    {
-      "topical": 0.267,
-      "technical": 0.04,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.267 < 0.5)",
-        "pas assez de contenu technique (0.04)"
+        "hors sujet (pertinence 0.25 < 0.5)"
       ]
     }
   ],
@@ -122,5 +113,5 @@
     "devforum",
     "github"
   ],
-  "finished_utc": "2026-12-04T22:32:11+00:00"
+  "finished_utc": "2026-12-05T04:24:42+00:00"
 }

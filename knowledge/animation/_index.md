@@ -2,7 +2,7 @@
 
 Classement : statut, puis confiance, puis niveau de la source (1 = doc officielle). Les fiches rejetées sont en bas, gardées pour l'historique.
 
-## Documenté (26)
+## Documenté (28)
 
 - [[animation/c5e3853e32ee-animation-editor|Animation Editor]] — niv. 1 · conf. moyenne — « You can move these joints to [create poses](#create-poses) and then smoothly animate the rig from pose to pose. »
 - [[animation/901178697d43-animation-graph-editor|Animation Graph Editor]] — niv. 1 · conf. moyenne — « - **Animation Graph Editor**: Use this tool to take those clips and organize them into a logic tree to drive sophisticated gameplay behavior… »
@@ -14,6 +14,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/2f197fbab3c3-import-fbx-model-issue|Import .fbx model issue]] — niv. 1 · conf. moyenne — « I’ve got this while I was trying to import a model. »
 - [[animation/8a2ae33e44e7-import-emotes|Import emotes]] — niv. 1 · conf. moyenne — « description: "Use the Animation Editor to import and convert animations into emotes." »
 - [[animation/9214ce5c650c-import-into-studio|Import into Studio]] — niv. 1 · conf. moyenne — « Studio's Importer lets you import 3D assets into your projects, such as avatar clothing, accessories, and Roblox's [template heads](/docs/en… »
+- [[animation/7724b2f0d570-material-compatibility-with-meshes|Material Compatibility With Meshes]] — niv. 1 · conf. moyenne — « As a Roblox developer, it is currently impossible for special meshes to use the use the brick material of the brick it’s modifying. »
 - [[animation/918b1424af74-play-character-animations|Play character animations]] — niv. 1 · conf. moyenne — « url: /docs/en-us/tutorials/use-case-tutorials/animation/play-character-animations »
 - [[animation/431b23ac4fb9-rig-a-humanoid-model|Rig a humanoid model]] — niv. 1 · conf. moyenne — « Models made up of multiple meshes require additional steps to rig in a third-party modeling tool such as [Blender](https://www.blender.org) … »
 - [[animation/53c44795646f-start-learning-with-tutorials|Start learning with tutorials]] — niv. 1 · conf. moyenne — « - Learn how to set global and local lighting properties to enhance [indoor](/docs/en-us/tutorials/use-case-tutorials/lighting/enhance-indoor… »
@@ -21,6 +22,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/b13f0888058c-any-good-tutorial-to-make-realistic-trees|Any good tutorial to make Realistic Trees?]] — niv. 2 · conf. faible — « Unfortunately Roblox Studio does not support as many details, but you can play with the settings to reduce the number of vertices. »
 - [[animation/1a66b4f33bae-blender-export-trouble|Blender export trouble]] — niv. 2 · conf. faible — « I have made a barrel in Blender and want to export it into Roblox Studio. »
 - [[animation/6c179d42aba4-fbx-import-help|FBX Import help]] — niv. 2 · conf. faible — « FBX Import comes out all wrong and i’m trying to fix it »
+- [[animation/0390e6c7fe73-first-person-animation|First Person Animation]] — niv. 2 · conf. faible — « You will need this plugin: https://create.roblox.com/store/asset/716953901/Blender-rig-exporteranimation-importer?externalSource=www&assetTy… »
 - [[animation/c8a336cbfc57-how-do-you-export-roblox-animations-into-blender|How do you export Roblox animations into blender]] — niv. 2 · conf. faible — « I’ve developed a plugin for Roblox that can export any Roblox rig into Blender and generate a Blender Armature (rig) equivalent to the Roblo… »
 - [[animation/2b0a19448bca-how-export-this-animation-from-blender-to-roblox|How export this *** animation from blender to roblox]] — niv. 2 · conf. faible — « So , i have no idea how export thoses animations from blender to roblox, i somehow made one time for died animation but i dont know what i d… »
 - [[animation/6b1aec16f010-how-to-export-from-blender-with-color|How to export from blender with color?]] — niv. 2 · conf. faible — « I was wondering how I can color a mesh in blender with multiple colors, and be able to import it into roblox studio. »

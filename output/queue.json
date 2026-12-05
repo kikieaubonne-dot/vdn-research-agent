@@ -6471,11 +6471,28 @@
       "depth": 1,
       "parent": "dc7f783368a90c35",
       "reason": "lacune : aucune etape exploitable (vdn-4a784889b34c)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-26T22:22:32+00:00",
-      "updated": "2026-11-26T22:22:32+00:00",
-      "result": null
+      "updated": "2026-12-05T04:24:13+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 2,
+        "rejected": 6,
+        "duplicates": 2,
+        "updated": 0,
+        "notes": [
+          "vdn-45bc4ef90b8e",
+          "vdn-e9840d592c3f"
+        ],
+        "followups": [
+          "mobile graphics performance settings"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1796444640.5330675,
+      "finished_ts": 1796444653.6952262
     },
     "fe591c1a739d05c2": {
       "key": "fe591c1a739d05c2",
@@ -6647,11 +6664,25 @@
       "depth": 1,
       "parent": "f266a170010bde36",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-26T22:22:54+00:00",
-      "updated": "2026-11-26T22:22:54+00:00",
-      "result": null
+      "updated": "2026-12-05T04:24:23+00:00",
+      "result": {
+        "returned": 9,
+        "fetched": 7,
+        "created": 1,
+        "rejected": 6,
+        "duplicates": 2,
+        "updated": 0,
+        "notes": [
+          "vdn-0390e6c7fe73"
+        ],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1796444653.7014682,
+      "finished_ts": 1796444663.5842288
     },
     "07857fb5bcfcc709": {
       "key": "07857fb5bcfcc709",
@@ -6769,11 +6800,25 @@
       "depth": 2,
       "parent": "1a43539e612fbf6a",
       "reason": "compatibilite Roblox non etablie",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-27T05:04:35+00:00",
-      "updated": "2026-11-27T05:04:35+00:00",
-      "result": null
+      "updated": "2026-12-05T04:24:35+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 1,
+        "rejected": 7,
+        "duplicates": 2,
+        "updated": 0,
+        "notes": [
+          "vdn-7724b2f0d570"
+        ],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1796444663.5903661,
+      "finished_ts": 1796444675.9953918
     },
     "beafabb0fd2db759": {
       "key": "beafabb0fd2db759",
@@ -6844,11 +6889,23 @@
       "depth": 2,
       "parent": "baecc51f6595586c",
       "reason": "lacune : aucune etape exploitable (vdn-93c78b7881bd)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-27T15:08:26+00:00",
-      "updated": "2026-11-27T15:08:26+00:00",
-      "result": null
+      "updated": "2026-12-05T04:24:42+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 4,
+        "created": 0,
+        "rejected": 4,
+        "duplicates": 8,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1796444676.0017753,
+      "finished_ts": 1796444682.6285026
     },
     "f706d4811efe9ebd": {
       "key": "f706d4811efe9ebd",
@@ -7764,11 +7821,26 @@
       "created": "2026-12-04T22:32:11+00:00",
       "updated": "2026-12-04T22:32:11+00:00",
       "result": null
+    },
+    "bac40954e15cb944": {
+      "key": "bac40954e15cb944",
+      "topic": "performance",
+      "query": "mobile graphics performance settings",
+      "priority": 7.0,
+      "origin": "relance",
+      "depth": 2,
+      "parent": "9ad29bd020a4a7b3",
+      "reason": "lacune : aucun parametre chiffre dans la source (vdn-45bc4ef90b8e)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-05T04:24:13+00:00",
+      "updated": "2026-12-05T04:24:13+00:00",
+      "result": null
     }
   },
   "daily": {
-    "date": "2026-12-04",
-    "items": 12,
-    "fetch": 80
+    "date": "2026-12-05",
+    "items": 4,
+    "fetch": 27
   }
 }

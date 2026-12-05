@@ -1607,6 +1607,22 @@
   "https://devforum.roblox.com/t/1833657": {
    "id": "vdn-471ecbc0aaef",
    "path": "knowledge/rendering/471ecbc0aaef-renderfidelity-not-functioning.md"
+  },
+  "https://devforum.roblox.com/t/235332": {
+   "id": "vdn-45bc4ef90b8e",
+   "path": "knowledge/performance/45bc4ef90b8e-graphics-tutorial-for-beginners-rendering-your-own.md"
+  },
+  "https://devforum.roblox.com/t/450151": {
+   "id": "vdn-e9840d592c3f",
+   "path": "knowledge/performance/e9840d592c3f-some-info-regarding-mesh-performance-on-mobile.md"
+  },
+  "https://devforum.roblox.com/t/3142440": {
+   "id": "vdn-0390e6c7fe73",
+   "path": "knowledge/animation/0390e6c7fe73-first-person-animation.md"
+  },
+  "https://devforum.roblox.com/t/54578": {
+   "id": "vdn-7724b2f0d570",
+   "path": "knowledge/animation/7724b2f0d570-material-compatibility-with-meshes.md"
   }
  },
  "fingerprints": {
@@ -3394,6 +3410,22 @@
   "d9bf45490e3c6f7f": "vdn-76fa1967b2f9",
   "79df86a2dbb5c14b": "vdn-471ecbc0aaef",
   "108d433da2a82723": "vdn-471ecbc0aaef",
-  "15f13e75c9674f39": "vdn-471ecbc0aaef"
+  "15f13e75c9674f39": "vdn-471ecbc0aaef",
+  "58d75183fff68d52": "vdn-45bc4ef90b8e",
+  "e8420e7ae9508a72": "vdn-45bc4ef90b8e",
+  "9eafe8b59440a82e": "vdn-45bc4ef90b8e",
+  "8c01597096fc6cc1": "vdn-e9840d592c3f",
+  "d02d40c8671d8c6e": "vdn-0390e6c7fe73",
+  "7476817759f869d9": "vdn-0390e6c7fe73",
+  "01cff3f4cf9002a3": "vdn-0390e6c7fe73",
+  "68da4abaa4920198": "vdn-0390e6c7fe73",
+  "c98efeb2d67c0196": "vdn-0390e6c7fe73",
+  "a9b83ec3358677db": "vdn-0390e6c7fe73",
+  "bd9e11e9dc582d22": "vdn-a60b8b8b3c09",
+  "72fa27fe85b2a737": "vdn-a60b8b8b3c09",
+  "dce9fced35d4de96": "vdn-a60b8b8b3c09",
+  "4201812a332a0eb5": "vdn-d28409cca004",
+  "5a91d1da5a2acf01": "vdn-d28409cca004",
+  "78b54d5c3f030cdd": "vdn-c3163288980d"
  }
 }

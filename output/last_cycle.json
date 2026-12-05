@@ -1,39 +1,27 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-04T22:31:32+00:00",
-  "finished": "2026-12-04T22:32:11+00:00",
+  "started": "2026-12-05T04:24:00+00:00",
+  "finished": "2026-12-05T04:24:42+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "Animation limitations",
-      "topic": "blender_animation",
+      "query": "mobile graphics performance tutorial",
+      "topic": "performance",
       "depth": 1,
       "origin": "relance",
       "status": "done",
-      "created": 7,
-      "rejected": 1,
-      "duplicates": 1,
+      "created": 2,
+      "rejected": 6,
+      "duplicates": 2,
       "fetched": 8,
       "notes": [
         {
-          "id": "vdn-0d00c8d38dfc",
-          "path": "knowledge/animation/0d00c8d38dfc-use-animations.md",
+          "id": "vdn-45bc4ef90b8e",
+          "path": "knowledge/performance/45bc4ef90b8e-graphics-tutorial-for-beginners-rendering-your-own.md",
           "status": "candidat",
-          "topic": "blender_animation",
-          "query": "Animation limitations",
-          "url": "https://create.roblox.com/docs/animation/using",
-          "missing": [
-            "aucune limite Roblox citee",
-            "aucune etape exploitable"
-          ]
-        },
-        {
-          "id": "vdn-5d7b122ad575",
-          "path": "knowledge/animation/5d7b122ad575-procedural-animation.md",
-          "status": "candidat",
-          "topic": "blender_animation",
-          "query": "Animation limitations",
-          "url": "https://create.roblox.com/docs/animation/procedural-animation",
+          "topic": "performance",
+          "query": "mobile graphics performance tutorial",
+          "url": "https://devforum.roblox.com/t/235332",
           "missing": [
             "aucun parametre chiffre dans la source",
             "aucune limite Roblox citee",
@@ -41,208 +29,137 @@
           ]
         },
         {
-          "id": "vdn-49bb7932b65f",
-          "path": "knowledge/animation/49bb7932b65f-animation-events.md",
+          "id": "vdn-e9840d592c3f",
+          "path": "knowledge/performance/e9840d592c3f-some-info-regarding-mesh-performance-on-mobile.md",
           "status": "candidat",
-          "topic": "blender_animation",
-          "query": "Animation limitations",
-          "url": "https://create.roblox.com/docs/animation/events",
-          "missing": [
-            "aucune etape exploitable"
-          ]
-        },
-        {
-          "id": "vdn-053086eb1f54",
-          "path": "knowledge/animation/053086eb1f54-animator-plus-custom-animator.md",
-          "status": "candidat",
-          "topic": "blender_animation",
-          "query": "Animation limitations",
-          "url": "https://devforum.roblox.com/t/3230540",
-          "missing": [
-            "aucune limite Roblox citee",
-            "aucune etape exploitable"
-          ]
-        },
-        {
-          "id": "vdn-817b9d973016",
-          "path": "knowledge/animation/817b9d973016-what-do-you-use-for-animators.md",
-          "status": "candidat",
-          "topic": "blender_animation",
-          "query": "Animation limitations",
-          "url": "https://devforum.roblox.com/t/560516",
+          "topic": "performance",
+          "query": "mobile graphics performance tutorial",
+          "url": "https://devforum.roblox.com/t/450151",
           "missing": [
             "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee",
             "aucune etape exploitable"
-          ]
-        },
-        {
-          "id": "vdn-5202c19072b5",
-          "path": "knowledge/animation/5202c19072b5-help-with-animator.md",
-          "status": "candidat",
-          "topic": "blender_animation",
-          "query": "Animation limitations",
-          "url": "https://devforum.roblox.com/t/868651",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee",
-            "aucune etape exploitable"
-          ]
-        },
-        {
-          "id": "vdn-b39a02587ae2",
-          "path": "knowledge/animation/b39a02587ae2-how-to-use-animator.md",
-          "status": "documente",
-          "topic": "blender_animation",
-          "query": "Animation limitations",
-          "url": "https://devforum.roblox.com/t/913717",
-          "missing": [
-            "aucune limite Roblox citee"
           ]
         }
       ],
       "followups": [
         {
-          "query": "Animation tutorial",
-          "reason": "lacune : aucune etape exploitable (vdn-0d00c8d38dfc)",
-          "topic": "traversal"
-        },
-        {
-          "query": "Animation AnimationId",
-          "reason": "API citee par la source : Animation.AnimationId (vdn-0d00c8d38dfc)",
-          "topic": "blender_animation"
-        },
-        {
-          "query": "Animation limitations Roblox Studio implementation compatibility",
-          "reason": "compatibilite Roblox non etablie",
-          "topic": "blender_animation"
+          "query": "mobile graphics performance settings",
+          "reason": "lacune : aucun parametre chiffre dans la source (vdn-45bc4ef90b8e)",
+          "topic": "performance"
         }
       ]
     },
     {
-      "query": "mobile graphics performance Roblox Studio implementation compatibility",
-      "topic": "performance",
-      "depth": 1,
-      "origin": "relance_lacune",
-      "status": "done",
-      "created": 0,
-      "rejected": 8,
-      "duplicates": 2,
-      "fetched": 8,
-      "notes": [],
-      "followups": []
-    },
-    {
-      "query": "first person arms rig Roblox Studio implementation compatibility",
+      "query": "first person arms rig step by step implementation tutorial code",
       "topic": "fp_hands",
       "depth": 1,
       "origin": "relance_lacune",
       "status": "done",
-      "created": 0,
+      "created": 1,
       "rejected": 6,
-      "duplicates": 6,
-      "fetched": 6,
-      "notes": [],
-      "followups": [
-        {
-          "query": "first person arms rig Roblox Studio implementation compatibility step by step implementation tutorial code",
-          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-          "topic": "fp_hands"
-        }
-      ]
-    },
-    {
-      "query": "MeshPart RenderFidelity tutorial",
-      "topic": "rendering",
-      "depth": 1,
-      "origin": "relance",
-      "status": "done",
-      "created": 2,
-      "rejected": 3,
-      "duplicates": 3,
-      "fetched": 5,
+      "duplicates": 2,
+      "fetched": 7,
       "notes": [
         {
-          "id": "vdn-76fa1967b2f9",
-          "path": "knowledge/rendering/76fa1967b2f9-more-renderfidelity-options.md",
+          "id": "vdn-0390e6c7fe73",
+          "path": "knowledge/animation/0390e6c7fe73-first-person-animation.md",
           "status": "documente",
-          "topic": "rendering",
-          "query": "MeshPart RenderFidelity tutorial",
-          "url": "https://devforum.roblox.com/t/460741",
-          "missing": [
-            "aucune limite Roblox citee"
-          ]
-        },
+          "topic": "fp_hands",
+          "query": "first person arms rig step by step implementation tutorial code",
+          "url": "https://devforum.roblox.com/t/3142440",
+          "missing": []
+        }
+      ],
+      "followups": []
+    },
+    {
+      "query": "Keyframe settings Roblox Studio implementation compatibility",
+      "topic": "blender_animation",
+      "depth": 2,
+      "origin": "relance_lacune",
+      "status": "done",
+      "created": 1,
+      "rejected": 7,
+      "duplicates": 2,
+      "fetched": 8,
+      "notes": [
         {
-          "id": "vdn-471ecbc0aaef",
-          "path": "knowledge/rendering/471ecbc0aaef-renderfidelity-not-functioning.md",
+          "id": "vdn-7724b2f0d570",
+          "path": "knowledge/animation/7724b2f0d570-material-compatibility-with-meshes.md",
           "status": "documente",
-          "topic": "rendering",
-          "query": "MeshPart RenderFidelity tutorial",
-          "url": "https://devforum.roblox.com/t/1833657",
+          "topic": "blender_animation",
+          "query": "Keyframe settings Roblox Studio implementation compatibility",
+          "url": "https://devforum.roblox.com/t/54578",
           "missing": [
             "aucun parametre chiffre dans la source"
           ]
         }
       ],
-      "followups": [
-        {
-          "query": "MeshPart RenderFidelity tutorial settings",
-          "reason": "lacune : aucun parametre chiffre dans la source (vdn-471ecbc0aaef)",
-          "topic": "rendering"
-        }
-      ]
+      "followups": []
+    },
+    {
+      "query": "terrain MaterialVariant custom tutorial",
+      "topic": "terrain",
+      "depth": 2,
+      "origin": "relance",
+      "status": "done",
+      "created": 0,
+      "rejected": 4,
+      "duplicates": 8,
+      "fetched": 4,
+      "notes": [],
+      "followups": []
     }
   ],
-  "created": 9,
+  "created": 4,
   "fetched": 27,
-  "rejected": 18,
-  "followups_added": 5,
+  "rejected": 23,
+  "followups_added": 1,
   "seeded": 0,
   "recovered": 0,
   "errors": [],
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 96,
+      "pending": 93,
       "running": 0,
-      "done": 206,
+      "done": 210,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
-      "date": "2026-12-04",
-      "items": 12,
-      "fetch": 80
+      "date": "2026-12-05",
+      "items": 4,
+      "fetch": 27
     },
     "next": [
       {
-        "query": "mobile graphics performance tutorial",
+        "query": "mobile graphics performance step by step implementation tutorial code",
         "topic": "performance",
         "priority": 7.5,
         "depth": 1,
-        "origin": "relance"
-      },
-      {
-        "query": "first person arms rig step by step implementation tutorial code",
-        "topic": "fp_hands",
-        "priority": 7.5,
-        "depth": 1,
         "origin": "relance_lacune"
       },
       {
-        "query": "Keyframe settings Roblox Studio implementation compatibility",
+        "query": "Keyframe settings tutorial",
         "topic": "blender_animation",
         "priority": 7.0,
         "depth": 2,
+        "origin": "relance"
+      },
+      {
+        "query": "hands flashlight animation settings step by step implementation tutorial code",
+        "topic": "fp_hands",
+        "priority": 7.0,
+        "depth": 2,
         "origin": "relance_lacune"
       },
       {
-        "query": "terrain MaterialVariant custom tutorial",
+        "query": "terrain heightmap import settings step by step implementation tutorial code",
         "topic": "terrain",
         "priority": 7.0,
         "depth": 2,
-        "origin": "relance"
+        "origin": "relance_lacune"
       },
       {
         "query": "crouch sprint stamina settings",
