@@ -521,9 +521,13 @@
     "mobile graphics performance step by step implementation tutorial code": 1,
     "Keyframe settings tutorial": 1,
     "hands flashlight animation settings step by step implementation tutorial code": 1,
-    "terrain heightmap import settings step by step implementation tutorial code": 1
+    "terrain heightmap import settings step by step implementation tutorial code": 1,
+    "triangle count performance settings step by step implementation tutorial code": 1,
+    "Keyframe tutorial step by step implementation tutorial code": 1,
+    "arms Motor6D viewmodel settings": 1,
+    "crouch sprint stamina settings": 1
   },
-  "runs": 223,
+  "runs": 227,
   "errors": [],
   "rotation": 4
 }

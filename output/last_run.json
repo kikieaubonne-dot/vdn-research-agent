@@ -1,43 +1,28 @@
 {
-  "started_utc": "2026-12-05T14:24:42+00:00",
+  "started_utc": "2026-12-05T22:20:12+00:00",
   "version": "5.0",
   "queries": 1,
   "trials": 3,
   "returned": 9,
-  "fetched": 1,
+  "fetched": 6,
   "accepted": 0,
   "created": 0,
   "updated": 0,
-  "duplicates": 8,
-  "rejected": 1,
+  "duplicates": 3,
+  "rejected": 6,
   "errors": [],
   "rejection_reasons": {
-    "pas assez de contenu technique": 1
+    "hors sujet": 5,
+    "pas assez de contenu technique": 4,
+    "aucun lien avec Roblox ou la chaîne Blender": 1
   },
   "trials_detail": [
     {
       "provider": "roblox_docs",
-      "topic": "terrain",
-      "origin": "relance_lacune",
-      "strategy": "terms",
-      "query": "terrain heightmap import settings",
-      "returned": 4,
-      "accepted": 0,
-      "new": 0,
-      "updated": 0,
-      "duplicates": 4,
-      "offtopic": 0,
-      "error": null,
-      "technical_mean": 0.0,
-      "duration_s": 0.03,
-      "reward": 0.0
-    },
-    {
-      "provider": "devforum",
-      "topic": "terrain",
-      "origin": "relance_lacune",
-      "strategy": "terms",
-      "query": "terrain heightmap import settings",
+      "topic": "movement",
+      "origin": "relance",
+      "strategy": "facet",
+      "query": "crouch sprint stamina performance",
       "returned": 4,
       "accepted": 0,
       "new": 0,
@@ -45,37 +30,103 @@
       "duplicates": 3,
       "offtopic": 1,
       "error": null,
-      "technical_mean": 0.12,
-      "duration_s": 1.7,
+      "technical_mean": 0.28,
+      "duration_s": 1.15,
+      "reward": 0.062
+    },
+    {
+      "provider": "devforum",
+      "topic": "movement",
+      "origin": "relance",
+      "strategy": "facet",
+      "query": "crouch sprint stamina performance",
+      "returned": 4,
+      "accepted": 0,
+      "new": 0,
+      "updated": 0,
+      "duplicates": 0,
+      "offtopic": 4,
+      "error": null,
+      "technical_mean": 0.15,
+      "duration_s": 5.55,
       "reward": 0.0
     },
     {
       "provider": "github",
-      "topic": "terrain",
-      "origin": "relance_lacune",
+      "topic": "movement",
+      "origin": "relance",
       "strategy": "terms",
-      "query": "terrain heightmap import settings",
+      "query": "crouch sprint stamina settings",
       "returned": 1,
       "accepted": 0,
       "new": 0,
       "updated": 0,
-      "duplicates": 1,
-      "offtopic": 0,
+      "duplicates": 0,
+      "offtopic": 1,
       "error": null,
       "technical_mean": 0.0,
-      "duration_s": 0.25,
+      "duration_s": 2.1,
       "reward": 0.0
     }
   ],
   "created_notes": [],
   "rejected_candidates": [
     {
-      "topical": 0.714,
-      "technical": 0.12,
+      "topical": 0.0,
+      "technical": 0.28,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "pas assez de contenu technique (0.12)"
+        "hors sujet (pertinence 0.0 < 0.5)"
+      ]
+    },
+    {
+      "topical": 0.25,
+      "technical": 0.0,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.25 < 0.5)",
+        "pas assez de contenu technique (0.0)"
+      ]
+    },
+    {
+      "topical": 0.125,
+      "technical": 0.04,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.125 < 0.5)",
+        "pas assez de contenu technique (0.04)"
+      ]
+    },
+    {
+      "topical": 0.125,
+      "technical": 0.52,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.125 < 0.5)"
+      ]
+    },
+    {
+      "topical": 0.125,
+      "technical": 0.04,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.125 < 0.5)",
+        "pas assez de contenu technique (0.04)"
+      ]
+    },
+    {
+      "topical": 0.5,
+      "technical": 0.0,
+      "roblox": false,
+      "noise": [],
+      "reasons": [
+        "aucun lien avec Roblox ou la chaîne Blender",
+        "pas assez de contenu technique (0.0)"
       ]
     }
   ],
@@ -84,5 +135,5 @@
     "devforum",
     "github"
   ],
-  "finished_utc": "2026-12-05T14:24:44+00:00"
+  "finished_utc": "2026-12-05T22:20:21+00:00"
 }

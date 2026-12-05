@@ -1,130 +1,97 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-05T14:24:08+00:00",
-  "finished": "2026-12-05T14:24:44+00:00",
+  "started": "2026-12-05T22:19:35+00:00",
+  "finished": "2026-12-05T22:20:21+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "mobile graphics performance step by step implementation tutorial code",
+      "query": "triangle count performance settings step by step implementation tutorial code",
       "topic": "performance",
-      "depth": 1,
+      "depth": 2,
       "origin": "relance_lacune",
       "status": "done",
       "created": 0,
-      "rejected": 7,
-      "duplicates": 3,
-      "fetched": 7,
+      "rejected": 6,
+      "duplicates": 6,
+      "fetched": 6,
       "notes": [],
-      "followups": [
-        {
-          "query": "mobile graphics performance step by step implementation tutorial code Roblox Studio implementation compatibility",
-          "reason": "compatibilite Roblox non etablie",
-          "topic": "performance"
-        }
-      ]
-    },
-    {
-      "query": "Keyframe settings tutorial",
-      "topic": "blender_animation",
-      "depth": 2,
-      "origin": "relance",
-      "status": "done",
-      "created": 1,
-      "rejected": 7,
-      "duplicates": 4,
-      "fetched": 8,
-      "notes": [
-        {
-          "id": "vdn-7d7a0742b01f",
-          "path": "knowledge/animation/7d7a0742b01f-tefmeister-blender-cubekit-pixel-style-cube-voxel.md",
-          "status": "candidat",
-          "topic": "blender_animation",
-          "query": "Keyframe settings tutorial",
-          "url": "https://github.com/tefmeister/blender-cubekit",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee"
-          ]
-        }
-      ],
       "followups": []
     },
     {
-      "query": "hands flashlight animation settings step by step implementation tutorial code",
-      "topic": "fp_hands",
+      "query": "Keyframe tutorial step by step implementation tutorial code",
+      "topic": "blender_animation",
       "depth": 2,
       "origin": "relance_lacune",
       "status": "done",
       "created": 0,
       "rejected": 8,
-      "duplicates": 2,
+      "duplicates": 4,
       "fetched": 8,
       "notes": [],
       "followups": []
     },
     {
-      "query": "terrain heightmap import settings step by step implementation tutorial code",
-      "topic": "terrain",
+      "query": "arms Motor6D viewmodel settings",
+      "topic": "fp_hands",
       "depth": 2,
-      "origin": "relance_lacune",
+      "origin": "relance",
       "status": "done",
       "created": 0,
-      "rejected": 1,
-      "duplicates": 8,
-      "fetched": 1,
+      "rejected": 8,
+      "duplicates": 3,
+      "fetched": 8,
+      "notes": [],
+      "followups": []
+    },
+    {
+      "query": "crouch sprint stamina settings",
+      "topic": "movement",
+      "depth": 2,
+      "origin": "relance",
+      "status": "done",
+      "created": 0,
+      "rejected": 6,
+      "duplicates": 3,
+      "fetched": 6,
       "notes": [],
       "followups": []
     }
   ],
-  "created": 1,
-  "fetched": 24,
-  "rejected": 23,
-  "followups_added": 1,
+  "created": 0,
+  "fetched": 28,
+  "rejected": 28,
+  "followups_added": 0,
   "seeded": 0,
   "recovered": 0,
   "errors": [],
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 90,
+      "pending": 86,
       "running": 0,
-      "done": 214,
+      "done": 218,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
       "date": "2026-12-05",
-      "items": 8,
-      "fetch": 51
+      "items": 12,
+      "fetch": 79
     },
     "next": [
       {
-        "query": "triangle count performance settings step by step implementation tutorial code",
+        "query": "triangle count performance settings Roblox Studio implementation compatibility",
         "topic": "performance",
         "priority": 7.0,
         "depth": 2,
         "origin": "relance_lacune"
       },
       {
-        "query": "Keyframe tutorial step by step implementation tutorial code",
+        "query": "Keyframe tutorial Roblox Studio implementation compatibility",
         "topic": "blender_animation",
         "priority": 7.0,
         "depth": 2,
         "origin": "relance_lacune"
-      },
-      {
-        "query": "arms Motor6D viewmodel settings",
-        "topic": "fp_hands",
-        "priority": 7.0,
-        "depth": 2,
-        "origin": "relance"
-      },
-      {
-        "query": "crouch sprint stamina settings",
-        "topic": "movement",
-        "priority": 7.0,
-        "depth": 2,
-        "origin": "relance"
       },
       {
         "query": "Bone settings",
@@ -132,6 +99,20 @@
         "priority": 7.0,
         "depth": 2,
         "origin": "relance"
+      },
+      {
+        "query": "viewmodel animation tutorial settings",
+        "topic": "fp_hands",
+        "priority": 7.0,
+        "depth": 2,
+        "origin": "relance"
+      },
+      {
+        "query": "custom character controller step by step implementation tutorial code Roblox Studio implementation compatibility",
+        "topic": "movement",
+        "priority": 7.0,
+        "depth": 2,
+        "origin": "relance_lacune"
       }
     ]
   }
