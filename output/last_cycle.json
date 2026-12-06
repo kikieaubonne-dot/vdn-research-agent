@@ -1,24 +1,34 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-06T13:31:28+00:00",
-  "finished": "2026-12-06T13:32:19+00:00",
+  "started": "2026-12-06T21:53:36+00:00",
+  "finished": "2026-12-06T21:54:16+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "triangle count performance tutorial Roblox Studio implementation compatibility",
+      "query": "MicroProfiler rendering tutorial Roblox Studio implementation compatibility",
       "topic": "performance",
       "depth": 2,
       "origin": "relance_lacune",
       "status": "done",
-      "created": 0,
-      "rejected": 5,
-      "duplicates": 7,
-      "fetched": 5,
-      "notes": [],
+      "created": 1,
+      "rejected": 3,
+      "duplicates": 5,
+      "fetched": 4,
+      "notes": [
+        {
+          "id": "vdn-98de3364670f",
+          "path": "knowledge/performance/98de3364670f-how-to-fix-issues-with-migrating-from-compatibilit.md",
+          "status": "documente",
+          "topic": "performance",
+          "query": "MicroProfiler rendering tutorial Roblox Studio implementation compatibility",
+          "url": "https://devforum.roblox.com/t/3136894",
+          "missing": []
+        }
+      ],
       "followups": []
     },
     {
-      "query": "animation priority blending settings Roblox Studio implementation compatibility",
+      "query": "animation priority blending tutorial step by step implementation tutorial code",
       "topic": "blender_animation",
       "depth": 2,
       "origin": "relance_lacune",
@@ -31,92 +41,21 @@
       "followups": []
     },
     {
-      "query": "Bone limitations",
-      "topic": "spruce",
+      "query": "custom character controller step by step implementation tutorial code Roblox Studio implementation compatibility",
+      "topic": "movement",
       "depth": 2,
-      "origin": "relance",
+      "origin": "relance_lacune",
       "status": "done",
-      "created": 6,
-      "rejected": 2,
-      "duplicates": 0,
-      "fetched": 8,
-      "notes": [
-        {
-          "id": "vdn-3a744e9c3550",
-          "path": "knowledge/vegetation/3a744e9c3550-class-bone.md",
-          "status": "documente",
-          "topic": "spruce",
-          "query": "Bone limitations",
-          "url": "https://create.roblox.com/docs/reference/engine/classes/Bone",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee"
-          ]
-        },
-        {
-          "id": "vdn-2966ec901832",
-          "path": "knowledge/vegetation/2966ec901832-remove-extra-bones.md",
-          "status": "candidat",
-          "topic": "spruce",
-          "query": "Bone limitations",
-          "url": "https://create.roblox.com/docs/art/characters/creating/remove-extra-bones",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee"
-          ]
-        },
-        {
-          "id": "vdn-6d81bcadd882",
-          "path": "knowledge/vegetation/6d81bcadd882-is-setting-a-bones-transform-faster-then-setting-i.md",
-          "status": "candidat",
-          "topic": "spruce",
-          "query": "Bone limitations",
-          "url": "https://devforum.roblox.com/t/4109302",
-          "missing": [
-            "aucune limite Roblox citee",
-            "aucune etape exploitable"
-          ]
-        },
-        {
-          "id": "vdn-73bb05e336db",
-          "path": "knowledge/vegetation/73bb05e336db-help-setting-bone-world-cframe.md",
-          "status": "candidat",
-          "topic": "spruce",
-          "query": "Bone limitations",
-          "url": "https://devforum.roblox.com/t/1023681",
-          "missing": [
-            "aucun parametre chiffre dans la source"
-          ]
-        },
-        {
-          "id": "vdn-352b770054bb",
-          "path": "knowledge/vegetation/352b770054bb-help-with-setting-part-rotation-to-bones.md",
-          "status": "documente",
-          "topic": "spruce",
-          "query": "Bone limitations",
-          "url": "https://devforum.roblox.com/t/3195353",
-          "missing": [
-            "aucune limite Roblox citee"
-          ]
-        },
-        {
-          "id": "vdn-66ea1bd548d5",
-          "path": "knowledge/vegetation/66ea1bd548d5-help-setting-bone-world-orientation-not-working.md",
-          "status": "candidat",
-          "topic": "spruce",
-          "query": "Bone limitations",
-          "url": "https://devforum.roblox.com/t/3121060",
-          "missing": [
-            "aucune limite Roblox citee",
-            "aucune etape exploitable"
-          ]
-        }
-      ],
+      "created": 0,
+      "rejected": 7,
+      "duplicates": 3,
+      "fetched": 7,
+      "notes": [],
       "followups": []
     },
     {
-      "query": "viewmodel animation settings step by step implementation tutorial code",
-      "topic": "fp_hands",
+      "query": "normal map baking tutorial step by step implementation tutorial code",
+      "topic": "rendering",
       "depth": 2,
       "origin": "relance_lacune",
       "status": "done",
@@ -128,9 +67,9 @@
       "followups": []
     }
   ],
-  "created": 6,
-  "fetched": 28,
-  "rejected": 22,
+  "created": 1,
+  "fetched": 26,
+  "rejected": 25,
   "followups_added": 0,
   "seeded": 0,
   "recovered": 0,
@@ -138,42 +77,42 @@
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 78,
+      "pending": 74,
       "running": 0,
-      "done": 226,
+      "done": 230,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
       "date": "2026-12-06",
-      "items": 8,
-      "fetch": 56
+      "items": 12,
+      "fetch": 82
     },
     "next": [
       {
-        "query": "MicroProfiler rendering tutorial Roblox Studio implementation compatibility",
+        "query": "MicroProfiler rendering tutorial settings",
         "topic": "performance",
         "priority": 7.0,
         "depth": 2,
-        "origin": "relance_lacune"
+        "origin": "relance"
       },
       {
-        "query": "animation priority blending tutorial step by step implementation tutorial code",
+        "query": "Animation Editor import fbx Roblox Studio implementation compatibility step by step implementation tutorial code",
         "topic": "blender_animation",
         "priority": 7.0,
         "depth": 2,
         "origin": "relance_lacune"
       },
       {
-        "query": "custom character controller step by step implementation tutorial code Roblox Studio implementation compatibility",
-        "topic": "movement",
+        "query": "normal map baking tutorial Roblox Studio implementation compatibility",
+        "topic": "rendering",
         "priority": 7.0,
         "depth": 2,
         "origin": "relance_lacune"
       },
       {
-        "query": "normal map baking tutorial step by step implementation tutorial code",
-        "topic": "rendering",
+        "query": "custom character controller settings step by step implementation tutorial code",
+        "topic": "movement",
         "priority": 7.0,
         "depth": 2,
         "origin": "relance_lacune"

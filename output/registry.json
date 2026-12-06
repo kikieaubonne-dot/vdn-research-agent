@@ -1659,6 +1659,10 @@
   "https://devforum.roblox.com/t/3121060": {
    "id": "vdn-66ea1bd548d5",
    "path": "knowledge/vegetation/66ea1bd548d5-help-setting-bone-world-orientation-not-working.md"
+  },
+  "https://devforum.roblox.com/t/3136894": {
+   "id": "vdn-98de3364670f",
+   "path": "knowledge/performance/98de3364670f-how-to-fix-issues-with-migrating-from-compatibilit.md"
   }
  },
  "fingerprints": {
@@ -3515,6 +3519,21 @@
   "0a026783f5145d52": "vdn-66ea1bd548d5",
   "5735bf4bef3ebd89": "vdn-1ed066eaca84",
   "0044676c7f79f176": "vdn-67814936af0b",
-  "fab57ca08a059d81": "vdn-67814936af0b"
+  "fab57ca08a059d81": "vdn-67814936af0b",
+  "ae50861fb821e2c8": "vdn-11d75d522a61",
+  "ef9880d32d69fea6": "vdn-11d75d522a61",
+  "7ed0bb394424e999": "vdn-11d75d522a61",
+  "0abc155e198ec9e1": "vdn-11d75d522a61",
+  "e2510c19cb98e8dc": "vdn-11d75d522a61",
+  "c51c7492f03941e9": "vdn-11d75d522a61",
+  "3ebcbe5bfa1f3b0e": "vdn-11d75d522a61",
+  "8ec54717893c6fde": "vdn-11d75d522a61",
+  "465002c2ca6969ac": "vdn-ad3c2cfdda66",
+  "2b4a7bbd86af8464": "vdn-c88ea4888c1b",
+  "6e8554c854724926": "vdn-c88ea4888c1b",
+  "f6103920f7e4fee7": "vdn-c88ea4888c1b",
+  "24263e3efc335da1": "vdn-c88ea4888c1b",
+  "b8bfb223209ced3a": "vdn-c88ea4888c1b",
+  "26f9bac123f4570c": "vdn-c88ea4888c1b"
  }
 }

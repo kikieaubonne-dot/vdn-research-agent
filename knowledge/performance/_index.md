@@ -2,7 +2,7 @@
 
 Classement : statut, puis confiance, puis niveau de la source (1 = doc officielle). Les fiches rejetées sont en bas, gardées pour l'historique.
 
-## Documenté (20)
+## Documenté (21)
 
 - [[performance/5de819baa888-data-model|Data model]] — niv. 1 · conf. moyenne — « While you can theoretically create a fully functional Roblox game using just simple parts, you'll most likely import [meshes](/docs/en-us/pa… »
 - [[performance/48fdb5967f18-improvements-to-model-level-of-detail-lod|Improvements to Model Level Of Detail (LOD)]] — niv. 1 · conf. moyenne — « Check StreamingEnabled under Workspace Property->Streaming »
@@ -16,6 +16,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[performance/4262958e24ac-different-triangle-count|Different triangle count?]] — niv. 2 · conf. faible — « My object mode and edit mode triangle count is different, if the object mode is the triangle count that will actually import into roblox, is… »
 - [[performance/d50c027e54d0-draw-calls-increased-by-5x|Draw calls increased by 5x]] — niv. 2 · conf. faible — « FWIW a proper solution to this problem has been found (other than turning the feature off.) And this new solution coincidentally also improv… »
 - [[performance/69741c3a1232-how-do-i-reduce-triangle-count|How do I reduce triangle count?]] — niv. 2 · conf. faible — « Im trying to import this bed model into studio from blender and it says triangle count is to high, ive already decimated it and tried import… »
+- [[performance/98de3364670f-how-to-fix-issues-with-migrating-from-compatibilit|How to fix issues with Migrating from Compatibility to Voxel/Emulate Compatibility in Voxel]] — niv. 2 · conf. faible — « Thankfully Roblox added the new ColorGrading instance which replicates the old Compatibility colors if ToneMapPreset is set to Retro, Howeve… »
 - [[performance/f7ab1540a68b-is-renderfidelity-performance-actually-draw-call-p|Is RenderFidelity = Performance actually draw-call performant?]] — niv. 2 · conf. faible — « I just wanted to get some clarification on how RenderFidelity set to “Performance” works with draw calls. »
 - [[performance/99510c6159db-level-of-detail-lod-scripting-advice-needed|Level of Detail (LOD) - Scripting Advice Needed]] — niv. 2 · conf. faible — « The issue here is that I want to craft the best possible LOD system for my games that would actually reduce server strain noticeably and be … »
 - [[performance/6714a9b2cd01-shadow-draw-calls-are-broken|Shadow Draw Calls are broken]] — niv. 2 · conf. faible — « Recently, during the summer, I asked a colleague to create a post regarding severe FPS drops in games caused by an excessive number of “Draw… »
