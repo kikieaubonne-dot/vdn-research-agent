@@ -1,11 +1,11 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-05T22:19:35+00:00",
-  "finished": "2026-12-05T22:20:21+00:00",
+  "started": "2026-12-06T03:57:58+00:00",
+  "finished": "2026-12-06T03:58:46+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "triangle count performance settings step by step implementation tutorial code",
+      "query": "triangle count performance settings Roblox Studio implementation compatibility",
       "topic": "performance",
       "depth": 2,
       "origin": "relance_lacune",
@@ -18,48 +18,70 @@
       "followups": []
     },
     {
-      "query": "Keyframe tutorial step by step implementation tutorial code",
+      "query": "Keyframe tutorial Roblox Studio implementation compatibility",
       "topic": "blender_animation",
       "depth": 2,
       "origin": "relance_lacune",
       "status": "done",
-      "created": 0,
-      "rejected": 8,
+      "created": 1,
+      "rejected": 7,
       "duplicates": 4,
       "fetched": 8,
-      "notes": [],
+      "notes": [
+        {
+          "id": "vdn-6affff3163cb",
+          "path": "knowledge/animation/6affff3163cb-psychronic-games-rpgreactor-open-source-cross-plat.md",
+          "status": "candidat",
+          "topic": "blender_animation",
+          "query": "Keyframe tutorial Roblox Studio implementation compatibility",
+          "url": "https://github.com/psychronic-games/rpgreactor",
+          "missing": []
+        }
+      ],
       "followups": []
     },
     {
-      "query": "arms Motor6D viewmodel settings",
+      "query": "Bone settings",
+      "topic": "spruce",
+      "depth": 2,
+      "origin": "relance",
+      "status": "done",
+      "created": 1,
+      "rejected": 7,
+      "duplicates": 1,
+      "fetched": 8,
+      "notes": [
+        {
+          "id": "vdn-a96745dd31f7",
+          "path": "knowledge/vegetation/a96745dd31f7-toys0125-dynamicbonesstudio-a-useful-tool-for-quic.md",
+          "status": "candidat",
+          "topic": "spruce",
+          "query": "Bone settings",
+          "url": "https://github.com/toys0125/dynamicbonesstudio",
+          "missing": [
+            "aucun parametre chiffre dans la source"
+          ]
+        }
+      ],
+      "followups": []
+    },
+    {
+      "query": "viewmodel animation tutorial settings",
       "topic": "fp_hands",
       "depth": 2,
       "origin": "relance",
       "status": "done",
       "created": 0,
-      "rejected": 8,
-      "duplicates": 3,
-      "fetched": 8,
-      "notes": [],
-      "followups": []
-    },
-    {
-      "query": "crouch sprint stamina settings",
-      "topic": "movement",
-      "depth": 2,
-      "origin": "relance",
-      "status": "done",
-      "created": 0,
       "rejected": 6,
-      "duplicates": 3,
+      "duplicates": 6,
       "fetched": 6,
       "notes": [],
       "followups": []
     }
   ],
-  "created": 0,
+  "created": 2,
   "fetched": 28,
-  "rejected": 28,
+  "rejected": 26,
   "followups_added": 0,
   "seeded": 0,
   "recovered": 0,
@@ -67,45 +89,45 @@
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 86,
+      "pending": 82,
       "running": 0,
-      "done": 218,
+      "done": 222,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
-      "date": "2026-12-05",
-      "items": 12,
-      "fetch": 79
+      "date": "2026-12-06",
+      "items": 4,
+      "fetch": 28
     },
     "next": [
       {
-        "query": "triangle count performance settings Roblox Studio implementation compatibility",
+        "query": "triangle count performance tutorial Roblox Studio implementation compatibility",
         "topic": "performance",
         "priority": 7.0,
         "depth": 2,
         "origin": "relance_lacune"
       },
       {
-        "query": "Keyframe tutorial Roblox Studio implementation compatibility",
+        "query": "animation priority blending settings Roblox Studio implementation compatibility",
         "topic": "blender_animation",
         "priority": 7.0,
         "depth": 2,
         "origin": "relance_lacune"
       },
       {
-        "query": "Bone settings",
+        "query": "Bone limitations",
         "topic": "spruce",
         "priority": 7.0,
         "depth": 2,
         "origin": "relance"
       },
       {
-        "query": "viewmodel animation tutorial settings",
+        "query": "viewmodel animation settings step by step implementation tutorial code",
         "topic": "fp_hands",
         "priority": 7.0,
         "depth": 2,
-        "origin": "relance"
+        "origin": "relance_lacune"
       },
       {
         "query": "custom character controller step by step implementation tutorial code Roblox Studio implementation compatibility",

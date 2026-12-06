@@ -1627,6 +1627,14 @@
   "https://github.com/tefmeister/blender-cubekit": {
    "id": "vdn-7d7a0742b01f",
    "path": "knowledge/animation/7d7a0742b01f-tefmeister-blender-cubekit-pixel-style-cube-voxel.md"
+  },
+  "https://github.com/psychronic-games/rpgreactor": {
+   "id": "vdn-6affff3163cb",
+   "path": "knowledge/animation/6affff3163cb-psychronic-games-rpgreactor-open-source-cross-plat.md"
+  },
+  "https://github.com/toys0125/dynamicbonesstudio": {
+   "id": "vdn-a96745dd31f7",
+   "path": "knowledge/vegetation/a96745dd31f7-toys0125-dynamicbonesstudio-a-useful-tool-for-quic.md"
   }
  },
  "fingerprints": {
@@ -3450,6 +3458,25 @@
   "79d80eebdb0762d5": "vdn-4ff70387f0be",
   "d953ae37038b71da": "vdn-4ff70387f0be",
   "b9f2e7cbc56084f4": "vdn-f146f6f83adc",
-  "30089093e15a275d": "vdn-f146f6f83adc"
+  "30089093e15a275d": "vdn-f146f6f83adc",
+  "5e2403abf30ae865": "vdn-60922b415892",
+  "3f10d9662f65119c": "vdn-60922b415892",
+  "cab85c292aaca2bc": "vdn-60922b415892",
+  "7487163f0ca872a5": "vdn-60922b415892",
+  "cb02d3c5e6bb11e2": "vdn-60922b415892",
+  "a7bd5e8c32a0caac": "vdn-60922b415892",
+  "864647bb585cc4f2": "vdn-60922b415892",
+  "cfdf7fec6da274f9": "vdn-60922b415892",
+  "c87ea5c944cea63d": "vdn-6affff3163cb",
+  "805dd171113fb5ea": "vdn-6affff3163cb",
+  "c82344b59b312f81": "vdn-6affff3163cb",
+  "ee39a53e83d2ecea": "vdn-6affff3163cb",
+  "868438bea2c1d25d": "vdn-6affff3163cb",
+  "e50c9f96e5a47513": "vdn-6affff3163cb",
+  "ee7f13089e90b5b9": "vdn-6affff3163cb",
+  "a7b63e897af48486": "vdn-6affff3163cb",
+  "338ef5da03877664": "vdn-a96745dd31f7",
+  "a360c964a0fcb501": "vdn-a96745dd31f7",
+  "1cb1db6b3c32b5f5": "vdn-a96745dd31f7"
  }
 }
