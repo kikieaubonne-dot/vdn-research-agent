@@ -1,45 +1,45 @@
 {
-  "started_utc": "2026-12-06T03:58:35+00:00",
+  "started_utc": "2026-12-06T13:32:05+00:00",
   "version": "5.0",
   "queries": 1,
   "trials": 3,
   "returned": 12,
-  "fetched": 6,
+  "fetched": 8,
   "accepted": 0,
   "created": 0,
   "updated": 0,
-  "duplicates": 6,
-  "rejected": 6,
+  "duplicates": 3,
+  "rejected": 8,
   "errors": [],
   "rejection_reasons": {
-    "hors sujet": 6,
-    "pas assez de contenu technique": 6,
-    "aucun lien avec Roblox ou la chaîne Blender": 4
+    "hors sujet": 8,
+    "pas assez de contenu technique": 7,
+    "aucun lien avec Roblox ou la chaîne Blender": 3
   },
   "trials_detail": [
     {
       "provider": "roblox_docs",
       "topic": "fp_hands",
-      "origin": "relance",
-      "strategy": "terms",
-      "query": "viewmodel animation tutorial settings",
+      "origin": "relance_lacune",
+      "strategy": "facet",
+      "query": "viewmodel animation settings limit",
       "returned": 4,
       "accepted": 0,
       "new": 0,
       "updated": 0,
-      "duplicates": 4,
-      "offtopic": 0,
+      "duplicates": 1,
+      "offtopic": 3,
       "error": null,
-      "technical_mean": 0.0,
-      "duration_s": 0.01,
+      "technical_mean": 0.04,
+      "duration_s": 3.47,
       "reward": 0.0
     },
     {
       "provider": "devforum",
       "topic": "fp_hands",
-      "origin": "relance",
-      "strategy": "facet",
-      "query": "viewmodel animation tutorial limit",
+      "origin": "relance_lacune",
+      "strategy": "terms",
+      "query": "viewmodel animation settings step",
       "returned": 4,
       "accepted": 0,
       "new": 0,
@@ -47,90 +47,108 @@
       "duplicates": 2,
       "offtopic": 2,
       "error": null,
-      "technical_mean": 0.02,
-      "duration_s": 2.82,
+      "technical_mean": 0.24,
+      "duration_s": 2.97,
       "reward": 0.0
     },
     {
       "provider": "github",
       "topic": "fp_hands",
-      "origin": "relance",
-      "strategy": "facet",
-      "query": "viewmodel animation tutorial limit",
+      "origin": "relance_lacune",
+      "strategy": "terms",
+      "query": "viewmodel animation settings step",
       "returned": 4,
       "accepted": 0,
       "new": 0,
       "updated": 0,
       "duplicates": 0,
-      "offtopic": 4,
+      "offtopic": 3,
       "error": null,
       "technical_mean": 0.0,
-      "duration_s": 7.89,
+      "duration_s": 6.95,
       "reward": 0.0
     }
   ],
   "created_notes": [],
   "rejected_candidates": [
     {
-      "topical": 0.125,
+      "topical": 0.083,
       "technical": 0.0,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.125 < 0.5)",
+        "hors sujet (pertinence 0.083 < 0.5)",
+        "pas assez de contenu technique (0.0)"
+      ]
+    },
+    {
+      "topical": 0.167,
+      "technical": 0.0,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.167 < 0.5)",
         "pas assez de contenu technique (0.0)"
       ]
     },
     {
       "topical": 0.417,
-      "technical": 0.04,
+      "technical": 0.12,
       "roblox": true,
       "noise": [],
       "reasons": [
         "hors sujet (pertinence 0.417 < 0.5)",
+        "pas assez de contenu technique (0.12)"
+      ]
+    },
+    {
+      "topical": 0.333,
+      "technical": 0.04,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.333 < 0.5)",
         "pas assez de contenu technique (0.04)"
       ]
     },
     {
-      "topical": 0.125,
+      "topical": 0.417,
+      "technical": 0.44,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.417 < 0.5)"
+      ]
+    },
+    {
+      "topical": 0.333,
       "technical": 0.0,
       "roblox": false,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.125 < 0.5)",
+        "hors sujet (pertinence 0.333 < 0.5)",
         "aucun lien avec Roblox ou la chaîne Blender",
         "pas assez de contenu technique (0.0)"
       ]
     },
     {
-      "topical": 0.125,
+      "topical": 0.333,
       "technical": 0.0,
       "roblox": false,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.125 < 0.5)",
+        "hors sujet (pertinence 0.333 < 0.5)",
         "aucun lien avec Roblox ou la chaîne Blender",
         "pas assez de contenu technique (0.0)"
       ]
     },
     {
-      "topical": 0.125,
+      "topical": 0.333,
       "technical": 0.0,
       "roblox": false,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.125 < 0.5)",
-        "aucun lien avec Roblox ou la chaîne Blender",
-        "pas assez de contenu technique (0.0)"
-      ]
-    },
-    {
-      "topical": 0.125,
-      "technical": 0.0,
-      "roblox": false,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.125 < 0.5)",
+        "hors sujet (pertinence 0.333 < 0.5)",
         "aucun lien avec Roblox ou la chaîne Blender",
         "pas assez de contenu technique (0.0)"
       ]
@@ -141,5 +159,5 @@
     "devforum",
     "github"
   ],
-  "finished_utc": "2026-12-06T03:58:46+00:00"
+  "finished_utc": "2026-12-06T13:32:18+00:00"
 }

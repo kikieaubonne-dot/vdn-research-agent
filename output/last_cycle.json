@@ -1,87 +1,136 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-06T03:57:58+00:00",
-  "finished": "2026-12-06T03:58:46+00:00",
+  "started": "2026-12-06T13:31:28+00:00",
+  "finished": "2026-12-06T13:32:19+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "triangle count performance settings Roblox Studio implementation compatibility",
+      "query": "triangle count performance tutorial Roblox Studio implementation compatibility",
       "topic": "performance",
       "depth": 2,
       "origin": "relance_lacune",
       "status": "done",
       "created": 0,
-      "rejected": 6,
-      "duplicates": 6,
-      "fetched": 6,
+      "rejected": 5,
+      "duplicates": 7,
+      "fetched": 5,
       "notes": [],
       "followups": []
     },
     {
-      "query": "Keyframe tutorial Roblox Studio implementation compatibility",
+      "query": "animation priority blending settings Roblox Studio implementation compatibility",
       "topic": "blender_animation",
       "depth": 2,
       "origin": "relance_lacune",
       "status": "done",
-      "created": 1,
+      "created": 0,
       "rejected": 7,
-      "duplicates": 4,
-      "fetched": 8,
-      "notes": [
-        {
-          "id": "vdn-6affff3163cb",
-          "path": "knowledge/animation/6affff3163cb-psychronic-games-rpgreactor-open-source-cross-plat.md",
-          "status": "candidat",
-          "topic": "blender_animation",
-          "query": "Keyframe tutorial Roblox Studio implementation compatibility",
-          "url": "https://github.com/psychronic-games/rpgreactor",
-          "missing": []
-        }
-      ],
+      "duplicates": 5,
+      "fetched": 7,
+      "notes": [],
       "followups": []
     },
     {
-      "query": "Bone settings",
+      "query": "Bone limitations",
       "topic": "spruce",
       "depth": 2,
       "origin": "relance",
       "status": "done",
-      "created": 1,
-      "rejected": 7,
-      "duplicates": 1,
+      "created": 6,
+      "rejected": 2,
+      "duplicates": 0,
       "fetched": 8,
       "notes": [
         {
-          "id": "vdn-a96745dd31f7",
-          "path": "knowledge/vegetation/a96745dd31f7-toys0125-dynamicbonesstudio-a-useful-tool-for-quic.md",
+          "id": "vdn-3a744e9c3550",
+          "path": "knowledge/vegetation/3a744e9c3550-class-bone.md",
+          "status": "documente",
+          "topic": "spruce",
+          "query": "Bone limitations",
+          "url": "https://create.roblox.com/docs/reference/engine/classes/Bone",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee"
+          ]
+        },
+        {
+          "id": "vdn-2966ec901832",
+          "path": "knowledge/vegetation/2966ec901832-remove-extra-bones.md",
           "status": "candidat",
           "topic": "spruce",
-          "query": "Bone settings",
-          "url": "https://github.com/toys0125/dynamicbonesstudio",
+          "query": "Bone limitations",
+          "url": "https://create.roblox.com/docs/art/characters/creating/remove-extra-bones",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee"
+          ]
+        },
+        {
+          "id": "vdn-6d81bcadd882",
+          "path": "knowledge/vegetation/6d81bcadd882-is-setting-a-bones-transform-faster-then-setting-i.md",
+          "status": "candidat",
+          "topic": "spruce",
+          "query": "Bone limitations",
+          "url": "https://devforum.roblox.com/t/4109302",
+          "missing": [
+            "aucune limite Roblox citee",
+            "aucune etape exploitable"
+          ]
+        },
+        {
+          "id": "vdn-73bb05e336db",
+          "path": "knowledge/vegetation/73bb05e336db-help-setting-bone-world-cframe.md",
+          "status": "candidat",
+          "topic": "spruce",
+          "query": "Bone limitations",
+          "url": "https://devforum.roblox.com/t/1023681",
           "missing": [
             "aucun parametre chiffre dans la source"
+          ]
+        },
+        {
+          "id": "vdn-352b770054bb",
+          "path": "knowledge/vegetation/352b770054bb-help-with-setting-part-rotation-to-bones.md",
+          "status": "documente",
+          "topic": "spruce",
+          "query": "Bone limitations",
+          "url": "https://devforum.roblox.com/t/3195353",
+          "missing": [
+            "aucune limite Roblox citee"
+          ]
+        },
+        {
+          "id": "vdn-66ea1bd548d5",
+          "path": "knowledge/vegetation/66ea1bd548d5-help-setting-bone-world-orientation-not-working.md",
+          "status": "candidat",
+          "topic": "spruce",
+          "query": "Bone limitations",
+          "url": "https://devforum.roblox.com/t/3121060",
+          "missing": [
+            "aucune limite Roblox citee",
+            "aucune etape exploitable"
           ]
         }
       ],
       "followups": []
     },
     {
-      "query": "viewmodel animation tutorial settings",
+      "query": "viewmodel animation settings step by step implementation tutorial code",
       "topic": "fp_hands",
       "depth": 2,
-      "origin": "relance",
+      "origin": "relance_lacune",
       "status": "done",
       "created": 0,
-      "rejected": 6,
-      "duplicates": 6,
-      "fetched": 6,
+      "rejected": 8,
+      "duplicates": 3,
+      "fetched": 8,
       "notes": [],
       "followups": []
     }
   ],
-  "created": 2,
+  "created": 6,
   "fetched": 28,
-  "rejected": 26,
+  "rejected": 22,
   "followups_added": 0,
   "seeded": 0,
   "recovered": 0,
@@ -89,42 +138,28 @@
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 82,
+      "pending": 78,
       "running": 0,
-      "done": 222,
+      "done": 226,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
       "date": "2026-12-06",
-      "items": 4,
-      "fetch": 28
+      "items": 8,
+      "fetch": 56
     },
     "next": [
       {
-        "query": "triangle count performance tutorial Roblox Studio implementation compatibility",
+        "query": "MicroProfiler rendering tutorial Roblox Studio implementation compatibility",
         "topic": "performance",
         "priority": 7.0,
         "depth": 2,
         "origin": "relance_lacune"
       },
       {
-        "query": "animation priority blending settings Roblox Studio implementation compatibility",
+        "query": "animation priority blending tutorial step by step implementation tutorial code",
         "topic": "blender_animation",
-        "priority": 7.0,
-        "depth": 2,
-        "origin": "relance_lacune"
-      },
-      {
-        "query": "Bone limitations",
-        "topic": "spruce",
-        "priority": 7.0,
-        "depth": 2,
-        "origin": "relance"
-      },
-      {
-        "query": "viewmodel animation settings step by step implementation tutorial code",
-        "topic": "fp_hands",
         "priority": 7.0,
         "depth": 2,
         "origin": "relance_lacune"
@@ -132,6 +167,20 @@
       {
         "query": "custom character controller step by step implementation tutorial code Roblox Studio implementation compatibility",
         "topic": "movement",
+        "priority": 7.0,
+        "depth": 2,
+        "origin": "relance_lacune"
+      },
+      {
+        "query": "normal map baking tutorial step by step implementation tutorial code",
+        "topic": "rendering",
+        "priority": 7.0,
+        "depth": 2,
+        "origin": "relance_lacune"
+      },
+      {
+        "query": "Workspace StreamingEnabled step by step implementation tutorial code",
+        "topic": "traversal",
         "priority": 7.0,
         "depth": 2,
         "origin": "relance_lacune"

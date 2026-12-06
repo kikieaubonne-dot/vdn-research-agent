@@ -1635,6 +1635,30 @@
   "https://github.com/toys0125/dynamicbonesstudio": {
    "id": "vdn-a96745dd31f7",
    "path": "knowledge/vegetation/a96745dd31f7-toys0125-dynamicbonesstudio-a-useful-tool-for-quic.md"
+  },
+  "https://create.roblox.com/docs/reference/engine/classes/Bone": {
+   "id": "vdn-3a744e9c3550",
+   "path": "knowledge/vegetation/3a744e9c3550-class-bone.md"
+  },
+  "https://create.roblox.com/docs/art/characters/creating/remove-extra-bones": {
+   "id": "vdn-2966ec901832",
+   "path": "knowledge/vegetation/2966ec901832-remove-extra-bones.md"
+  },
+  "https://devforum.roblox.com/t/4109302": {
+   "id": "vdn-6d81bcadd882",
+   "path": "knowledge/vegetation/6d81bcadd882-is-setting-a-bones-transform-faster-then-setting-i.md"
+  },
+  "https://devforum.roblox.com/t/1023681": {
+   "id": "vdn-73bb05e336db",
+   "path": "knowledge/vegetation/73bb05e336db-help-setting-bone-world-cframe.md"
+  },
+  "https://devforum.roblox.com/t/3195353": {
+   "id": "vdn-352b770054bb",
+   "path": "knowledge/vegetation/352b770054bb-help-with-setting-part-rotation-to-bones.md"
+  },
+  "https://devforum.roblox.com/t/3121060": {
+   "id": "vdn-66ea1bd548d5",
+   "path": "knowledge/vegetation/66ea1bd548d5-help-setting-bone-world-orientation-not-working.md"
   }
  },
  "fingerprints": {
@@ -3477,6 +3501,20 @@
   "a7b63e897af48486": "vdn-6affff3163cb",
   "338ef5da03877664": "vdn-a96745dd31f7",
   "a360c964a0fcb501": "vdn-a96745dd31f7",
-  "1cb1db6b3c32b5f5": "vdn-a96745dd31f7"
+  "1cb1db6b3c32b5f5": "vdn-a96745dd31f7",
+  "363d6d1da5207f76": "vdn-6d81bcadd882",
+  "81f92fe74e391295": "vdn-6d81bcadd882",
+  "bca62f4e1b0fa112": "vdn-6d81bcadd882",
+  "cdb230e14b0c0ef6": "vdn-73bb05e336db",
+  "32a272ca1eaa3c9d": "vdn-352b770054bb",
+  "7d59856bdef976f7": "vdn-352b770054bb",
+  "de9758fae8a311bf": "vdn-352b770054bb",
+  "d8502d25f8348585": "vdn-352b770054bb",
+  "7fe1bcb26c20d339": "vdn-352b770054bb",
+  "5ada14d631793e6b": "vdn-66ea1bd548d5",
+  "0a026783f5145d52": "vdn-66ea1bd548d5",
+  "5735bf4bef3ebd89": "vdn-1ed066eaca84",
+  "0044676c7f79f176": "vdn-67814936af0b",
+  "fab57ca08a059d81": "vdn-67814936af0b"
  }
 }

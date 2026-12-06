@@ -2,20 +2,26 @@
 
 Classement : statut, puis confiance, puis niveau de la source (1 = doc officielle). Les fiches rejetées sont en bas, gardées pour l'historique.
 
-## Documenté (7)
+## Documenté (9)
 
+- [[vegetation/3a744e9c3550-class-bone|Class: Bone]] — niv. 1 · conf. moyenne — « [Bone](/docs/reference/engine/classes/Bone.md) objects can change the behavior of affected parts during posing »
 - [[vegetation/5bbf6043ed9c-class-surfaceappearance|Class: SurfaceAppearance]] — niv. 1 · conf. moyenne — « set of **Physically‑Based Rendering** (PBR) texture images, or maps, on a »
 - [[vegetation/17ce482dd88d-skin-a-simple-mesh|Skin a simple mesh]] — niv. 1 · conf. moyenne — « You can create a skinned mesh using a third party modeling tool such as [Blender](https://www.blender.org) or [Maya](https://www.autodesk.co… »
 - [[vegetation/aef6e9d2f6a8-do-normal-maps-have-the-same-effect-in-roblox|Do normal maps have the same effect in Roblox?]] — niv. 2 · conf. faible — « Of you use very high poly models with small details I recommend you bake them »
 - [[spruce/416e116697cfeae6caad-foliage-using-surfaceappearance-become-highly|Foliage Using SurfaceAppearance Become Highly Transparent at Distance in Roblox Player (Graphics +9) but Renders Correctly in Studio]] — niv. 2 · conf. faible
+- [[vegetation/352b770054bb-help-with-setting-part-rotation-to-bones|Help with setting part rotation to bones!]] — niv. 2 · conf. faible — « local defaultCFrame = rootPart.CFrame:Inverse() * bone.WorldCFrame »
 - [[vegetation/e59d4172fbca-surface-appearance-normal-maps-aren-t-showing-up|Surface Appearance Normal Maps aren't showing up]] — niv. 2 · conf. faible — « Hello, i’m DevMaximun, i’m making a game which is about space travelling , i made rigs for the game, the rigs use Surface Appearance for the… »
 - [[spruce/c20177c2856493a2bece-surfaceappearance-alphamode-transparency-rend|SurfaceAppearance AlphaMode.Transparency renders in bands on opaque MeshParts]] — niv. 2 · conf. faible
 - [[spruce/7de7a1a415ccdf51b0fe-texture-atlases-creating-foliage-texture-and-|Texture Atlases - Creating Foliage Texture and Meshes]] — niv. 2 · conf. faible
 
-## Candidat (6)
+## Candidat (10)
 
+- [[vegetation/6d81bcadd882-is-setting-a-bones-transform-faster-then-setting-i|Is setting a bones Transform faster then setting it's WorldPosition?]] — niv. 1 · conf. faible — « table.insert(bones, {bone = b, originalPos = b.WorldPosition}) »
 - [[vegetation/d5dda0d02f6d-manage-level-of-detail-settings-on-roblox|Manage level of detail settings on Roblox]] — niv. 1 · conf. faible — « ## Manage level of detail settings on Roblox: Introduction to LOD ([0:00](https://www.youtube.com/watch?v=Wwj8EkMWFhI&t=0s)) »
+- [[vegetation/2966ec901832-remove-extra-bones|Remove extra bones]] — niv. 1 · conf. faible — « description: "When creating characters in Blender, you must remove the extra head bones included in the template." »
+- [[vegetation/66ea1bd548d5-help-setting-bone-world-orientation-not-working|(HELP) Setting bone World orientation not working!]] — niv. 2 · conf. faible — « Also i set up bone world orientation like: »
 - [[vegetation/c1379b6d7d62-applying-normal-maps-to-your-characters-in-blender|Applying Normal Maps to your characters in Blender]] — niv. 2 · conf. faible — « (Please that the rig I may be using will be different from the one you use, it won’t change much of the process but you can download the sam… »
+- [[vegetation/73bb05e336db-help-setting-bone-world-cframe|Help setting bone world CFrame]] — niv. 2 · conf. faible — « Today I have been trying to set the cframe for a bone to a world cframe for my viewmodel, but when I run the game the view model disappears,… »
 - [[vegetation/52142c8140aa-ferkelchen112-probs-im-log-probleme-mit-ad-hab-sch|Ferkelchen112/Probs-im-Log — Probleme mit AD hab schon alle mods gelöscht und bekomme trotzdem die log nicht fehlerfrei GIANTS Engine Runtime 8.0.0 (20335) 64bi]] — niv. 3 · conf. faible
 - [[vegetation/7e073d17a2e1-nixy1234-dfdfd-all-paths-in-this-configuration-fil|Nixy1234/dfdfd — # All paths in this configuration file are relative to Dynmap's data-folder: minecraft_server/dynmap/ # All map templates are defined in the te]] — niv. 3 · conf. faible — « webpath: web # The path were the /dynmapexp command exports OBJ ZIP files exportpath: export # The network-interface the webserver will bind… »
 - [[vegetation/a96745dd31f7-toys0125-dynamicbonesstudio-a-useful-tool-for-quic|Toys0125/DynamicBonesStudio — A useful tool for quickly setting up and manipulating dynamic bones with VRChat Avatars]] — niv. 3 · conf. faible — « A useful tool for quickly setting up and manipulating dynamic bones with VRChat Avatars »
