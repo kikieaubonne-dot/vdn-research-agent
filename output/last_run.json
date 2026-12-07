@@ -1,126 +1,88 @@
 {
-  "started_utc": "2026-12-06T21:54:04+00:00",
+  "started_utc": "2026-12-07T03:31:42+00:00",
   "version": "5.0",
   "queries": 1,
   "trials": 3,
-  "returned": 12,
-  "fetched": 8,
+  "returned": 10,
+  "fetched": 7,
   "accepted": 0,
   "created": 0,
   "updated": 0,
   "duplicates": 3,
-  "rejected": 8,
+  "rejected": 7,
   "errors": [],
   "rejection_reasons": {
-    "hors sujet": 6,
     "pas assez de contenu technique": 5,
-    "aucun lien avec Roblox ou la chaîne Blender": 2
+    "hors sujet": 4,
+    "bruit : titre : « looking for »": 1,
+    "aucun lien avec Roblox ou la chaîne Blender": 1
   },
   "trials_detail": [
     {
       "provider": "roblox_docs",
-      "topic": "rendering",
+      "topic": "movement",
       "origin": "relance_lacune",
-      "strategy": "facet",
-      "query": "normal map baking bug",
+      "strategy": "synonyms",
+      "query": "custom character controller settings",
       "returned": 4,
       "accepted": 0,
       "new": 0,
       "updated": 0,
-      "duplicates": 0,
-      "offtopic": 4,
+      "duplicates": 1,
+      "offtopic": 3,
       "error": null,
-      "technical_mean": 0.31,
-      "duration_s": 4.63,
+      "technical_mean": 0.027,
+      "duration_s": 3.54,
       "reward": 0.0
     },
     {
       "provider": "devforum",
-      "topic": "rendering",
+      "topic": "movement",
       "origin": "relance_lacune",
-      "strategy": "synonyms",
-      "query": "normals map baking tutorial",
+      "strategy": "terms",
+      "query": "custom character controller settings",
       "returned": 4,
       "accepted": 0,
       "new": 0,
       "updated": 0,
-      "duplicates": 3,
-      "offtopic": 1,
+      "duplicates": 2,
+      "offtopic": 2,
       "error": null,
-      "technical_mean": 0.04,
-      "duration_s": 1.56,
+      "technical_mean": 0.02,
+      "duration_s": 2.94,
       "reward": 0.0
     },
     {
       "provider": "github",
-      "topic": "rendering",
+      "topic": "movement",
       "origin": "relance_lacune",
-      "strategy": "synonyms",
-      "query": "normals map baking tutorial",
-      "returned": 4,
+      "strategy": "facet",
+      "query": "custom character controller limit",
+      "returned": 2,
       "accepted": 0,
       "new": 0,
       "updated": 0,
       "duplicates": 0,
-      "offtopic": 3,
+      "offtopic": 2,
       "error": null,
-      "technical_mean": 0.147,
-      "duration_s": 5.96,
-      "reward": 0.0
+      "technical_mean": 0.56,
+      "duration_s": 3.95,
+      "reward": 0.024
     }
   ],
   "created_notes": [],
   "rejected_candidates": [
     {
-      "topical": 0.25,
-      "technical": 1.0,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.25 < 0.5)"
-      ]
-    },
-    {
-      "topical": 0.25,
-      "technical": 0.24,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.25 < 0.5)"
-      ]
-    },
-    {
-      "topical": 0.167,
+      "topical": 0.929,
       "technical": 0.0,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.167 < 0.5)",
         "pas assez de contenu technique (0.0)"
       ]
     },
     {
-      "topical": 0.167,
-      "technical": 0.0,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.167 < 0.5)",
-        "pas assez de contenu technique (0.0)"
-      ]
-    },
-    {
-      "topical": 0.333,
-      "technical": 0.04,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.333 < 0.5)",
-        "pas assez de contenu technique (0.04)"
-      ]
-    },
-    {
-      "topical": 0.5,
+      "topical": 0.857,
       "technical": 0.08,
       "roblox": true,
       "noise": [],
@@ -129,23 +91,54 @@
       ]
     },
     {
-      "topical": 0.5,
-      "technical": 0.36,
-      "roblox": false,
+      "topical": 0.857,
+      "technical": 0.0,
+      "roblox": true,
       "noise": [],
       "reasons": [
-        "aucun lien avec Roblox ou la chaîne Blender"
+        "pas assez de contenu technique (0.0)"
       ]
     },
     {
-      "topical": 0.333,
+      "topical": 0.286,
       "technical": 0.0,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.286 < 0.5)",
+        "pas assez de contenu technique (0.0)"
+      ]
+    },
+    {
+      "topical": 0.214,
+      "technical": 0.04,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.214 < 0.5)",
+        "pas assez de contenu technique (0.04)"
+      ]
+    },
+    {
+      "topical": 0.429,
+      "technical": 0.8,
+      "roblox": true,
+      "noise": [
+        "titre : « looking for »"
+      ],
+      "reasons": [
+        "hors sujet (pertinence 0.429 < 0.5)",
+        "bruit : titre : « looking for »"
+      ]
+    },
+    {
+      "topical": 0.357,
+      "technical": 0.32,
       "roblox": false,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.333 < 0.5)",
-        "aucun lien avec Roblox ou la chaîne Blender",
-        "pas assez de contenu technique (0.0)"
+        "hors sujet (pertinence 0.357 < 0.5)",
+        "aucun lien avec Roblox ou la chaîne Blender"
       ]
     }
   ],
@@ -154,5 +147,5 @@
     "devforum",
     "github"
   ],
-  "finished_utc": "2026-12-06T21:54:16+00:00"
+  "finished_utc": "2026-12-07T03:31:53+00:00"
 }

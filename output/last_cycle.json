@@ -1,60 +1,37 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-06T21:53:36+00:00",
-  "finished": "2026-12-06T21:54:16+00:00",
+  "started": "2026-12-07T03:31:24+00:00",
+  "finished": "2026-12-07T03:31:53+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "MicroProfiler rendering tutorial Roblox Studio implementation compatibility",
+      "query": "MicroProfiler rendering tutorial settings",
       "topic": "performance",
       "depth": 2,
-      "origin": "relance_lacune",
+      "origin": "relance",
       "status": "done",
-      "created": 1,
+      "created": 0,
       "rejected": 3,
-      "duplicates": 5,
-      "fetched": 4,
-      "notes": [
-        {
-          "id": "vdn-98de3364670f",
-          "path": "knowledge/performance/98de3364670f-how-to-fix-issues-with-migrating-from-compatibilit.md",
-          "status": "documente",
-          "topic": "performance",
-          "query": "MicroProfiler rendering tutorial Roblox Studio implementation compatibility",
-          "url": "https://devforum.roblox.com/t/3136894",
-          "missing": []
-        }
-      ],
+      "duplicates": 6,
+      "fetched": 3,
+      "notes": [],
       "followups": []
     },
     {
-      "query": "animation priority blending tutorial step by step implementation tutorial code",
+      "query": "Animation Editor import fbx Roblox Studio implementation compatibility step by step implementation tutorial code",
       "topic": "blender_animation",
       "depth": 2,
       "origin": "relance_lacune",
       "status": "done",
       "created": 0,
-      "rejected": 7,
-      "duplicates": 5,
-      "fetched": 7,
+      "rejected": 0,
+      "duplicates": 9,
+      "fetched": 0,
       "notes": [],
       "followups": []
     },
     {
-      "query": "custom character controller step by step implementation tutorial code Roblox Studio implementation compatibility",
-      "topic": "movement",
-      "depth": 2,
-      "origin": "relance_lacune",
-      "status": "done",
-      "created": 0,
-      "rejected": 7,
-      "duplicates": 3,
-      "fetched": 7,
-      "notes": [],
-      "followups": []
-    },
-    {
-      "query": "normal map baking tutorial step by step implementation tutorial code",
+      "query": "normal map baking tutorial Roblox Studio implementation compatibility",
       "topic": "rendering",
       "depth": 2,
       "origin": "relance_lacune",
@@ -65,11 +42,24 @@
       "fetched": 8,
       "notes": [],
       "followups": []
+    },
+    {
+      "query": "custom character controller settings step by step implementation tutorial code",
+      "topic": "movement",
+      "depth": 2,
+      "origin": "relance_lacune",
+      "status": "done",
+      "created": 0,
+      "rejected": 7,
+      "duplicates": 3,
+      "fetched": 7,
+      "notes": [],
+      "followups": []
     }
   ],
-  "created": 1,
-  "fetched": 26,
-  "rejected": 25,
+  "created": 0,
+  "fetched": 18,
+  "rejected": 18,
   "followups_added": 0,
   "seeded": 0,
   "recovered": 0,
@@ -77,45 +67,45 @@
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 74,
+      "pending": 70,
       "running": 0,
-      "done": 230,
+      "done": 234,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
-      "date": "2026-12-06",
-      "items": 12,
-      "fetch": 82
+      "date": "2026-12-07",
+      "items": 4,
+      "fetch": 18
     },
     "next": [
       {
-        "query": "MicroProfiler rendering tutorial settings",
+        "query": "MicroProfiler rendering step settings",
         "topic": "performance",
         "priority": 7.0,
         "depth": 2,
         "origin": "relance"
       },
       {
-        "query": "Animation Editor import fbx Roblox Studio implementation compatibility step by step implementation tutorial code",
+        "query": "KeyframeSequence settings tutorial",
         "topic": "blender_animation",
         "priority": 7.0,
         "depth": 2,
-        "origin": "relance_lacune"
+        "origin": "relance"
       },
       {
-        "query": "normal map baking tutorial Roblox Studio implementation compatibility",
-        "topic": "rendering",
-        "priority": 7.0,
-        "depth": 2,
-        "origin": "relance_lacune"
-      },
-      {
-        "query": "custom character controller settings step by step implementation tutorial code",
+        "query": "custom character controller settings Roblox Studio implementation compatibility",
         "topic": "movement",
         "priority": 7.0,
         "depth": 2,
         "origin": "relance_lacune"
+      },
+      {
+        "query": "Blender export Roblox tutorial",
+        "topic": "rendering",
+        "priority": 7.0,
+        "depth": 2,
+        "origin": "relance"
       },
       {
         "query": "Workspace StreamingEnabled step by step implementation tutorial code",

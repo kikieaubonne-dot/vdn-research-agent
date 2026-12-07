@@ -133,3 +133,12 @@
 {"utc": "2026-12-06T21:53:53+00:00", "event": "regression", "arm": "devforum:blender_animation:synonyms", "recent_mean": 0.2078, "best_mean": 0.548, "action": "retour à « terms »"}
 {"utc": "2026-12-06T21:53:53+00:00", "event": "regression", "arm": "github:blender_animation:facet", "recent_mean": 0.11, "best_mean": 0.5, "action": "retour à « terms »"}
 {"utc": "2026-12-06T21:54:16+00:00", "event": "regression", "arm": "devforum:rendering:facet", "recent_mean": 0.4448, "best_mean": 0.952, "action": "retour à « terms »"}
+{"utc": "2026-12-07T03:31:29+00:00", "event": "regression", "arm": "roblox_docs:performance:synonyms", "recent_mean": 0.1672, "best_mean": 0.342, "action": "retour à « terms »"}
+{"utc": "2026-12-07T03:31:29+00:00", "event": "regression", "arm": "devforum:performance:synonyms", "recent_mean": 0.2092, "best_mean": 0.4941, "action": "retour à « terms »"}
+{"utc": "2026-12-07T03:31:29+00:00", "event": "regression", "arm": "devforum:performance:facet", "recent_mean": 0.1324, "best_mean": 0.518, "action": "retour à « terms »"}
+{"utc": "2026-12-07T03:31:29+00:00", "event": "regression", "arm": "github:performance:synonyms", "recent_mean": 0.14, "best_mean": 0.2888, "action": "retour à « terms »"}
+{"utc": "2026-12-07T03:31:29+00:00", "event": "regression", "arm": "github:performance:facet", "recent_mean": 0.0429, "best_mean": 0.726, "action": "retour à « terms »"}
+{"utc": "2026-12-07T03:31:30+00:00", "event": "regression", "arm": "roblox_docs:blender_animation:facet", "recent_mean": 0.0124, "best_mean": 0.8392, "action": "retour à « terms »"}
+{"utc": "2026-12-07T03:31:30+00:00", "event": "regression", "arm": "devforum:blender_animation:synonyms", "recent_mean": 0.2078, "best_mean": 0.548, "action": "retour à « terms »"}
+{"utc": "2026-12-07T03:31:30+00:00", "event": "regression", "arm": "github:blender_animation:facet", "recent_mean": 0.11, "best_mean": 0.5, "action": "retour à « terms »"}
+{"utc": "2026-12-07T03:31:42+00:00", "event": "regression", "arm": "devforum:rendering:facet", "recent_mean": 0.4448, "best_mean": 0.952, "action": "retour à « terms »"}
