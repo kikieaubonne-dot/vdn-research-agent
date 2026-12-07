@@ -1,11 +1,11 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-07T03:31:24+00:00",
-  "finished": "2026-12-07T03:31:53+00:00",
+  "started": "2026-12-07T15:25:40+00:00",
+  "finished": "2026-12-07T15:26:14+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "MicroProfiler rendering tutorial settings",
+      "query": "MicroProfiler rendering step settings",
       "topic": "performance",
       "depth": 2,
       "origin": "relance",
@@ -18,21 +18,21 @@
       "followups": []
     },
     {
-      "query": "Animation Editor import fbx Roblox Studio implementation compatibility step by step implementation tutorial code",
+      "query": "KeyframeSequence settings tutorial",
       "topic": "blender_animation",
       "depth": 2,
-      "origin": "relance_lacune",
+      "origin": "relance",
       "status": "done",
       "created": 0,
-      "rejected": 0,
-      "duplicates": 9,
-      "fetched": 0,
+      "rejected": 2,
+      "duplicates": 6,
+      "fetched": 2,
       "notes": [],
       "followups": []
     },
     {
-      "query": "normal map baking tutorial Roblox Studio implementation compatibility",
-      "topic": "rendering",
+      "query": "custom character controller settings Roblox Studio implementation compatibility",
+      "topic": "movement",
       "depth": 2,
       "origin": "relance_lacune",
       "status": "done",
@@ -44,22 +44,59 @@
       "followups": []
     },
     {
-      "query": "custom character controller settings step by step implementation tutorial code",
-      "topic": "movement",
+      "query": "Blender export Roblox tutorial",
+      "topic": "rendering",
       "depth": 2,
-      "origin": "relance_lacune",
+      "origin": "relance",
       "status": "done",
-      "created": 0,
-      "rejected": 7,
-      "duplicates": 3,
-      "fetched": 7,
-      "notes": [],
+      "created": 3,
+      "rejected": 3,
+      "duplicates": 6,
+      "fetched": 6,
+      "notes": [
+        {
+          "id": "vdn-bfab5ee638aa",
+          "path": "knowledge/rendering/bfab5ee638aa-export.md",
+          "status": "documente",
+          "topic": "rendering",
+          "query": "Blender export Roblox tutorial",
+          "url": "https://create.roblox.com/docs/art/accessories/creating/exporting",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee"
+          ]
+        },
+        {
+          "id": "vdn-eda0b1ec5e67",
+          "path": "knowledge/rendering/eda0b1ec5e67-maxxxel-maxxxel-github-io-official-documentation-f.md",
+          "status": "candidat",
+          "topic": "rendering",
+          "query": "Blender export Roblox tutorial",
+          "url": "https://github.com/maxxxel/maxxxel.github.io",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee"
+          ]
+        },
+        {
+          "id": "vdn-f5cfc975abd4",
+          "path": "knowledge/rendering/f5cfc975abd4-easyjungleoy-mixamo-godot-multi-animate-1-blender.md",
+          "status": "candidat",
+          "topic": "rendering",
+          "query": "Blender export Roblox tutorial",
+          "url": "https://github.com/easyjungleoy/mixamo-godot-multi-animate",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee"
+          ]
+        }
+      ],
       "followups": []
     }
   ],
-  "created": 0,
-  "fetched": 18,
-  "rejected": 18,
+  "created": 3,
+  "fetched": 19,
+  "rejected": 16,
   "followups_added": 0,
   "seeded": 0,
   "recovered": 0,
@@ -67,41 +104,34 @@
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 70,
+      "pending": 66,
       "running": 0,
-      "done": 234,
+      "done": 238,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
       "date": "2026-12-07",
-      "items": 4,
-      "fetch": 18
+      "items": 8,
+      "fetch": 37
     },
     "next": [
       {
-        "query": "MicroProfiler rendering step settings",
+        "query": "KeyframeSequence settings step by step implementation tutorial code",
+        "topic": "blender_animation",
+        "priority": 7.0,
+        "depth": 2,
+        "origin": "relance_lacune"
+      },
+      {
+        "query": "draw calls instancing tutorial",
         "topic": "performance",
         "priority": 7.0,
         "depth": 2,
         "origin": "relance"
       },
       {
-        "query": "KeyframeSequence settings tutorial",
-        "topic": "blender_animation",
-        "priority": 7.0,
-        "depth": 2,
-        "origin": "relance"
-      },
-      {
-        "query": "custom character controller settings Roblox Studio implementation compatibility",
-        "topic": "movement",
-        "priority": 7.0,
-        "depth": 2,
-        "origin": "relance_lacune"
-      },
-      {
-        "query": "Blender export Roblox tutorial",
+        "query": "MeshPart settings",
         "topic": "rendering",
         "priority": 7.0,
         "depth": 2,
@@ -113,6 +143,13 @@
         "priority": 7.0,
         "depth": 2,
         "origin": "relance_lacune"
+      },
+      {
+        "query": "Material Neon",
+        "topic": "snow",
+        "priority": 7.0,
+        "depth": 2,
+        "origin": "relance"
       }
     ]
   }

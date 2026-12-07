@@ -1663,6 +1663,18 @@
   "https://devforum.roblox.com/t/3136894": {
    "id": "vdn-98de3364670f",
    "path": "knowledge/performance/98de3364670f-how-to-fix-issues-with-migrating-from-compatibilit.md"
+  },
+  "https://create.roblox.com/docs/art/accessories/creating/exporting": {
+   "id": "vdn-bfab5ee638aa",
+   "path": "knowledge/rendering/bfab5ee638aa-export.md"
+  },
+  "https://github.com/maxxxel/maxxxel.github.io": {
+   "id": "vdn-eda0b1ec5e67",
+   "path": "knowledge/rendering/eda0b1ec5e67-maxxxel-maxxxel-github-io-official-documentation-f.md"
+  },
+  "https://github.com/easyjungleoy/mixamo-godot-multi-animate": {
+   "id": "vdn-f5cfc975abd4",
+   "path": "knowledge/rendering/f5cfc975abd4-easyjungleoy-mixamo-godot-multi-animate-1-blender.md"
   }
  },
  "fingerprints": {
@@ -3536,6 +3548,19 @@
   "b8bfb223209ced3a": "vdn-c88ea4888c1b",
   "26f9bac123f4570c": "vdn-c88ea4888c1b",
   "4a2fff13dc796133": "vdn-616943a44d8b",
-  "2e25e3bf0249b97e": "vdn-616943a44d8b"
+  "2e25e3bf0249b97e": "vdn-616943a44d8b",
+  "ca8da22a07d4f82c": "vdn-264bc9eee597",
+  "eee8e23cfce71146": "vdn-264bc9eee597",
+  "df34bc7f73b4446d": "vdn-8885f75bd48f",
+  "290eb7286afdf88d": "vdn-bfab5ee638aa",
+  "85d83b6b2644589e": "vdn-bfab5ee638aa",
+  "40e8c96c2a275cc7": "vdn-bfab5ee638aa",
+  "1565349f0afa2ebf": "vdn-48d563dd3639",
+  "5abb8cd284aa36d8": "vdn-48d563dd3639",
+  "d1af04bc013637f5": "vdn-48d563dd3639",
+  "9f82dde67a9c32db": "vdn-eda0b1ec5e67",
+  "d8a1ea93f201341b": "vdn-eda0b1ec5e67",
+  "88b8481a5f559205": "vdn-eda0b1ec5e67",
+  "f80aedbbf290405d": "vdn-f5cfc975abd4"
  }
 }
