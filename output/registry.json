@@ -1687,6 +1687,26 @@
   "https://devforum.roblox.com/t/1631206": {
    "id": "vdn-5ce79df09099",
    "path": "knowledge/rendering/5ce79df09099-can-t-change-the-color-of-a-meshpart-even-after-se.md"
+  },
+  "https://devforum.roblox.com/t/43445": {
+   "id": "vdn-c8a62e72f6e2",
+   "path": "knowledge/animation/c8a62e72f6e2-animation-editor-bugs.md"
+  },
+  "https://create.roblox.com/docs/tutorials/use-case-tutorials/modeling/create-neon-signs": {
+   "id": "vdn-d07fa152968c",
+   "path": "knowledge/snow/d07fa152968c-create-neon-signs.md"
+  },
+  "https://devforum.roblox.com/t/38173": {
+   "id": "vdn-cb861e74f456",
+   "path": "knowledge/snow/cb861e74f456-improvements-for-the-neon-material.md"
+  },
+  "https://devforum.roblox.com/t/225342": {
+   "id": "vdn-5bcef5f1ea49",
+   "path": "knowledge/snow/5bcef5f1ea49-uses-of-neon-material.md"
+  },
+  "https://devforum.roblox.com/t/368169": {
+   "id": "vdn-591e8536ef4e",
+   "path": "knowledge/snow/591e8536ef4e-neon-material-visibility.md"
   }
  },
  "fingerprints": {
@@ -3591,6 +3611,26 @@
   "fb7400895ebbbd31": "vdn-5ce79df09099",
   "bfe2786b5f771c5b": "vdn-a09229a3fe91",
   "97a034866724beaf": "vdn-a09229a3fe91",
-  "a493005721354f76": "vdn-a09229a3fe91"
+  "a493005721354f76": "vdn-a09229a3fe91",
+  "2b4a617b3ea9209e": "vdn-224b3f25e074",
+  "d2502a4204608cb2": "vdn-c8a62e72f6e2",
+  "dd7dbfde1112bf20": "vdn-c8a62e72f6e2",
+  "8ec084e1fbc8077c": "vdn-c8a62e72f6e2",
+  "a00d8cde85d8a350": "vdn-c8a62e72f6e2",
+  "75be0d82bd3007db": "vdn-d07fa152968c",
+  "998dd3be75b0840e": "vdn-d07fa152968c",
+  "e66f3ab451924422": "vdn-d07fa152968c",
+  "00d20bd3ba80dd3f": "vdn-d07fa152968c",
+  "b8cd0b0dd9501697": "vdn-d07fa152968c",
+  "9261997034041522": "vdn-d07fa152968c",
+  "661e47034382693a": "vdn-ca1c51174291",
+  "4b0a69e0fd378150": "vdn-ca1c51174291",
+  "8afbd8229a3cd54d": "vdn-ca1c51174291",
+  "b2d8ebc3e4e3605c": "vdn-cb861e74f456",
+  "deb675ee8cb0b513": "vdn-cb861e74f456",
+  "91616cc3aaecce94": "vdn-5bcef5f1ea49",
+  "6a3194e7f60fe6a5": "vdn-5bcef5f1ea49",
+  "93b0de4f4f60c8d0": "vdn-5bcef5f1ea49",
+  "888f1febca38d539": "vdn-591e8536ef4e"
  }
 }

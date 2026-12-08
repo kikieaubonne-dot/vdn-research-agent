@@ -33,7 +33,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/e661209abb7c-issue-with-fbx-animation-import|Issue with FBX Animation Import]] — niv. 2 · conf. faible — « I’m trying to import the following FBX animation into Roblox Studio using the animation editor’s “Import from FBX” feature. »
 - [[animation/4c01cb4a85c6-set-first-person-arms-transparency-back-to-transpa|Set first person arms transparency back to transparent]] — niv. 2 · conf. faible — « bodyPart.LocalTransparencyModifier = bodyPart.Transparency »
 
-## Candidat (58)
+## Candidat (59)
 
 - [[animation/bc5d173890e9-animation-blending-issue|Animation Blending Issue]] — niv. 1 · conf. faible — « You need to change the animation track’s priority via Enum.AnimationPriority »
 - [[animation/49bb7932b65f-animation-events|Animation events]] — niv. 1 · conf. faible — « You can define animation **event markers** across the timeline span and use `Class.AnimationTrack:GetMarkerReachedSignal()|GetMarkerReachedS… »
@@ -57,6 +57,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/0b316a523626-work-with-the-animation-editor|Work with the Animation Editor]] — niv. 1 · conf. faible — « description: "Explains how to work with the Animation Editor to create a custom animation." »
 - [[animation/d4b50b016657-a-animation-event-and-face-editor-tutorial|A Animation Event and Face editor Tutorial]] — niv. 2 · conf. faible — « If you have a model with a live head, you can import the model into Studio, equip face accessories, and create and save animations. »
 - [[animation/cce01531011d-animating-fps-viewmodel-arms|Animating fps viewmodel arms]] — niv. 2 · conf. faible — « I always make every element of my viewmodels anchored and only move the model by :SetPrimaryPartCFrame() and animation utilizing AnimationCo… »
+- [[animation/c8a62e72f6e2-animation-editor-bugs|Animation Editor Bugs]] — niv. 2 · conf. faible — « Reproducing: Create an animation with a keyframe at the start and a different set of rotations/positions at the end. »
 - [[animation/d2d2f8df3bea-animation-editor-messing-up-on-import|Animation Editor messing up on import]] — niv. 2 · conf. faible — « The weird thing is that it plays fine in online mode, but hitting Play in the animator looks different (making me assume the import is faili… »
 - [[animation/f1e4af019b8c-animation-editor-settings-bug|Animation Editor settings bug]] — niv. 2 · conf. faible — « This has been an issue for me for some time now, thinking it was just on my end, but logging into another computer to use the animation edit… »
 - [[animation/053086eb1f54-animator-plus-custom-animator|Animator plus | Custom animator]] — niv. 2 · conf. faible — « local Animator = AnimationModule.new(game.Workspace:WaitForChild("Rig").Humanoid) -- Your rig (you can also use the player) »

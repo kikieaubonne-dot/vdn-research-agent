@@ -1,151 +1,145 @@
 {
-  "started_utc": "2026-12-08T05:03:57+00:00",
+  "started_utc": "2026-12-08T16:45:55+00:00",
   "version": "5.0",
   "queries": 1,
   "trials": 3,
   "returned": 12,
   "fetched": 8,
-  "accepted": 0,
-  "created": 0,
+  "accepted": 4,
+  "created": 4,
   "updated": 0,
-  "duplicates": 4,
-  "rejected": 8,
+  "duplicates": 2,
+  "rejected": 4,
   "errors": [],
   "rejection_reasons": {
-    "hors sujet": 8,
-    "pas assez de contenu technique": 6,
-    "aucun lien avec Roblox ou la chaîne Blender": 1
+    "hors sujet": 3,
+    "pas assez de contenu technique": 3,
+    "aucun lien avec Roblox ou la chaîne Blender": 2
   },
   "trials_detail": [
     {
       "provider": "roblox_docs",
-      "topic": "traversal",
-      "origin": "relance_lacune",
+      "topic": "snow",
+      "origin": "relance",
       "strategy": "terms",
-      "query": "Workspace StreamingEnabled step tutorial",
+      "query": "Material Neon",
       "returned": 4,
-      "accepted": 0,
-      "new": 0,
+      "accepted": 1,
+      "new": 1,
       "updated": 0,
       "duplicates": 2,
-      "offtopic": 2,
+      "offtopic": 1,
       "error": null,
-      "technical_mean": 0.08,
-      "duration_s": 2.19,
-      "reward": 0.0
+      "technical_mean": 0.76,
+      "duration_s": 2.27,
+      "reward": 0.404
     },
     {
       "provider": "devforum",
-      "topic": "traversal",
-      "origin": "relance_lacune",
+      "topic": "snow",
+      "origin": "relance",
       "strategy": "terms",
-      "query": "Workspace StreamingEnabled step tutorial",
+      "query": "Material Neon",
       "returned": 4,
-      "accepted": 0,
-      "new": 0,
+      "accepted": 3,
+      "new": 3,
       "updated": 0,
-      "duplicates": 2,
-      "offtopic": 2,
+      "duplicates": 0,
+      "offtopic": 1,
       "error": null,
-      "technical_mean": 0.06,
-      "duration_s": 2.7,
-      "reward": 0.0
+      "technical_mean": 0.31,
+      "duration_s": 5.89,
+      "reward": 0.524
     },
     {
       "provider": "github",
-      "topic": "traversal",
-      "origin": "relance_lacune",
-      "strategy": "terms",
-      "query": "Workspace StreamingEnabled step tutorial",
+      "topic": "snow",
+      "origin": "relance",
+      "strategy": "facet",
+      "query": "Material Neon bug",
       "returned": 4,
       "accepted": 0,
       "new": 0,
       "updated": 0,
       "duplicates": 0,
-      "offtopic": 4,
+      "offtopic": 2,
       "error": null,
-      "technical_mean": 0.11,
-      "duration_s": 8.39,
+      "technical_mean": 0.0,
+      "duration_s": 5.15,
       "reward": 0.0
     }
   ],
-  "created_notes": [],
+  "created_notes": [
+    {
+      "id": "vdn-d07fa152968c",
+      "path": "knowledge/snow/d07fa152968c-create-neon-signs.md",
+      "status": "documente",
+      "topic": "snow",
+      "query": "Material Neon",
+      "url": "https://create.roblox.com/docs/tutorials/use-case-tutorials/modeling/create-neon-signs"
+    },
+    {
+      "id": "vdn-cb861e74f456",
+      "path": "knowledge/snow/cb861e74f456-improvements-for-the-neon-material.md",
+      "status": "documente",
+      "topic": "snow",
+      "query": "Material Neon",
+      "url": "https://devforum.roblox.com/t/38173"
+    },
+    {
+      "id": "vdn-5bcef5f1ea49",
+      "path": "knowledge/snow/5bcef5f1ea49-uses-of-neon-material.md",
+      "status": "documente",
+      "topic": "snow",
+      "query": "Material Neon",
+      "url": "https://devforum.roblox.com/t/225342"
+    },
+    {
+      "id": "vdn-591e8536ef4e",
+      "path": "knowledge/snow/591e8536ef4e-neon-material-visibility.md",
+      "status": "candidat",
+      "topic": "snow",
+      "query": "Material Neon",
+      "url": "https://devforum.roblox.com/t/368169"
+    }
+  ],
   "rejected_candidates": [
     {
-      "topical": 0.3,
-      "technical": 0.0,
+      "topical": 0.25,
+      "technical": 0.64,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.3 < 0.5)",
-        "pas assez de contenu technique (0.0)"
+        "hors sujet (pertinence 0.25 < 0.5)"
       ]
     },
     {
-      "topical": 0.2,
-      "technical": 0.16,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.2 < 0.5)"
-      ]
-    },
-    {
-      "topical": 0.1,
-      "technical": 0.04,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.1 < 0.5)",
-        "pas assez de contenu technique (0.04)"
-      ]
-    },
-    {
-      "topical": 0.1,
+      "topical": 0.5,
       "technical": 0.08,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.1 < 0.5)",
         "pas assez de contenu technique (0.08)"
       ]
     },
     {
-      "topical": 0.2,
-      "technical": 0.0,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.2 < 0.5)",
-        "pas assez de contenu technique (0.0)"
-      ]
-    },
-    {
-      "topical": 0.3,
-      "technical": 0.44,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.3 < 0.5)"
-      ]
-    },
-    {
-      "topical": 0.3,
-      "technical": 0.0,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.3 < 0.5)",
-        "pas assez de contenu technique (0.0)"
-      ]
-    },
-    {
-      "topical": 0.2,
+      "topical": 0.25,
       "technical": 0.0,
       "roblox": false,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.2 < 0.5)",
+        "hors sujet (pertinence 0.25 < 0.5)",
+        "aucun lien avec Roblox ou la chaîne Blender",
+        "pas assez de contenu technique (0.0)"
+      ]
+    },
+    {
+      "topical": 0.25,
+      "technical": 0.0,
+      "roblox": false,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.25 < 0.5)",
         "aucun lien avec Roblox ou la chaîne Blender",
         "pas assez de contenu technique (0.0)"
       ]
@@ -156,5 +150,5 @@
     "devforum",
     "github"
   ],
-  "finished_utc": "2026-12-08T05:04:10+00:00"
+  "finished_utc": "2026-12-08T16:46:08+00:00"
 }

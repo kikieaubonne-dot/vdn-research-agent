@@ -1,76 +1,112 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-08T05:03:34+00:00",
-  "finished": "2026-12-08T05:04:10+00:00",
+  "started": "2026-12-08T16:45:23+00:00",
+  "finished": "2026-12-08T16:46:09+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "KeyframeSequence settings step by step implementation tutorial code",
-      "topic": "blender_animation",
+      "query": "draw calls instancing settings Roblox Studio implementation compatibility",
+      "topic": "performance",
       "depth": 2,
       "origin": "relance_lacune",
       "status": "done",
       "created": 0,
-      "rejected": 3,
-      "duplicates": 5,
-      "fetched": 3,
+      "rejected": 4,
+      "duplicates": 7,
+      "fetched": 4,
       "notes": [],
       "followups": []
     },
     {
-      "query": "draw calls instancing tutorial",
-      "topic": "performance",
+      "query": "Animation Editor import settings step by step implementation tutorial code",
+      "topic": "blender_animation",
       "depth": 2,
-      "origin": "relance",
+      "origin": "relance_lacune",
       "status": "done",
       "created": 1,
-      "rejected": 2,
-      "duplicates": 3,
-      "fetched": 3,
+      "rejected": 5,
+      "duplicates": 5,
+      "fetched": 6,
       "notes": [
         {
-          "id": "vdn-bead482bd1fb",
-          "path": "knowledge/performance/bead482bd1fb-tutorial-roblox-optimization-guide-memory-draw-cal.md",
-          "status": "documente",
-          "topic": "performance",
-          "query": "draw calls instancing tutorial",
-          "url": "https://devforum.roblox.com/t/3881861",
+          "id": "vdn-c8a62e72f6e2",
+          "path": "knowledge/animation/c8a62e72f6e2-animation-editor-bugs.md",
+          "status": "candidat",
+          "topic": "blender_animation",
+          "query": "Animation Editor import settings step by step implementation tutorial code",
+          "url": "https://devforum.roblox.com/t/43445",
           "missing": [
-            "aucune limite Roblox citee"
+            "aucun parametre chiffre dans la source",
+            "aucune etape exploitable"
           ]
         }
       ],
       "followups": []
     },
     {
-      "query": "MeshPart settings",
-      "topic": "rendering",
+      "query": "Workspace StreamingEnabled tutorial",
+      "topic": "traversal",
       "depth": 2,
       "origin": "relance",
       "status": "done",
-      "created": 2,
-      "rejected": 3,
-      "duplicates": 3,
-      "fetched": 5,
+      "created": 0,
+      "rejected": 7,
+      "duplicates": 5,
+      "fetched": 7,
+      "notes": [],
+      "followups": []
+    },
+    {
+      "query": "Material Neon",
+      "topic": "snow",
+      "depth": 2,
+      "origin": "relance",
+      "status": "done",
+      "created": 4,
+      "rejected": 4,
+      "duplicates": 2,
+      "fetched": 8,
       "notes": [
         {
-          "id": "vdn-a3308ff65eba",
-          "path": "knowledge/rendering/a3308ff65eba-add-a-setting-property-to-update-meshpart-s-uv.md",
+          "id": "vdn-d07fa152968c",
+          "path": "knowledge/snow/d07fa152968c-create-neon-signs.md",
           "status": "documente",
-          "topic": "rendering",
-          "query": "MeshPart settings",
-          "url": "https://devforum.roblox.com/t/3784848",
+          "topic": "snow",
+          "query": "Material Neon",
+          "url": "https://create.roblox.com/docs/tutorials/use-case-tutorials/modeling/create-neon-signs",
           "missing": [
             "aucun parametre chiffre dans la source"
           ]
         },
         {
-          "id": "vdn-5ce79df09099",
-          "path": "knowledge/rendering/5ce79df09099-can-t-change-the-color-of-a-meshpart-even-after-se.md",
+          "id": "vdn-cb861e74f456",
+          "path": "knowledge/snow/cb861e74f456-improvements-for-the-neon-material.md",
+          "status": "documente",
+          "topic": "snow",
+          "query": "Material Neon",
+          "url": "https://devforum.roblox.com/t/38173",
+          "missing": [
+            "aucun parametre chiffre dans la source"
+          ]
+        },
+        {
+          "id": "vdn-5bcef5f1ea49",
+          "path": "knowledge/snow/5bcef5f1ea49-uses-of-neon-material.md",
+          "status": "documente",
+          "topic": "snow",
+          "query": "Material Neon",
+          "url": "https://devforum.roblox.com/t/225342",
+          "missing": [
+            "aucun parametre chiffre dans la source"
+          ]
+        },
+        {
+          "id": "vdn-591e8536ef4e",
+          "path": "knowledge/snow/591e8536ef4e-neon-material-visibility.md",
           "status": "candidat",
-          "topic": "rendering",
-          "query": "MeshPart settings",
-          "url": "https://devforum.roblox.com/t/1631206",
+          "topic": "snow",
+          "query": "Material Neon",
+          "url": "https://devforum.roblox.com/t/368169",
           "missing": [
             "aucun parametre chiffre dans la source",
             "aucune limite Roblox citee"
@@ -78,24 +114,11 @@
         }
       ],
       "followups": []
-    },
-    {
-      "query": "Workspace StreamingEnabled step by step implementation tutorial code",
-      "topic": "traversal",
-      "depth": 2,
-      "origin": "relance_lacune",
-      "status": "done",
-      "created": 0,
-      "rejected": 8,
-      "duplicates": 4,
-      "fetched": 8,
-      "notes": [],
-      "followups": []
     }
   ],
-  "created": 3,
-  "fetched": 19,
-  "rejected": 16,
+  "created": 5,
+  "fetched": 25,
+  "rejected": 20,
   "followups_added": 0,
   "seeded": 0,
   "recovered": 0,
@@ -103,49 +126,49 @@
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 62,
+      "pending": 58,
       "running": 0,
-      "done": 242,
+      "done": 246,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
       "date": "2026-12-08",
-      "items": 4,
-      "fetch": 19
+      "items": 8,
+      "fetch": 44
     },
     "next": [
       {
-        "query": "draw calls instancing settings Roblox Studio implementation compatibility",
-        "topic": "performance",
-        "priority": 7.0,
-        "depth": 2,
-        "origin": "relance_lacune"
-      },
-      {
-        "query": "Animation Editor import settings step by step implementation tutorial code",
+        "query": "Animation Editor import settings Roblox Studio implementation compatibility",
         "topic": "blender_animation",
         "priority": 7.0,
         "depth": 2,
         "origin": "relance_lacune"
       },
       {
-        "query": "Workspace StreamingEnabled tutorial",
-        "topic": "traversal",
-        "priority": 7.0,
-        "depth": 2,
-        "origin": "relance"
-      },
-      {
-        "query": "Material Neon",
-        "topic": "snow",
-        "priority": 7.0,
-        "depth": 2,
-        "origin": "relance"
-      },
-      {
         "query": "MeshPart limitations",
         "topic": "rendering",
+        "priority": 7.0,
+        "depth": 2,
+        "origin": "relance"
+      },
+      {
+        "query": "terrain decoration grass settings step by step implementation tutorial code",
+        "topic": "terrain",
+        "priority": 7.0,
+        "depth": 2,
+        "origin": "relance_lacune"
+      },
+      {
+        "query": "instance streaming level tutorial step by step implementation tutorial code",
+        "topic": "performance",
+        "priority": 7.0,
+        "depth": 2,
+        "origin": "relance_lacune"
+      },
+      {
+        "query": "Model LevelOfDetail tutorial",
+        "topic": "traversal",
         "priority": 7.0,
         "depth": 2,
         "origin": "relance"
