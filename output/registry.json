@@ -1675,6 +1675,18 @@
   "https://github.com/easyjungleoy/mixamo-godot-multi-animate": {
    "id": "vdn-f5cfc975abd4",
    "path": "knowledge/rendering/f5cfc975abd4-easyjungleoy-mixamo-godot-multi-animate-1-blender.md"
+  },
+  "https://devforum.roblox.com/t/3881861": {
+   "id": "vdn-bead482bd1fb",
+   "path": "knowledge/performance/bead482bd1fb-tutorial-roblox-optimization-guide-memory-draw-cal.md"
+  },
+  "https://devforum.roblox.com/t/3784848": {
+   "id": "vdn-a3308ff65eba",
+   "path": "knowledge/rendering/a3308ff65eba-add-a-setting-property-to-update-meshpart-s-uv.md"
+  },
+  "https://devforum.roblox.com/t/1631206": {
+   "id": "vdn-5ce79df09099",
+   "path": "knowledge/rendering/5ce79df09099-can-t-change-the-color-of-a-meshpart-even-after-se.md"
   }
  },
  "fingerprints": {
@@ -3561,6 +3573,24 @@
   "9f82dde67a9c32db": "vdn-eda0b1ec5e67",
   "d8a1ea93f201341b": "vdn-eda0b1ec5e67",
   "88b8481a5f559205": "vdn-eda0b1ec5e67",
-  "f80aedbbf290405d": "vdn-f5cfc975abd4"
+  "f80aedbbf290405d": "vdn-f5cfc975abd4",
+  "ae9d2f9d37fe832e": "vdn-bead482bd1fb",
+  "d8cebd8cc0eb7459": "vdn-bead482bd1fb",
+  "29fab3f3b59cd887": "vdn-bead482bd1fb",
+  "e614377dd41e60d4": "vdn-bead482bd1fb",
+  "5a5f5303482f3107": "vdn-dd762edeb3a1",
+  "d9dd6f37f594cf8f": "vdn-dd762edeb3a1",
+  "3152b2cb4fbf4ff7": "vdn-dd762edeb3a1",
+  "a27d326ad1d735c6": "vdn-a3308ff65eba",
+  "ad4a45a5748ade24": "vdn-a3308ff65eba",
+  "3b2c46478521ebd0": "vdn-a3308ff65eba",
+  "19eaafb2523e7f69": "vdn-a3308ff65eba",
+  "b57764f6b28bf2fc": "vdn-a3308ff65eba",
+  "68c6bf2dc3267613": "vdn-a3308ff65eba",
+  "94002731ce342dcf": "vdn-a3308ff65eba",
+  "fb7400895ebbbd31": "vdn-5ce79df09099",
+  "bfe2786b5f771c5b": "vdn-a09229a3fe91",
+  "97a034866724beaf": "vdn-a09229a3fe91",
+  "a493005721354f76": "vdn-a09229a3fe91"
  }
 }

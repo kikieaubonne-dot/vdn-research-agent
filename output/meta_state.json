@@ -400,16 +400,17 @@
         "returned": 0
       },
       "terms": {
-        "n": 1,
+        "n": 2,
         "reward": 0.0,
-        "returned": 4,
+        "returned": 8,
         "accepted": 0,
         "new": 0,
-        "offtopic": 3,
-        "duplicates": 1,
+        "offtopic": 5,
+        "duplicates": 3,
         "errors": 0,
         "empty": 0,
         "recent": [
+          0.0,
           0.0
         ],
         "best_mean": 0.0
@@ -459,16 +460,17 @@
         "returned": 3
       },
       "terms": {
-        "n": 1,
+        "n": 2,
         "reward": 0.0,
-        "returned": 4,
+        "returned": 8,
         "accepted": 0,
         "new": 0,
-        "offtopic": 2,
+        "offtopic": 6,
         "duplicates": 0,
         "errors": 0,
         "empty": 0,
         "recent": [
+          0.0,
           0.0
         ],
         "best_mean": 0.0
@@ -1216,13 +1218,13 @@
     },
     "roblox_docs:rendering": {
       "terms": {
-        "n": 5,
+        "n": 6,
         "reward": 0.2152,
-        "returned": 20,
+        "returned": 24,
         "accepted": 1,
         "new": 1,
-        "offtopic": 6,
-        "duplicates": 9,
+        "offtopic": 7,
+        "duplicates": 12,
         "errors": 0,
         "empty": 0,
         "recent": [
@@ -1230,6 +1232,7 @@
           0.0,
           0.0,
           0.2152,
+          0.0,
           0.0
         ],
         "best_mean": 0.0538
@@ -1281,12 +1284,12 @@
     },
     "devforum:rendering": {
       "terms": {
-        "n": 7,
-        "reward": 0.652,
-        "returned": 28,
-        "accepted": 3,
-        "new": 3,
-        "offtopic": 7,
+        "n": 8,
+        "reward": 0.98,
+        "returned": 32,
+        "accepted": 5,
+        "new": 5,
+        "offtopic": 9,
         "duplicates": 14,
         "errors": 0,
         "empty": 0,
@@ -1297,7 +1300,8 @@
           0.632,
           0.0,
           0.0,
-          0.0
+          0.0,
+          0.328
         ],
         "best_mean": 0.163
       },
@@ -1346,7 +1350,7 @@
     },
     "github:rendering": {
       "terms": {
-        "n": 5,
+        "n": 6,
         "reward": 0.55,
         "returned": 12,
         "accepted": 1,
@@ -1354,10 +1358,11 @@
         "offtopic": 3,
         "duplicates": 0,
         "errors": 0,
-        "empty": 2,
+        "empty": 3,
         "recent": [
           0.0,
           0.55,
+          0.0,
           0.0,
           0.0,
           0.0
@@ -1451,7 +1456,7 @@
         "best_mean": 0.342
       },
       "facet": {
-        "n": 7,
+        "n": 8,
         "reward": 0.424,
         "returned": 28,
         "accepted": 1,
@@ -1459,7 +1464,7 @@
         "offtopic": 10,
         "duplicates": 17,
         "errors": 0,
-        "empty": 0,
+        "empty": 1,
         "recent": [
           0.0,
           0.062,
@@ -1467,6 +1472,7 @@
           0.0,
           0.0,
           0.062,
+          0.0,
           0.0
         ],
         "best_mean": 0.12066666666666666
@@ -1474,24 +1480,24 @@
     },
     "devforum:performance": {
       "terms": {
-        "n": 11,
-        "reward": 2.12,
-        "returned": 44,
-        "accepted": 10,
-        "new": 10,
+        "n": 12,
+        "reward": 2.59,
+        "returned": 48,
+        "accepted": 11,
+        "new": 11,
         "offtopic": 14,
-        "duplicates": 16,
+        "duplicates": 19,
         "errors": 0,
         "empty": 0,
         "recent": [
-          0.544,
           0.0,
           0.328,
           0.11,
           0.11,
           0.284,
           0.0,
-          0.0
+          0.0,
+          0.47
         ],
         "best_mean": 0.322
       },
@@ -1542,12 +1548,12 @@
     },
     "github:performance": {
       "terms": {
-        "n": 11,
-        "reward": 0.096,
-        "returned": 23,
+        "n": 12,
+        "reward": 0.14400000000000002,
+        "returned": 25,
         "accepted": 1,
         "new": 1,
-        "offtopic": 18,
+        "offtopic": 20,
         "duplicates": 4,
         "errors": 0,
         "empty": 2,
@@ -1559,7 +1565,7 @@
           0.0,
           0.0,
           0.0,
-          0.0
+          0.048
         ],
         "best_mean": 0.048
       },
@@ -1977,16 +1983,17 @@
     },
     "roblox_docs:traversal": {
       "terms": {
-        "n": 1,
+        "n": 2,
         "reward": 0.0,
-        "returned": 4,
+        "returned": 8,
         "accepted": 0,
         "new": 0,
-        "offtopic": 3,
-        "duplicates": 1,
+        "offtopic": 5,
+        "duplicates": 3,
         "errors": 0,
         "empty": 0,
         "recent": [
+          0.0,
           0.0
         ],
         "best_mean": 0.0
@@ -2024,18 +2031,18 @@
     },
     "roblox_docs:blender_animation": {
       "terms": {
-        "n": 17,
+        "n": 18,
         "reward": 4.0548,
-        "returned": 68,
+        "returned": 72,
         "accepted": 16,
         "new": 16,
-        "offtopic": 9,
-        "duplicates": 43,
+        "offtopic": 10,
+        "duplicates": 46,
         "errors": 0,
         "empty": 0,
         "recent": [
-          0.188,
           0.7008,
+          0.0,
           0.0,
           0.0,
           0.0,
@@ -2088,18 +2095,18 @@
     },
     "devforum:blender_animation": {
       "terms": {
-        "n": 12,
+        "n": 13,
         "reward": 2.8428,
-        "returned": 48,
+        "returned": 52,
         "accepted": 14,
         "new": 14,
-        "offtopic": 15,
-        "duplicates": 19,
+        "offtopic": 17,
+        "duplicates": 21,
         "errors": 0,
         "empty": 0,
         "recent": [
-          0.1408,
           0.342,
+          0.0,
           0.0,
           0.0,
           0.0,
@@ -2177,7 +2184,7 @@
         "best_mean": 0.294
       },
       "synonyms": {
-        "n": 10,
+        "n": 11,
         "reward": 0.444,
         "returned": 26,
         "accepted": 2,
@@ -2185,14 +2192,14 @@
         "offtopic": 16,
         "duplicates": 1,
         "errors": 0,
-        "empty": 2,
+        "empty": 3,
         "recent": [
-          0.0,
           0.0,
           0.0,
           0.014,
           0.064,
           0.208,
+          0.0,
           0.0,
           0.0
         ],

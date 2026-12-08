@@ -2,7 +2,7 @@
 
 Classement : statut, puis confiance, puis niveau de la source (1 = doc officielle). Les fiches rejetées sont en bas, gardées pour l'historique.
 
-## Documenté (21)
+## Documenté (22)
 
 - [[performance/5de819baa888-data-model|Data model]] — niv. 1 · conf. moyenne — « While you can theoretically create a fully functional Roblox game using just simple parts, you'll most likely import [meshes](/docs/en-us/pa… »
 - [[performance/48fdb5967f18-improvements-to-model-level-of-detail-lod|Improvements to Model Level Of Detail (LOD)]] — niv. 1 · conf. moyenne — « Check StreamingEnabled under Workspace Property->Streaming »
@@ -25,6 +25,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[performance/9da37f93da9f-vertex-painting-and-rendering-in-blender-tutorial|Vertex Painting and Rendering in Blender - Tutorial]] — niv. 2 · conf. faible — « - Vertex Paint - What is it for and why do you use it? »
 - [[performance/d261dc0cba32-what-is-a-good-triangle-count-for-a-mesh|What is a good triangle count for a mesh?]] — niv. 2 · conf. faible — « CSG parts are now limited to 5k triangles (instead of the old limit of 3k). »
 - [[performance/fc8ba15fa1f6-why-does-the-same-mesh-use-more-than-1-draw-call-w|Why does the same mesh use more than 1 draw call when duped a lot?]] — niv. 2 · conf. faible — « When set to Vulkan, on the 74 instances i had 2 draw calls, on 147 i had 3, on 220 4, thats new draw call each 73 instances. »
+- [[performance/bead482bd1fb-tutorial-roblox-optimization-guide-memory-draw-cal|[Tutorial] Roblox Optimization Guide - Memory, Draw Calls, and Network Tips]] — niv. 2 · conf. faible — « Basically, if you go to Studio settings and enable “Collision Fidelity” under Physics Simulation, you’ll see your entire map light up in dif… »
 
 ## Candidat (28)
 

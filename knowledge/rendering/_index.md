@@ -2,7 +2,7 @@
 
 Classement : statut, puis confiance, puis niveau de la source (1 = doc officielle). Les fiches rejetées sont en bas, gardées pour l'historique.
 
-## Documenté (26)
+## Documenté (27)
 
 - [[rendering/edbf244790f4-class-meshpart|Class: MeshPart]] — niv. 1 · conf. moyenne — « This property determines whether to render both faces of polygons in the »
 - [[rendering/bfab5ee638aa-export|Export]] — niv. 1 · conf. moyenne — « description: "Use Blender's FBX export with specific settings when exporting a clothing asset." »
@@ -17,6 +17,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[rendering/96452caa5ebb-pbr-textures-optional|PBR textures (optional)]] — niv. 1 · conf. faible — « Physically-based rendering (PBR) textures use multiple texture maps to define how a surface reacts under different lighting and environmenta… »
 - [[rendering/2286d543e24d-texture-is-low-resolution|Texture is low resolution]] — niv. 1 · conf. faible — « I baked a few materials into one texture but because roblox only allows 1024x1024 its very pixelated can i fix this somehow or will i have t… »
 - [[rendering/0501fb41e792-fbx-export|.FBX Export]] — niv. 2 · conf. faible — « I think having an FBX Export option would be nice. »
+- [[rendering/a3308ff65eba-add-a-setting-property-to-update-meshpart-s-uv|Add a setting property to update meshpart's uv]] — niv. 2 · conf. faible — « Hello I’m Ryxku, I would like to suggest a setting findable in the MeshPart/SpecialMesh property which let users fix a mesh uv without reimp… »
 - [[rendering/89a349a71adf-any-way-to-export-rig-as-fbx-to-be-animated-in-ble|Any way to export rig as FBX to be animated in blender?]] — niv. 2 · conf. faible — « Roblox for some weird reason does not have support to directly export a model as an FBX. »
 - [[rendering/5bc56469e395-baking-high-poly-features-into-normal-map-blender|Baking High-poly features into normal map [Blender]]] — niv. 2 · conf. faible — « So the low-poly should look like the second image of the Part 2, but you add a bevel modifier with only 1 segment cause tecnically an edge i… »
 - [[rendering/564f653d5fbf-error-when-exporting-as-fbx-from-blender|Error When Exporting as fbx from Blender]] — niv. 2 · conf. faible — « I’m getting an error every time I try to export some meshes from Blender. »
@@ -31,10 +32,11 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[rendering/b67efd4fc571-renderfidelity-update-for-meshparts-broke-obj-expo|RenderFidelity update for Meshparts broke .obj export]] — niv. 2 · conf. faible — « How do you export an obj file, by right-click on meshPart and choosing “Export Selection…”? »
 - [[rendering/b448eeefc60c-substance-painter-to-studio-tutorial-surfaceappear|Substance Painter to Studio Tutorial | SurfaceAppearance PBR]] — niv. 2 · conf. faible — « We’ll cover exporting from Substance Painter to Blender, applying textures to your mesh there and then exporting the mesh as an .FBX for use… »
 
-## Candidat (20)
+## Candidat (21)
 
 - [[rendering/5bc3a24df7c6-align-editableimage-size-limit-with-the-new-high-t|Align EditableImage Size Limit with the new High Texture Resolution update]] — niv. 2 · conf. faible — « I feel like it is much needed for EditableImages to have a higher Size limit, especially after the High Texture Resolution update for access… »
 - [[rendering/b6d15099418e-best-albedo-for-pbr-surfaceappearance|Best albedo for PBR surfaceAppearance]] — niv. 2 · conf. faible — « This is technically correct - the texture is meant to be uniform color, with only normals, metallic, and roughness being differentiated. »
+- [[rendering/5ce79df09099-can-t-change-the-color-of-a-meshpart-even-after-se|Can't change the color of a MeshPart even after setting its TextureID to 0]] — niv. 2 · conf. faible — « Im trying to change some unions into meshes for performance reasons, but I cant color the meshparts even after setting the texture id to 0 »
 - [[rendering/d03d2ba87091-editableimage-higher-resolution-and-memory-limit|EditableImage higher resolution and memory limit]] — niv. 2 · conf. faible — « Having 4096x4096 resolution and a 128MB limit should be the minimum, but I would be fine seeing any higher resolution/memory limits being ad… »
 - [[rendering/ad23edd62d3f-pbr-textures-help|PBR Textures Help]] — niv. 2 · conf. faible — « Only the diffuse image (in this case the albedoI think) goes into colormap, normal into normalmap and roughness into the roughness map. »
 - [[rendering/e13472f38b81-possible-to-animate-pbr-surfaceappearance-textures|Possible to animate PBR (SurfaceAppearance) textures?]] — niv. 2 · conf. faible — « If I wanted to create an animated weapon camo, but my meshes use PBR textures, is this possible to achieve in Roblox? »

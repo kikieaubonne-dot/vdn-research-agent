@@ -1,96 +1,95 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-07T15:25:40+00:00",
-  "finished": "2026-12-07T15:26:14+00:00",
+  "started": "2026-12-08T05:03:34+00:00",
+  "finished": "2026-12-08T05:04:10+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "MicroProfiler rendering step settings",
-      "topic": "performance",
+      "query": "KeyframeSequence settings step by step implementation tutorial code",
+      "topic": "blender_animation",
       "depth": 2,
-      "origin": "relance",
+      "origin": "relance_lacune",
       "status": "done",
       "created": 0,
       "rejected": 3,
-      "duplicates": 6,
+      "duplicates": 5,
       "fetched": 3,
       "notes": [],
       "followups": []
     },
     {
-      "query": "KeyframeSequence settings tutorial",
-      "topic": "blender_animation",
+      "query": "draw calls instancing tutorial",
+      "topic": "performance",
       "depth": 2,
       "origin": "relance",
       "status": "done",
-      "created": 0,
+      "created": 1,
       "rejected": 2,
-      "duplicates": 6,
-      "fetched": 2,
-      "notes": [],
-      "followups": []
-    },
-    {
-      "query": "custom character controller settings Roblox Studio implementation compatibility",
-      "topic": "movement",
-      "depth": 2,
-      "origin": "relance_lacune",
-      "status": "done",
-      "created": 0,
-      "rejected": 8,
       "duplicates": 3,
-      "fetched": 8,
-      "notes": [],
+      "fetched": 3,
+      "notes": [
+        {
+          "id": "vdn-bead482bd1fb",
+          "path": "knowledge/performance/bead482bd1fb-tutorial-roblox-optimization-guide-memory-draw-cal.md",
+          "status": "documente",
+          "topic": "performance",
+          "query": "draw calls instancing tutorial",
+          "url": "https://devforum.roblox.com/t/3881861",
+          "missing": [
+            "aucune limite Roblox citee"
+          ]
+        }
+      ],
       "followups": []
     },
     {
-      "query": "Blender export Roblox tutorial",
+      "query": "MeshPart settings",
       "topic": "rendering",
       "depth": 2,
       "origin": "relance",
       "status": "done",
-      "created": 3,
+      "created": 2,
       "rejected": 3,
-      "duplicates": 6,
-      "fetched": 6,
+      "duplicates": 3,
+      "fetched": 5,
       "notes": [
         {
-          "id": "vdn-bfab5ee638aa",
-          "path": "knowledge/rendering/bfab5ee638aa-export.md",
+          "id": "vdn-a3308ff65eba",
+          "path": "knowledge/rendering/a3308ff65eba-add-a-setting-property-to-update-meshpart-s-uv.md",
           "status": "documente",
           "topic": "rendering",
-          "query": "Blender export Roblox tutorial",
-          "url": "https://create.roblox.com/docs/art/accessories/creating/exporting",
+          "query": "MeshPart settings",
+          "url": "https://devforum.roblox.com/t/3784848",
           "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee"
+            "aucun parametre chiffre dans la source"
           ]
         },
         {
-          "id": "vdn-eda0b1ec5e67",
-          "path": "knowledge/rendering/eda0b1ec5e67-maxxxel-maxxxel-github-io-official-documentation-f.md",
+          "id": "vdn-5ce79df09099",
+          "path": "knowledge/rendering/5ce79df09099-can-t-change-the-color-of-a-meshpart-even-after-se.md",
           "status": "candidat",
           "topic": "rendering",
-          "query": "Blender export Roblox tutorial",
-          "url": "https://github.com/maxxxel/maxxxel.github.io",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee"
-          ]
-        },
-        {
-          "id": "vdn-f5cfc975abd4",
-          "path": "knowledge/rendering/f5cfc975abd4-easyjungleoy-mixamo-godot-multi-animate-1-blender.md",
-          "status": "candidat",
-          "topic": "rendering",
-          "query": "Blender export Roblox tutorial",
-          "url": "https://github.com/easyjungleoy/mixamo-godot-multi-animate",
+          "query": "MeshPart settings",
+          "url": "https://devforum.roblox.com/t/1631206",
           "missing": [
             "aucun parametre chiffre dans la source",
             "aucune limite Roblox citee"
           ]
         }
       ],
+      "followups": []
+    },
+    {
+      "query": "Workspace StreamingEnabled step by step implementation tutorial code",
+      "topic": "traversal",
+      "depth": 2,
+      "origin": "relance_lacune",
+      "status": "done",
+      "created": 0,
+      "rejected": 8,
+      "duplicates": 4,
+      "fetched": 8,
+      "notes": [],
       "followups": []
     }
   ],
@@ -104,49 +103,49 @@
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 66,
+      "pending": 62,
       "running": 0,
-      "done": 238,
+      "done": 242,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
-      "date": "2026-12-07",
-      "items": 8,
-      "fetch": 37
+      "date": "2026-12-08",
+      "items": 4,
+      "fetch": 19
     },
     "next": [
       {
-        "query": "KeyframeSequence settings step by step implementation tutorial code",
+        "query": "draw calls instancing settings Roblox Studio implementation compatibility",
+        "topic": "performance",
+        "priority": 7.0,
+        "depth": 2,
+        "origin": "relance_lacune"
+      },
+      {
+        "query": "Animation Editor import settings step by step implementation tutorial code",
         "topic": "blender_animation",
         "priority": 7.0,
         "depth": 2,
         "origin": "relance_lacune"
       },
       {
-        "query": "draw calls instancing tutorial",
-        "topic": "performance",
-        "priority": 7.0,
-        "depth": 2,
-        "origin": "relance"
-      },
-      {
-        "query": "MeshPart settings",
-        "topic": "rendering",
-        "priority": 7.0,
-        "depth": 2,
-        "origin": "relance"
-      },
-      {
-        "query": "Workspace StreamingEnabled step by step implementation tutorial code",
+        "query": "Workspace StreamingEnabled tutorial",
         "topic": "traversal",
         "priority": 7.0,
         "depth": 2,
-        "origin": "relance_lacune"
+        "origin": "relance"
       },
       {
         "query": "Material Neon",
         "topic": "snow",
+        "priority": 7.0,
+        "depth": 2,
+        "origin": "relance"
+      },
+      {
+        "query": "MeshPart limitations",
+        "topic": "rendering",
         "priority": 7.0,
         "depth": 2,
         "origin": "relance"

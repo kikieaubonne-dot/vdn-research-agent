@@ -1,46 +1,28 @@
 {
-  "started_utc": "2026-12-07T15:26:03+00:00",
+  "started_utc": "2026-12-08T05:03:57+00:00",
   "version": "5.0",
   "queries": 1,
   "trials": 3,
   "returned": 12,
-  "fetched": 6,
-  "accepted": 3,
-  "created": 3,
+  "fetched": 8,
+  "accepted": 0,
+  "created": 0,
   "updated": 0,
-  "duplicates": 6,
-  "rejected": 3,
+  "duplicates": 4,
+  "rejected": 8,
   "errors": [],
   "rejection_reasons": {
-    "hors sujet": 1,
-    "pas assez de contenu technique": 1,
-    "bruit : début du texte : « looking for »": 1,
-    "bruit : titre : « prompts »": 1
+    "hors sujet": 8,
+    "pas assez de contenu technique": 6,
+    "aucun lien avec Roblox ou la chaîne Blender": 1
   },
   "trials_detail": [
     {
       "provider": "roblox_docs",
-      "topic": "rendering",
-      "origin": "relance",
-      "strategy": "facet",
-      "query": "Blender export tutorial performance",
-      "returned": 4,
-      "accepted": 1,
-      "new": 1,
-      "updated": 0,
-      "duplicates": 3,
-      "offtopic": 0,
-      "error": null,
-      "technical_mean": 1.0,
-      "duration_s": 1.18,
-      "reward": 0.55
-    },
-    {
-      "provider": "devforum",
-      "topic": "rendering",
-      "origin": "relance",
-      "strategy": "synonyms",
-      "query": "Blender export tutorial",
+      "topic": "traversal",
+      "origin": "relance_lacune",
+      "strategy": "terms",
+      "query": "Workspace StreamingEnabled step tutorial",
       "returned": 4,
       "accepted": 0,
       "new": 0,
@@ -48,85 +30,124 @@
       "duplicates": 2,
       "offtopic": 2,
       "error": null,
-      "technical_mean": 0.24,
-      "duration_s": 2.83,
+      "technical_mean": 0.08,
+      "duration_s": 2.19,
+      "reward": 0.0
+    },
+    {
+      "provider": "devforum",
+      "topic": "traversal",
+      "origin": "relance_lacune",
+      "strategy": "terms",
+      "query": "Workspace StreamingEnabled step tutorial",
+      "returned": 4,
+      "accepted": 0,
+      "new": 0,
+      "updated": 0,
+      "duplicates": 2,
+      "offtopic": 2,
+      "error": null,
+      "technical_mean": 0.06,
+      "duration_s": 2.7,
       "reward": 0.0
     },
     {
       "provider": "github",
-      "topic": "rendering",
-      "origin": "relance",
-      "strategy": "synonyms",
-      "query": "Blender export tutorial",
+      "topic": "traversal",
+      "origin": "relance_lacune",
+      "strategy": "terms",
+      "query": "Workspace StreamingEnabled step tutorial",
       "returned": 4,
-      "accepted": 2,
-      "new": 2,
+      "accepted": 0,
+      "new": 0,
       "updated": 0,
-      "duplicates": 1,
-      "offtopic": 1,
+      "duplicates": 0,
+      "offtopic": 4,
       "error": null,
-      "technical_mean": 0.387,
-      "duration_s": 6.43,
-      "reward": 0.4048
+      "technical_mean": 0.11,
+      "duration_s": 8.39,
+      "reward": 0.0
     }
   ],
-  "created_notes": [
-    {
-      "id": "vdn-bfab5ee638aa",
-      "path": "knowledge/rendering/bfab5ee638aa-export.md",
-      "status": "documente",
-      "topic": "rendering",
-      "query": "Blender export Roblox tutorial",
-      "url": "https://create.roblox.com/docs/art/accessories/creating/exporting"
-    },
-    {
-      "id": "vdn-eda0b1ec5e67",
-      "path": "knowledge/rendering/eda0b1ec5e67-maxxxel-maxxxel-github-io-official-documentation-f.md",
-      "status": "candidat",
-      "topic": "rendering",
-      "query": "Blender export Roblox tutorial",
-      "url": "https://github.com/maxxxel/maxxxel.github.io"
-    },
-    {
-      "id": "vdn-f5cfc975abd4",
-      "path": "knowledge/rendering/f5cfc975abd4-easyjungleoy-mixamo-godot-multi-animate-1-blender.md",
-      "status": "candidat",
-      "topic": "rendering",
-      "query": "Blender export Roblox tutorial",
-      "url": "https://github.com/easyjungleoy/mixamo-godot-multi-animate"
-    }
-  ],
+  "created_notes": [],
   "rejected_candidates": [
     {
-      "topical": 0.333,
+      "topical": 0.3,
+      "technical": 0.0,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.3 < 0.5)",
+        "pas assez de contenu technique (0.0)"
+      ]
+    },
+    {
+      "topical": 0.2,
+      "technical": 0.16,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.2 < 0.5)"
+      ]
+    },
+    {
+      "topical": 0.1,
       "technical": 0.04,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.333 < 0.5)",
+        "hors sujet (pertinence 0.1 < 0.5)",
         "pas assez de contenu technique (0.04)"
       ]
     },
     {
-      "topical": 0.6,
-      "technical": 0.44,
+      "topical": 0.1,
+      "technical": 0.08,
       "roblox": true,
-      "noise": [
-        "début du texte : « looking for »"
-      ],
+      "noise": [],
       "reasons": [
-        "bruit : début du texte : « looking for »"
+        "hors sujet (pertinence 0.1 < 0.5)",
+        "pas assez de contenu technique (0.08)"
       ]
     },
     {
-      "topical": 0.6,
-      "technical": 0.52,
+      "topical": 0.2,
+      "technical": 0.0,
       "roblox": true,
-      "noise": [
-        "titre : « prompts »"
-      ],
+      "noise": [],
       "reasons": [
-        "bruit : titre : « prompts »"
+        "hors sujet (pertinence 0.2 < 0.5)",
+        "pas assez de contenu technique (0.0)"
+      ]
+    },
+    {
+      "topical": 0.3,
+      "technical": 0.44,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.3 < 0.5)"
+      ]
+    },
+    {
+      "topical": 0.3,
+      "technical": 0.0,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.3 < 0.5)",
+        "pas assez de contenu technique (0.0)"
+      ]
+    },
+    {
+      "topical": 0.2,
+      "technical": 0.0,
+      "roblox": false,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.2 < 0.5)",
+        "aucun lien avec Roblox ou la chaîne Blender",
+        "pas assez de contenu technique (0.0)"
       ]
     }
   ],
@@ -135,5 +156,5 @@
     "devforum",
     "github"
   ],
-  "finished_utc": "2026-12-07T15:26:13+00:00"
+  "finished_utc": "2026-12-08T05:04:10+00:00"
 }
