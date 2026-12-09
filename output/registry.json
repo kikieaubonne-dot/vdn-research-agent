@@ -1707,6 +1707,26 @@
   "https://devforum.roblox.com/t/368169": {
    "id": "vdn-591e8536ef4e",
    "path": "knowledge/snow/591e8536ef4e-neon-material-visibility.md"
+  },
+  "https://devforum.roblox.com/t/28936": {
+   "id": "vdn-b1c742570704",
+   "path": "knowledge/rendering/b1c742570704-collisionfidelity-full-on-meshparts.md"
+  },
+  "https://devforum.roblox.com/t/28940": {
+   "id": "vdn-d874a36cd27d",
+   "path": "knowledge/rendering/d874a36cd27d-materials-on-meshparts.md"
+  },
+  "https://github.com/yingzhouli/meshpart": {
+   "id": "vdn-8e5b31e2bb7a",
+   "path": "knowledge/rendering/8e5b31e2bb7a-yingzhouli-meshpart-mesh-partitioning-toolbox.md"
+  },
+  "https://github.com/kipuki/roblox-mesh-converter-plugin": {
+   "id": "vdn-56436cbcdf6b",
+   "path": "knowledge/rendering/56436cbcdf6b-kipuki-roblox-mesh-converter-plugin-this-tool-help.md"
+  },
+  "https://github.com/mrchickenrocket/sdf-procedural-toolkit": {
+   "id": "vdn-632bada61e33",
+   "path": "knowledge/rendering/632bada61e33-mrchickenrocket-sdf-procedural-toolkit-procedural.md"
   }
  },
  "fingerprints": {
@@ -3631,6 +3651,26 @@
   "91616cc3aaecce94": "vdn-5bcef5f1ea49",
   "6a3194e7f60fe6a5": "vdn-5bcef5f1ea49",
   "93b0de4f4f60c8d0": "vdn-5bcef5f1ea49",
-  "888f1febca38d539": "vdn-591e8536ef4e"
+  "888f1febca38d539": "vdn-591e8536ef4e",
+  "94e5af0a8ce405a3": "vdn-807522b448a3",
+  "e93ee5ceeb9280a6": "vdn-807522b448a3",
+  "c32cdd5b01f5c93b": "vdn-807522b448a3",
+  "360785b5fd513d4c": "vdn-807522b448a3",
+  "5587931fe5ac471f": "vdn-807522b448a3",
+  "6bfd12efd5aff2d4": "vdn-807522b448a3",
+  "eb8d053b3eb6df71": "vdn-b1c742570704",
+  "9412ee905b8f3cb2": "vdn-b1c742570704",
+  "8b69897f811b736a": "vdn-d874a36cd27d",
+  "da402cc6aa758731": "vdn-8e5b31e2bb7a",
+  "a720b9b1b1800492": "vdn-56436cbcdf6b",
+  "26f7cc48680c3405": "vdn-632bada61e33",
+  "118881149fee3876": "vdn-632bada61e33",
+  "c958cf729f78cee6": "vdn-632bada61e33",
+  "6d6b9e8b33794a56": "vdn-632bada61e33",
+  "93b92e442492fd21": "vdn-632bada61e33",
+  "f2b8928cd47104ef": "vdn-632bada61e33",
+  "2e83498bbfcf5ac5": "vdn-632bada61e33",
+  "b7fe07e4fd342889": "vdn-709b34009ce7",
+  "1e3e2c228a8b28f9": "vdn-709b34009ce7"
  }
 }

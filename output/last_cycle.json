@@ -1,124 +1,127 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-08T16:45:23+00:00",
-  "finished": "2026-12-08T16:46:09+00:00",
+  "started": "2026-12-09T02:38:39+00:00",
+  "finished": "2026-12-09T02:39:14+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "draw calls instancing settings Roblox Studio implementation compatibility",
-      "topic": "performance",
-      "depth": 2,
-      "origin": "relance_lacune",
-      "status": "done",
-      "created": 0,
-      "rejected": 4,
-      "duplicates": 7,
-      "fetched": 4,
-      "notes": [],
-      "followups": []
-    },
-    {
-      "query": "Animation Editor import settings step by step implementation tutorial code",
+      "query": "Animation Editor import settings Roblox Studio implementation compatibility",
       "topic": "blender_animation",
       "depth": 2,
       "origin": "relance_lacune",
       "status": "done",
-      "created": 1,
-      "rejected": 5,
-      "duplicates": 5,
-      "fetched": 6,
-      "notes": [
-        {
-          "id": "vdn-c8a62e72f6e2",
-          "path": "knowledge/animation/c8a62e72f6e2-animation-editor-bugs.md",
-          "status": "candidat",
-          "topic": "blender_animation",
-          "query": "Animation Editor import settings step by step implementation tutorial code",
-          "url": "https://devforum.roblox.com/t/43445",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune etape exploitable"
-          ]
-        }
-      ],
-      "followups": []
-    },
-    {
-      "query": "Workspace StreamingEnabled tutorial",
-      "topic": "traversal",
-      "depth": 2,
-      "origin": "relance",
-      "status": "done",
       "created": 0,
-      "rejected": 7,
-      "duplicates": 5,
-      "fetched": 7,
+      "rejected": 3,
+      "duplicates": 9,
+      "fetched": 3,
       "notes": [],
       "followups": []
     },
     {
-      "query": "Material Neon",
-      "topic": "snow",
+      "query": "MeshPart limitations",
+      "topic": "rendering",
       "depth": 2,
       "origin": "relance",
       "status": "done",
-      "created": 4,
-      "rejected": 4,
-      "duplicates": 2,
+      "created": 5,
+      "rejected": 3,
+      "duplicates": 1,
       "fetched": 8,
       "notes": [
         {
-          "id": "vdn-d07fa152968c",
-          "path": "knowledge/snow/d07fa152968c-create-neon-signs.md",
+          "id": "vdn-b1c742570704",
+          "path": "knowledge/rendering/b1c742570704-collisionfidelity-full-on-meshparts.md",
           "status": "documente",
-          "topic": "snow",
-          "query": "Material Neon",
-          "url": "https://create.roblox.com/docs/tutorials/use-case-tutorials/modeling/create-neon-signs",
+          "topic": "rendering",
+          "query": "MeshPart limitations",
+          "url": "https://devforum.roblox.com/t/28936",
           "missing": [
-            "aucun parametre chiffre dans la source"
+            "aucune limite Roblox citee"
           ]
         },
         {
-          "id": "vdn-cb861e74f456",
-          "path": "knowledge/snow/cb861e74f456-improvements-for-the-neon-material.md",
-          "status": "documente",
-          "topic": "snow",
-          "query": "Material Neon",
-          "url": "https://devforum.roblox.com/t/38173",
-          "missing": [
-            "aucun parametre chiffre dans la source"
-          ]
-        },
-        {
-          "id": "vdn-5bcef5f1ea49",
-          "path": "knowledge/snow/5bcef5f1ea49-uses-of-neon-material.md",
-          "status": "documente",
-          "topic": "snow",
-          "query": "Material Neon",
-          "url": "https://devforum.roblox.com/t/225342",
-          "missing": [
-            "aucun parametre chiffre dans la source"
-          ]
-        },
-        {
-          "id": "vdn-591e8536ef4e",
-          "path": "knowledge/snow/591e8536ef4e-neon-material-visibility.md",
+          "id": "vdn-d874a36cd27d",
+          "path": "knowledge/rendering/d874a36cd27d-materials-on-meshparts.md",
           "status": "candidat",
-          "topic": "snow",
-          "query": "Material Neon",
-          "url": "https://devforum.roblox.com/t/368169",
+          "topic": "rendering",
+          "query": "MeshPart limitations",
+          "url": "https://devforum.roblox.com/t/28940",
           "missing": [
             "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee",
+            "aucune etape exploitable"
+          ]
+        },
+        {
+          "id": "vdn-8e5b31e2bb7a",
+          "path": "knowledge/rendering/8e5b31e2bb7a-yingzhouli-meshpart-mesh-partitioning-toolbox.md",
+          "status": "candidat",
+          "topic": "rendering",
+          "query": "MeshPart limitations",
+          "url": "https://github.com/yingzhouli/meshpart",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee",
+            "aucune etape exploitable"
+          ]
+        },
+        {
+          "id": "vdn-56436cbcdf6b",
+          "path": "knowledge/rendering/56436cbcdf6b-kipuki-roblox-mesh-converter-plugin-this-tool-help.md",
+          "status": "candidat",
+          "topic": "rendering",
+          "query": "MeshPart limitations",
+          "url": "https://github.com/kipuki/roblox-mesh-converter-plugin",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee",
+            "aucune etape exploitable"
+          ]
+        },
+        {
+          "id": "vdn-632bada61e33",
+          "path": "knowledge/rendering/632bada61e33-mrchickenrocket-sdf-procedural-toolkit-procedural.md",
+          "status": "candidat",
+          "topic": "rendering",
+          "query": "MeshPart limitations",
+          "url": "https://github.com/mrchickenrocket/sdf-procedural-toolkit",
+          "missing": [
             "aucune limite Roblox citee"
           ]
         }
       ],
       "followups": []
+    },
+    {
+      "query": "terrain decoration grass settings step by step implementation tutorial code",
+      "topic": "terrain",
+      "depth": 2,
+      "origin": "relance_lacune",
+      "status": "done",
+      "created": 0,
+      "rejected": 5,
+      "duplicates": 7,
+      "fetched": 5,
+      "notes": [],
+      "followups": []
+    },
+    {
+      "query": "instance streaming level tutorial step by step implementation tutorial code",
+      "topic": "performance",
+      "depth": 2,
+      "origin": "relance_lacune",
+      "status": "done",
+      "created": 0,
+      "rejected": 5,
+      "duplicates": 5,
+      "fetched": 5,
+      "notes": [],
+      "followups": []
     }
   ],
   "created": 5,
-  "fetched": 25,
-  "rejected": 20,
+  "fetched": 21,
+  "rejected": 16,
   "followups_added": 0,
   "seeded": 0,
   "recovered": 0,
@@ -126,45 +129,45 @@
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 58,
+      "pending": 54,
       "running": 0,
-      "done": 246,
+      "done": 250,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
-      "date": "2026-12-08",
-      "items": 8,
-      "fetch": 44
+      "date": "2026-12-09",
+      "items": 4,
+      "fetch": 21
     },
     "next": [
       {
-        "query": "Animation Editor import settings Roblox Studio implementation compatibility",
+        "query": "Animation Editor import tutorial Roblox Studio implementation compatibility",
         "topic": "blender_animation",
         "priority": 7.0,
         "depth": 2,
         "origin": "relance_lacune"
       },
       {
-        "query": "MeshPart limitations",
+        "query": "SurfaceAppearance settings Roblox Studio implementation compatibility",
         "topic": "rendering",
+        "priority": 7.0,
+        "depth": 2,
+        "origin": "relance_lacune"
+      },
+      {
+        "query": "terrain decoration grass tutorial",
+        "topic": "terrain",
         "priority": 7.0,
         "depth": 2,
         "origin": "relance"
       },
       {
-        "query": "terrain decoration grass settings step by step implementation tutorial code",
-        "topic": "terrain",
-        "priority": 7.0,
-        "depth": 2,
-        "origin": "relance_lacune"
-      },
-      {
-        "query": "instance streaming level tutorial step by step implementation tutorial code",
+        "query": "Model LevelOfDetail settings",
         "topic": "performance",
         "priority": 7.0,
         "depth": 2,
-        "origin": "relance_lacune"
+        "origin": "relance"
       },
       {
         "query": "Model LevelOfDetail tutorial",

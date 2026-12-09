@@ -1,120 +1,89 @@
 {
-  "started_utc": "2026-12-08T16:45:55+00:00",
+  "started_utc": "2026-12-09T02:39:06+00:00",
   "version": "5.0",
   "queries": 1,
   "trials": 3,
-  "returned": 12,
-  "fetched": 8,
-  "accepted": 4,
-  "created": 4,
+  "returned": 10,
+  "fetched": 5,
+  "accepted": 0,
+  "created": 0,
   "updated": 0,
-  "duplicates": 2,
-  "rejected": 4,
+  "duplicates": 5,
+  "rejected": 5,
   "errors": [],
   "rejection_reasons": {
-    "hors sujet": 3,
-    "pas assez de contenu technique": 3,
-    "aucun lien avec Roblox ou la chaîne Blender": 2
+    "hors sujet": 2,
+    "pas assez de contenu technique": 4,
+    "bruit : titre : « looking for »": 1,
+    "aucun lien avec Roblox ou la chaîne Blender": 1
   },
   "trials_detail": [
     {
       "provider": "roblox_docs",
-      "topic": "snow",
-      "origin": "relance",
+      "topic": "performance",
+      "origin": "relance_lacune",
       "strategy": "terms",
-      "query": "Material Neon",
+      "query": "instance streaming level tutorial",
       "returned": 4,
-      "accepted": 1,
-      "new": 1,
+      "accepted": 0,
+      "new": 0,
       "updated": 0,
-      "duplicates": 2,
+      "duplicates": 3,
       "offtopic": 1,
       "error": null,
-      "technical_mean": 0.76,
-      "duration_s": 2.27,
-      "reward": 0.404
+      "technical_mean": 0.0,
+      "duration_s": 1.17,
+      "reward": 0.0
     },
     {
       "provider": "devforum",
-      "topic": "snow",
-      "origin": "relance",
+      "topic": "performance",
+      "origin": "relance_lacune",
       "strategy": "terms",
-      "query": "Material Neon",
+      "query": "instance streaming level tutorial",
       "returned": 4,
-      "accepted": 3,
-      "new": 3,
+      "accepted": 0,
+      "new": 0,
       "updated": 0,
-      "duplicates": 0,
-      "offtopic": 1,
+      "duplicates": 2,
+      "offtopic": 2,
       "error": null,
-      "technical_mean": 0.31,
-      "duration_s": 5.89,
-      "reward": 0.524
+      "technical_mean": 0.04,
+      "duration_s": 2.99,
+      "reward": 0.0
     },
     {
       "provider": "github",
-      "topic": "snow",
-      "origin": "relance",
-      "strategy": "facet",
-      "query": "Material Neon bug",
-      "returned": 4,
+      "topic": "performance",
+      "origin": "relance_lacune",
+      "strategy": "terms",
+      "query": "instance streaming level tutorial",
+      "returned": 2,
       "accepted": 0,
       "new": 0,
       "updated": 0,
       "duplicates": 0,
       "offtopic": 2,
       "error": null,
-      "technical_mean": 0.0,
-      "duration_s": 5.15,
+      "technical_mean": 0.42,
+      "duration_s": 3.53,
       "reward": 0.0
     }
   ],
-  "created_notes": [
-    {
-      "id": "vdn-d07fa152968c",
-      "path": "knowledge/snow/d07fa152968c-create-neon-signs.md",
-      "status": "documente",
-      "topic": "snow",
-      "query": "Material Neon",
-      "url": "https://create.roblox.com/docs/tutorials/use-case-tutorials/modeling/create-neon-signs"
-    },
-    {
-      "id": "vdn-cb861e74f456",
-      "path": "knowledge/snow/cb861e74f456-improvements-for-the-neon-material.md",
-      "status": "documente",
-      "topic": "snow",
-      "query": "Material Neon",
-      "url": "https://devforum.roblox.com/t/38173"
-    },
-    {
-      "id": "vdn-5bcef5f1ea49",
-      "path": "knowledge/snow/5bcef5f1ea49-uses-of-neon-material.md",
-      "status": "documente",
-      "topic": "snow",
-      "query": "Material Neon",
-      "url": "https://devforum.roblox.com/t/225342"
-    },
-    {
-      "id": "vdn-591e8536ef4e",
-      "path": "knowledge/snow/591e8536ef4e-neon-material-visibility.md",
-      "status": "candidat",
-      "topic": "snow",
-      "query": "Material Neon",
-      "url": "https://devforum.roblox.com/t/368169"
-    }
-  ],
+  "created_notes": [],
   "rejected_candidates": [
     {
-      "topical": 0.25,
-      "technical": 0.64,
+      "topical": 0.083,
+      "technical": 0.0,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.25 < 0.5)"
+        "hors sujet (pertinence 0.083 < 0.5)",
+        "pas assez de contenu technique (0.0)"
       ]
     },
     {
-      "topical": 0.5,
+      "topical": 0.667,
       "technical": 0.08,
       "roblox": true,
       "noise": [],
@@ -123,25 +92,34 @@
       ]
     },
     {
-      "topical": 0.25,
+      "topical": 0.417,
       "technical": 0.0,
-      "roblox": false,
+      "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.25 < 0.5)",
-        "aucun lien avec Roblox ou la chaîne Blender",
+        "hors sujet (pertinence 0.417 < 0.5)",
         "pas assez de contenu technique (0.0)"
       ]
     },
     {
-      "topical": 0.25,
-      "technical": 0.0,
+      "topical": 0.917,
+      "technical": 0.8,
+      "roblox": true,
+      "noise": [
+        "titre : « looking for »"
+      ],
+      "reasons": [
+        "bruit : titre : « looking for »"
+      ]
+    },
+    {
+      "topical": 0.75,
+      "technical": 0.04,
       "roblox": false,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.25 < 0.5)",
         "aucun lien avec Roblox ou la chaîne Blender",
-        "pas assez de contenu technique (0.0)"
+        "pas assez de contenu technique (0.04)"
       ]
     }
   ],
@@ -150,5 +128,5 @@
     "devforum",
     "github"
   ],
-  "finished_utc": "2026-12-08T16:46:08+00:00"
+  "finished_utc": "2026-12-09T02:39:14+00:00"
 }
