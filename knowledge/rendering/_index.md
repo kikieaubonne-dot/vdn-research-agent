@@ -2,7 +2,7 @@
 
 Classement : statut, puis confiance, puis niveau de la source (1 = doc officielle). Les fiches rejetées sont en bas, gardées pour l'historique.
 
-## Documenté (28)
+## Documenté (30)
 
 - [[rendering/edbf244790f4-class-meshpart|Class: MeshPart]] — niv. 1 · conf. moyenne — « This property determines whether to render both faces of polygons in the »
 - [[rendering/bfab5ee638aa-export|Export]] — niv. 1 · conf. moyenne — « description: "Use Blender's FBX export with specific settings when exporting a clothing asset." »
@@ -21,10 +21,12 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[rendering/89a349a71adf-any-way-to-export-rig-as-fbx-to-be-animated-in-ble|Any way to export rig as FBX to be animated in blender?]] — niv. 2 · conf. faible — « Roblox for some weird reason does not have support to directly export a model as an FBX. »
 - [[rendering/5bc56469e395-baking-high-poly-features-into-normal-map-blender|Baking High-poly features into normal map [Blender]]] — niv. 2 · conf. faible — « So the low-poly should look like the second image of the Part 2, but you add a bevel modifier with only 1 segment cause tecnically an edge i… »
 - [[rendering/b1c742570704-collisionfidelity-full-on-meshparts|CollisionFidelity.Full on MeshParts]] — niv. 2 · conf. faible — « I’d love to be able to set CollisionFidelity.Full so every angle is respected so that I can do large chunks of terrain using meshes. »
+- [[rendering/fa4e4c42b0b6-editableimage-api-and-surfaceappearance-runtime-co|EditableImage API and SurfaceAppearance Runtime Compatibility]] — niv. 2 · conf. faible — « The problem: We cannot write to NormalMapContent and other Content data types corresponding to SurfaceAppearances/Textures/Decals during run… »
 - [[rendering/564f653d5fbf-error-when-exporting-as-fbx-from-blender|Error When Exporting as fbx from Blender]] — niv. 2 · conf. faible — « I’m getting an error every time I try to export some meshes from Blender. »
 - [[rendering/bbea6ee659d1-export-pbr-textures-from-blender-water|Export PBR textures from Blender (Water)]] — niv. 2 · conf. faible — « I wondered how they were able to create such realistic looking water textures. »
 - [[rendering/c73ed30815b8-how-do-i-export-objects-separately-in-blender|How do I export objects separately in blender?]] — niv. 2 · conf. faible — « How do I export the the wheels, tail-lights, brake-lights, head-lights, windshield, car body, and maybe the car doors at some point separate… »
 - [[rendering/f7dfa278922f-how-would-i-export-this-texture|How would I export this texture?]] — niv. 2 · conf. faible — « Hello, I’m currently trying to find out how to export my mesh and this texture but it just exports itself as a grey mesh. »
+- [[rendering/76c2d16534f3-inconsistent-surfaceappearance-alpha-on-lower-grap|Inconsistent SurfaceAppearance Alpha On Lower Graphics Settings]] — niv. 2 · conf. faible — « When using lower graphics settings (both in Studio and Run Time), SurfaceAppeance.AlphaMode set to Transparency makes any Alpha layer on the… »
 - [[rendering/9fb309e3452b-layered-pbr-surfaceappearance|Layered PBR SurfaceAppearance]] — niv. 2 · conf. faible — « You may currently only apply one set of PBR textures to a mesh. »
 - [[rendering/76fa1967b2f9-more-renderfidelity-options|More RenderFidelity options]] — niv. 2 · conf. faible — « As a Roblox developer, it is currently too awkward to use RenderFidelity Automatic in a large world. »
 - [[rendering/9cba45e13151-pbr-textures-help|PBR Textures Help]] — niv. 2 · conf. faible — « I am working on a game right now and want to use PBR textures, I have imported a couple, however, they aren’t working on meshes for some rea… »

@@ -1,100 +1,12 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-09T02:38:39+00:00",
-  "finished": "2026-12-09T02:39:14+00:00",
+  "started": "2026-12-09T16:48:13+00:00",
+  "finished": "2026-12-09T16:48:53+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "Animation Editor import settings Roblox Studio implementation compatibility",
+      "query": "Animation Editor import tutorial Roblox Studio implementation compatibility",
       "topic": "blender_animation",
-      "depth": 2,
-      "origin": "relance_lacune",
-      "status": "done",
-      "created": 0,
-      "rejected": 3,
-      "duplicates": 9,
-      "fetched": 3,
-      "notes": [],
-      "followups": []
-    },
-    {
-      "query": "MeshPart limitations",
-      "topic": "rendering",
-      "depth": 2,
-      "origin": "relance",
-      "status": "done",
-      "created": 5,
-      "rejected": 3,
-      "duplicates": 1,
-      "fetched": 8,
-      "notes": [
-        {
-          "id": "vdn-b1c742570704",
-          "path": "knowledge/rendering/b1c742570704-collisionfidelity-full-on-meshparts.md",
-          "status": "documente",
-          "topic": "rendering",
-          "query": "MeshPart limitations",
-          "url": "https://devforum.roblox.com/t/28936",
-          "missing": [
-            "aucune limite Roblox citee"
-          ]
-        },
-        {
-          "id": "vdn-d874a36cd27d",
-          "path": "knowledge/rendering/d874a36cd27d-materials-on-meshparts.md",
-          "status": "candidat",
-          "topic": "rendering",
-          "query": "MeshPart limitations",
-          "url": "https://devforum.roblox.com/t/28940",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee",
-            "aucune etape exploitable"
-          ]
-        },
-        {
-          "id": "vdn-8e5b31e2bb7a",
-          "path": "knowledge/rendering/8e5b31e2bb7a-yingzhouli-meshpart-mesh-partitioning-toolbox.md",
-          "status": "candidat",
-          "topic": "rendering",
-          "query": "MeshPart limitations",
-          "url": "https://github.com/yingzhouli/meshpart",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee",
-            "aucune etape exploitable"
-          ]
-        },
-        {
-          "id": "vdn-56436cbcdf6b",
-          "path": "knowledge/rendering/56436cbcdf6b-kipuki-roblox-mesh-converter-plugin-this-tool-help.md",
-          "status": "candidat",
-          "topic": "rendering",
-          "query": "MeshPart limitations",
-          "url": "https://github.com/kipuki/roblox-mesh-converter-plugin",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee",
-            "aucune etape exploitable"
-          ]
-        },
-        {
-          "id": "vdn-632bada61e33",
-          "path": "knowledge/rendering/632bada61e33-mrchickenrocket-sdf-procedural-toolkit-procedural.md",
-          "status": "candidat",
-          "topic": "rendering",
-          "query": "MeshPart limitations",
-          "url": "https://github.com/mrchickenrocket/sdf-procedural-toolkit",
-          "missing": [
-            "aucune limite Roblox citee"
-          ]
-        }
-      ],
-      "followups": []
-    },
-    {
-      "query": "terrain decoration grass settings step by step implementation tutorial code",
-      "topic": "terrain",
       "depth": 2,
       "origin": "relance_lacune",
       "status": "done",
@@ -106,22 +18,69 @@
       "followups": []
     },
     {
-      "query": "instance streaming level tutorial step by step implementation tutorial code",
-      "topic": "performance",
+      "query": "SurfaceAppearance settings Roblox Studio implementation compatibility",
+      "topic": "rendering",
       "depth": 2,
       "origin": "relance_lacune",
       "status": "done",
+      "created": 2,
+      "rejected": 2,
+      "duplicates": 4,
+      "fetched": 4,
+      "notes": [
+        {
+          "id": "vdn-fa4e4c42b0b6",
+          "path": "knowledge/rendering/fa4e4c42b0b6-editableimage-api-and-surfaceappearance-runtime-co.md",
+          "status": "documente",
+          "topic": "rendering",
+          "query": "SurfaceAppearance settings Roblox Studio implementation compatibility",
+          "url": "https://devforum.roblox.com/t/4651983",
+          "missing": [
+            "aucun parametre chiffre dans la source"
+          ]
+        },
+        {
+          "id": "vdn-76c2d16534f3",
+          "path": "knowledge/rendering/76c2d16534f3-inconsistent-surfaceappearance-alpha-on-lower-grap.md",
+          "status": "documente",
+          "topic": "rendering",
+          "query": "SurfaceAppearance settings Roblox Studio implementation compatibility",
+          "url": "https://devforum.roblox.com/t/1326592",
+          "missing": []
+        }
+      ],
+      "followups": []
+    },
+    {
+      "query": "terrain decoration grass tutorial",
+      "topic": "terrain",
+      "depth": 2,
+      "origin": "relance",
+      "status": "done",
       "created": 0,
       "rejected": 5,
-      "duplicates": 5,
+      "duplicates": 7,
       "fetched": 5,
+      "notes": [],
+      "followups": []
+    },
+    {
+      "query": "Model LevelOfDetail settings",
+      "topic": "performance",
+      "depth": 2,
+      "origin": "relance",
+      "status": "done",
+      "created": 0,
+      "rejected": 8,
+      "duplicates": 4,
+      "fetched": 8,
       "notes": [],
       "followups": []
     }
   ],
-  "created": 5,
-  "fetched": 21,
-  "rejected": 16,
+  "created": 2,
+  "fetched": 22,
+  "rejected": 20,
   "followups_added": 0,
   "seeded": 0,
   "recovered": 0,
@@ -129,45 +88,31 @@
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 54,
+      "pending": 50,
       "running": 0,
-      "done": 250,
+      "done": 254,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
       "date": "2026-12-09",
-      "items": 4,
-      "fetch": 21
+      "items": 8,
+      "fetch": 43
     },
     "next": [
       {
-        "query": "Animation Editor import tutorial Roblox Studio implementation compatibility",
+        "query": "Animation Editor import tutorial step by step implementation tutorial code",
         "topic": "blender_animation",
         "priority": 7.0,
         "depth": 2,
         "origin": "relance_lacune"
       },
       {
-        "query": "SurfaceAppearance settings Roblox Studio implementation compatibility",
+        "query": "SurfaceAppearance PBR textures tutorial step by step implementation tutorial code",
         "topic": "rendering",
         "priority": 7.0,
         "depth": 2,
         "origin": "relance_lacune"
-      },
-      {
-        "query": "terrain decoration grass tutorial",
-        "topic": "terrain",
-        "priority": 7.0,
-        "depth": 2,
-        "origin": "relance"
-      },
-      {
-        "query": "Model LevelOfDetail settings",
-        "topic": "performance",
-        "priority": 7.0,
-        "depth": 2,
-        "origin": "relance"
       },
       {
         "query": "Model LevelOfDetail tutorial",
@@ -175,6 +120,20 @@
         "priority": 7.0,
         "depth": 2,
         "origin": "relance"
+      },
+      {
+        "query": "Terrain settings",
+        "topic": "forest",
+        "priority": 7.0,
+        "depth": 2,
+        "origin": "relance"
+      },
+      {
+        "query": "instance streaming level settings step by step implementation tutorial code",
+        "topic": "performance",
+        "priority": 7.0,
+        "depth": 2,
+        "origin": "relance_lacune"
       }
     ]
   }

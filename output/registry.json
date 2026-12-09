@@ -1727,6 +1727,14 @@
   "https://github.com/mrchickenrocket/sdf-procedural-toolkit": {
    "id": "vdn-632bada61e33",
    "path": "knowledge/rendering/632bada61e33-mrchickenrocket-sdf-procedural-toolkit-procedural.md"
+  },
+  "https://devforum.roblox.com/t/4651983": {
+   "id": "vdn-fa4e4c42b0b6",
+   "path": "knowledge/rendering/fa4e4c42b0b6-editableimage-api-and-surfaceappearance-runtime-co.md"
+  },
+  "https://devforum.roblox.com/t/1326592": {
+   "id": "vdn-76c2d16534f3",
+   "path": "knowledge/rendering/76c2d16534f3-inconsistent-surfaceappearance-alpha-on-lower-grap.md"
   }
  },
  "fingerprints": {
@@ -3671,6 +3679,20 @@
   "f2b8928cd47104ef": "vdn-632bada61e33",
   "2e83498bbfcf5ac5": "vdn-632bada61e33",
   "b7fe07e4fd342889": "vdn-709b34009ce7",
-  "1e3e2c228a8b28f9": "vdn-709b34009ce7"
+  "1e3e2c228a8b28f9": "vdn-709b34009ce7",
+  "d7252dc8924311fb": "vdn-fa4e4c42b0b6",
+  "02322c6bd22bfd7b": "vdn-fa4e4c42b0b6",
+  "b342eeacbc861111": "vdn-24b4f1df2039",
+  "4a6e1153bf8b707f": "vdn-24b4f1df2039",
+  "44f5b412860e72e2": "vdn-24b4f1df2039",
+  "0bd35d1f23f82657": "vdn-134b33f1a7ce",
+  "c265a803f79fcdc9": "vdn-134b33f1a7ce",
+  "616994b97579d260": "vdn-134b33f1a7ce",
+  "12c0c2d24ba7cf98": "vdn-754847942d84",
+  "5dc77f19092ef0e1": "vdn-754847942d84",
+  "1efa6680dd3d5da0": "vdn-754847942d84",
+  "8833d1b5ab407b56": "vdn-754847942d84",
+  "f99d63b19573b43d": "vdn-754847942d84",
+  "ff6ca0df07547a10": "vdn-754847942d84"
  }
 }
