@@ -1,151 +1,126 @@
 {
-  "started_utc": "2026-12-09T16:48:39+00:00",
+  "started_utc": "2026-12-10T06:54:04+00:00",
   "version": "5.0",
   "queries": 1,
   "trials": 3,
   "returned": 12,
-  "fetched": 8,
-  "accepted": 0,
-  "created": 0,
+  "fetched": 6,
+  "accepted": 2,
+  "created": 2,
   "updated": 0,
-  "duplicates": 4,
-  "rejected": 8,
+  "duplicates": 6,
+  "rejected": 4,
   "errors": [],
   "rejection_reasons": {
-    "hors sujet": 6,
-    "pas assez de contenu technique": 5,
-    "aucun lien avec Roblox ou la chaîne Blender": 2
+    "hors sujet": 1,
+    "pas assez de contenu technique": 3
   },
   "trials_detail": [
     {
       "provider": "roblox_docs",
-      "topic": "performance",
+      "topic": "forest",
       "origin": "relance",
       "strategy": "terms",
-      "query": "Model LevelOfDetail settings",
+      "query": "Terrain settings",
       "returned": 4,
       "accepted": 0,
       "new": 0,
       "updated": 0,
-      "duplicates": 3,
-      "offtopic": 1,
+      "duplicates": 4,
+      "offtopic": 0,
       "error": null,
-      "technical_mean": 0.12,
-      "duration_s": 1.07,
+      "technical_mean": 0.0,
+      "duration_s": 0.02,
       "reward": 0.0
     },
     {
       "provider": "devforum",
-      "topic": "performance",
+      "topic": "forest",
       "origin": "relance",
-      "strategy": "terms",
-      "query": "Model LevelOfDetail settings",
+      "strategy": "facet",
+      "query": "Terrain settings performance",
       "returned": 4,
-      "accepted": 0,
-      "new": 0,
+      "accepted": 1,
+      "new": 1,
       "updated": 0,
-      "duplicates": 1,
+      "duplicates": 0,
       "offtopic": 3,
       "error": null,
-      "technical_mean": 0.347,
-      "duration_s": 4.22,
-      "reward": 0.0
+      "technical_mean": 0.17,
+      "duration_s": 5.45,
+      "reward": 0.068
     },
     {
       "provider": "github",
-      "topic": "performance",
+      "topic": "forest",
       "origin": "relance",
       "strategy": "terms",
-      "query": "Model LevelOfDetail settings",
+      "query": "Terrain settings",
       "returned": 4,
-      "accepted": 0,
-      "new": 0,
+      "accepted": 1,
+      "new": 1,
       "updated": 0,
-      "duplicates": 0,
-      "offtopic": 4,
+      "duplicates": 2,
+      "offtopic": 1,
       "error": null,
-      "technical_mean": 0.22,
-      "duration_s": 8.29,
-      "reward": 0.0
+      "technical_mean": 0.24,
+      "duration_s": 4.41,
+      "reward": 0.196
     }
   ],
-  "created_notes": [],
+  "created_notes": [
+    {
+      "id": "vdn-c51df586cf9e",
+      "path": "knowledge/forest/c51df586cf9e-setting-terrain-to-middle.md",
+      "status": "candidat",
+      "topic": "forest",
+      "query": "Terrain settings",
+      "url": "https://devforum.roblox.com/t/4027481"
+    },
+    {
+      "id": "vdn-709b34009ce7",
+      "path": "knowledge/forest/709b34009ce7-fobri-fast-unity-marching-cubes-marching-cubes-wit.md",
+      "status": "candidat",
+      "topic": "forest",
+      "query": "Terrain settings",
+      "url": "https://github.com/fobri/fast-unity-marching-cubes"
+    }
+  ],
   "rejected_candidates": [
     {
-      "topical": 0.417,
-      "technical": 0.12,
+      "topical": 0.25,
+      "technical": 0.4,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.417 < 0.5)",
-        "pas assez de contenu technique (0.12)"
+        "hors sujet (pertinence 0.25 < 0.5)"
       ]
     },
     {
-      "topical": 0.333,
-      "technical": 0.48,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.333 < 0.5)"
-      ]
-    },
-    {
-      "topical": 0.583,
-      "technical": 0.12,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "pas assez de contenu technique (0.12)"
-      ]
-    },
-    {
-      "topical": 0.333,
-      "technical": 0.44,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.333 < 0.5)"
-      ]
-    },
-    {
-      "topical": 0.583,
-      "technical": 0.0,
-      "roblox": false,
-      "noise": [],
-      "reasons": [
-        "aucun lien avec Roblox ou la chaîne Blender",
-        "pas assez de contenu technique (0.0)"
-      ]
-    },
-    {
-      "topical": 0.333,
+      "topical": 0.625,
       "technical": 0.04,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.333 < 0.5)",
         "pas assez de contenu technique (0.04)"
       ]
     },
     {
-      "topical": 0.333,
-      "technical": 0.84,
+      "topical": 0.875,
+      "technical": 0.08,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.333 < 0.5)"
+        "pas assez de contenu technique (0.08)"
       ]
     },
     {
-      "topical": 0.333,
-      "technical": 0.0,
-      "roblox": false,
+      "topical": 0.625,
+      "technical": 0.04,
+      "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.333 < 0.5)",
-        "aucun lien avec Roblox ou la chaîne Blender",
-        "pas assez de contenu technique (0.0)"
+        "pas assez de contenu technique (0.04)"
       ]
     }
   ],
@@ -154,5 +129,5 @@
     "devforum",
     "github"
   ],
-  "finished_utc": "2026-12-09T16:48:52+00:00"
+  "finished_utc": "2026-12-10T06:54:14+00:00"
 }

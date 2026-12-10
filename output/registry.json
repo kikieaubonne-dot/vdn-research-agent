@@ -1735,6 +1735,14 @@
   "https://devforum.roblox.com/t/1326592": {
    "id": "vdn-76c2d16534f3",
    "path": "knowledge/rendering/76c2d16534f3-inconsistent-surfaceappearance-alpha-on-lower-grap.md"
+  },
+  "https://devforum.roblox.com/t/4027481": {
+   "id": "vdn-c51df586cf9e",
+   "path": "knowledge/forest/c51df586cf9e-setting-terrain-to-middle.md"
+  },
+  "https://github.com/fobri/fast-unity-marching-cubes": {
+   "id": "vdn-709b34009ce7",
+   "path": "knowledge/forest/709b34009ce7-fobri-fast-unity-marching-cubes-marching-cubes-wit.md"
   }
  },
  "fingerprints": {
@@ -3693,6 +3701,22 @@
   "1efa6680dd3d5da0": "vdn-754847942d84",
   "8833d1b5ab407b56": "vdn-754847942d84",
   "f99d63b19573b43d": "vdn-754847942d84",
-  "ff6ca0df07547a10": "vdn-754847942d84"
+  "ff6ca0df07547a10": "vdn-754847942d84",
+  "88d3d3856808c263": "vdn-177253e49838",
+  "6563b63a6fa065f6": "vdn-9c3825512c96",
+  "c86ac788c7712081": "vdn-254cbb7da779",
+  "c9ad16cdab225adf": "vdn-254cbb7da779",
+  "d59ae97c16b28d5e": "vdn-254cbb7da779",
+  "56ee9f16f3ee4e7b": "vdn-050a56a513df",
+  "c097469dc52ed55b": "vdn-050a56a513df",
+  "0677c885bf5cc234": "vdn-050a56a513df",
+  "d82d4b69417f8140": "vdn-050a56a513df",
+  "493e692327893ba2": "vdn-050a56a513df",
+  "220b79af9698277c": "vdn-050a56a513df",
+  "b9402bc3b24340b3": "vdn-050a56a513df",
+  "fb67d74d40dc30ac": "vdn-050a56a513df",
+  "d11b25635e865b4f": "vdn-ea27d1ee61ed",
+  "eb020fdfd788634e": "vdn-ea27d1ee61ed",
+  "5d78a5f162d6b759": "vdn-ea27d1ee61ed"
  }
 }
