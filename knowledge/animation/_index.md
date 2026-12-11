@@ -33,7 +33,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/e661209abb7c-issue-with-fbx-animation-import|Issue with FBX Animation Import]] — niv. 2 · conf. faible — « I’m trying to import the following FBX animation into Roblox Studio using the animation editor’s “Import from FBX” feature. »
 - [[animation/4c01cb4a85c6-set-first-person-arms-transparency-back-to-transpa|Set first person arms transparency back to transparent]] — niv. 2 · conf. faible — « bodyPart.LocalTransparencyModifier = bodyPart.Transparency »
 
-## Candidat (59)
+## Candidat (60)
 
 - [[animation/bc5d173890e9-animation-blending-issue|Animation Blending Issue]] — niv. 1 · conf. faible — « You need to change the animation track’s priority via Enum.AnimationPriority »
 - [[animation/49bb7932b65f-animation-events|Animation events]] — niv. 1 · conf. faible — « You can define animation **event markers** across the timeline span and use `Class.AnimationTrack:GetMarkerReachedSignal()|GetMarkerReachedS… »
@@ -79,6 +79,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/8d7fe56a4e24-import-option-for-marketplace-animations-in-animat|Import option for Marketplace animations in Animation Editor]] — niv. 2 · conf. faible — « Please add a quick asset “Import” feature under the “Export” button. »
 - [[animation/6099c3899f79-model-animation-tutorial-blender-and-studio|Model Animation Tutorial ( Blender and Studio )]] — niv. 2 · conf. faible — « Joints are the bones, basically what you will use to animate your characters. »
 - [[animation/56c111b389f7-problem-with-animation-for-right-hand-only|Problem with animation for right hand only]] — niv. 2 · conf. faible — « When I create my Idle animation for my Pistol, this issue is occurring: »
+- [[animation/2cd968b8062d-running-render-step-with-animations|Running render step with animations]] — niv. 2 · conf. faible — « My issue is that the npc animation is jittery because the heartbeat causes the animation to start again before it finishes, so I’m wondering… »
 - [[animation/d5938ec1ff40-setting-moon-animation-priority|Setting Moon Animation Priority]] — niv. 2 · conf. faible — « I’m new in moon animator so i want to know how i can export my animation wit a certain priority if someone knows please make me know »
 - [[animation/6a920079c07d-setting-the-priority-to-action-isn-t-stopping-my-a|Setting the priority to action isn't stopping my animation from blending]] — niv. 2 · conf. faible — « I already tried setting the priority of my animation to action, but it did nothing. »
 - [[animation/27fdc1723b52-viewmodel-animation-problem|ViewModel Animation Problem]] — niv. 2 · conf. faible — « Hello Developers, I have been trying to make a viewmodel and I’m having some trouble, the way i set this viewmodel up is by cloning the view… »

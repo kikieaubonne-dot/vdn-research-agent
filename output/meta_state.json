@@ -401,20 +401,21 @@
         "returned": 0
       },
       "terms": {
-        "n": 2,
-        "reward": 0.0,
-        "returned": 8,
-        "accepted": 0,
-        "new": 0,
-        "offtopic": 5,
-        "duplicates": 3,
+        "n": 3,
+        "reward": 0.1192,
+        "returned": 12,
+        "accepted": 1,
+        "new": 1,
+        "offtopic": 7,
+        "duplicates": 4,
         "errors": 0,
         "empty": 0,
         "recent": [
           0.0,
-          0.0
+          0.0,
+          0.1192
         ],
-        "best_mean": 0.0
+        "best_mean": 0.039733333333333336
       },
       "synonyms": {
         "n": 2,
@@ -463,16 +464,17 @@
         "returned": 3
       },
       "terms": {
-        "n": 2,
+        "n": 3,
         "reward": 0.0,
-        "returned": 8,
+        "returned": 9,
         "accepted": 0,
         "new": 0,
-        "offtopic": 6,
+        "offtopic": 7,
         "duplicates": 0,
         "errors": 0,
         "empty": 0,
         "recent": [
+          0.0,
           0.0,
           0.0
         ],
@@ -1228,19 +1230,19 @@
     },
     "roblox_docs:rendering": {
       "terms": {
-        "n": 9,
+        "n": 10,
         "reward": 0.2152,
-        "returned": 33,
+        "returned": 37,
         "accepted": 1,
         "new": 1,
         "offtopic": 9,
-        "duplicates": 19,
+        "duplicates": 23,
         "errors": 0,
         "empty": 0,
         "recent": [
           0.0,
-          0.0,
           0.2152,
+          0.0,
           0.0,
           0.0,
           0.0,
@@ -1296,23 +1298,23 @@
     },
     "devforum:rendering": {
       "terms": {
-        "n": 11,
+        "n": 12,
         "reward": 1.8519999999999999,
-        "returned": 44,
+        "returned": 48,
         "accepted": 9,
         "new": 9,
-        "offtopic": 12,
-        "duplicates": 19,
+        "offtopic": 13,
+        "duplicates": 22,
         "errors": 0,
         "empty": 0,
         "recent": [
-          0.632,
           0.0,
           0.0,
           0.0,
           0.328,
           0.284,
           0.588,
+          0.0,
           0.0
         ],
         "best_mean": 0.18519999999999998
@@ -1406,7 +1408,7 @@
         "best_mean": 0.3681142857142857
       },
       "facet": {
-        "n": 4,
+        "n": 5,
         "reward": 0.0613,
         "returned": 7,
         "accepted": 0,
@@ -1414,10 +1416,11 @@
         "offtopic": 4,
         "duplicates": 2,
         "errors": 0,
-        "empty": 2,
+        "empty": 3,
         "recent": [
           0.0,
           0.0613,
+          0.0,
           0.0,
           0.0
         ],
@@ -1426,21 +1429,21 @@
     },
     "roblox_docs:performance": {
       "terms": {
-        "n": 13,
+        "n": 14,
         "reward": 0.98,
-        "returned": 52,
+        "returned": 56,
         "accepted": 2,
         "new": 2,
         "offtopic": 14,
-        "duplicates": 32,
+        "duplicates": 36,
         "errors": 0,
         "empty": 0,
         "recent": [
           0.0,
-          0.0,
           0.062,
           0.078,
           0.078,
+          0.0,
           0.0,
           0.0,
           0.0
@@ -1494,21 +1497,21 @@
     },
     "devforum:performance": {
       "terms": {
-        "n": 15,
+        "n": 16,
         "reward": 2.59,
-        "returned": 60,
+        "returned": 64,
         "accepted": 11,
         "new": 11,
-        "offtopic": 19,
-        "duplicates": 26,
+        "offtopic": 21,
+        "duplicates": 28,
         "errors": 0,
         "empty": 0,
         "recent": [
-          0.11,
           0.284,
           0.0,
           0.0,
           0.47,
+          0.0,
           0.0,
           0.0,
           0.0
@@ -1562,12 +1565,12 @@
     },
     "github:performance": {
       "terms": {
-        "n": 15,
+        "n": 16,
         "reward": 0.14400000000000002,
-        "returned": 34,
+        "returned": 38,
         "accepted": 1,
         "new": 1,
-        "offtopic": 29,
+        "offtopic": 33,
         "duplicates": 4,
         "errors": 0,
         "empty": 2,
@@ -1575,8 +1578,8 @@
           0.0,
           0.0,
           0.0,
-          0.0,
           0.048,
+          0.0,
           0.0,
           0.0,
           0.0
@@ -1997,16 +2000,17 @@
     },
     "roblox_docs:traversal": {
       "terms": {
-        "n": 2,
+        "n": 3,
         "reward": 0.0,
-        "returned": 8,
+        "returned": 12,
         "accepted": 0,
         "new": 0,
-        "offtopic": 5,
-        "duplicates": 3,
+        "offtopic": 7,
+        "duplicates": 5,
         "errors": 0,
         "empty": 0,
         "recent": [
+          0.0,
           0.0,
           0.0
         ],
@@ -2047,13 +2051,13 @@
     },
     "roblox_docs:blender_animation": {
       "terms": {
-        "n": 20,
+        "n": 21,
         "reward": 4.0548,
-        "returned": 80,
+        "returned": 84,
         "accepted": 16,
         "new": 16,
-        "offtopic": 10,
-        "duplicates": 54,
+        "offtopic": 11,
+        "duplicates": 57,
         "errors": 0,
         "empty": 0,
         "recent": [
@@ -2113,13 +2117,13 @@
     },
     "devforum:blender_animation": {
       "terms": {
-        "n": 16,
+        "n": 17,
         "reward": 2.8428,
-        "returned": 64,
+        "returned": 68,
         "accepted": 14,
         "new": 14,
-        "offtopic": 19,
-        "duplicates": 31,
+        "offtopic": 21,
+        "duplicates": 33,
         "errors": 0,
         "empty": 0,
         "recent": [
@@ -2181,7 +2185,7 @@
     },
     "github:blender_animation": {
       "terms": {
-        "n": 13,
+        "n": 14,
         "reward": 0.4919,
         "returned": 30,
         "accepted": 2,
@@ -2189,11 +2193,11 @@
         "offtopic": 21,
         "duplicates": 2,
         "errors": 0,
-        "empty": 5,
+        "empty": 6,
         "recent": [
           0.0,
-          0.0,
           0.004,
+          0.0,
           0.0,
           0.0,
           0.0,

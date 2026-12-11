@@ -1,24 +1,24 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-10T06:53:41+00:00",
-  "finished": "2026-12-10T06:54:15+00:00",
+  "started": "2026-12-11T00:13:20+00:00",
+  "finished": "2026-12-11T00:13:47+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "Animation Editor import tutorial step by step implementation tutorial code",
+      "query": "KeyframeSequence tutorial step by step implementation tutorial code",
       "topic": "blender_animation",
       "depth": 2,
       "origin": "relance_lacune",
       "status": "done",
       "created": 0,
-      "rejected": 5,
-      "duplicates": 7,
-      "fetched": 5,
+      "rejected": 3,
+      "duplicates": 5,
+      "fetched": 3,
       "notes": [],
       "followups": []
     },
     {
-      "query": "SurfaceAppearance PBR textures tutorial step by step implementation tutorial code",
+      "query": "SurfaceAppearance PBR textures tutorial Roblox Studio implementation compatibility",
       "topic": "rendering",
       "depth": 2,
       "origin": "relance_lacune",
@@ -31,60 +31,48 @@
       "followups": []
     },
     {
-      "query": "Model LevelOfDetail tutorial",
+      "query": "Animation settings step by step implementation tutorial code",
       "topic": "traversal",
       "depth": 2,
-      "origin": "relance",
+      "origin": "relance_lacune",
       "status": "done",
-      "created": 0,
-      "rejected": 7,
-      "duplicates": 5,
-      "fetched": 7,
-      "notes": [],
-      "followups": []
-    },
-    {
-      "query": "Terrain settings",
-      "topic": "forest",
-      "depth": 2,
-      "origin": "relance",
-      "status": "done",
-      "created": 2,
-      "rejected": 4,
-      "duplicates": 6,
+      "created": 1,
+      "rejected": 5,
+      "duplicates": 3,
       "fetched": 6,
       "notes": [
         {
-          "id": "vdn-c51df586cf9e",
-          "path": "knowledge/forest/c51df586cf9e-setting-terrain-to-middle.md",
+          "id": "vdn-2cd968b8062d",
+          "path": "knowledge/animation/2cd968b8062d-running-render-step-with-animations.md",
           "status": "candidat",
-          "topic": "forest",
-          "query": "Terrain settings",
-          "url": "https://devforum.roblox.com/t/4027481",
-          "missing": [
-            "aucune limite Roblox citee"
-          ]
-        },
-        {
-          "id": "vdn-709b34009ce7",
-          "path": "knowledge/forest/709b34009ce7-fobri-fast-unity-marching-cubes-marching-cubes-wit.md",
-          "status": "candidat",
-          "topic": "forest",
-          "query": "Terrain settings",
-          "url": "https://github.com/fobri/fast-unity-marching-cubes",
+          "topic": "traversal",
+          "query": "Animation settings step by step implementation tutorial code",
+          "url": "https://devforum.roblox.com/t/1582660",
           "missing": [
             "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee",
             "aucune etape exploitable"
           ]
         }
       ],
       "followups": []
+    },
+    {
+      "query": "instance streaming level settings step by step implementation tutorial code",
+      "topic": "performance",
+      "depth": 2,
+      "origin": "relance_lacune",
+      "status": "done",
+      "created": 0,
+      "rejected": 6,
+      "duplicates": 6,
+      "fetched": 6,
+      "notes": [],
+      "followups": []
     }
   ],
-  "created": 2,
-  "fetched": 19,
-  "rejected": 17,
+  "created": 1,
+  "fetched": 16,
+  "rejected": 15,
   "followups_added": 0,
   "seeded": 0,
   "recovered": 0,
@@ -92,41 +80,34 @@
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 46,
+      "pending": 42,
       "running": 0,
-      "done": 258,
+      "done": 262,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "items": 4,
-      "fetch": 19
+      "fetch": 16
     },
     "next": [
       {
-        "query": "KeyframeSequence tutorial step by step implementation tutorial code",
+        "query": "KeyframeSequence import step settings",
         "topic": "blender_animation",
         "priority": 7.0,
         "depth": 2,
-        "origin": "relance_lacune"
+        "origin": "relance"
       },
       {
-        "query": "SurfaceAppearance PBR textures tutorial Roblox Studio implementation compatibility",
+        "query": "SurfaceAppearance PBR textures settings step by step implementation tutorial code",
         "topic": "rendering",
         "priority": 7.0,
         "depth": 2,
         "origin": "relance_lacune"
       },
       {
-        "query": "Animation settings step by step implementation tutorial code",
-        "topic": "traversal",
-        "priority": 7.0,
-        "depth": 2,
-        "origin": "relance_lacune"
-      },
-      {
-        "query": "instance streaming level settings step by step implementation tutorial code",
+        "query": "instance streaming level settings Roblox Studio implementation compatibility",
         "topic": "performance",
         "priority": 7.0,
         "depth": 2,
@@ -135,6 +116,13 @@
       {
         "query": "vault mantle system step by step implementation tutorial code Roblox Studio implementation compatibility",
         "topic": "movement",
+        "priority": 7.0,
+        "depth": 2,
+        "origin": "relance_lacune"
+      },
+      {
+        "query": "first person arms tutorial step by step implementation tutorial code",
+        "topic": "fp_hands",
         "priority": 7.0,
         "depth": 2,
         "origin": "relance_lacune"
