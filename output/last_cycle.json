@@ -1,63 +1,37 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-11T00:13:20+00:00",
-  "finished": "2026-12-11T00:13:47+00:00",
+  "started": "2026-12-11T15:13:44+00:00",
+  "finished": "2026-12-11T15:14:15+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "KeyframeSequence tutorial step by step implementation tutorial code",
+      "query": "KeyframeSequence import step settings",
       "topic": "blender_animation",
       "depth": 2,
-      "origin": "relance_lacune",
+      "origin": "relance",
       "status": "done",
       "created": 0,
-      "rejected": 3,
-      "duplicates": 5,
-      "fetched": 3,
+      "rejected": 2,
+      "duplicates": 6,
+      "fetched": 2,
       "notes": [],
       "followups": []
     },
     {
-      "query": "SurfaceAppearance PBR textures tutorial Roblox Studio implementation compatibility",
+      "query": "SurfaceAppearance PBR textures settings step by step implementation tutorial code",
       "topic": "rendering",
       "depth": 2,
       "origin": "relance_lacune",
       "status": "done",
       "created": 0,
-      "rejected": 1,
-      "duplicates": 7,
-      "fetched": 1,
+      "rejected": 2,
+      "duplicates": 6,
+      "fetched": 2,
       "notes": [],
       "followups": []
     },
     {
-      "query": "Animation settings step by step implementation tutorial code",
-      "topic": "traversal",
-      "depth": 2,
-      "origin": "relance_lacune",
-      "status": "done",
-      "created": 1,
-      "rejected": 5,
-      "duplicates": 3,
-      "fetched": 6,
-      "notes": [
-        {
-          "id": "vdn-2cd968b8062d",
-          "path": "knowledge/animation/2cd968b8062d-running-render-step-with-animations.md",
-          "status": "candidat",
-          "topic": "traversal",
-          "query": "Animation settings step by step implementation tutorial code",
-          "url": "https://devforum.roblox.com/t/1582660",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune etape exploitable"
-          ]
-        }
-      ],
-      "followups": []
-    },
-    {
-      "query": "instance streaming level settings step by step implementation tutorial code",
+      "query": "instance streaming level settings Roblox Studio implementation compatibility",
       "topic": "performance",
       "depth": 2,
       "origin": "relance_lacune",
@@ -68,11 +42,24 @@
       "fetched": 6,
       "notes": [],
       "followups": []
+    },
+    {
+      "query": "vault mantle system step by step implementation tutorial code Roblox Studio implementation compatibility",
+      "topic": "movement",
+      "depth": 2,
+      "origin": "relance_lacune",
+      "status": "done",
+      "created": 0,
+      "rejected": 8,
+      "duplicates": 3,
+      "fetched": 8,
+      "notes": [],
+      "followups": []
     }
   ],
-  "created": 1,
-  "fetched": 16,
-  "rejected": 15,
+  "created": 0,
+  "fetched": 18,
+  "rejected": 18,
   "followups_added": 0,
   "seeded": 0,
   "recovered": 0,
@@ -80,42 +67,21 @@
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 42,
+      "pending": 38,
       "running": 0,
-      "done": 262,
+      "done": 266,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
       "date": "2026-12-11",
-      "items": 4,
-      "fetch": 16
+      "items": 8,
+      "fetch": 34
     },
     "next": [
       {
-        "query": "KeyframeSequence import step settings",
+        "query": "Animation settings Roblox Studio implementation compatibility",
         "topic": "blender_animation",
-        "priority": 7.0,
-        "depth": 2,
-        "origin": "relance"
-      },
-      {
-        "query": "SurfaceAppearance PBR textures settings step by step implementation tutorial code",
-        "topic": "rendering",
-        "priority": 7.0,
-        "depth": 2,
-        "origin": "relance_lacune"
-      },
-      {
-        "query": "instance streaming level settings Roblox Studio implementation compatibility",
-        "topic": "performance",
-        "priority": 7.0,
-        "depth": 2,
-        "origin": "relance_lacune"
-      },
-      {
-        "query": "vault mantle system step by step implementation tutorial code Roblox Studio implementation compatibility",
-        "topic": "movement",
         "priority": 7.0,
         "depth": 2,
         "origin": "relance_lacune"
@@ -126,6 +92,27 @@
         "priority": 7.0,
         "depth": 2,
         "origin": "relance_lacune"
+      },
+      {
+        "query": "instance streaming level detail step by step implementation tutorial code Roblox Studio implementation compatibility",
+        "topic": "performance",
+        "priority": 7.0,
+        "depth": 2,
+        "origin": "relance_lacune"
+      },
+      {
+        "query": "MeshPart RenderFidelity settings step by step implementation tutorial code",
+        "topic": "rendering",
+        "priority": 7.0,
+        "depth": 2,
+        "origin": "relance_lacune"
+      },
+      {
+        "query": "Animation tutorial",
+        "topic": "traversal",
+        "priority": 7.0,
+        "depth": 2,
+        "origin": "relance"
       }
     ]
   }
