@@ -33,7 +33,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/e661209abb7c-issue-with-fbx-animation-import|Issue with FBX Animation Import]] — niv. 2 · conf. faible — « I’m trying to import the following FBX animation into Roblox Studio using the animation editor’s “Import from FBX” feature. »
 - [[animation/4c01cb4a85c6-set-first-person-arms-transparency-back-to-transpa|Set first person arms transparency back to transparent]] — niv. 2 · conf. faible — « bodyPart.LocalTransparencyModifier = bodyPart.Transparency »
 
-## Candidat (60)
+## Candidat (62)
 
 - [[animation/bc5d173890e9-animation-blending-issue|Animation Blending Issue]] — niv. 1 · conf. faible — « You need to change the animation track’s priority via Enum.AnimationPriority »
 - [[animation/49bb7932b65f-animation-events|Animation events]] — niv. 1 · conf. faible — « You can define animation **event markers** across the timeline span and use `Class.AnimationTrack:GetMarkerReachedSignal()|GetMarkerReachedS… »
@@ -63,6 +63,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/053086eb1f54-animator-plus-custom-animator|Animator plus | Custom animator]] — niv. 2 · conf. faible — « local Animator = AnimationModule.new(game.Workspace:WaitForChild("Rig").Humanoid) -- Your rig (you can also use the player) »
 - [[animation/e5c1be2df836-blender-export-failed|Blender export failed]] — niv. 2 · conf. faible — « That’s probably because your character model is far away from the center point in Studio—to fix this, import the model again and go to the t… »
 - [[traversal/8650ce849d209e7acff7-building-a-parkour-system-cuz-i-m-bored-devlo|Building a parkour system cuz i'm bored(devlog)]] — niv. 2 · conf. faible
+- [[animation/91d352c222d8-common-animation-tool-compatibility-issue|Common animation tool compatibility issue]] — niv. 2 · conf. faible — « Whenever equipping a tool and using a custom walk/other animation, the top of the body seems to change back to normal, and the animation doe… »
 - [[animation/568688d300f3-crash-when-setting-animation-priority|Crash when setting animation priority]] — niv. 2 · conf. faible — « Or are you seeing this also happen if you tried to change priority in the beta animation editor or manually via script? »
 - [[animation/b57f0f16fbeb-create-animations-from-keyframesequences-in-live-g|Create Animations from KeyframeSequences in live games]] — niv. 2 · conf. faible — « As of now, we have to manually publish each change to an Animation because there are no automated alternatives. »
 - [[traversal/968a46a8b1f239345201-creating-an-advanced-ledge-climbing-system|Creating an advanced ledge climbing system]] — niv. 2 · conf. faible
@@ -94,6 +95,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/ae116c82d070-skycoder42-qtmvvm-a-mvvm-oriented-library-for-qt-t|Skycoder42/QtMvvm — A mvvm oriented library for Qt, to create Projects for Widgets and Quick in parallel]] — niv. 3 · conf. faible — « - Easy file based import and exports, as well as a fronted for the local Network-Exchange »
 - [[animation/7d7a0742b01f-tefmeister-blender-cubekit-pixel-style-cube-voxel|TefMeister/blender-cubekit — Pixel-style cube (voxel) models for games, built in Blender by script: one cube size, named settings, pick any cube, stop-motion an]] — niv. 3 · conf. faible — « Pixel-style cube (voxel) models for games, built in Blender by script: one cube size, named settings, pick any cube, stop-motion animation, … »
 - [[animation/f539071d8938-aravkp-godot-dungeon-crawler-fps-first-person-acti|aravkp/godot-dungeon-crawler-fps — First-person action prototype in Godot 4.7.1: rigged arms viewmodel, wall running, destructible dungeon corridors and an enem]] — niv. 3 · conf. faible — « Only the texture pack's licence (CC0) and the sky panorama's restriction are »
+- [[animation/d2de553bf31b-liyansong0015-dsh-sao-link-start-full-screen-sao-i|liyansong0015/dsh-sao-link-start — Full-screen SAO-inspired startup animation for DeepSeek Harness with adjustable beam, dial, language and character settings. ]] — niv. 3 · conf. faible — « Original high-fidelity rendering by default; optional compatibility mode for low-end GPUs and a tunnel-only intro. »
 - [[animation/b7dd232478c4-recp-assetkit-blender-blender-extension-to-import|recp/assetkit-blender — Blender Extension to import/export assets via high performance AssetKit]] — niv. 3 · conf. faible — « Blender Extension to import/export assets via high performance AssetKit »
 
 ## Rejetées / obsolètes (8)

@@ -8304,11 +8304,26 @@
       "depth": 2,
       "parent": "7f2513ae5d129706",
       "reason": "compatibilite Roblox non etablie",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-04T05:58:47+00:00",
-      "updated": "2026-12-04T05:58:47+00:00",
-      "result": null
+      "updated": "2026-12-12T07:44:30+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 2,
+        "rejected": 6,
+        "duplicates": 4,
+        "updated": 0,
+        "notes": [
+          "vdn-91d352c222d8",
+          "vdn-d2de553bf31b"
+        ],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1797061457.7595694,
+      "finished_ts": 1797061470.301747
     },
     "54a6e9f9dc2c170a": {
       "key": "54a6e9f9dc2c170a",
@@ -8400,11 +8415,23 @@
       "depth": 2,
       "parent": "0055c03ab4a18c9e",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-04T05:59:24+00:00",
-      "updated": "2026-12-04T05:59:24+00:00",
-      "result": null
+      "updated": "2026-12-12T07:44:42+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 0,
+        "rejected": 8,
+        "duplicates": 2,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1797061470.311271,
+      "finished_ts": 1797061482.1106358
     },
     "93b0a32f3b7c7be4": {
       "key": "93b0a32f3b7c7be4",
@@ -8415,11 +8442,27 @@
       "depth": 2,
       "parent": "a397aa22f46fa6c9",
       "reason": "compatibilite Roblox non etablie",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-04T14:53:19+00:00",
-      "updated": "2026-12-04T14:53:19+00:00",
-      "result": null
+      "updated": "2026-12-12T07:44:51+00:00",
+      "result": {
+        "returned": 10,
+        "fetched": 6,
+        "created": 3,
+        "rejected": 3,
+        "duplicates": 4,
+        "updated": 0,
+        "notes": [
+          "vdn-c86be3c14d9d",
+          "vdn-7ec966c6379e",
+          "vdn-5345abe23fb3"
+        ],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1797061482.1210105,
+      "finished_ts": 1797061491.442261
     },
     "a80f6435c89b1721": {
       "key": "a80f6435c89b1721",
@@ -8460,11 +8503,23 @@
       "depth": 2,
       "parent": "88b605ea162621c0",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-04T14:53:39+00:00",
-      "updated": "2026-12-04T14:53:39+00:00",
-      "result": null
+      "updated": "2026-12-12T07:44:56+00:00",
+      "result": {
+        "returned": 8,
+        "fetched": 3,
+        "created": 0,
+        "rejected": 3,
+        "duplicates": 5,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1797061491.4522946,
+      "finished_ts": 1797061496.0280027
     },
     "a2587bcc9cf00cde": {
       "key": "a2587bcc9cf00cde",
@@ -8573,8 +8628,8 @@
     }
   },
   "daily": {
-    "date": "2026-12-11",
-    "items": 8,
-    "fetch": 34
+    "date": "2026-12-12",
+    "items": 4,
+    "fetch": 25
   }
 }

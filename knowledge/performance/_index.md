@@ -2,7 +2,7 @@
 
 Classement : statut, puis confiance, puis niveau de la source (1 = doc officielle). Les fiches rejetées sont en bas, gardées pour l'historique.
 
-## Documenté (22)
+## Documenté (23)
 
 - [[performance/5de819baa888-data-model|Data model]] — niv. 1 · conf. moyenne — « While you can theoretically create a fully functional Roblox game using just simple parts, you'll most likely import [meshes](/docs/en-us/pa… »
 - [[performance/48fdb5967f18-improvements-to-model-level-of-detail-lod|Improvements to Model Level Of Detail (LOD)]] — niv. 1 · conf. moyenne — « Check StreamingEnabled under Workspace Property->Streaming »
@@ -19,6 +19,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[performance/98de3364670f-how-to-fix-issues-with-migrating-from-compatibilit|How to fix issues with Migrating from Compatibility to Voxel/Emulate Compatibility in Voxel]] — niv. 2 · conf. faible — « Thankfully Roblox added the new ColorGrading instance which replicates the old Compatibility colors if ToneMapPreset is set to Retro, Howeve… »
 - [[performance/f7ab1540a68b-is-renderfidelity-performance-actually-draw-call-p|Is RenderFidelity = Performance actually draw-call performant?]] — niv. 2 · conf. faible — « I just wanted to get some clarification on how RenderFidelity set to “Performance” works with draw calls. »
 - [[performance/99510c6159db-level-of-detail-lod-scripting-advice-needed|Level of Detail (LOD) - Scripting Advice Needed]] — niv. 2 · conf. faible — « The issue here is that I want to craft the best possible LOD system for my games that would actually reduce server strain noticeably and be … »
+- [[performance/7ec966c6379e-levels-of-detail-for-mesh-parts|Levels of Detail for Mesh Parts]] — niv. 2 · conf. faible — « To activate mesh LoD, set the RenderFidelity property of the MeshPart to “Automatic”. »
 - [[performance/6714a9b2cd01-shadow-draw-calls-are-broken|Shadow Draw Calls are broken]] — niv. 2 · conf. faible — « Recently, during the summer, I asked a colleague to create a post regarding severe FPS drops in games caused by an excessive number of “Draw… »
 - [[performance/be42749dccd0-streamingenabled-and-terrain|StreamingEnabled and Terrain]] — niv. 2 · conf. faible — « I’m building a large terrain map and want the player to only load in chunks of terrain near to them. »
 - [[performance/a4b4bd37eed3-sudden-horrible-performance-in-all-experiences-rel|Sudden horrible performance in all experiences related to rendering]] — niv. 2 · conf. faible — « If I remove all lights, particles, terrain, transparent parts, and change everything to smooth plastic, In my game the best I can manage is … »
@@ -27,7 +28,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[performance/fc8ba15fa1f6-why-does-the-same-mesh-use-more-than-1-draw-call-w|Why does the same mesh use more than 1 draw call when duped a lot?]] — niv. 2 · conf. faible — « When set to Vulkan, on the 74 instances i had 2 draw calls, on 147 i had 3, on 220 4, thats new draw call each 73 instances. »
 - [[performance/bead482bd1fb-tutorial-roblox-optimization-guide-memory-draw-cal|[Tutorial] Roblox Optimization Guide - Memory, Draw Calls, and Network Tips]] — niv. 2 · conf. faible — « Basically, if you go to Studio settings and enable “Collision Fidelity” under Physics Simulation, you’ll see your entire map light up in dif… »
 
-## Candidat (28)
+## Candidat (30)
 
 - [[performance/fe09a70aaca2-add-lod-level-of-detail-to-meshparts|Add LOD (Level of Detail) to MeshParts]] — niv. 1 · conf. faible — « Will the LOD models be generated automatically or will developers have the ability to set their own render models? »
 - [[performance/1b58a3cbfd9c-class-model|Class: Model]] — niv. 1 · conf. faible — « imposter meshes do not support physics, collision detection, or »
@@ -36,6 +37,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[performance/ecfc9381818e-performance|Performance]] — niv. 1 · conf. faible — « To access the performance dashboard, you must either be the game owner or have [analytics group permissions](/docs/en-us/production/analytic… »
 - [[performance/cf548be06a65-procedural-models|Procedural models]] — niv. 1 · conf. faible — « - Keep performance high, with models behaving like standard objects until their parameters change. »
 - [[performance/688fcd7abef6-changing-streamingenabled-distance|Changing StreamingEnabled distance?]] — niv. 2 · conf. faible — « It’s not possible to change StreamingEnabled properties at runtime, so you would probably have to create your own un-rendering function usin… »
+- [[performance/5345abe23fb3-custom-level-of-detail-meshes|Custom Level Of Detail Meshes]] — niv. 2 · conf. faible — « While there are ongoing improvements to the LOD algorithms, and it’s great that these LOD algorithms are an option, there is only so much th… »
 - [[performance/429655fffbe0-foveated-vr-rendering|Foveated VR Rendering]] — niv. 2 · conf. faible — « Whereas, eye tracked foveated rendering not only delivers a greater performance gain (since a smaller area has to be rendered because it mov… »
 - [[performance/45bc4ef90b8e-graphics-tutorial-for-beginners-rendering-your-own|Graphics Tutorial for Beginners: Rendering your own character]] — niv. 2 · conf. faible — « Now that your character model is in there, right click it, and choose the option ‘‘Export section’’. »
 - [[performance/2736f67dee2b-i-need-help-about-rendering-distance|I need help about rendering distance]] — niv. 2 · conf. faible — « also its bright ahead because you probably disable shadows on 1 of the parts properties. »
@@ -48,6 +50,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[performance/e9840d592c3f-some-info-regarding-mesh-performance-on-mobile|Some info regarding mesh performance on mobile?]] — niv. 2 · conf. faible — « Meshes, Unions, textures, and Parts load in once (or only a few times) and replicate across the game. »
 - [[performance/c10b1fdbc126-streaming-instance-blacklist-whitelist|Streaming instance blacklist/whitelist]] — niv. 2 · conf. faible — « As a bonus suggestion, it could also be useful to have a separate streaming instance system for visual only data. »
 - [[performance/4a784889b34c-trying-to-make-optimization-and-beautiful-graphics|Trying to make optimization and beautiful graphics in a procedural planet]] — niv. 2 · conf. faible — « Instead of trying to render the entire map at once, the game intelligently streams chunks in 512 stud chunks in and out around the player. »
+- [[performance/c86be3c14d9d-which-level-of-detail-should-i-use-for-a-mesh|Which level of detail should I use for a mesh?]] — niv. 2 · conf. faible — « The asset is likely to be mass-used as the game is set in a jungle so performance will be an important factor. »
 - [[performance/0ded63993d38-regression-major-performance-regression-for-text-r|[Regression] Major performance regression for text rendering]] — niv. 2 · conf. faible — « This method is run very often in the default roblox ingame chat script, so this is likely a major performance hit for any game using it (Kee… »
 - [[performance/57e8b4cb847c-juude-awesome-android-performance-android-performa|Juude/awesome-android-performance — Android performance optimization tutorials, videos and tools list(Android性能优化视频，文档以及工具)]] — niv. 3 · conf. faible — « + [Double Layout Taxation Android Performance Patterns Season 3 ep8](https://www.youtube.com/watch?v=dB3_vgS-Uqo&list=PLWz5rJ2EKKc9CBxr3BVjP… »
 - [[performance/10cbddb87318-krish-malik-battlegrounds-gfx-battlegrounds-gfx-to|Krish-malik/BattleGrounds_GFX — BattleGrounds GFX Tool is a performance optimization app for games like PUBG Mobile, BGMI, and other battleground titles. It unl]] — niv. 3 · conf. faible — « The tool allows users to unlock higher frame rates (60, 90, and 120 FPS) and improve overall gaming performance without requiring root acces… »

@@ -1747,6 +1747,26 @@
   "https://devforum.roblox.com/t/1582660": {
    "id": "vdn-2cd968b8062d",
    "path": "knowledge/animation/2cd968b8062d-running-render-step-with-animations.md"
+  },
+  "https://devforum.roblox.com/t/2913679": {
+   "id": "vdn-91d352c222d8",
+   "path": "knowledge/animation/91d352c222d8-common-animation-tool-compatibility-issue.md"
+  },
+  "https://github.com/liyansong0015/dsh-sao-link-start": {
+   "id": "vdn-d2de553bf31b",
+   "path": "knowledge/animation/d2de553bf31b-liyansong0015-dsh-sao-link-start-full-screen-sao-i.md"
+  },
+  "https://devforum.roblox.com/t/2771221": {
+   "id": "vdn-c86be3c14d9d",
+   "path": "knowledge/performance/c86be3c14d9d-which-level-of-detail-should-i-use-for-a-mesh.md"
+  },
+  "https://devforum.roblox.com/t/280769": {
+   "id": "vdn-7ec966c6379e",
+   "path": "knowledge/performance/7ec966c6379e-levels-of-detail-for-mesh-parts.md"
+  },
+  "https://devforum.roblox.com/t/453027": {
+   "id": "vdn-5345abe23fb3",
+   "path": "knowledge/performance/5345abe23fb3-custom-level-of-detail-meshes.md"
   }
  },
  "fingerprints": {
@@ -3722,6 +3742,25 @@
   "d11b25635e865b4f": "vdn-ea27d1ee61ed",
   "eb020fdfd788634e": "vdn-ea27d1ee61ed",
   "5d78a5f162d6b759": "vdn-ea27d1ee61ed",
-  "c6c551cfda3ef213": "vdn-f512135325f9"
+  "c6c551cfda3ef213": "vdn-f512135325f9",
+  "208f2594045da3e2": "vdn-d2de553bf31b",
+  "0c44b20b68d2b3d8": "vdn-fca964c183ba",
+  "df4a593e150d271c": "vdn-fca964c183ba",
+  "b2caadae470a0007": "vdn-fca964c183ba",
+  "edacff37c972bf89": "vdn-168d700d572a",
+  "2b8df84679824cb8": "vdn-120794c4ae74",
+  "69a6edacb4d5fd98": "vdn-c86be3c14d9d",
+  "468758365ea128e2": "vdn-7ec966c6379e",
+  "a1de006471cfce0c": "vdn-7ec966c6379e",
+  "7add1deb4122957a": "vdn-7ec966c6379e",
+  "b2e4005b8a961a77": "vdn-7ec966c6379e",
+  "e8f4b430845916fc": "vdn-7ec966c6379e",
+  "e87b0692e4a5108f": "vdn-7ec966c6379e",
+  "b7a4798353bf18f7": "vdn-7ec966c6379e",
+  "aec895e53cfe14e8": "vdn-7ec966c6379e",
+  "8d5925b65b576d11": "vdn-5345abe23fb3",
+  "19e3cab926ab9ece": "vdn-5345abe23fb3",
+  "963534435c0f10c6": "vdn-5345abe23fb3",
+  "35c917108aec5806": "vdn-b4b143d53bc2"
  }
 }

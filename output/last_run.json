@@ -1,28 +1,27 @@
 {
-  "started_utc": "2026-12-11T15:14:02+00:00",
+  "started_utc": "2026-12-12T07:44:51+00:00",
   "version": "5.0",
   "queries": 1,
   "trials": 3,
-  "returned": 12,
-  "fetched": 8,
+  "returned": 8,
+  "fetched": 3,
   "accepted": 0,
   "created": 0,
   "updated": 0,
-  "duplicates": 3,
-  "rejected": 8,
+  "duplicates": 5,
+  "rejected": 3,
   "errors": [],
   "rejection_reasons": {
-    "hors sujet": 2,
-    "pas assez de contenu technique": 6,
-    "aucun lien avec Roblox ou la chaîne Blender": 3
+    "hors sujet": 3,
+    "pas assez de contenu technique": 3
   },
   "trials_detail": [
     {
       "provider": "roblox_docs",
-      "topic": "movement",
+      "topic": "rendering",
       "origin": "relance_lacune",
       "strategy": "terms",
-      "query": "vault mantle system step",
+      "query": "MeshPart RenderFidelity settings step",
       "returned": 4,
       "accepted": 0,
       "new": 0,
@@ -30,119 +29,74 @@
       "duplicates": 2,
       "offtopic": 2,
       "error": null,
-      "technical_mean": 0.08,
-      "duration_s": 2.26,
+      "technical_mean": 0.12,
+      "duration_s": 2.17,
       "reward": 0.0
     },
     {
       "provider": "devforum",
-      "topic": "movement",
+      "topic": "rendering",
       "origin": "relance_lacune",
-      "strategy": "synonyms",
-      "query": "ledge mantle system step",
+      "strategy": "terms",
+      "query": "MeshPart RenderFidelity settings step",
       "returned": 4,
       "accepted": 0,
       "new": 0,
       "updated": 0,
-      "duplicates": 1,
-      "offtopic": 3,
+      "duplicates": 3,
+      "offtopic": 1,
       "error": null,
-      "technical_mean": 0.013,
-      "duration_s": 4.15,
+      "technical_mean": 0.04,
+      "duration_s": 1.6,
       "reward": 0.0
     },
     {
       "provider": "github",
-      "topic": "movement",
+      "topic": "rendering",
       "origin": "relance_lacune",
       "strategy": "facet",
-      "query": "vault mantle system performance",
-      "returned": 4,
+      "query": "MeshPart RenderFidelity settings bug",
+      "returned": 0,
       "accepted": 0,
       "new": 0,
       "updated": 0,
       "duplicates": 0,
-      "offtopic": 3,
+      "offtopic": 0,
       "error": null,
-      "technical_mean": 0.133,
-      "duration_s": 6.06,
+      "technical_mean": 0.0,
+      "duration_s": 0.77,
       "reward": 0.0
     }
   ],
   "created_notes": [],
   "rejected_candidates": [
     {
+      "topical": 0.283,
+      "technical": 0.12,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.283 < 0.5)",
+        "pas assez de contenu technique (0.12)"
+      ]
+    },
+    {
       "topical": 0.25,
-      "technical": 0.0,
+      "technical": 0.12,
       "roblox": true,
       "noise": [],
       "reasons": [
         "hors sujet (pertinence 0.25 < 0.5)",
-        "pas assez de contenu technique (0.0)"
+        "pas assez de contenu technique (0.12)"
       ]
     },
     {
-      "topical": 0.188,
-      "technical": 0.16,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.188 < 0.5)"
-      ]
-    },
-    {
-      "topical": 0.75,
+      "topical": 0.083,
       "technical": 0.04,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "pas assez de contenu technique (0.04)"
-      ]
-    },
-    {
-      "topical": 0.625,
-      "technical": 0.0,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "pas assez de contenu technique (0.0)"
-      ]
-    },
-    {
-      "topical": 0.625,
-      "technical": 0.0,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "pas assez de contenu technique (0.0)"
-      ]
-    },
-    {
-      "topical": 0.75,
-      "technical": 0.32,
-      "roblox": false,
-      "noise": [],
-      "reasons": [
-        "aucun lien avec Roblox ou la chaîne Blender"
-      ]
-    },
-    {
-      "topical": 0.625,
-      "technical": 0.04,
-      "roblox": false,
-      "noise": [],
-      "reasons": [
-        "aucun lien avec Roblox ou la chaîne Blender",
-        "pas assez de contenu technique (0.04)"
-      ]
-    },
-    {
-      "topical": 0.625,
-      "technical": 0.04,
-      "roblox": false,
-      "noise": [],
-      "reasons": [
-        "aucun lien avec Roblox ou la chaîne Blender",
+        "hors sujet (pertinence 0.083 < 0.5)",
         "pas assez de contenu technique (0.04)"
       ]
     }
@@ -152,5 +106,5 @@
     "devforum",
     "github"
   ],
-  "finished_utc": "2026-12-11T15:14:15+00:00"
+  "finished_utc": "2026-12-12T07:44:56+00:00"
 }
