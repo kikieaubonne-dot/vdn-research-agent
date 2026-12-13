@@ -1767,6 +1767,26 @@
   "https://devforum.roblox.com/t/453027": {
    "id": "vdn-5345abe23fb3",
    "path": "knowledge/performance/5345abe23fb3-custom-level-of-detail-meshes.md"
+  },
+  "https://devforum.roblox.com/t/2305309": {
+   "id": "vdn-95baf8e5c688",
+   "path": "knowledge/animation/95baf8e5c688-animations-do-not-swap-even-though-the-animationid.md"
+  },
+  "https://devforum.roblox.com/t/2794665": {
+   "id": "vdn-96828d651de1",
+   "path": "knowledge/animation/96828d651de1-animate-script-not-working-unless-i-refresh-animat.md"
+  },
+  "https://devforum.roblox.com/t/2315083": {
+   "id": "vdn-37a4e3563a2a",
+   "path": "knowledge/animation/37a4e3563a2a-updating-default-animations-after-changing-animati.md"
+  },
+  "https://devforum.roblox.com/t/818326": {
+   "id": "vdn-e2355aad0fc2",
+   "path": "knowledge/animation/e2355aad0fc2-animation-on-key-w-for-animation-help.md"
+  },
+  "https://devforum.roblox.com/t/3245531": {
+   "id": "vdn-932ced3f9c1e",
+   "path": "knowledge/animation/932ced3f9c1e-sprite-animator-tutorial.md"
   }
  },
  "fingerprints": {
@@ -3761,6 +3781,17 @@
   "8d5925b65b576d11": "vdn-5345abe23fb3",
   "19e3cab926ab9ece": "vdn-5345abe23fb3",
   "963534435c0f10c6": "vdn-5345abe23fb3",
-  "35c917108aec5806": "vdn-b4b143d53bc2"
+  "35c917108aec5806": "vdn-b4b143d53bc2",
+  "dc74f845fea7e143": "vdn-95baf8e5c688",
+  "c9ecbd98f8d6dfaa": "vdn-96828d651de1",
+  "1debed177e657ae5": "vdn-96828d651de1",
+  "1e94732eec3c3792": "vdn-96828d651de1",
+  "719c39e6e93586e6": "vdn-37a4e3563a2a",
+  "f62b72dbbc27d89e": "vdn-37a4e3563a2a",
+  "77583f4f527a6e25": "vdn-37a4e3563a2a",
+  "d9887a2c295f8ffd": "vdn-37a4e3563a2a",
+  "4634411b6a2cf4f3": "vdn-e2355aad0fc2",
+  "e0b6afc3b6cb9477": "vdn-e2355aad0fc2",
+  "7ecd6d4d85e7550c": "vdn-f69a49f19a2c"
  }
 }

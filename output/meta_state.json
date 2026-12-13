@@ -418,20 +418,21 @@
         "best_mean": 0.039733333333333336
       },
       "synonyms": {
-        "n": 2,
-        "reward": 0.0,
-        "returned": 8,
-        "accepted": 0,
-        "new": 0,
-        "offtopic": 5,
-        "duplicates": 3,
+        "n": 3,
+        "reward": 0.0712,
+        "returned": 12,
+        "accepted": 1,
+        "new": 1,
+        "offtopic": 7,
+        "duplicates": 4,
         "errors": 0,
         "empty": 0,
         "recent": [
           0.0,
-          0.0
+          0.0,
+          0.0712
         ],
-        "best_mean": 0.0
+        "best_mean": 0.023733333333333332
       },
       "facet": {
         "n": 2,
@@ -481,16 +482,17 @@
         "best_mean": 0.0
       },
       "synonyms": {
-        "n": 2,
+        "n": 3,
         "reward": 0.0,
-        "returned": 8,
+        "returned": 12,
         "accepted": 0,
         "new": 0,
-        "offtopic": 5,
+        "offtopic": 9,
         "duplicates": 0,
         "errors": 0,
         "empty": 0,
         "recent": [
+          0.0,
           0.0,
           0.0
         ],
@@ -1230,13 +1232,13 @@
     },
     "roblox_docs:rendering": {
       "terms": {
-        "n": 12,
+        "n": 13,
         "reward": 0.2152,
-        "returned": 45,
+        "returned": 49,
         "accepted": 1,
         "new": 1,
-        "offtopic": 11,
-        "duplicates": 29,
+        "offtopic": 13,
+        "duplicates": 31,
         "errors": 0,
         "empty": 0,
         "recent": [
@@ -1298,21 +1300,21 @@
     },
     "devforum:rendering": {
       "terms": {
-        "n": 13,
+        "n": 14,
         "reward": 1.8519999999999999,
-        "returned": 52,
+        "returned": 56,
         "accepted": 9,
         "new": 9,
-        "offtopic": 14,
-        "duplicates": 25,
+        "offtopic": 15,
+        "duplicates": 28,
         "errors": 0,
         "empty": 0,
         "recent": [
           0.0,
-          0.0,
           0.328,
           0.284,
           0.588,
+          0.0,
           0.0,
           0.0,
           0.0
@@ -1365,7 +1367,7 @@
     },
     "github:rendering": {
       "terms": {
-        "n": 10,
+        "n": 11,
         "reward": 1.102,
         "returned": 16,
         "accepted": 4,
@@ -1373,13 +1375,13 @@
         "offtopic": 4,
         "duplicates": 0,
         "errors": 0,
-        "empty": 6,
+        "empty": 7,
         "recent": [
           0.0,
           0.0,
           0.0,
-          0.0,
           0.552,
+          0.0,
           0.0,
           0.0,
           0.0
@@ -2019,16 +2021,17 @@
         "best_mean": 0.0
       },
       "synonyms": {
-        "n": 2,
+        "n": 3,
         "reward": 0.0,
-        "returned": 8,
+        "returned": 12,
         "accepted": 0,
         "new": 0,
-        "offtopic": 5,
-        "duplicates": 3,
+        "offtopic": 6,
+        "duplicates": 6,
         "errors": 0,
         "empty": 0,
         "recent": [
+          0.0,
           0.0,
           0.0
         ],
@@ -2075,19 +2078,20 @@
         "best_mean": 0.7272
       },
       "synonyms": {
-        "n": 6,
+        "n": 7,
         "reward": 0.03,
-        "returned": 24,
+        "returned": 28,
         "accepted": 0,
         "new": 0,
-        "offtopic": 6,
-        "duplicates": 18,
+        "offtopic": 7,
+        "duplicates": 21,
         "errors": 0,
         "empty": 0,
         "recent": [
           0.016,
           0.0,
           0.014,
+          0.0,
           0.0,
           0.0,
           0.0
@@ -2119,11 +2123,11 @@
     },
     "devforum:blender_animation": {
       "terms": {
-        "n": 19,
-        "reward": 2.9988,
-        "returned": 76,
-        "accepted": 15,
-        "new": 15,
+        "n": 20,
+        "reward": 3.7348,
+        "returned": 80,
+        "accepted": 19,
+        "new": 19,
         "offtopic": 24,
         "duplicates": 37,
         "errors": 0,
@@ -2135,8 +2139,8 @@
           0.0,
           0.0,
           0.0,
-          0.0,
-          0.156
+          0.156,
+          0.736
         ],
         "best_mean": 0.892
       },
@@ -2187,12 +2191,12 @@
     },
     "github:blender_animation": {
       "terms": {
-        "n": 16,
+        "n": 17,
         "reward": 0.5279,
-        "returned": 34,
+        "returned": 38,
         "accepted": 3,
         "new": 3,
-        "offtopic": 24,
+        "offtopic": 27,
         "duplicates": 2,
         "errors": 0,
         "empty": 7,
@@ -2203,8 +2207,8 @@
           0.0,
           0.0,
           0.0,
-          0.0,
-          0.036
+          0.036,
+          0.0
         ],
         "best_mean": 0.294
       },
@@ -2277,19 +2281,20 @@
         "best_mean": 0.364
       },
       "synonyms": {
-        "n": 6,
+        "n": 7,
         "reward": 0.384,
-        "returned": 21,
+        "returned": 25,
         "accepted": 2,
         "new": 2,
-        "offtopic": 9,
-        "duplicates": 10,
+        "offtopic": 11,
+        "duplicates": 12,
         "errors": 0,
         "empty": 0,
         "recent": [
           0.0,
           0.076,
           0.308,
+          0.0,
           0.0,
           0.0,
           0.0
@@ -2362,18 +2367,19 @@
         "best_mean": 0.05600000000000001
       },
       "facet": {
-        "n": 6,
+        "n": 7,
         "reward": 0.194,
-        "returned": 24,
+        "returned": 28,
         "accepted": 2,
         "new": 2,
-        "offtopic": 15,
-        "duplicates": 7,
+        "offtopic": 17,
+        "duplicates": 9,
         "errors": 0,
         "empty": 0,
         "recent": [
           0.032,
           0.162,
+          0.0,
           0.0,
           0.0,
           0.0,
@@ -2427,12 +2433,12 @@
         "best_mean": 0.016
       },
       "facet": {
-        "n": 6,
+        "n": 7,
         "reward": 0.042,
-        "returned": 20,
+        "returned": 21,
         "accepted": 0,
         "new": 0,
-        "offtopic": 12,
+        "offtopic": 13,
         "duplicates": 0,
         "errors": 0,
         "empty": 0,
@@ -2441,6 +2447,7 @@
           0.0,
           0.0,
           0.042,
+          0.0,
           0.0,
           0.0
         ],

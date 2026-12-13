@@ -1,78 +1,40 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-12T07:44:17+00:00",
-  "finished": "2026-12-12T07:44:56+00:00",
+  "started": "2026-12-13T00:09:51+00:00",
+  "finished": "2026-12-13T00:10:32+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "Animation settings Roblox Studio implementation compatibility",
-      "topic": "blender_animation",
-      "depth": 2,
-      "origin": "relance_lacune",
-      "status": "done",
-      "created": 2,
-      "rejected": 6,
-      "duplicates": 4,
-      "fetched": 8,
-      "notes": [
-        {
-          "id": "vdn-91d352c222d8",
-          "path": "knowledge/animation/91d352c222d8-common-animation-tool-compatibility-issue.md",
-          "status": "candidat",
-          "topic": "blender_animation",
-          "query": "Animation settings Roblox Studio implementation compatibility",
-          "url": "https://devforum.roblox.com/t/2913679",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune etape exploitable"
-          ]
-        },
-        {
-          "id": "vdn-d2de553bf31b",
-          "path": "knowledge/animation/d2de553bf31b-liyansong0015-dsh-sao-link-start-full-screen-sao-i.md",
-          "status": "candidat",
-          "topic": "blender_animation",
-          "query": "Animation settings Roblox Studio implementation compatibility",
-          "url": "https://github.com/liyansong0015/dsh-sao-link-start",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune etape exploitable"
-          ]
-        }
-      ],
-      "followups": []
-    },
-    {
-      "query": "first person arms tutorial step by step implementation tutorial code",
+      "query": "first person arms settings step by step implementation tutorial code",
       "topic": "fp_hands",
       "depth": 2,
       "origin": "relance_lacune",
       "status": "done",
       "created": 0,
-      "rejected": 8,
-      "duplicates": 2,
-      "fetched": 8,
+      "rejected": 5,
+      "duplicates": 4,
+      "fetched": 5,
       "notes": [],
       "followups": []
     },
     {
-      "query": "instance streaming level detail step by step implementation tutorial code Roblox Studio implementation compatibility",
-      "topic": "performance",
+      "query": "Animation AnimationId",
+      "topic": "blender_animation",
       "depth": 2,
-      "origin": "relance_lacune",
+      "origin": "relance",
       "status": "done",
-      "created": 3,
-      "rejected": 3,
-      "duplicates": 4,
-      "fetched": 6,
+      "created": 4,
+      "rejected": 4,
+      "duplicates": 3,
+      "fetched": 8,
       "notes": [
         {
-          "id": "vdn-c86be3c14d9d",
-          "path": "knowledge/performance/c86be3c14d9d-which-level-of-detail-should-i-use-for-a-mesh.md",
+          "id": "vdn-95baf8e5c688",
+          "path": "knowledge/animation/95baf8e5c688-animations-do-not-swap-even-though-the-animationid.md",
           "status": "candidat",
-          "topic": "performance",
-          "query": "instance streaming level detail step by step implementation tutorial code Roblox Studio implementation compatibility",
-          "url": "https://devforum.roblox.com/t/2771221",
+          "topic": "blender_animation",
+          "query": "Animation AnimationId",
+          "url": "https://devforum.roblox.com/t/2305309",
           "missing": [
             "aucun parametre chiffre dans la source",
             "aucune limite Roblox citee",
@@ -80,23 +42,39 @@
           ]
         },
         {
-          "id": "vdn-7ec966c6379e",
-          "path": "knowledge/performance/7ec966c6379e-levels-of-detail-for-mesh-parts.md",
+          "id": "vdn-96828d651de1",
+          "path": "knowledge/animation/96828d651de1-animate-script-not-working-unless-i-refresh-animat.md",
           "status": "documente",
-          "topic": "performance",
-          "query": "instance streaming level detail step by step implementation tutorial code Roblox Studio implementation compatibility",
-          "url": "https://devforum.roblox.com/t/280769",
-          "missing": []
-        },
-        {
-          "id": "vdn-5345abe23fb3",
-          "path": "knowledge/performance/5345abe23fb3-custom-level-of-detail-meshes.md",
-          "status": "candidat",
-          "topic": "performance",
-          "query": "instance streaming level detail step by step implementation tutorial code Roblox Studio implementation compatibility",
-          "url": "https://devforum.roblox.com/t/453027",
+          "topic": "blender_animation",
+          "query": "Animation AnimationId",
+          "url": "https://devforum.roblox.com/t/2794665",
           "missing": [
             "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee"
+          ]
+        },
+        {
+          "id": "vdn-37a4e3563a2a",
+          "path": "knowledge/animation/37a4e3563a2a-updating-default-animations-after-changing-animati.md",
+          "status": "candidat",
+          "topic": "blender_animation",
+          "query": "Animation AnimationId",
+          "url": "https://devforum.roblox.com/t/2315083",
+          "missing": [
+            "aucune limite Roblox citee",
+            "aucune etape exploitable"
+          ]
+        },
+        {
+          "id": "vdn-e2355aad0fc2",
+          "path": "knowledge/animation/e2355aad0fc2-animation-on-key-w-for-animation-help.md",
+          "status": "candidat",
+          "topic": "blender_animation",
+          "query": "Animation AnimationId",
+          "url": "https://devforum.roblox.com/t/818326",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee",
             "aucune etape exploitable"
           ]
         }
@@ -104,10 +82,37 @@
       "followups": []
     },
     {
-      "query": "MeshPart RenderFidelity settings step by step implementation tutorial code",
+      "query": "Animation tutorial",
+      "topic": "traversal",
+      "depth": 2,
+      "origin": "relance",
+      "status": "done",
+      "created": 1,
+      "rejected": 7,
+      "duplicates": 4,
+      "fetched": 8,
+      "notes": [
+        {
+          "id": "vdn-932ced3f9c1e",
+          "path": "knowledge/animation/932ced3f9c1e-sprite-animator-tutorial.md",
+          "status": "candidat",
+          "topic": "traversal",
+          "query": "Animation tutorial",
+          "url": "https://devforum.roblox.com/t/3245531",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee",
+            "aucune etape exploitable"
+          ]
+        }
+      ],
+      "followups": []
+    },
+    {
+      "query": "MeshPart RenderFidelity tutorial settings",
       "topic": "rendering",
       "depth": 2,
-      "origin": "relance_lacune",
+      "origin": "relance",
       "status": "done",
       "created": 0,
       "rejected": 3,
@@ -118,8 +123,8 @@
     }
   ],
   "created": 5,
-  "fetched": 25,
-  "rejected": 20,
+  "fetched": 24,
+  "rejected": 19,
   "followups_added": 0,
   "seeded": 0,
   "recovered": 0,
@@ -127,45 +132,31 @@
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 34,
+      "pending": 30,
       "running": 0,
-      "done": 270,
+      "done": 274,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "items": 4,
-      "fetch": 25
+      "fetch": 24
     },
     "next": [
       {
-        "query": "first person arms settings step by step implementation tutorial code",
+        "query": "first person arms settings Roblox Studio implementation compatibility",
         "topic": "fp_hands",
         "priority": 7.0,
         "depth": 2,
         "origin": "relance_lacune"
       },
       {
-        "query": "Animation AnimationId",
+        "query": "Animation limitations Roblox Studio implementation compatibility",
         "topic": "blender_animation",
         "priority": 7.0,
         "depth": 2,
-        "origin": "relance"
-      },
-      {
-        "query": "Animation tutorial",
-        "topic": "traversal",
-        "priority": 7.0,
-        "depth": 2,
-        "origin": "relance"
-      },
-      {
-        "query": "MeshPart RenderFidelity tutorial settings",
-        "topic": "rendering",
-        "priority": 7.0,
-        "depth": 2,
-        "origin": "relance"
+        "origin": "relance_lacune"
       },
       {
         "query": "mobile graphics performance settings",
@@ -173,6 +164,20 @@
         "priority": 7.0,
         "depth": 2,
         "origin": "relance"
+      },
+      {
+        "query": "AI hearing noise",
+        "topic": "immersive_gameplay",
+        "priority": 7.0,
+        "depth": 0,
+        "origin": "seed"
+      },
+      {
+        "query": "AudioEmitter AudioListener",
+        "topic": "spatial_audio",
+        "priority": 7.0,
+        "depth": 0,
+        "origin": "seed"
       }
     ]
   }

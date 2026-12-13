@@ -2,7 +2,7 @@
 
 Classement : statut, puis confiance, puis niveau de la source (1 = doc officielle). Les fiches rejetées sont en bas, gardées pour l'historique.
 
-## Documenté (28)
+## Documenté (29)
 
 - [[animation/c5e3853e32ee-animation-editor|Animation Editor]] — niv. 1 · conf. moyenne — « You can move these joints to [create poses](#create-poses) and then smoothly animate the rig from pose to pose. »
 - [[animation/901178697d43-animation-graph-editor|Animation Graph Editor]] — niv. 1 · conf. moyenne — « - **Animation Graph Editor**: Use this tool to take those clips and organize them into a logic tree to drive sophisticated gameplay behavior… »
@@ -19,6 +19,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/431b23ac4fb9-rig-a-humanoid-model|Rig a humanoid model]] — niv. 1 · conf. moyenne — « Models made up of multiple meshes require additional steps to rig in a third-party modeling tool such as [Blender](https://www.blender.org) … »
 - [[animation/53c44795646f-start-learning-with-tutorials|Start learning with tutorials]] — niv. 1 · conf. moyenne — « - Learn how to set global and local lighting properties to enhance [indoor](/docs/en-us/tutorials/use-case-tutorials/lighting/enhance-indoor… »
 - [[animation/e638bf90fc40-exported-an-animation-only-for-it-to-be-a-keyframe|Exported an animation, only for it to be a "KeyframeSequence"]] — niv. 1 · conf. faible — « How would I export my Moon Animator 2 animation into The inbuild roblox’s animation rather than a “KeyframeSequence”. »
+- [[animation/96828d651de1-animate-script-not-working-unless-i-refresh-animat|Animate script not working unless I refresh Animation's AnimationId property]] — niv. 2 · conf. faible — « I noticed that whenever I change the RunAnim’s AnimationId property during a playtest, everything works fine and the run animation is change… »
 - [[animation/b13f0888058c-any-good-tutorial-to-make-realistic-trees|Any good tutorial to make Realistic Trees?]] — niv. 2 · conf. faible — « Unfortunately Roblox Studio does not support as many details, but you can play with the settings to reduce the number of vertices. »
 - [[animation/1a66b4f33bae-blender-export-trouble|Blender export trouble]] — niv. 2 · conf. faible — « I have made a barrel in Blender and want to export it into Roblox Studio. »
 - [[animation/6c179d42aba4-fbx-import-help|FBX Import help]] — niv. 2 · conf. faible — « FBX Import comes out all wrong and i’m trying to fix it »
@@ -33,7 +34,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/e661209abb7c-issue-with-fbx-animation-import|Issue with FBX Animation Import]] — niv. 2 · conf. faible — « I’m trying to import the following FBX animation into Roblox Studio using the animation editor’s “Import from FBX” feature. »
 - [[animation/4c01cb4a85c6-set-first-person-arms-transparency-back-to-transpa|Set first person arms transparency back to transparent]] — niv. 2 · conf. faible — « bodyPart.LocalTransparencyModifier = bodyPart.Transparency »
 
-## Candidat (62)
+## Candidat (66)
 
 - [[animation/bc5d173890e9-animation-blending-issue|Animation Blending Issue]] — niv. 1 · conf. faible — « You need to change the animation track’s priority via Enum.AnimationPriority »
 - [[animation/49bb7932b65f-animation-events|Animation events]] — niv. 1 · conf. faible — « You can define animation **event markers** across the timeline span and use `Class.AnimationTrack:GetMarkerReachedSignal()|GetMarkerReachedS… »
@@ -53,6 +54,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/05f8cbcbe632-setting-animation-priority-doesn-t-do-anything|Setting Animation Priority doesn't do anything]] — niv. 1 · conf. faible — « > AT = workspace.Humanoid:LoadAnimation(workspace.Animation) »
 - [[animation/fb9fb728a09f-setting-the-animation-priority-of-a-single-keyfram|Setting the animation priority of a single keyframe]] — niv. 1 · conf. faible — « Thus, is there a way to set the animation priority of a single keyframe (e.g. »
 - [[animation/bd4862e0125e-tutorials|Tutorials]] — niv. 1 · conf. faible — « [<h5>Import into Studio</h5>](/docs/en-us/art/accessories/creating-rigid/importing.md) »
+- [[animation/37a4e3563a2a-updating-default-animations-after-changing-animati|Updating default animations after changing AnimationIds within the Animate Script]] — niv. 1 · conf. faible — « Basically, my goal is to be able to, from without the Animate script, update the animationid’s of the relevant Animation instances (idle, wa… »
 - [[animation/0d00c8d38dfc-use-animations|Use animations]] — niv. 1 · conf. faible — « Once you have [created an animation](/docs/en-us/animation/editor.md), you need to use scripts to include them in your game. »
 - [[animation/0b316a523626-work-with-the-animation-editor|Work with the Animation Editor]] — niv. 1 · conf. faible — « description: "Explains how to work with the Animation Editor to create a custom animation." »
 - [[animation/d4b50b016657-a-animation-event-and-face-editor-tutorial|A Animation Event and Face editor Tutorial]] — niv. 2 · conf. faible — « If you have a model with a live head, you can import the model into Studio, equip face accessories, and create and save animations. »
@@ -60,6 +62,8 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/c8a62e72f6e2-animation-editor-bugs|Animation Editor Bugs]] — niv. 2 · conf. faible — « Reproducing: Create an animation with a keyframe at the start and a different set of rotations/positions at the end. »
 - [[animation/d2d2f8df3bea-animation-editor-messing-up-on-import|Animation Editor messing up on import]] — niv. 2 · conf. faible — « The weird thing is that it plays fine in online mode, but hitting Play in the animator looks different (making me assume the import is faili… »
 - [[animation/f1e4af019b8c-animation-editor-settings-bug|Animation Editor settings bug]] — niv. 2 · conf. faible — « This has been an issue for me for some time now, thinking it was just on my end, but logging into another computer to use the animation edit… »
+- [[animation/e2355aad0fc2-animation-on-key-w-for-animation-help|Animation on key. (W for animation help)]] — niv. 2 · conf. faible — « What you could do instead of detecting indviudal key presses is use the Humnoid.Running event to check if the player is walking and then pla… »
+- [[animation/95baf8e5c688-animations-do-not-swap-even-though-the-animationid|Animations do not swap even though the animationid changes]] — niv. 2 · conf. faible — « Also if I am not mistaken you can change the AnimationId of an AnimationTrack to update it, but I doubt you can do that on an Animation. »
 - [[animation/053086eb1f54-animator-plus-custom-animator|Animator plus | Custom animator]] — niv. 2 · conf. faible — « local Animator = AnimationModule.new(game.Workspace:WaitForChild("Rig").Humanoid) -- Your rig (you can also use the player) »
 - [[animation/e5c1be2df836-blender-export-failed|Blender export failed]] — niv. 2 · conf. faible — « That’s probably because your character model is far away from the center point in Studio—to fix this, import the model again and go to the t… »
 - [[traversal/8650ce849d209e7acff7-building-a-parkour-system-cuz-i-m-bored-devlo|Building a parkour system cuz i'm bored(devlog)]] — niv. 2 · conf. faible
@@ -83,6 +87,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/2cd968b8062d-running-render-step-with-animations|Running render step with animations]] — niv. 2 · conf. faible — « My issue is that the npc animation is jittery because the heartbeat causes the animation to start again before it finishes, so I’m wondering… »
 - [[animation/d5938ec1ff40-setting-moon-animation-priority|Setting Moon Animation Priority]] — niv. 2 · conf. faible — « I’m new in moon animator so i want to know how i can export my animation wit a certain priority if someone knows please make me know »
 - [[animation/6a920079c07d-setting-the-priority-to-action-isn-t-stopping-my-a|Setting the priority to action isn't stopping my animation from blending]] — niv. 2 · conf. faible — « I already tried setting the priority of my animation to action, but it did nothing. »
+- [[animation/932ced3f9c1e-sprite-animator-tutorial|Sprite Animator Tutorial]] — niv. 2 · conf. faible — « This property can be used to switch the texture filtering method for image GUI objects. »
 - [[animation/27fdc1723b52-viewmodel-animation-problem|ViewModel Animation Problem]] — niv. 2 · conf. faible — « Hello Developers, I have been trying to make a viewmodel and I’m having some trouble, the way i set this viewmodel up is by cloning the view… »
 - [[animation/f026370cfc52-viewmodel-animations-how-do-i-do-it|Viewmodel Animations; How do I do it?]] — niv. 2 · conf. faible — « To fix this I just copy and pasted the in game viewmodel and animated the rig from there. »
 - [[animation/817b9d973016-what-do-you-use-for-animators|What Do You Use (For Animators)]] — niv. 2 · conf. faible — « I normally use Roblox animation editor because i’m very lazy to install other. »
