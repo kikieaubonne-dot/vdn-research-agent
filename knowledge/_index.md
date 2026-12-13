@@ -10,10 +10,10 @@ Une fiche = une source/technique. Statuts : candidat → documenté → reprodui
 | [[forest/_index|forest]] | 0 | 0 | 9 | 14 | 12 |
 | [[gameplay/_index|gameplay]] | 0 | 0 | 3 | 19 | 0 |
 | [[lighting/_index|lighting]] | 0 | 0 | 18 | 34 | 0 |
-| [[performance/_index|performance]] | 0 | 0 | 23 | 30 | 0 |
+| [[performance/_index|performance]] | 0 | 0 | 23 | 31 | 0 |
 | [[rendering/_index|rendering]] | 0 | 0 | 30 | 25 | 0 |
 | [[snow/_index|snow]] | 0 | 0 | 18 | 15 | 0 |
 | [[terrain/_index|terrain]] | 0 | 0 | 15 | 34 | 0 |
 | [[vegetation/_index|vegetation]] | 0 | 0 | 9 | 10 | 4 |
 
-Total : 447 fiches. Mis à jour le 2026-12-13.
+Total : 448 fiches. Mis à jour le 2026-12-13.

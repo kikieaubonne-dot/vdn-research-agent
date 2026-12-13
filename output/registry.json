@@ -1787,6 +1787,10 @@
   "https://devforum.roblox.com/t/3245531": {
    "id": "vdn-932ced3f9c1e",
    "path": "knowledge/animation/932ced3f9c1e-sprite-animator-tutorial.md"
+  },
+  "https://devforum.roblox.com/t/2439253": {
+   "id": "vdn-b7ffcd4cf2e0",
+   "path": "knowledge/performance/b7ffcd4cf2e0-issue-with-future-lighting-on-lower-graphic-settin.md"
   }
  },
  "fingerprints": {
@@ -3792,6 +3796,14 @@
   "d9887a2c295f8ffd": "vdn-37a4e3563a2a",
   "4634411b6a2cf4f3": "vdn-e2355aad0fc2",
   "e0b6afc3b6cb9477": "vdn-e2355aad0fc2",
-  "7ecd6d4d85e7550c": "vdn-f69a49f19a2c"
+  "7ecd6d4d85e7550c": "vdn-f69a49f19a2c",
+  "bd5fb7c3b67e9230": "vdn-b7ffcd4cf2e0",
+  "63cbe1744d57fc04": "vdn-b7ffcd4cf2e0",
+  "6333af4d41fc0b0e": "vdn-83d26075c05c",
+  "3fb45290283b8932": "vdn-5fe346e51563",
+  "ed195d53bbc8a133": "vdn-5fe346e51563",
+  "e0bfd47e58353e16": "vdn-5fe346e51563",
+  "3f27ce02923dd6ae": "vdn-5fe346e51563",
+  "b38b1d33d154bac9": "vdn-5fe346e51563"
  }
 }

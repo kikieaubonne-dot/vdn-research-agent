@@ -28,7 +28,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[performance/fc8ba15fa1f6-why-does-the-same-mesh-use-more-than-1-draw-call-w|Why does the same mesh use more than 1 draw call when duped a lot?]] — niv. 2 · conf. faible — « When set to Vulkan, on the 74 instances i had 2 draw calls, on 147 i had 3, on 220 4, thats new draw call each 73 instances. »
 - [[performance/bead482bd1fb-tutorial-roblox-optimization-guide-memory-draw-cal|[Tutorial] Roblox Optimization Guide - Memory, Draw Calls, and Network Tips]] — niv. 2 · conf. faible — « Basically, if you go to Studio settings and enable “Collision Fidelity” under Physics Simulation, you’ll see your entire map light up in dif… »
 
-## Candidat (30)
+## Candidat (31)
 
 - [[performance/fe09a70aaca2-add-lod-level-of-detail-to-meshparts|Add LOD (Level of Detail) to MeshParts]] — niv. 1 · conf. faible — « Will the LOD models be generated automatically or will developers have the ability to set their own render models? »
 - [[performance/1b58a3cbfd9c-class-model|Class: Model]] — niv. 1 · conf. faible — « imposter meshes do not support physics, collision detection, or »
@@ -42,6 +42,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[performance/45bc4ef90b8e-graphics-tutorial-for-beginners-rendering-your-own|Graphics Tutorial for Beginners: Rendering your own character]] — niv. 2 · conf. faible — « Now that your character model is in there, right click it, and choose the option ‘‘Export section’’. »
 - [[performance/2736f67dee2b-i-need-help-about-rendering-distance|I need help about rendering distance]] — niv. 2 · conf. faible — « also its bright ahead because you probably disable shadows on 1 of the parts properties. »
 - [[performance/f3819428a80f-is-streamingenabled-good-best-ways-for-optimizatio|Is StreamingEnabled good? Best ways for optimization?]] — niv. 2 · conf. faible — « Hey, I am working on a large terrain map (4684 x 6220 studs, estimated 60-70% is going to be full city), and me and my team are now working … »
+- [[performance/b7ffcd4cf2e0-issue-with-future-lighting-on-lower-graphic-settin|Issue with "future" lighting on lower graphic settings?]] — niv. 2 · conf. faible — « have the lighting stay dark no matter what setting the users graphics is on »
 - [[performance/bcef67c0cd8d-microprofiler-high-network-verbosity-setting-for-s|MicroProfiler: High Network Verbosity setting for server profiler]] — niv. 2 · conf. faible — « EDIT: I realized that what I was precisely asking for, is to allow the server microprofiler to be set to “High Verbosity” as you can do on t… »
 - [[performance/ac1de9cd8865-models-that-do-not-have-streamingmesh-levelofdetai|Models that do not have StreamingMesh LevelOfDetail property are being loaded as a StreamingMesh and never render correctly]] — niv. 2 · conf. faible
 - [[performance/3b5c7e612d30-performance-regression-for-text-rendering|Performance regression for text rendering]] — niv. 2 · conf. faible — « There was a recent release or flag change which introduced a performance regression for text rendering. »
