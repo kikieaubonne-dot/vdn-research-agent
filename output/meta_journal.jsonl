@@ -283,3 +283,9 @@
 {"utc": "2026-12-13T13:30:34+00:00", "event": "regression", "arm": "devforum:performance:facet", "recent_mean": 0.1324, "best_mean": 0.518, "action": "retour à « terms »"}
 {"utc": "2026-12-13T13:30:34+00:00", "event": "regression", "arm": "github:performance:synonyms", "recent_mean": 0.14, "best_mean": 0.2888, "action": "retour à « terms »"}
 {"utc": "2026-12-13T13:30:34+00:00", "event": "regression", "arm": "github:performance:facet", "recent_mean": 0.0429, "best_mean": 0.726, "action": "retour à « terms »"}
+{"utc": "2026-12-14T05:06:47+00:00", "event": "regression", "arm": "roblox_docs:performance:synonyms", "recent_mean": 0.1672, "best_mean": 0.342, "action": "retour à « terms »"}
+{"utc": "2026-12-14T05:06:47+00:00", "event": "regression", "arm": "roblox_docs:performance:facet", "recent_mean": 0.0124, "best_mean": 0.1207, "action": "retour à « terms »"}
+{"utc": "2026-12-14T05:06:47+00:00", "event": "regression", "arm": "devforum:performance:synonyms", "recent_mean": 0.2092, "best_mean": 0.4941, "action": "retour à « terms »"}
+{"utc": "2026-12-14T05:06:47+00:00", "event": "regression", "arm": "devforum:performance:facet", "recent_mean": 0.1324, "best_mean": 0.518, "action": "retour à « terms »"}
+{"utc": "2026-12-14T05:06:47+00:00", "event": "regression", "arm": "github:performance:synonyms", "recent_mean": 0.14, "best_mean": 0.2888, "action": "retour à « terms »"}
+{"utc": "2026-12-14T05:06:47+00:00", "event": "regression", "arm": "github:performance:facet", "recent_mean": 0.0429, "best_mean": 0.726, "action": "retour à « terms »"}

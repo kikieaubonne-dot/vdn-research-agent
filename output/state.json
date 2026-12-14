@@ -585,9 +585,13 @@
     "first person arms settings Roblox Studio implementation compatibility": 1,
     "Animation limitations Roblox Studio implementation compatibility": 1,
     "mobile graphics performance settings": 1,
-    "AI hearing noise": 1
+    "AI hearing noise": 1,
+    "first person arms rig Roblox Studio implementation compatibility step by step implementation tutorial code": 1,
+    "mobile graphics performance step by step implementation tutorial code Roblox Studio implementation compatibility": 1,
+    "AudioEmitter AudioListener": 1,
+    "interaction prompt immersive": 1
   },
-  "runs": 287,
+  "runs": 291,
   "errors": [],
   "rotation": 4
 }

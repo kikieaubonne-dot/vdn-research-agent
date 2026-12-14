@@ -1,122 +1,130 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-13T13:30:04+00:00",
-  "finished": "2026-12-13T13:30:45+00:00",
+  "started": "2026-12-14T05:06:25+00:00",
+  "finished": "2026-12-14T05:07:02+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "first person arms settings Roblox Studio implementation compatibility",
+      "query": "first person arms rig Roblox Studio implementation compatibility step by step implementation tutorial code",
       "topic": "fp_hands",
       "depth": 2,
       "origin": "relance_lacune",
       "status": "done",
       "created": 0,
-      "rejected": 6,
+      "rejected": 8,
       "duplicates": 3,
-      "fetched": 6,
+      "fetched": 8,
       "notes": [],
       "followups": []
     },
     {
-      "query": "Animation limitations Roblox Studio implementation compatibility",
-      "topic": "blender_animation",
+      "query": "mobile graphics performance step by step implementation tutorial code Roblox Studio implementation compatibility",
+      "topic": "performance",
       "depth": 2,
       "origin": "relance_lacune",
       "status": "done",
       "created": 0,
-      "rejected": 5,
-      "duplicates": 7,
-      "fetched": 5,
+      "rejected": 7,
+      "duplicates": 3,
+      "fetched": 7,
       "notes": [],
       "followups": []
     },
     {
-      "query": "mobile graphics performance settings",
-      "topic": "performance",
-      "depth": 2,
-      "origin": "relance",
+      "query": "AudioEmitter AudioListener",
+      "topic": "spatial_audio",
+      "depth": 0,
+      "origin": "seed",
       "status": "done",
-      "created": 1,
-      "rejected": 7,
-      "duplicates": 3,
+      "created": 0,
+      "rejected": 3,
+      "duplicates": 0,
+      "fetched": 3,
+      "notes": [],
+      "followups": [
+        {
+          "query": "AudioEmitter AudioListener step by step implementation tutorial code",
+          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+          "topic": "spatial_audio"
+        }
+      ]
+    },
+    {
+      "query": "interaction prompt immersive",
+      "topic": "immersive_gameplay",
+      "depth": 0,
+      "origin": "seed",
+      "status": "done",
+      "created": 2,
+      "rejected": 6,
+      "duplicates": 0,
       "fetched": 8,
       "notes": [
         {
-          "id": "vdn-b7ffcd4cf2e0",
-          "path": "knowledge/performance/b7ffcd4cf2e0-issue-with-future-lighting-on-lower-graphic-settin.md",
+          "id": "vdn-ea06d020f681",
+          "path": "knowledge/gameplay/ea06d020f681-immersive-ads.md",
           "status": "candidat",
-          "topic": "performance",
-          "query": "mobile graphics performance settings",
-          "url": "https://devforum.roblox.com/t/2439253",
+          "topic": "immersive_gameplay",
+          "query": "interaction prompt immersive",
+          "url": "https://create.roblox.com/docs/production/monetization/immersive-ads",
           "missing": [
             "aucun parametre chiffre dans la source",
             "aucune limite Roblox citee",
             "aucune etape exploitable"
           ]
+        },
+        {
+          "id": "vdn-14860a53befe",
+          "path": "knowledge/gameplay/14860a53befe-immersive-narrative.md",
+          "status": "candidat",
+          "topic": "immersive_gameplay",
+          "query": "interaction prompt immersive",
+          "url": "https://create.roblox.com/docs/resources/the-mystery-of-duvall-drive/immersive-narrative",
+          "missing": [
+            "aucune limite Roblox citee",
+            "aucune etape exploitable"
+          ]
         }
       ],
-      "followups": []
-    },
-    {
-      "query": "AI hearing noise",
-      "topic": "immersive_gameplay",
-      "depth": 0,
-      "origin": "seed",
-      "status": "done",
-      "created": 0,
-      "rejected": 8,
-      "duplicates": 0,
-      "fetched": 8,
-      "notes": [],
-      "followups": []
+      "followups": [
+        {
+          "query": "interaction prompt immersive settings",
+          "reason": "lacune : aucun parametre chiffre dans la source (vdn-ea06d020f681)",
+          "topic": "immersive_gameplay"
+        },
+        {
+          "query": "interaction prompt immersive tutorial",
+          "reason": "lacune : aucune etape exploitable (vdn-ea06d020f681)",
+          "topic": "immersive_gameplay"
+        }
+      ]
     }
   ],
-  "created": 1,
-  "fetched": 27,
-  "rejected": 26,
-  "followups_added": 0,
+  "created": 2,
+  "fetched": 26,
+  "rejected": 24,
+  "followups_added": 3,
   "seeded": 0,
   "recovered": 0,
   "errors": [],
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 26,
+      "pending": 25,
       "running": 0,
-      "done": 278,
+      "done": 282,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
-      "date": "2026-12-13",
-      "items": 8,
-      "fetch": 51
+      "date": "2026-12-14",
+      "items": 4,
+      "fetch": 26
     },
     "next": [
       {
-        "query": "first person arms rig Roblox Studio implementation compatibility step by step implementation tutorial code",
-        "topic": "fp_hands",
-        "priority": 7.0,
-        "depth": 2,
-        "origin": "relance_lacune"
-      },
-      {
-        "query": "mobile graphics performance step by step implementation tutorial code Roblox Studio implementation compatibility",
-        "topic": "performance",
-        "priority": 7.0,
-        "depth": 2,
-        "origin": "relance_lacune"
-      },
-      {
-        "query": "AudioEmitter AudioListener",
+        "query": "Sound RollOff distance",
         "topic": "spatial_audio",
-        "priority": 7.0,
-        "depth": 0,
-        "origin": "seed"
-      },
-      {
-        "query": "interaction prompt immersive",
-        "topic": "immersive_gameplay",
         "priority": 7.0,
         "depth": 0,
         "origin": "seed"
@@ -125,6 +133,27 @@
         "query": "Blender rig R15 export",
         "topic": "rigging",
         "priority": 7.0,
+        "depth": 0,
+        "origin": "seed"
+      },
+      {
+        "query": "photogrammetry rock import",
+        "topic": "rocks",
+        "priority": 7.0,
+        "depth": 0,
+        "origin": "seed"
+      },
+      {
+        "query": "stealth detection system",
+        "topic": "immersive_gameplay",
+        "priority": 7.0,
+        "depth": 0,
+        "origin": "seed"
+      },
+      {
+        "query": "skinned mesh facial animation",
+        "topic": "character",
+        "priority": 6.0,
         "depth": 0,
         "origin": "seed"
       }

@@ -2097,11 +2097,25 @@
       "depth": 0,
       "parent": null,
       "reason": "requete de base du sujet",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-15T20:12:16+00:00",
-      "updated": "2026-11-15T20:12:16+00:00",
-      "result": null
+      "updated": "2026-12-14T05:06:51+00:00",
+      "result": {
+        "returned": 3,
+        "fetched": 3,
+        "created": 0,
+        "rejected": 3,
+        "duplicates": 0,
+        "updated": 0,
+        "notes": [],
+        "followups": [
+          "AudioEmitter AudioListener step by step implementation tutorial code"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1797224807.6713402,
+      "finished_ts": 1797224811.7416065
     },
     "4a0637a018f4a6b2": {
       "key": "4a0637a018f4a6b2",
@@ -2184,11 +2198,29 @@
       "depth": 0,
       "parent": null,
       "reason": "requete de base du sujet",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-15T20:12:16+00:00",
-      "updated": "2026-11-15T20:12:16+00:00",
-      "result": null
+      "updated": "2026-12-14T05:07:01+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 2,
+        "rejected": 6,
+        "duplicates": 0,
+        "updated": 0,
+        "notes": [
+          "vdn-ea06d020f681",
+          "vdn-14860a53befe"
+        ],
+        "followups": [
+          "interaction prompt immersive settings",
+          "interaction prompt immersive tutorial"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1797224811.7519095,
+      "finished_ts": 1797224821.9151516
     },
     "e5b25e7d9ba2298e": {
       "key": "e5b25e7d9ba2298e",
@@ -8654,11 +8686,23 @@
       "depth": 2,
       "parent": "07857fb5bcfcc709",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-04T22:32:04+00:00",
-      "updated": "2026-12-04T22:32:04+00:00",
-      "result": null
+      "updated": "2026-12-14T05:06:37+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 0,
+        "rejected": 8,
+        "duplicates": 3,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1797224785.5381289,
+      "finished_ts": 1797224797.8091805
     },
     "6178ac7a815eaa38": {
       "key": "6178ac7a815eaa38",
@@ -8725,16 +8769,73 @@
       "depth": 2,
       "parent": "fe591c1a739d05c2",
       "reason": "compatibilite Roblox non etablie",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-05T14:24:18+00:00",
-      "updated": "2026-12-05T14:24:18+00:00",
+      "updated": "2026-12-14T05:06:47+00:00",
+      "result": {
+        "returned": 10,
+        "fetched": 7,
+        "created": 0,
+        "rejected": 7,
+        "duplicates": 3,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1797224797.8191652,
+      "finished_ts": 1797224807.660957
+    },
+    "0c07842180d90beb": {
+      "key": "0c07842180d90beb",
+      "topic": "spatial_audio",
+      "query": "AudioEmitter AudioListener step by step implementation tutorial code",
+      "priority": 6.5,
+      "origin": "relance_lacune",
+      "depth": 1,
+      "parent": "182dd5540cfcc38f",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-14T05:06:51+00:00",
+      "updated": "2026-12-14T05:06:51+00:00",
+      "result": null
+    },
+    "8b7dcaf3ebb23f16": {
+      "key": "8b7dcaf3ebb23f16",
+      "topic": "immersive_gameplay",
+      "query": "interaction prompt immersive settings",
+      "priority": 6.5,
+      "origin": "relance",
+      "depth": 1,
+      "parent": "30252af6d8bbc1c3",
+      "reason": "lacune : aucun parametre chiffre dans la source (vdn-ea06d020f681)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-14T05:07:01+00:00",
+      "updated": "2026-12-14T05:07:01+00:00",
+      "result": null
+    },
+    "eaabcfcf9be848a8": {
+      "key": "eaabcfcf9be848a8",
+      "topic": "immersive_gameplay",
+      "query": "interaction prompt immersive tutorial",
+      "priority": 6.5,
+      "origin": "relance",
+      "depth": 1,
+      "parent": "30252af6d8bbc1c3",
+      "reason": "lacune : aucune etape exploitable (vdn-ea06d020f681)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-14T05:07:01+00:00",
+      "updated": "2026-12-14T05:07:01+00:00",
       "result": null
     }
   },
   "daily": {
-    "date": "2026-12-13",
-    "items": 8,
-    "fetch": 51
+    "date": "2026-12-14",
+    "items": 4,
+    "fetch": 26
   }
 }

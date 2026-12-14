@@ -1791,6 +1791,14 @@
   "https://devforum.roblox.com/t/2439253": {
    "id": "vdn-b7ffcd4cf2e0",
    "path": "knowledge/performance/b7ffcd4cf2e0-issue-with-future-lighting-on-lower-graphic-settin.md"
+  },
+  "https://create.roblox.com/docs/production/monetization/immersive-ads": {
+   "id": "vdn-ea06d020f681",
+   "path": "knowledge/gameplay/ea06d020f681-immersive-ads.md"
+  },
+  "https://create.roblox.com/docs/resources/the-mystery-of-duvall-drive/immersive-narrative": {
+   "id": "vdn-14860a53befe",
+   "path": "knowledge/gameplay/14860a53befe-immersive-narrative.md"
   }
  },
  "fingerprints": {
@@ -3804,6 +3812,15 @@
   "ed195d53bbc8a133": "vdn-5fe346e51563",
   "e0bfd47e58353e16": "vdn-5fe346e51563",
   "3f27ce02923dd6ae": "vdn-5fe346e51563",
-  "b38b1d33d154bac9": "vdn-5fe346e51563"
+  "b38b1d33d154bac9": "vdn-5fe346e51563",
+  "dbea869091349fe2": "vdn-43df3f4aa8dc",
+  "4611672160b747d4": "vdn-43df3f4aa8dc",
+  "1700e524de50615d": "vdn-43df3f4aa8dc",
+  "d7556b378ed748ac": "vdn-ea06d020f681",
+  "1af9b2d744d78265": "vdn-14860a53befe",
+  "aa33b04461721818": "vdn-daf5e0c5b2c2",
+  "d95d575cad7783c5": "vdn-daf5e0c5b2c2",
+  "715359de190c0a49": "vdn-daf5e0c5b2c2",
+  "5e804afdaf3c98c8": "vdn-daf5e0c5b2c2"
  }
 }
