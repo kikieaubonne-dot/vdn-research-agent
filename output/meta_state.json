@@ -1665,6 +1665,21 @@
           0.0
         ],
         "best_mean": 0.0
+      },
+      "facet": {
+        "n": 1,
+        "reward": 0.35,
+        "returned": 4,
+        "accepted": 0,
+        "new": 0,
+        "offtopic": 1,
+        "duplicates": 3,
+        "errors": 0,
+        "empty": 0,
+        "recent": [
+          0.35
+        ],
+        "best_mean": 0.35
       }
     },
     "devforum:rocks": {
@@ -1697,6 +1712,21 @@
           0.0
         ],
         "best_mean": 0.0
+      },
+      "facet": {
+        "n": 1,
+        "reward": 0.1568,
+        "returned": 4,
+        "accepted": 1,
+        "new": 1,
+        "offtopic": 2,
+        "duplicates": 1,
+        "errors": 0,
+        "empty": 0,
+        "recent": [
+          0.1568
+        ],
+        "best_mean": 0.1568
       }
     },
     "github:rocks": {
@@ -1729,6 +1759,21 @@
           0.0
         ],
         "best_mean": 0.0
+      },
+      "facet": {
+        "n": 1,
+        "reward": 0.184,
+        "returned": 4,
+        "accepted": 1,
+        "new": 1,
+        "offtopic": 3,
+        "duplicates": 0,
+        "errors": 0,
+        "empty": 0,
+        "recent": [
+          0.184
+        ],
+        "best_mean": 0.184
       }
     },
     "roblox_docs:character": {
@@ -2673,6 +2718,21 @@
           0.284
         ],
         "best_mean": 0.284
+      },
+      "facet": {
+        "n": 1,
+        "reward": 0.1,
+        "returned": 4,
+        "accepted": 1,
+        "new": 1,
+        "offtopic": 3,
+        "duplicates": 0,
+        "errors": 0,
+        "empty": 0,
+        "recent": [
+          0.1
+        ],
+        "best_mean": 0.1
       }
     },
     "devforum:immersive_gameplay": {
@@ -2705,6 +2765,21 @@
           0.0
         ],
         "best_mean": 0.0
+      },
+      "facet": {
+        "n": 1,
+        "reward": 0.264,
+        "returned": 4,
+        "accepted": 2,
+        "new": 2,
+        "offtopic": 2,
+        "duplicates": 0,
+        "errors": 0,
+        "empty": 0,
+        "recent": [
+          0.264
+        ],
+        "best_mean": 0.264
       }
     },
     "github:immersive_gameplay": {
@@ -2737,6 +2812,21 @@
           0.0
         ],
         "best_mean": 0.0
+      },
+      "facet": {
+        "n": 1,
+        "reward": 0.0,
+        "returned": 4,
+        "accepted": 0,
+        "new": 0,
+        "offtopic": 0,
+        "duplicates": 0,
+        "errors": 0,
+        "empty": 0,
+        "recent": [
+          0.0
+        ],
+        "best_mean": 0.0
       }
     },
     "roblox_docs:spatial_audio": {
@@ -2754,6 +2844,21 @@
           0.0
         ],
         "best_mean": 0.0
+      },
+      "synonyms": {
+        "n": 1,
+        "reward": 0.06,
+        "returned": 4,
+        "accepted": 1,
+        "new": 1,
+        "offtopic": 3,
+        "duplicates": 0,
+        "errors": 0,
+        "empty": 0,
+        "recent": [
+          0.06
+        ],
+        "best_mean": 0.06
       }
     },
     "devforum:spatial_audio": {
@@ -2764,6 +2869,21 @@
         "accepted": 0,
         "new": 0,
         "offtopic": 1,
+        "duplicates": 0,
+        "errors": 0,
+        "empty": 0,
+        "recent": [
+          0.0
+        ],
+        "best_mean": 0.0
+      },
+      "synonyms": {
+        "n": 1,
+        "reward": 0.0,
+        "returned": 4,
+        "accepted": 0,
+        "new": 0,
+        "offtopic": 4,
         "duplicates": 0,
         "errors": 0,
         "empty": 0,
@@ -2788,6 +2908,72 @@
           0.0
         ],
         "best_mean": 0.0
+      },
+      "synonyms": {
+        "n": 1,
+        "reward": 0.0,
+        "returned": 4,
+        "accepted": 0,
+        "new": 0,
+        "offtopic": 0,
+        "duplicates": 0,
+        "errors": 0,
+        "empty": 0,
+        "recent": [
+          0.0
+        ],
+        "best_mean": 0.0
+      }
+    },
+    "roblox_docs:rigging": {
+      "terms": {
+        "n": 1,
+        "reward": 0.55,
+        "returned": 4,
+        "accepted": 1,
+        "new": 1,
+        "offtopic": 0,
+        "duplicates": 3,
+        "errors": 0,
+        "empty": 0,
+        "recent": [
+          0.55
+        ],
+        "best_mean": 0.55
+      }
+    },
+    "devforum:rigging": {
+      "terms": {
+        "n": 1,
+        "reward": 0.524,
+        "returned": 4,
+        "accepted": 3,
+        "new": 3,
+        "offtopic": 1,
+        "duplicates": 0,
+        "errors": 0,
+        "empty": 0,
+        "recent": [
+          0.524
+        ],
+        "best_mean": 0.524
+      }
+    },
+    "github:rigging": {
+      "terms": {
+        "n": 1,
+        "reward": 1.0,
+        "returned": 2,
+        "accepted": 2,
+        "new": 2,
+        "offtopic": 0,
+        "duplicates": 0,
+        "errors": 0,
+        "empty": 0,
+        "recent": [
+          1.0
+        ],
+        "best_mean": 1.0
       }
     }
   }

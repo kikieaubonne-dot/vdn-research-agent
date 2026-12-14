@@ -931,11 +931,29 @@
       "depth": 0,
       "parent": null,
       "reason": "requete de base du sujet",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-15T20:12:16+00:00",
-      "updated": "2026-11-15T20:12:16+00:00",
-      "result": null
+      "updated": "2026-12-14T22:43:31+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 2,
+        "rejected": 6,
+        "duplicates": 4,
+        "updated": 0,
+        "notes": [
+          "vdn-34298357d6c7",
+          "vdn-f7672435c747"
+        ],
+        "followups": [
+          "photogrammetry rock import settings",
+          "photogrammetry rock import tutorial"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1797288198.6696043,
+      "finished_ts": 1797288211.0184956
     },
     "b45fcc7ff474e91f": {
       "key": "b45fcc7ff474e91f",
@@ -2037,11 +2055,34 @@
       "depth": 0,
       "parent": null,
       "reason": "requete de base du sujet",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-15T20:12:16+00:00",
-      "updated": "2026-11-15T20:12:16+00:00",
-      "result": null
+      "updated": "2026-12-14T22:43:18+00:00",
+      "result": {
+        "returned": 10,
+        "fetched": 7,
+        "created": 6,
+        "rejected": 1,
+        "duplicates": 3,
+        "updated": 0,
+        "notes": [
+          "vdn-094c6617b6c5",
+          "vdn-b5983a949ae1",
+          "vdn-e35514c705e7",
+          "vdn-1793c3ecde46",
+          "vdn-ee99bfffa417",
+          "vdn-1a0f40b62446"
+        ],
+        "followups": [
+          "Blender rig R15 settings",
+          "Blender rig R15 tutorial",
+          "Blender rig R15 export step by step implementation tutorial code"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1797288188.7956817,
+      "finished_ts": 1797288198.6594803
     },
     "7070f44295c6a080": {
       "key": "7070f44295c6a080",
@@ -2126,11 +2167,28 @@
       "depth": 0,
       "parent": null,
       "reason": "requete de base du sujet",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-15T20:12:16+00:00",
-      "updated": "2026-11-15T20:12:16+00:00",
-      "result": null
+      "updated": "2026-12-14T22:43:08+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 1,
+        "rejected": 7,
+        "duplicates": 0,
+        "updated": 0,
+        "notes": [
+          "vdn-51e13ab450ad"
+        ],
+        "followups": [
+          "Sound RollOff distance tutorial",
+          "Sound RollOff distance step by step implementation tutorial code"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1797288177.614756,
+      "finished_ts": 1797288188.785141
     },
     "c344d15bf596cdc7": {
       "key": "c344d15bf596cdc7",
@@ -2156,11 +2214,31 @@
       "depth": 0,
       "parent": null,
       "reason": "requete de base du sujet",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-15T20:12:16+00:00",
-      "updated": "2026-11-15T20:12:16+00:00",
-      "result": null
+      "updated": "2026-12-14T22:43:42+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 3,
+        "rejected": 5,
+        "duplicates": 0,
+        "updated": 0,
+        "notes": [
+          "vdn-fa7c26ccf33c",
+          "vdn-23c1ec03dc7c",
+          "vdn-a143a0449659"
+        ],
+        "followups": [
+          "stealth detection system tutorial",
+          "stealth detection system settings",
+          "stealth detection system step by step implementation tutorial code"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1797288211.0286653,
+      "finished_ts": 1797288222.226637
     },
     "0c46cc140587d496": {
       "key": "0c46cc140587d496",
@@ -8831,11 +8909,161 @@
       "created": "2026-12-14T05:07:01+00:00",
       "updated": "2026-12-14T05:07:01+00:00",
       "result": null
+    },
+    "86e4540bcbd80c32": {
+      "key": "86e4540bcbd80c32",
+      "topic": "spatial_audio",
+      "query": "Sound RollOff distance tutorial",
+      "priority": 6.5,
+      "origin": "relance",
+      "depth": 1,
+      "parent": "4a0637a018f4a6b2",
+      "reason": "lacune : aucune etape exploitable (vdn-51e13ab450ad)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-14T22:43:08+00:00",
+      "updated": "2026-12-14T22:43:08+00:00",
+      "result": null
+    },
+    "2e4458d3e7fb4535": {
+      "key": "2e4458d3e7fb4535",
+      "topic": "spatial_audio",
+      "query": "Sound RollOff distance step by step implementation tutorial code",
+      "priority": 6.5,
+      "origin": "relance_lacune",
+      "depth": 1,
+      "parent": "4a0637a018f4a6b2",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-14T22:43:08+00:00",
+      "updated": "2026-12-14T22:43:08+00:00",
+      "result": null
+    },
+    "c13432271086367c": {
+      "key": "c13432271086367c",
+      "topic": "rigging",
+      "query": "Blender rig R15 settings",
+      "priority": 6.5,
+      "origin": "relance",
+      "depth": 1,
+      "parent": "4e355a35b67cd229",
+      "reason": "lacune : aucun parametre chiffre dans la source (vdn-094c6617b6c5)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-14T22:43:18+00:00",
+      "updated": "2026-12-14T22:43:18+00:00",
+      "result": null
+    },
+    "4beaf1fe6f44a72f": {
+      "key": "4beaf1fe6f44a72f",
+      "topic": "rigging",
+      "query": "Blender rig R15 tutorial",
+      "priority": 6.5,
+      "origin": "relance",
+      "depth": 1,
+      "parent": "4e355a35b67cd229",
+      "reason": "lacune : aucune etape exploitable (vdn-094c6617b6c5)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-14T22:43:18+00:00",
+      "updated": "2026-12-14T22:43:18+00:00",
+      "result": null
+    },
+    "ac8382873aef3ef7": {
+      "key": "ac8382873aef3ef7",
+      "topic": "rigging",
+      "query": "Blender rig R15 export step by step implementation tutorial code",
+      "priority": 6.5,
+      "origin": "relance_lacune",
+      "depth": 1,
+      "parent": "4e355a35b67cd229",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-14T22:43:18+00:00",
+      "updated": "2026-12-14T22:43:18+00:00",
+      "result": null
+    },
+    "b1b8711d57ad4a4d": {
+      "key": "b1b8711d57ad4a4d",
+      "topic": "rocks",
+      "query": "photogrammetry rock import settings",
+      "priority": 6.5,
+      "origin": "relance",
+      "depth": 1,
+      "parent": "6db08ce50bd09eed",
+      "reason": "lacune : aucun parametre chiffre dans la source (vdn-34298357d6c7)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-14T22:43:31+00:00",
+      "updated": "2026-12-14T22:43:31+00:00",
+      "result": null
+    },
+    "a0979c0231d7df59": {
+      "key": "a0979c0231d7df59",
+      "topic": "rocks",
+      "query": "photogrammetry rock import tutorial",
+      "priority": 6.5,
+      "origin": "relance",
+      "depth": 1,
+      "parent": "6db08ce50bd09eed",
+      "reason": "lacune : aucune etape exploitable (vdn-34298357d6c7)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-14T22:43:31+00:00",
+      "updated": "2026-12-14T22:43:31+00:00",
+      "result": null
+    },
+    "d2710ac3ad850d46": {
+      "key": "d2710ac3ad850d46",
+      "topic": "immersive_gameplay",
+      "query": "stealth detection system tutorial",
+      "priority": 6.5,
+      "origin": "relance",
+      "depth": 1,
+      "parent": "ba59d43c374560fa",
+      "reason": "lacune : aucune etape exploitable (vdn-fa7c26ccf33c)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-14T22:43:42+00:00",
+      "updated": "2026-12-14T22:43:42+00:00",
+      "result": null
+    },
+    "ddadaaaa1ecb12bc": {
+      "key": "ddadaaaa1ecb12bc",
+      "topic": "immersive_gameplay",
+      "query": "stealth detection system settings",
+      "priority": 6.5,
+      "origin": "relance",
+      "depth": 1,
+      "parent": "ba59d43c374560fa",
+      "reason": "lacune : aucun parametre chiffre dans la source (vdn-23c1ec03dc7c)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-14T22:43:42+00:00",
+      "updated": "2026-12-14T22:43:42+00:00",
+      "result": null
+    },
+    "52b2e4340fb49208": {
+      "key": "52b2e4340fb49208",
+      "topic": "immersive_gameplay",
+      "query": "stealth detection system step by step implementation tutorial code",
+      "priority": 6.5,
+      "origin": "relance_lacune",
+      "depth": 1,
+      "parent": "ba59d43c374560fa",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-14T22:43:42+00:00",
+      "updated": "2026-12-14T22:43:42+00:00",
+      "result": null
     }
   },
   "daily": {
     "date": "2026-12-14",
-    "items": 4,
-    "fetch": 26
+    "items": 8,
+    "fetch": 57
   }
 }

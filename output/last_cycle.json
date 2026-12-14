@@ -1,85 +1,27 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-14T05:06:25+00:00",
-  "finished": "2026-12-14T05:07:02+00:00",
+  "started": "2026-12-14T22:42:57+00:00",
+  "finished": "2026-12-14T22:43:42+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "first person arms rig Roblox Studio implementation compatibility step by step implementation tutorial code",
-      "topic": "fp_hands",
-      "depth": 2,
-      "origin": "relance_lacune",
-      "status": "done",
-      "created": 0,
-      "rejected": 8,
-      "duplicates": 3,
-      "fetched": 8,
-      "notes": [],
-      "followups": []
-    },
-    {
-      "query": "mobile graphics performance step by step implementation tutorial code Roblox Studio implementation compatibility",
-      "topic": "performance",
-      "depth": 2,
-      "origin": "relance_lacune",
-      "status": "done",
-      "created": 0,
-      "rejected": 7,
-      "duplicates": 3,
-      "fetched": 7,
-      "notes": [],
-      "followups": []
-    },
-    {
-      "query": "AudioEmitter AudioListener",
+      "query": "Sound RollOff distance",
       "topic": "spatial_audio",
       "depth": 0,
       "origin": "seed",
       "status": "done",
-      "created": 0,
-      "rejected": 3,
-      "duplicates": 0,
-      "fetched": 3,
-      "notes": [],
-      "followups": [
-        {
-          "query": "AudioEmitter AudioListener step by step implementation tutorial code",
-          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-          "topic": "spatial_audio"
-        }
-      ]
-    },
-    {
-      "query": "interaction prompt immersive",
-      "topic": "immersive_gameplay",
-      "depth": 0,
-      "origin": "seed",
-      "status": "done",
-      "created": 2,
-      "rejected": 6,
+      "created": 1,
+      "rejected": 7,
       "duplicates": 0,
       "fetched": 8,
       "notes": [
         {
-          "id": "vdn-ea06d020f681",
-          "path": "knowledge/gameplay/ea06d020f681-immersive-ads.md",
+          "id": "vdn-51e13ab450ad",
+          "path": "knowledge/audio/51e13ab450ad-sound-objects.md",
           "status": "candidat",
-          "topic": "immersive_gameplay",
-          "query": "interaction prompt immersive",
-          "url": "https://create.roblox.com/docs/production/monetization/immersive-ads",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee",
-            "aucune etape exploitable"
-          ]
-        },
-        {
-          "id": "vdn-14860a53befe",
-          "path": "knowledge/gameplay/14860a53befe-immersive-narrative.md",
-          "status": "candidat",
-          "topic": "immersive_gameplay",
-          "query": "interaction prompt immersive",
-          "url": "https://create.roblox.com/docs/resources/the-mystery-of-duvall-drive/immersive-narrative",
+          "topic": "spatial_audio",
+          "query": "Sound RollOff distance",
+          "url": "https://create.roblox.com/docs/sound/objects",
           "missing": [
             "aucune limite Roblox citee",
             "aucune etape exploitable"
@@ -88,63 +30,277 @@
       ],
       "followups": [
         {
-          "query": "interaction prompt immersive settings",
-          "reason": "lacune : aucun parametre chiffre dans la source (vdn-ea06d020f681)",
+          "query": "Sound RollOff distance tutorial",
+          "reason": "lacune : aucune etape exploitable (vdn-51e13ab450ad)",
+          "topic": "spatial_audio"
+        },
+        {
+          "query": "Sound RollOff distance step by step implementation tutorial code",
+          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+          "topic": "spatial_audio"
+        }
+      ]
+    },
+    {
+      "query": "Blender rig R15 export",
+      "topic": "rigging",
+      "depth": 0,
+      "origin": "seed",
+      "status": "done",
+      "created": 6,
+      "rejected": 1,
+      "duplicates": 3,
+      "fetched": 7,
+      "notes": [
+        {
+          "id": "vdn-094c6617b6c5",
+          "path": "knowledge/animation/094c6617b6c5-convert-games-from-r6-only-to-r15-only.md",
+          "status": "candidat",
+          "topic": "rigging",
+          "query": "Blender rig R15 export",
+          "url": "https://create.roblox.com/docs/characters/r6-only-to-r15-only",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune etape exploitable"
+          ]
+        },
+        {
+          "id": "vdn-b5983a949ae1",
+          "path": "knowledge/animation/b5983a949ae1-blender-export-rig-issue.md",
+          "status": "documente",
+          "topic": "rigging",
+          "query": "Blender rig R15 export",
+          "url": "https://devforum.roblox.com/t/1662391",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee"
+          ]
+        },
+        {
+          "id": "vdn-e35514c705e7",
+          "path": "knowledge/animation/e35514c705e7-how-to-rig-r15-in-blender.md",
+          "status": "documente",
+          "topic": "rigging",
+          "query": "Blender rig R15 export",
+          "url": "https://devforum.roblox.com/t/1865647",
+          "missing": [
+            "aucun parametre chiffre dans la source"
+          ]
+        },
+        {
+          "id": "vdn-1793c3ecde46",
+          "path": "knowledge/animation/1793c3ecde46-do-i-export-the-rig-from-blender-when-animating.md",
+          "status": "candidat",
+          "topic": "rigging",
+          "query": "Blender rig R15 export",
+          "url": "https://devforum.roblox.com/t/3052818",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee"
+          ]
+        },
+        {
+          "id": "vdn-ee99bfffa417",
+          "path": "knowledge/animation/ee99bfffa417-dillydog580-animate-roblox-characters-ai-driven-ro.md",
+          "status": "candidat",
+          "topic": "rigging",
+          "query": "Blender rig R15 export",
+          "url": "https://github.com/dillydog580/animate-roblox-characters",
+          "missing": [
+            "aucun parametre chiffre dans la source"
+          ]
+        },
+        {
+          "id": "vdn-1a0f40b62446",
+          "path": "knowledge/animation/1a0f40b62446-repex13-blender-roblox-morph-tools-blender-scripts.md",
+          "status": "candidat",
+          "topic": "rigging",
+          "query": "Blender rig R15 export",
+          "url": "https://github.com/repex13/blender-roblox-morph-tools",
+          "missing": [
+            "aucune limite Roblox citee"
+          ]
+        }
+      ],
+      "followups": [
+        {
+          "query": "Blender rig R15 settings",
+          "reason": "lacune : aucun parametre chiffre dans la source (vdn-094c6617b6c5)",
+          "topic": "rigging"
+        },
+        {
+          "query": "Blender rig R15 tutorial",
+          "reason": "lacune : aucune etape exploitable (vdn-094c6617b6c5)",
+          "topic": "rigging"
+        },
+        {
+          "query": "Blender rig R15 export step by step implementation tutorial code",
+          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+          "topic": "rigging"
+        }
+      ]
+    },
+    {
+      "query": "photogrammetry rock import",
+      "topic": "rocks",
+      "depth": 0,
+      "origin": "seed",
+      "status": "done",
+      "created": 2,
+      "rejected": 6,
+      "duplicates": 4,
+      "fetched": 8,
+      "notes": [
+        {
+          "id": "vdn-34298357d6c7",
+          "path": "knowledge/vegetation/34298357d6c7-my-first-photogrammetry-import-to-roblox-feedback.md",
+          "status": "candidat",
+          "topic": "rocks",
+          "query": "photogrammetry rock import",
+          "url": "https://devforum.roblox.com/t/797172",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee",
+            "aucune etape exploitable"
+          ]
+        },
+        {
+          "id": "vdn-f7672435c747",
+          "path": "knowledge/vegetation/f7672435c747-elderlansouza-c4d-colmap-tracking-importer-cinema.md",
+          "status": "candidat",
+          "topic": "rocks",
+          "query": "photogrammetry rock import",
+          "url": "https://github.com/elderlansouza/c4d-colmap-tracking-importer",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee"
+          ]
+        }
+      ],
+      "followups": [
+        {
+          "query": "photogrammetry rock import settings",
+          "reason": "lacune : aucun parametre chiffre dans la source (vdn-34298357d6c7)",
+          "topic": "rocks"
+        },
+        {
+          "query": "photogrammetry rock import tutorial",
+          "reason": "lacune : aucune etape exploitable (vdn-34298357d6c7)",
+          "topic": "rocks"
+        }
+      ]
+    },
+    {
+      "query": "stealth detection system",
+      "topic": "immersive_gameplay",
+      "depth": 0,
+      "origin": "seed",
+      "status": "done",
+      "created": 3,
+      "rejected": 5,
+      "duplicates": 0,
+      "fetched": 8,
+      "notes": [
+        {
+          "id": "vdn-fa7c26ccf33c",
+          "path": "knowledge/gameplay/fa7c26ccf33c-hit-detection-with-lasers.md",
+          "status": "candidat",
+          "topic": "immersive_gameplay",
+          "query": "stealth detection system",
+          "url": "https://create.roblox.com/docs/tutorials/use-case-tutorials/scripting/intermediate-scripting/hit-detection-with-lasers",
+          "missing": [
+            "aucune limite Roblox citee",
+            "aucune etape exploitable"
+          ]
+        },
+        {
+          "id": "vdn-23c1ec03dc7c",
+          "path": "knowledge/gameplay/23c1ec03dc7c-how-can-i-make-a-light-detection-system.md",
+          "status": "candidat",
+          "topic": "immersive_gameplay",
+          "query": "stealth detection system",
+          "url": "https://devforum.roblox.com/t/1637763",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee"
+          ]
+        },
+        {
+          "id": "vdn-a143a0449659",
+          "path": "knowledge/gameplay/a143a0449659-dash-collision-detection-system.md",
+          "status": "candidat",
+          "topic": "immersive_gameplay",
+          "query": "stealth detection system",
+          "url": "https://devforum.roblox.com/t/3591411",
+          "missing": [
+            "aucune etape exploitable"
+          ]
+        }
+      ],
+      "followups": [
+        {
+          "query": "stealth detection system tutorial",
+          "reason": "lacune : aucune etape exploitable (vdn-fa7c26ccf33c)",
           "topic": "immersive_gameplay"
         },
         {
-          "query": "interaction prompt immersive tutorial",
-          "reason": "lacune : aucune etape exploitable (vdn-ea06d020f681)",
+          "query": "stealth detection system settings",
+          "reason": "lacune : aucun parametre chiffre dans la source (vdn-23c1ec03dc7c)",
+          "topic": "immersive_gameplay"
+        },
+        {
+          "query": "stealth detection system step by step implementation tutorial code",
+          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
           "topic": "immersive_gameplay"
         }
       ]
     }
   ],
-  "created": 2,
-  "fetched": 26,
-  "rejected": 24,
-  "followups_added": 3,
+  "created": 12,
+  "fetched": 31,
+  "rejected": 19,
+  "followups_added": 10,
   "seeded": 0,
   "recovered": 0,
   "errors": [],
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 25,
+      "pending": 31,
       "running": 0,
-      "done": 282,
+      "done": 286,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
       "date": "2026-12-14",
-      "items": 4,
-      "fetch": 26
+      "items": 8,
+      "fetch": 57
     },
     "next": [
       {
-        "query": "Sound RollOff distance",
-        "topic": "spatial_audio",
-        "priority": 7.0,
-        "depth": 0,
-        "origin": "seed"
-      },
-      {
-        "query": "Blender rig R15 export",
+        "query": "skinned mesh rig",
         "topic": "rigging",
         "priority": 7.0,
         "depth": 0,
         "origin": "seed"
       },
       {
-        "query": "photogrammetry rock import",
+        "query": "spatial audio emitter",
+        "topic": "spatial_audio",
+        "priority": 7.0,
+        "depth": 0,
+        "origin": "seed"
+      },
+      {
+        "query": "rock scatter performance",
         "topic": "rocks",
         "priority": 7.0,
         "depth": 0,
         "origin": "seed"
       },
       {
-        "query": "stealth detection system",
+        "query": "door interaction physics",
         "topic": "immersive_gameplay",
         "priority": 7.0,
         "depth": 0,

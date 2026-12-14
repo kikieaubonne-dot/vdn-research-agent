@@ -1799,6 +1799,54 @@
   "https://create.roblox.com/docs/resources/the-mystery-of-duvall-drive/immersive-narrative": {
    "id": "vdn-14860a53befe",
    "path": "knowledge/gameplay/14860a53befe-immersive-narrative.md"
+  },
+  "https://create.roblox.com/docs/sound/objects": {
+   "id": "vdn-51e13ab450ad",
+   "path": "knowledge/audio/51e13ab450ad-sound-objects.md"
+  },
+  "https://create.roblox.com/docs/characters/r6-only-to-r15-only": {
+   "id": "vdn-094c6617b6c5",
+   "path": "knowledge/animation/094c6617b6c5-convert-games-from-r6-only-to-r15-only.md"
+  },
+  "https://devforum.roblox.com/t/1662391": {
+   "id": "vdn-b5983a949ae1",
+   "path": "knowledge/animation/b5983a949ae1-blender-export-rig-issue.md"
+  },
+  "https://devforum.roblox.com/t/1865647": {
+   "id": "vdn-e35514c705e7",
+   "path": "knowledge/animation/e35514c705e7-how-to-rig-r15-in-blender.md"
+  },
+  "https://devforum.roblox.com/t/3052818": {
+   "id": "vdn-1793c3ecde46",
+   "path": "knowledge/animation/1793c3ecde46-do-i-export-the-rig-from-blender-when-animating.md"
+  },
+  "https://github.com/dillydog580/animate-roblox-characters": {
+   "id": "vdn-ee99bfffa417",
+   "path": "knowledge/animation/ee99bfffa417-dillydog580-animate-roblox-characters-ai-driven-ro.md"
+  },
+  "https://github.com/repex13/blender-roblox-morph-tools": {
+   "id": "vdn-1a0f40b62446",
+   "path": "knowledge/animation/1a0f40b62446-repex13-blender-roblox-morph-tools-blender-scripts.md"
+  },
+  "https://devforum.roblox.com/t/797172": {
+   "id": "vdn-34298357d6c7",
+   "path": "knowledge/vegetation/34298357d6c7-my-first-photogrammetry-import-to-roblox-feedback.md"
+  },
+  "https://github.com/elderlansouza/c4d-colmap-tracking-importer": {
+   "id": "vdn-f7672435c747",
+   "path": "knowledge/vegetation/f7672435c747-elderlansouza-c4d-colmap-tracking-importer-cinema.md"
+  },
+  "https://create.roblox.com/docs/tutorials/use-case-tutorials/scripting/intermediate-scripting/hit-detection-with-lasers": {
+   "id": "vdn-fa7c26ccf33c",
+   "path": "knowledge/gameplay/fa7c26ccf33c-hit-detection-with-lasers.md"
+  },
+  "https://devforum.roblox.com/t/1637763": {
+   "id": "vdn-23c1ec03dc7c",
+   "path": "knowledge/gameplay/23c1ec03dc7c-how-can-i-make-a-light-detection-system.md"
+  },
+  "https://devforum.roblox.com/t/3591411": {
+   "id": "vdn-a143a0449659",
+   "path": "knowledge/gameplay/a143a0449659-dash-collision-detection-system.md"
   }
  },
  "fingerprints": {
@@ -3821,6 +3869,73 @@
   "aa33b04461721818": "vdn-daf5e0c5b2c2",
   "d95d575cad7783c5": "vdn-daf5e0c5b2c2",
   "715359de190c0a49": "vdn-daf5e0c5b2c2",
-  "5e804afdaf3c98c8": "vdn-daf5e0c5b2c2"
+  "5e804afdaf3c98c8": "vdn-daf5e0c5b2c2",
+  "3a726acb57860edf": "vdn-16853b49ce25",
+  "e91aa3f428de42c0": "vdn-51e13ab450ad",
+  "138047ddec0c8a2a": "vdn-51e13ab450ad",
+  "950b86ed4bc4f7bc": "vdn-ca29f9d008b6",
+  "23b7f44cddfd13d6": "vdn-ca29f9d008b6",
+  "cbb488006162a73a": "vdn-ca29f9d008b6",
+  "eb2c1a48386fdaf0": "vdn-ca29f9d008b6",
+  "55a8457573175bd4": "vdn-ca29f9d008b6",
+  "05505281ed3f4b01": "vdn-094c6617b6c5",
+  "77c264033d5411b8": "vdn-094c6617b6c5",
+  "66ccc34702eb098b": "vdn-094c6617b6c5",
+  "c98ed5e4416d3edf": "vdn-094c6617b6c5",
+  "9fb4f0dfa2213865": "vdn-094c6617b6c5",
+  "9a513f3413fd2c63": "vdn-094c6617b6c5",
+  "b3b4cdfb2759d9d1": "vdn-094c6617b6c5",
+  "e1e4bb5b331e9cf5": "vdn-094c6617b6c5",
+  "8c3ebb3c3402e494": "vdn-b5983a949ae1",
+  "d368f2f589c64653": "vdn-b5983a949ae1",
+  "8ce1634f867335a9": "vdn-e35514c705e7",
+  "6c177e73c44ffbd7": "vdn-e35514c705e7",
+  "0a27d12ecbc7b7f4": "vdn-e35514c705e7",
+  "07dca57af9fec66e": "vdn-e35514c705e7",
+  "d811b5d82a9dfa30": "vdn-1793c3ecde46",
+  "a4f8bda585027e54": "vdn-ee99bfffa417",
+  "7a42a31428e7e743": "vdn-ee99bfffa417",
+  "d7d6fc347820bf06": "vdn-ee99bfffa417",
+  "9b6d6400c933a525": "vdn-ee99bfffa417",
+  "602850d74de9e643": "vdn-ee99bfffa417",
+  "f7fbb7ca79c37a0f": "vdn-ee99bfffa417",
+  "5301a838f68e438a": "vdn-ee99bfffa417",
+  "f60a139e40bd3154": "vdn-1a0f40b62446",
+  "a2627212e73fc58d": "vdn-1a0f40b62446",
+  "c7b99c41544c13be": "vdn-1a0f40b62446",
+  "402b0604cdd81abd": "vdn-1a0f40b62446",
+  "9cf8aa8c0ee24706": "vdn-1a0f40b62446",
+  "db8b62528767f5d8": "vdn-1a0f40b62446",
+  "2c7fe33dd99411e3": "vdn-1a0f40b62446",
+  "13e9f9fe8d96bd79": "vdn-1a0f40b62446",
+  "db779adc8b7d9849": "vdn-34298357d6c7",
+  "dfb7bf2c74e479a8": "vdn-ed75f5de5874",
+  "4d8968da82d17dea": "vdn-ed75f5de5874",
+  "6d998c9ec5416f93": "vdn-ed75f5de5874",
+  "e28be8114663fa4c": "vdn-f7672435c747",
+  "b585d302c46758a3": "vdn-f7672435c747",
+  "589917b8877cc862": "vdn-f7672435c747",
+  "b6a0f40a53107fdf": "vdn-f7672435c747",
+  "6f13d6ed0b19b7b0": "vdn-f7672435c747",
+  "d247d7c9e882d461": "vdn-f7672435c747",
+  "0a7da136193cc2c2": "vdn-f7672435c747",
+  "a7865182f039cdeb": "vdn-f7672435c747",
+  "f661ec9dc1c10580": "vdn-5d863cce4a94",
+  "08b1d7c2452fcca8": "vdn-5d863cce4a94",
+  "5bf12e508dcaf31a": "vdn-5d863cce4a94",
+  "808cafe1018dd396": "vdn-5d863cce4a94",
+  "45583611cb9bf050": "vdn-5d863cce4a94",
+  "9dba1c24804556a6": "vdn-5d863cce4a94",
+  "a94f3bd3074f8ed4": "vdn-fa7c26ccf33c",
+  "e57d23440b816d68": "vdn-fa7c26ccf33c",
+  "39a119cdb7140f6c": "vdn-fa7c26ccf33c",
+  "8d522a53e5e6cb05": "vdn-fa7c26ccf33c",
+  "8c2b31ae93f5245c": "vdn-fa7c26ccf33c",
+  "7f64890b4c871011": "vdn-fa7c26ccf33c",
+  "8c7c9490670af65e": "vdn-fa7c26ccf33c",
+  "1849287ea7853cf1": "vdn-23c1ec03dc7c",
+  "3accdf91f661f698": "vdn-a143a0449659",
+  "67393a595ab6015a": "vdn-a143a0449659",
+  "5a3c5b409f45426f": "vdn-a143a0449659"
  }
 }

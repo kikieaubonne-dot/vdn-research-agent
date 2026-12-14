@@ -14,7 +14,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[spruce/c20177c2856493a2bece-surfaceappearance-alphamode-transparency-rend|SurfaceAppearance AlphaMode.Transparency renders in bands on opaque MeshParts]] — niv. 2 · conf. faible
 - [[spruce/7de7a1a415ccdf51b0fe-texture-atlases-creating-foliage-texture-and-|Texture Atlases - Creating Foliage Texture and Meshes]] — niv. 2 · conf. faible
 
-## Candidat (10)
+## Candidat (12)
 
 - [[vegetation/6d81bcadd882-is-setting-a-bones-transform-faster-then-setting-i|Is setting a bones Transform faster then setting it's WorldPosition?]] — niv. 1 · conf. faible — « table.insert(bones, {bone = b, originalPos = b.WorldPosition}) »
 - [[vegetation/d5dda0d02f6d-manage-level-of-detail-settings-on-roblox|Manage level of detail settings on Roblox]] — niv. 1 · conf. faible — « ## Manage level of detail settings on Roblox: Introduction to LOD ([0:00](https://www.youtube.com/watch?v=Wwj8EkMWFhI&t=0s)) »
@@ -22,9 +22,11 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[vegetation/66ea1bd548d5-help-setting-bone-world-orientation-not-working|(HELP) Setting bone World orientation not working!]] — niv. 2 · conf. faible — « Also i set up bone world orientation like: »
 - [[vegetation/c1379b6d7d62-applying-normal-maps-to-your-characters-in-blender|Applying Normal Maps to your characters in Blender]] — niv. 2 · conf. faible — « (Please that the rig I may be using will be different from the one you use, it won’t change much of the process but you can download the sam… »
 - [[vegetation/73bb05e336db-help-setting-bone-world-cframe|Help setting bone world CFrame]] — niv. 2 · conf. faible — « Today I have been trying to set the cframe for a bone to a world cframe for my viewmodel, but when I run the game the view model disappears,… »
+- [[vegetation/34298357d6c7-my-first-photogrammetry-import-to-roblox-feedback|My first photogrammetry import to roblox feedback]] — niv. 2 · conf. faible — « Photogrammetry import to Roblox, also if you are curious about photogrammetry, photogrammetry is the process of taking pictures, with a phon… »
 - [[vegetation/52142c8140aa-ferkelchen112-probs-im-log-probleme-mit-ad-hab-sch|Ferkelchen112/Probs-im-Log — Probleme mit AD hab schon alle mods gelöscht und bekomme trotzdem die log nicht fehlerfrei GIANTS Engine Runtime 8.0.0 (20335) 64bi]] — niv. 3 · conf. faible
 - [[vegetation/7e073d17a2e1-nixy1234-dfdfd-all-paths-in-this-configuration-fil|Nixy1234/dfdfd — # All paths in this configuration file are relative to Dynmap's data-folder: minecraft_server/dynmap/ # All map templates are defined in the te]] — niv. 3 · conf. faible — « webpath: web # The path were the /dynmapexp command exports OBJ ZIP files exportpath: export # The network-interface the webserver will bind… »
 - [[vegetation/a96745dd31f7-toys0125-dynamicbonesstudio-a-useful-tool-for-quic|Toys0125/DynamicBonesStudio — A useful tool for quickly setting up and manipulating dynamic bones with VRChat Avatars]] — niv. 3 · conf. faible — « A useful tool for quickly setting up and manipulating dynamic bones with VRChat Avatars »
+- [[vegetation/f7672435c747-elderlansouza-c4d-colmap-tracking-importer-cinema|elderlansouza/c4d-colmap-tracking-importer — Cinema 4D Python importer for COLMAP/GLOMAP camera tracking. Builds Redshift-compatible animated cameras, imports s]] — niv. 3 · conf. faible — « ⚠️ **Note**: To visualise the point cloud in the Cinema 4D viewport, you must manually set the **Matrix object Distribution to Vertex**. »
 - [[spruce/4b3e4c63ddab358ee1df-nightcycle-quick-part|nightcycle/quick-part]] — niv. 3 · conf. faible
 
 ## Rejetées / obsolètes (4)

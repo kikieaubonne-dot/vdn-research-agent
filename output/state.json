@@ -330,7 +330,7 @@
     "terrain decoration grass": 2,
     "Blender export Roblox fbx": 2,
     "MicroProfiler rendering": 2,
-    "photogrammetry rock import": 1,
+    "photogrammetry rock import": 2,
     "skinned mesh facial animation": 1,
     "modular building kit": 1,
     "tree wind bones": 1,
@@ -589,9 +589,12 @@
     "first person arms rig Roblox Studio implementation compatibility step by step implementation tutorial code": 1,
     "mobile graphics performance step by step implementation tutorial code Roblox Studio implementation compatibility": 1,
     "AudioEmitter AudioListener": 1,
-    "interaction prompt immersive": 1
+    "interaction prompt immersive": 1,
+    "Sound RollOff distance": 1,
+    "Blender rig R15 export": 1,
+    "stealth detection system": 1
   },
-  "runs": 291,
+  "runs": 295,
   "errors": [],
   "rotation": 4
 }
