@@ -8,9 +8,10 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[gameplay/0e2647f71d95-custom-characters|Custom characters]] — niv. 1 · conf. moyenne — « You can import custom meshes to create everything from NPCs to an animated cloth of a sail boat. »
 - [[gameplay/65401376af00-create-your-first-game|Create your first game]] — niv. 1 · conf. faible — « Change the third projectile's material to have the right amount of mass to travel to your third platform's targets. »
 
-## Candidat (24)
+## Candidat (25)
 
 - [[gameplay/76a9d2233147-animation-smoothing|Animation smoothing]] — niv. 1 · conf. faible — « animTable[name][idx].anim = Instance.new("Animation") »
+- [[gameplay/b920fa630ca6-any-way-to-stop-physics-interaction-between-object|Any way to stop physics interaction between objects except gravity and collision?]] — niv. 1 · conf. faible — « Clean this part from all children and set Collision Group to Default. »
 - [[gameplay/eb19a9fed396-class-camera|Class: Camera]] — niv. 1 · conf. faible — « The camera's render [CFrame](/docs/reference/engine/datatypes/CFrame.md) will only be changed to account for »
 - [[gameplay/1cc1e90f40db-control-the-user-s-camera|Control the user's camera]] — niv. 1 · conf. faible — « The split second it takes to do all of the calculations necessary is called the **render step**. »
 - [[gameplay/20e7161fffdf-global-wind|Global wind]] — niv. 1 · conf. faible — « > **Info:** Note that the speed of [animated grass](/docs/en-us/parts/terrain.md#grass-animation) — but not its vector direction — will be r… »

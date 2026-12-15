@@ -592,9 +592,13 @@
     "interaction prompt immersive": 1,
     "Sound RollOff distance": 1,
     "Blender rig R15 export": 1,
-    "stealth detection system": 1
+    "stealth detection system": 1,
+    "skinned mesh rig": 1,
+    "spatial audio emitter": 1,
+    "rock scatter performance": 1,
+    "door interaction physics": 1
   },
-  "runs": 295,
+  "runs": 299,
   "errors": [],
   "rotation": 4
 }

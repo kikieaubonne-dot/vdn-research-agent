@@ -1,11 +1,64 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-14T22:42:57+00:00",
-  "finished": "2026-12-14T22:43:42+00:00",
+  "started": "2026-12-15T16:49:52+00:00",
+  "finished": "2026-12-15T16:50:40+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "Sound RollOff distance",
+      "query": "skinned mesh rig",
+      "topic": "rigging",
+      "depth": 0,
+      "origin": "seed",
+      "status": "done",
+      "created": 1,
+      "rejected": 7,
+      "duplicates": 3,
+      "fetched": 8,
+      "notes": [
+        {
+          "id": "vdn-11f17ca2f511",
+          "path": "knowledge/animation/11f17ca2f511-rig-generator.md",
+          "status": "candidat",
+          "topic": "rigging",
+          "query": "skinned mesh rig",
+          "url": "https://create.roblox.com/docs/studio/rig-builder",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee",
+            "aucune etape exploitable"
+          ]
+        }
+      ],
+      "followups": [
+        {
+          "query": "Model settings",
+          "reason": "lacune : aucun parametre chiffre dans la source (vdn-11f17ca2f511)",
+          "topic": "rigging"
+        },
+        {
+          "query": "Model limitations",
+          "reason": "lacune : aucune limite Roblox citee (vdn-11f17ca2f511)",
+          "topic": "rigging"
+        },
+        {
+          "query": "Model tutorial",
+          "reason": "lacune : aucune etape exploitable (vdn-11f17ca2f511)",
+          "topic": "traversal"
+        },
+        {
+          "query": "skinned mesh rig step by step implementation tutorial code",
+          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+          "topic": "rigging"
+        },
+        {
+          "query": "skinned mesh rig Roblox Studio implementation compatibility",
+          "reason": "compatibilite Roblox non etablie",
+          "topic": "character"
+        }
+      ]
+    },
+    {
+      "query": "spatial audio emitter",
       "topic": "spatial_audio",
       "depth": 0,
       "origin": "seed",
@@ -16,302 +69,189 @@
       "fetched": 8,
       "notes": [
         {
-          "id": "vdn-51e13ab450ad",
-          "path": "knowledge/audio/51e13ab450ad-sound-objects.md",
-          "status": "candidat",
+          "id": "vdn-0ffae478d5f9",
+          "path": "knowledge/audio/0ffae478d5f9-particle-emitters.md",
+          "status": "documente",
           "topic": "spatial_audio",
-          "query": "Sound RollOff distance",
-          "url": "https://create.roblox.com/docs/sound/objects",
-          "missing": [
-            "aucune limite Roblox citee",
-            "aucune etape exploitable"
-          ]
-        }
-      ],
-      "followups": [
-        {
-          "query": "Sound RollOff distance tutorial",
-          "reason": "lacune : aucune etape exploitable (vdn-51e13ab450ad)",
-          "topic": "spatial_audio"
-        },
-        {
-          "query": "Sound RollOff distance step by step implementation tutorial code",
-          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-          "topic": "spatial_audio"
-        }
-      ]
-    },
-    {
-      "query": "Blender rig R15 export",
-      "topic": "rigging",
-      "depth": 0,
-      "origin": "seed",
-      "status": "done",
-      "created": 6,
-      "rejected": 1,
-      "duplicates": 3,
-      "fetched": 7,
-      "notes": [
-        {
-          "id": "vdn-094c6617b6c5",
-          "path": "knowledge/animation/094c6617b6c5-convert-games-from-r6-only-to-r15-only.md",
-          "status": "candidat",
-          "topic": "rigging",
-          "query": "Blender rig R15 export",
-          "url": "https://create.roblox.com/docs/characters/r6-only-to-r15-only",
+          "query": "spatial audio emitter",
+          "url": "https://create.roblox.com/docs/effects/particle-emitters",
           "missing": [
             "aucun parametre chiffre dans la source",
-            "aucune etape exploitable"
-          ]
-        },
-        {
-          "id": "vdn-b5983a949ae1",
-          "path": "knowledge/animation/b5983a949ae1-blender-export-rig-issue.md",
-          "status": "documente",
-          "topic": "rigging",
-          "query": "Blender rig R15 export",
-          "url": "https://devforum.roblox.com/t/1662391",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee"
-          ]
-        },
-        {
-          "id": "vdn-e35514c705e7",
-          "path": "knowledge/animation/e35514c705e7-how-to-rig-r15-in-blender.md",
-          "status": "documente",
-          "topic": "rigging",
-          "query": "Blender rig R15 export",
-          "url": "https://devforum.roblox.com/t/1865647",
-          "missing": [
-            "aucun parametre chiffre dans la source"
-          ]
-        },
-        {
-          "id": "vdn-1793c3ecde46",
-          "path": "knowledge/animation/1793c3ecde46-do-i-export-the-rig-from-blender-when-animating.md",
-          "status": "candidat",
-          "topic": "rigging",
-          "query": "Blender rig R15 export",
-          "url": "https://devforum.roblox.com/t/3052818",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee"
-          ]
-        },
-        {
-          "id": "vdn-ee99bfffa417",
-          "path": "knowledge/animation/ee99bfffa417-dillydog580-animate-roblox-characters-ai-driven-ro.md",
-          "status": "candidat",
-          "topic": "rigging",
-          "query": "Blender rig R15 export",
-          "url": "https://github.com/dillydog580/animate-roblox-characters",
-          "missing": [
-            "aucun parametre chiffre dans la source"
-          ]
-        },
-        {
-          "id": "vdn-1a0f40b62446",
-          "path": "knowledge/animation/1a0f40b62446-repex13-blender-roblox-morph-tools-blender-scripts.md",
-          "status": "candidat",
-          "topic": "rigging",
-          "query": "Blender rig R15 export",
-          "url": "https://github.com/repex13/blender-roblox-morph-tools",
-          "missing": [
             "aucune limite Roblox citee"
           ]
         }
       ],
       "followups": [
         {
-          "query": "Blender rig R15 settings",
-          "reason": "lacune : aucun parametre chiffre dans la source (vdn-094c6617b6c5)",
-          "topic": "rigging"
+          "query": "ParticleEmitter settings",
+          "reason": "lacune : aucun parametre chiffre dans la source (vdn-0ffae478d5f9)",
+          "topic": "spatial_audio"
         },
         {
-          "query": "Blender rig R15 tutorial",
-          "reason": "lacune : aucune etape exploitable (vdn-094c6617b6c5)",
-          "topic": "rigging"
+          "query": "ParticleEmitter limitations",
+          "reason": "lacune : aucune limite Roblox citee (vdn-0ffae478d5f9)",
+          "topic": "spatial_audio"
         },
         {
-          "query": "Blender rig R15 export step by step implementation tutorial code",
+          "query": "ParticleEmitter Transparency",
+          "reason": "API citee par la source : ParticleEmitter.Transparency (vdn-0ffae478d5f9)",
+          "topic": "spruce"
+        },
+        {
+          "query": "spatial audio emitter step by step implementation tutorial code",
           "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-          "topic": "rigging"
+          "topic": "spatial_audio"
         }
       ]
     },
     {
-      "query": "photogrammetry rock import",
+      "query": "rock scatter performance",
       "topic": "rocks",
       "depth": 0,
       "origin": "seed",
       "status": "done",
-      "created": 2,
-      "rejected": 6,
-      "duplicates": 4,
+      "created": 1,
+      "rejected": 7,
+      "duplicates": 3,
       "fetched": 8,
       "notes": [
         {
-          "id": "vdn-34298357d6c7",
-          "path": "knowledge/vegetation/34298357d6c7-my-first-photogrammetry-import-to-roblox-feedback.md",
+          "id": "vdn-45ea0203e278",
+          "path": "knowledge/vegetation/45ea0203e278-elytras-drg-pakfixes-pak-mods-that-fix-bugs-and-pe.md",
           "status": "candidat",
           "topic": "rocks",
-          "query": "photogrammetry rock import",
-          "url": "https://devforum.roblox.com/t/797172",
+          "query": "rock scatter performance",
+          "url": "https://github.com/elytras/drg-pakfixes",
           "missing": [
             "aucun parametre chiffre dans la source",
             "aucune limite Roblox citee",
             "aucune etape exploitable"
           ]
-        },
-        {
-          "id": "vdn-f7672435c747",
-          "path": "knowledge/vegetation/f7672435c747-elderlansouza-c4d-colmap-tracking-importer-cinema.md",
-          "status": "candidat",
-          "topic": "rocks",
-          "query": "photogrammetry rock import",
-          "url": "https://github.com/elderlansouza/c4d-colmap-tracking-importer",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee"
-          ]
         }
       ],
       "followups": [
         {
-          "query": "photogrammetry rock import settings",
-          "reason": "lacune : aucun parametre chiffre dans la source (vdn-34298357d6c7)",
+          "query": "rock scatter performance settings",
+          "reason": "lacune : aucun parametre chiffre dans la source (vdn-45ea0203e278)",
           "topic": "rocks"
         },
         {
-          "query": "photogrammetry rock import tutorial",
-          "reason": "lacune : aucune etape exploitable (vdn-34298357d6c7)",
+          "query": "rock scatter performance tutorial",
+          "reason": "lacune : aucune etape exploitable (vdn-45ea0203e278)",
+          "topic": "rocks"
+        },
+        {
+          "query": "rock scatter performance step by step implementation tutorial code",
+          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+          "topic": "rocks"
+        },
+        {
+          "query": "rock scatter performance Roblox Studio implementation compatibility",
+          "reason": "compatibilite Roblox non etablie",
           "topic": "rocks"
         }
       ]
     },
     {
-      "query": "stealth detection system",
+      "query": "door interaction physics",
       "topic": "immersive_gameplay",
       "depth": 0,
       "origin": "seed",
       "status": "done",
-      "created": 3,
-      "rejected": 5,
+      "created": 1,
+      "rejected": 7,
       "duplicates": 0,
       "fetched": 8,
       "notes": [
         {
-          "id": "vdn-fa7c26ccf33c",
-          "path": "knowledge/gameplay/fa7c26ccf33c-hit-detection-with-lasers.md",
+          "id": "vdn-b920fa630ca6",
+          "path": "knowledge/gameplay/b920fa630ca6-any-way-to-stop-physics-interaction-between-object.md",
           "status": "candidat",
           "topic": "immersive_gameplay",
-          "query": "stealth detection system",
-          "url": "https://create.roblox.com/docs/tutorials/use-case-tutorials/scripting/intermediate-scripting/hit-detection-with-lasers",
-          "missing": [
-            "aucune limite Roblox citee",
-            "aucune etape exploitable"
-          ]
-        },
-        {
-          "id": "vdn-23c1ec03dc7c",
-          "path": "knowledge/gameplay/23c1ec03dc7c-how-can-i-make-a-light-detection-system.md",
-          "status": "candidat",
-          "topic": "immersive_gameplay",
-          "query": "stealth detection system",
-          "url": "https://devforum.roblox.com/t/1637763",
+          "query": "door interaction physics",
+          "url": "https://devforum.roblox.com/t/2863350",
           "missing": [
             "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee"
-          ]
-        },
-        {
-          "id": "vdn-a143a0449659",
-          "path": "knowledge/gameplay/a143a0449659-dash-collision-detection-system.md",
-          "status": "candidat",
-          "topic": "immersive_gameplay",
-          "query": "stealth detection system",
-          "url": "https://devforum.roblox.com/t/3591411",
-          "missing": [
+            "aucune limite Roblox citee",
             "aucune etape exploitable"
           ]
         }
       ],
       "followups": [
         {
-          "query": "stealth detection system tutorial",
-          "reason": "lacune : aucune etape exploitable (vdn-fa7c26ccf33c)",
+          "query": "door interaction physics settings",
+          "reason": "lacune : aucun parametre chiffre dans la source (vdn-b920fa630ca6)",
           "topic": "immersive_gameplay"
         },
         {
-          "query": "stealth detection system settings",
-          "reason": "lacune : aucun parametre chiffre dans la source (vdn-23c1ec03dc7c)",
+          "query": "door interaction physics tutorial",
+          "reason": "lacune : aucune etape exploitable (vdn-b920fa630ca6)",
           "topic": "immersive_gameplay"
         },
         {
-          "query": "stealth detection system step by step implementation tutorial code",
+          "query": "door interaction physics step by step implementation tutorial code",
           "reason": "sources pertinentes mais sans etapes techniques suffisantes",
           "topic": "immersive_gameplay"
         }
       ]
     }
   ],
-  "created": 12,
-  "fetched": 31,
-  "rejected": 19,
-  "followups_added": 10,
+  "created": 4,
+  "fetched": 32,
+  "rejected": 28,
+  "followups_added": 16,
   "seeded": 0,
   "recovered": 0,
   "errors": [],
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 31,
+      "pending": 43,
       "running": 0,
-      "done": 286,
+      "done": 290,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
-      "date": "2026-12-14",
-      "items": 8,
-      "fetch": 57
+      "date": "2026-12-15",
+      "items": 4,
+      "fetch": 32
     },
     "next": [
       {
-        "query": "skinned mesh rig",
+        "query": "bones weight painting",
         "topic": "rigging",
         "priority": 7.0,
         "depth": 0,
         "origin": "seed"
       },
       {
-        "query": "spatial audio emitter",
+        "query": "reverb SoundService ambient",
         "topic": "spatial_audio",
         "priority": 7.0,
         "depth": 0,
         "origin": "seed"
       },
       {
-        "query": "rock scatter performance",
+        "query": "rock mesh SurfaceAppearance",
         "topic": "rocks",
         "priority": 7.0,
         "depth": 0,
         "origin": "seed"
       },
       {
-        "query": "door interaction physics",
+        "query": "interaction prompt immersive settings",
         "topic": "immersive_gameplay",
-        "priority": 7.0,
-        "depth": 0,
-        "origin": "seed"
+        "priority": 6.5,
+        "depth": 1,
+        "origin": "relance"
       },
       {
-        "query": "skinned mesh facial animation",
-        "topic": "character",
-        "priority": 6.0,
-        "depth": 0,
-        "origin": "seed"
+        "query": "Model tutorial",
+        "topic": "traversal",
+        "priority": 6.5,
+        "depth": 1,
+        "origin": "relance"
       }
     ]
   }

@@ -1847,6 +1847,22 @@
   "https://devforum.roblox.com/t/3591411": {
    "id": "vdn-a143a0449659",
    "path": "knowledge/gameplay/a143a0449659-dash-collision-detection-system.md"
+  },
+  "https://create.roblox.com/docs/studio/rig-builder": {
+   "id": "vdn-11f17ca2f511",
+   "path": "knowledge/animation/11f17ca2f511-rig-generator.md"
+  },
+  "https://create.roblox.com/docs/effects/particle-emitters": {
+   "id": "vdn-0ffae478d5f9",
+   "path": "knowledge/audio/0ffae478d5f9-particle-emitters.md"
+  },
+  "https://github.com/elytras/drg-pakfixes": {
+   "id": "vdn-45ea0203e278",
+   "path": "knowledge/vegetation/45ea0203e278-elytras-drg-pakfixes-pak-mods-that-fix-bugs-and-pe.md"
+  },
+  "https://devforum.roblox.com/t/2863350": {
+   "id": "vdn-b920fa630ca6",
+   "path": "knowledge/gameplay/b920fa630ca6-any-way-to-stop-physics-interaction-between-object.md"
   }
  },
  "fingerprints": {
@@ -3936,6 +3952,39 @@
   "1849287ea7853cf1": "vdn-23c1ec03dc7c",
   "3accdf91f661f698": "vdn-a143a0449659",
   "67393a595ab6015a": "vdn-a143a0449659",
-  "5a3c5b409f45426f": "vdn-a143a0449659"
+  "5a3c5b409f45426f": "vdn-a143a0449659",
+  "b99a8f2fdafaaaa3": "vdn-e9acb16c598e",
+  "e5de4eab4d1bebc4": "vdn-0ffae478d5f9",
+  "f25299ba6da91ed2": "vdn-0ffae478d5f9",
+  "e8b8ca81aaa9f100": "vdn-0ffae478d5f9",
+  "8c85b34f00aa1e3b": "vdn-75ccc0417d9b",
+  "507087830344a2cc": "vdn-75ccc0417d9b",
+  "77dd8c4f8e1ea3c6": "vdn-75ccc0417d9b",
+  "b9a38e15af5a0efb": "vdn-75ccc0417d9b",
+  "5f04647699741f20": "vdn-75ccc0417d9b",
+  "ddf8cef24b59cce9": "vdn-75ccc0417d9b",
+  "5c6761301d6c2ae4": "vdn-75ccc0417d9b",
+  "744a6fd9745f6fd2": "vdn-75ccc0417d9b",
+  "db05bd70ef9bec6a": "vdn-e3f3607282be",
+  "94c15fc62332d779": "vdn-211e6058ec3d",
+  "290b1882722c74ab": "vdn-211e6058ec3d",
+  "9912a0ed94701169": "vdn-d48e05885f19",
+  "400161ce41cf876e": "vdn-b0403a4acba8",
+  "0dde88ec16bf5105": "vdn-45ea0203e278",
+  "6a75febc0aecac41": "vdn-45ea0203e278",
+  "d36a902c81a80dbf": "vdn-45ea0203e278",
+  "ae8415f96341aec5": "vdn-45ea0203e278",
+  "a5a18752703315af": "vdn-45ea0203e278",
+  "c56d203c0954df22": "vdn-3c6df2d121c3",
+  "b68adc5f7835f016": "vdn-3c6df2d121c3",
+  "662f7c6dccdbfef6": "vdn-2f5b1612a418",
+  "7df6364b528d5c94": "vdn-a6d156b296a1",
+  "bbb9a0a1275d8ef6": "vdn-a6d156b296a1",
+  "81c3a7324deefece": "vdn-a6d156b296a1",
+  "f064f5fab67bb7c5": "vdn-a6d156b296a1",
+  "19d3f8a0db55e98b": "vdn-a6d156b296a1",
+  "b3dadf15e0001262": "vdn-a6d156b296a1",
+  "ce0873bd0ada6b7f": "vdn-b920fa630ca6",
+  "93c1cea5c2976ac4": "vdn-b920fa630ca6"
  }
 }

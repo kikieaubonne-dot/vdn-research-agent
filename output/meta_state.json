@@ -1667,17 +1667,18 @@
         "best_mean": 0.0
       },
       "facet": {
-        "n": 1,
-        "reward": 0.35,
-        "returned": 4,
+        "n": 2,
+        "reward": 0.412,
+        "returned": 8,
         "accepted": 0,
         "new": 0,
-        "offtopic": 1,
-        "duplicates": 3,
+        "offtopic": 2,
+        "duplicates": 6,
         "errors": 0,
         "empty": 0,
         "recent": [
-          0.35
+          0.35,
+          0.062
         ],
         "best_mean": 0.35
       }
@@ -1714,17 +1715,18 @@
         "best_mean": 0.0
       },
       "facet": {
-        "n": 1,
+        "n": 2,
         "reward": 0.1568,
-        "returned": 4,
+        "returned": 8,
         "accepted": 1,
         "new": 1,
-        "offtopic": 2,
+        "offtopic": 6,
         "duplicates": 1,
         "errors": 0,
         "empty": 0,
         "recent": [
-          0.1568
+          0.1568,
+          0.0
         ],
         "best_mean": 0.1568
       }
@@ -1761,17 +1763,18 @@
         "best_mean": 0.0
       },
       "facet": {
-        "n": 1,
-        "reward": 0.184,
-        "returned": 4,
-        "accepted": 1,
-        "new": 1,
-        "offtopic": 3,
+        "n": 2,
+        "reward": 0.346,
+        "returned": 8,
+        "accepted": 2,
+        "new": 2,
+        "offtopic": 5,
         "duplicates": 0,
         "errors": 0,
         "empty": 0,
         "recent": [
-          0.184
+          0.184,
+          0.162
         ],
         "best_mean": 0.184
       }
@@ -2705,17 +2708,18 @@
         "best_mean": 0.0
       },
       "synonyms": {
-        "n": 1,
+        "n": 2,
         "reward": 0.284,
-        "returned": 4,
+        "returned": 8,
         "accepted": 2,
         "new": 2,
-        "offtopic": 2,
+        "offtopic": 6,
         "duplicates": 0,
         "errors": 0,
         "empty": 0,
         "recent": [
-          0.284
+          0.284,
+          0.0
         ],
         "best_mean": 0.284
       },
@@ -2767,26 +2771,27 @@
         "best_mean": 0.0
       },
       "facet": {
-        "n": 1,
-        "reward": 0.264,
-        "returned": 4,
-        "accepted": 2,
-        "new": 2,
-        "offtopic": 2,
+        "n": 2,
+        "reward": 0.376,
+        "returned": 8,
+        "accepted": 3,
+        "new": 3,
+        "offtopic": 5,
         "duplicates": 0,
         "errors": 0,
         "empty": 0,
         "recent": [
-          0.264
+          0.264,
+          0.112
         ],
         "best_mean": 0.264
       }
     },
     "github:immersive_gameplay": {
       "terms": {
-        "n": 1,
+        "n": 2,
         "reward": 0.0,
-        "returned": 4,
+        "returned": 6,
         "accepted": 0,
         "new": 0,
         "offtopic": 0,
@@ -2794,6 +2799,7 @@
         "errors": 0,
         "empty": 0,
         "recent": [
+          0.0,
           0.0
         ],
         "best_mean": 0.0
@@ -2859,6 +2865,21 @@
           0.06
         ],
         "best_mean": 0.06
+      },
+      "facet": {
+        "n": 1,
+        "reward": 0.2,
+        "returned": 4,
+        "accepted": 1,
+        "new": 1,
+        "offtopic": 3,
+        "duplicates": 0,
+        "errors": 0,
+        "empty": 0,
+        "recent": [
+          0.2
+        ],
+        "best_mean": 0.2
       }
     },
     "devforum:spatial_audio": {
@@ -2878,6 +2899,21 @@
         "best_mean": 0.0
       },
       "synonyms": {
+        "n": 1,
+        "reward": 0.0,
+        "returned": 4,
+        "accepted": 0,
+        "new": 0,
+        "offtopic": 4,
+        "duplicates": 0,
+        "errors": 0,
+        "empty": 0,
+        "recent": [
+          0.0
+        ],
+        "best_mean": 0.0
+      },
+      "facet": {
         "n": 1,
         "reward": 0.0,
         "returned": 4,
@@ -2923,6 +2959,21 @@
           0.0
         ],
         "best_mean": 0.0
+      },
+      "facet": {
+        "n": 1,
+        "reward": 0.0,
+        "returned": 4,
+        "accepted": 0,
+        "new": 0,
+        "offtopic": 0,
+        "duplicates": 0,
+        "errors": 0,
+        "empty": 0,
+        "recent": [
+          0.0
+        ],
+        "best_mean": 0.0
       }
     },
     "roblox_docs:rigging": {
@@ -2940,6 +2991,21 @@
           0.55
         ],
         "best_mean": 0.55
+      },
+      "synonyms": {
+        "n": 1,
+        "reward": 0.23,
+        "returned": 4,
+        "accepted": 1,
+        "new": 1,
+        "offtopic": 0,
+        "duplicates": 3,
+        "errors": 0,
+        "empty": 0,
+        "recent": [
+          0.23
+        ],
+        "best_mean": 0.23
       }
     },
     "devforum:rigging": {
@@ -2957,6 +3023,21 @@
           0.524
         ],
         "best_mean": 0.524
+      },
+      "synonyms": {
+        "n": 1,
+        "reward": 0.0,
+        "returned": 4,
+        "accepted": 0,
+        "new": 0,
+        "offtopic": 4,
+        "duplicates": 0,
+        "errors": 0,
+        "empty": 0,
+        "recent": [
+          0.0
+        ],
+        "best_mean": 0.0
       }
     },
     "github:rigging": {
@@ -2974,6 +3055,21 @@
           1.0
         ],
         "best_mean": 1.0
+      },
+      "synonyms": {
+        "n": 1,
+        "reward": 0.0,
+        "returned": 4,
+        "accepted": 0,
+        "new": 0,
+        "offtopic": 3,
+        "duplicates": 0,
+        "errors": 0,
+        "empty": 0,
+        "recent": [
+          0.0
+        ],
+        "best_mean": 0.0
       }
     }
   }

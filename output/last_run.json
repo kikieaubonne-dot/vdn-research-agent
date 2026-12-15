@@ -1,27 +1,44 @@
 {
-  "started_utc": "2026-12-14T22:43:31+00:00",
+  "started_utc": "2026-12-15T16:50:29+00:00",
   "version": "5.0",
   "queries": 1,
   "trials": 3,
-  "returned": 12,
+  "returned": 10,
   "fetched": 8,
-  "accepted": 3,
-  "created": 3,
+  "accepted": 1,
+  "created": 1,
   "updated": 0,
   "duplicates": 0,
-  "rejected": 5,
+  "rejected": 7,
   "errors": [],
   "rejection_reasons": {
-    "pas assez de contenu technique": 5,
-    "hors sujet": 2
+    "pas assez de contenu technique": 3,
+    "hors sujet": 5
   },
   "trials_detail": [
     {
       "provider": "roblox_docs",
       "topic": "immersive_gameplay",
       "origin": "seed",
+      "strategy": "synonyms",
+      "query": "door interaction physics",
+      "returned": 4,
+      "accepted": 0,
+      "new": 0,
+      "updated": 0,
+      "duplicates": 0,
+      "offtopic": 4,
+      "error": null,
+      "technical_mean": 0.27,
+      "duration_s": 4.34,
+      "reward": 0.0
+    },
+    {
+      "provider": "devforum",
+      "topic": "immersive_gameplay",
+      "origin": "seed",
       "strategy": "facet",
-      "query": "stealth detection system limit",
+      "query": "door interaction physics bug",
       "returned": 4,
       "accepted": 1,
       "new": 1,
@@ -29,34 +46,17 @@
       "duplicates": 0,
       "offtopic": 3,
       "error": null,
-      "technical_mean": 0.25,
-      "duration_s": 4.63,
-      "reward": 0.1
-    },
-    {
-      "provider": "devforum",
-      "topic": "immersive_gameplay",
-      "origin": "seed",
-      "strategy": "facet",
-      "query": "stealth detection system limit",
-      "returned": 4,
-      "accepted": 2,
-      "new": 2,
-      "updated": 0,
-      "duplicates": 0,
-      "offtopic": 2,
-      "error": null,
-      "technical_mean": 0.16,
-      "duration_s": 5.22,
-      "reward": 0.264
+      "technical_mean": 0.28,
+      "duration_s": 5.32,
+      "reward": 0.112
     },
     {
       "provider": "github",
       "topic": "immersive_gameplay",
       "origin": "seed",
-      "strategy": "facet",
-      "query": "stealth detection system limit",
-      "returned": 4,
+      "strategy": "terms",
+      "query": "door interaction physics",
+      "returned": 2,
       "accepted": 0,
       "new": 0,
       "updated": 0,
@@ -64,63 +64,73 @@
       "offtopic": 0,
       "error": null,
       "technical_mean": 0.0,
-      "duration_s": 1.28,
+      "duration_s": 0.35,
       "reward": 0.0
     }
   ],
   "created_notes": [
     {
-      "id": "vdn-fa7c26ccf33c",
-      "path": "knowledge/gameplay/fa7c26ccf33c-hit-detection-with-lasers.md",
+      "id": "vdn-b920fa630ca6",
+      "path": "knowledge/gameplay/b920fa630ca6-any-way-to-stop-physics-interaction-between-object.md",
       "status": "candidat",
       "topic": "immersive_gameplay",
-      "query": "stealth detection system",
-      "url": "https://create.roblox.com/docs/tutorials/use-case-tutorials/scripting/intermediate-scripting/hit-detection-with-lasers"
-    },
-    {
-      "id": "vdn-23c1ec03dc7c",
-      "path": "knowledge/gameplay/23c1ec03dc7c-how-can-i-make-a-light-detection-system.md",
-      "status": "candidat",
-      "topic": "immersive_gameplay",
-      "query": "stealth detection system",
-      "url": "https://devforum.roblox.com/t/1637763"
-    },
-    {
-      "id": "vdn-a143a0449659",
-      "path": "knowledge/gameplay/a143a0449659-dash-collision-detection-system.md",
-      "status": "candidat",
-      "topic": "immersive_gameplay",
-      "query": "stealth detection system",
-      "url": "https://devforum.roblox.com/t/3591411"
+      "query": "door interaction physics",
+      "url": "https://devforum.roblox.com/t/2863350"
     }
   ],
   "rejected_candidates": [
     {
       "topical": 0.667,
-      "technical": 0.0,
+      "technical": 0.04,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "pas assez de contenu technique (0.0)"
+        "pas assez de contenu technique (0.04)"
       ]
     },
     {
-      "topical": 0.0,
-      "technical": 0.0,
+      "topical": 0.333,
+      "technical": 0.4,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.0 < 0.5)",
-        "pas assez de contenu technique (0.0)"
+        "hors sujet (pertinence 0.333 < 0.5)"
+      ]
+    },
+    {
+      "topical": 0.333,
+      "technical": 0.44,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.333 < 0.5)"
+      ]
+    },
+    {
+      "topical": 0.333,
+      "technical": 0.2,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.333 < 0.5)"
+      ]
+    },
+    {
+      "topical": 0.333,
+      "technical": 0.76,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.333 < 0.5)"
       ]
     },
     {
       "topical": 0.667,
-      "technical": 0.0,
+      "technical": 0.04,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "pas assez de contenu technique (0.0)"
+        "pas assez de contenu technique (0.04)"
       ]
     },
     {
@@ -132,15 +142,6 @@
         "hors sujet (pertinence 0.333 < 0.5)",
         "pas assez de contenu technique (0.0)"
       ]
-    },
-    {
-      "topical": 0.667,
-      "technical": 0.0,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "pas assez de contenu technique (0.0)"
-      ]
     }
   ],
   "providers": [
@@ -148,5 +149,5 @@
     "devforum",
     "github"
   ],
-  "finished_utc": "2026-12-14T22:43:42+00:00"
+  "finished_utc": "2026-12-15T16:50:39+00:00"
 }

@@ -964,11 +964,30 @@
       "depth": 0,
       "parent": null,
       "reason": "requete de base du sujet",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-15T20:12:16+00:00",
-      "updated": "2026-11-15T20:12:16+00:00",
-      "result": null
+      "updated": "2026-12-15T16:50:29+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 1,
+        "rejected": 7,
+        "duplicates": 3,
+        "updated": 0,
+        "notes": [
+          "vdn-45ea0203e278"
+        ],
+        "followups": [
+          "rock scatter performance settings",
+          "rock scatter performance tutorial",
+          "rock scatter performance step by step implementation tutorial code",
+          "rock scatter performance Roblox Studio implementation compatibility"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1797353416.7832122,
+      "finished_ts": 1797353429.9620988
     },
     "e1149e4177ccdd55": {
       "key": "e1149e4177ccdd55",
@@ -2040,11 +2059,31 @@
       "depth": 0,
       "parent": null,
       "reason": "requete de base du sujet",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-15T20:12:16+00:00",
-      "updated": "2026-11-15T20:12:16+00:00",
-      "result": null
+      "updated": "2026-12-15T16:50:05+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 1,
+        "rejected": 7,
+        "duplicates": 3,
+        "updated": 0,
+        "notes": [
+          "vdn-11f17ca2f511"
+        ],
+        "followups": [
+          "Model settings",
+          "Model limitations",
+          "Model tutorial",
+          "skinned mesh rig step by step implementation tutorial code",
+          "skinned mesh rig Roblox Studio implementation compatibility"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1797353392.547165,
+      "finished_ts": 1797353405.6406133
     },
     "4e355a35b67cd229": {
       "key": "4e355a35b67cd229",
@@ -2123,11 +2162,30 @@
       "depth": 0,
       "parent": null,
       "reason": "requete de base du sujet",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-15T20:12:16+00:00",
-      "updated": "2026-11-15T20:12:16+00:00",
-      "result": null
+      "updated": "2026-12-15T16:50:16+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 1,
+        "rejected": 7,
+        "duplicates": 0,
+        "updated": 0,
+        "notes": [
+          "vdn-0ffae478d5f9"
+        ],
+        "followups": [
+          "ParticleEmitter settings",
+          "ParticleEmitter limitations",
+          "ParticleEmitter Transparency",
+          "spatial audio emitter step by step implementation tutorial code"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1797353405.6526816,
+      "finished_ts": 1797353416.7708437
     },
     "182dd5540cfcc38f": {
       "key": "182dd5540cfcc38f",
@@ -2309,11 +2367,29 @@
       "depth": 0,
       "parent": null,
       "reason": "requete de base du sujet",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-15T20:12:16+00:00",
-      "updated": "2026-11-15T20:12:16+00:00",
-      "result": null
+      "updated": "2026-12-15T16:50:40+00:00",
+      "result": {
+        "returned": 10,
+        "fetched": 8,
+        "created": 1,
+        "rejected": 7,
+        "duplicates": 0,
+        "updated": 0,
+        "notes": [
+          "vdn-b920fa630ca6"
+        ],
+        "followups": [
+          "door interaction physics settings",
+          "door interaction physics tutorial",
+          "door interaction physics step by step implementation tutorial code"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1797353429.9747212,
+      "finished_ts": 1797353440.0170712
     },
     "5b57235144b127ef": {
       "key": "5b57235144b127ef",
@@ -9059,11 +9135,251 @@
       "created": "2026-12-14T22:43:42+00:00",
       "updated": "2026-12-14T22:43:42+00:00",
       "result": null
+    },
+    "c786642b4b01b5b4": {
+      "key": "c786642b4b01b5b4",
+      "topic": "rigging",
+      "query": "Model settings",
+      "priority": 6.5,
+      "origin": "relance",
+      "depth": 1,
+      "parent": "617f4a9ba92674d7",
+      "reason": "lacune : aucun parametre chiffre dans la source (vdn-11f17ca2f511)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-15T16:50:05+00:00",
+      "updated": "2026-12-15T16:50:05+00:00",
+      "result": null
+    },
+    "1d06a0d76f000e6e": {
+      "key": "1d06a0d76f000e6e",
+      "topic": "rigging",
+      "query": "Model limitations",
+      "priority": 6.5,
+      "origin": "relance",
+      "depth": 1,
+      "parent": "617f4a9ba92674d7",
+      "reason": "lacune : aucune limite Roblox citee (vdn-11f17ca2f511)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-15T16:50:05+00:00",
+      "updated": "2026-12-15T16:50:05+00:00",
+      "result": null
+    },
+    "343d4d69ee34b312": {
+      "key": "343d4d69ee34b312",
+      "topic": "traversal",
+      "query": "Model tutorial",
+      "priority": 6.5,
+      "origin": "relance",
+      "depth": 1,
+      "parent": "617f4a9ba92674d7",
+      "reason": "lacune : aucune etape exploitable (vdn-11f17ca2f511)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-15T16:50:05+00:00",
+      "updated": "2026-12-15T16:50:05+00:00",
+      "result": null
+    },
+    "d4231224a8d4ab82": {
+      "key": "d4231224a8d4ab82",
+      "topic": "rigging",
+      "query": "skinned mesh rig step by step implementation tutorial code",
+      "priority": 6.5,
+      "origin": "relance_lacune",
+      "depth": 1,
+      "parent": "617f4a9ba92674d7",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-15T16:50:05+00:00",
+      "updated": "2026-12-15T16:50:05+00:00",
+      "result": null
+    },
+    "ad1d9279df914d47": {
+      "key": "ad1d9279df914d47",
+      "topic": "character",
+      "query": "skinned mesh rig Roblox Studio implementation compatibility",
+      "priority": 6.5,
+      "origin": "relance_lacune",
+      "depth": 1,
+      "parent": "617f4a9ba92674d7",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-15T16:50:05+00:00",
+      "updated": "2026-12-15T16:50:05+00:00",
+      "result": null
+    },
+    "e9740bd9f4763606": {
+      "key": "e9740bd9f4763606",
+      "topic": "spatial_audio",
+      "query": "ParticleEmitter settings",
+      "priority": 6.5,
+      "origin": "relance",
+      "depth": 1,
+      "parent": "8165a9226ba5d8ec",
+      "reason": "lacune : aucun parametre chiffre dans la source (vdn-0ffae478d5f9)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-15T16:50:16+00:00",
+      "updated": "2026-12-15T16:50:16+00:00",
+      "result": null
+    },
+    "0797fc291d86fad9": {
+      "key": "0797fc291d86fad9",
+      "topic": "spatial_audio",
+      "query": "ParticleEmitter limitations",
+      "priority": 6.5,
+      "origin": "relance",
+      "depth": 1,
+      "parent": "8165a9226ba5d8ec",
+      "reason": "lacune : aucune limite Roblox citee (vdn-0ffae478d5f9)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-15T16:50:16+00:00",
+      "updated": "2026-12-15T16:50:16+00:00",
+      "result": null
+    },
+    "69b43ea0359be304": {
+      "key": "69b43ea0359be304",
+      "topic": "spruce",
+      "query": "ParticleEmitter Transparency",
+      "priority": 6.5,
+      "origin": "relance",
+      "depth": 1,
+      "parent": "8165a9226ba5d8ec",
+      "reason": "API citee par la source : ParticleEmitter.Transparency (vdn-0ffae478d5f9)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-15T16:50:16+00:00",
+      "updated": "2026-12-15T16:50:16+00:00",
+      "result": null
+    },
+    "a95bacad6110a306": {
+      "key": "a95bacad6110a306",
+      "topic": "spatial_audio",
+      "query": "spatial audio emitter step by step implementation tutorial code",
+      "priority": 6.5,
+      "origin": "relance_lacune",
+      "depth": 1,
+      "parent": "8165a9226ba5d8ec",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-15T16:50:16+00:00",
+      "updated": "2026-12-15T16:50:16+00:00",
+      "result": null
+    },
+    "40f5d7fb4df1c9d3": {
+      "key": "40f5d7fb4df1c9d3",
+      "topic": "rocks",
+      "query": "rock scatter performance settings",
+      "priority": 6.5,
+      "origin": "relance",
+      "depth": 1,
+      "parent": "b45fcc7ff474e91f",
+      "reason": "lacune : aucun parametre chiffre dans la source (vdn-45ea0203e278)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-15T16:50:29+00:00",
+      "updated": "2026-12-15T16:50:29+00:00",
+      "result": null
+    },
+    "19309e62e2ded411": {
+      "key": "19309e62e2ded411",
+      "topic": "rocks",
+      "query": "rock scatter performance tutorial",
+      "priority": 6.5,
+      "origin": "relance",
+      "depth": 1,
+      "parent": "b45fcc7ff474e91f",
+      "reason": "lacune : aucune etape exploitable (vdn-45ea0203e278)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-15T16:50:29+00:00",
+      "updated": "2026-12-15T16:50:29+00:00",
+      "result": null
+    },
+    "b8502e1d6d727f6c": {
+      "key": "b8502e1d6d727f6c",
+      "topic": "rocks",
+      "query": "rock scatter performance step by step implementation tutorial code",
+      "priority": 6.5,
+      "origin": "relance_lacune",
+      "depth": 1,
+      "parent": "b45fcc7ff474e91f",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-15T16:50:29+00:00",
+      "updated": "2026-12-15T16:50:29+00:00",
+      "result": null
+    },
+    "f9e6fd04d5004d71": {
+      "key": "f9e6fd04d5004d71",
+      "topic": "rocks",
+      "query": "rock scatter performance Roblox Studio implementation compatibility",
+      "priority": 6.5,
+      "origin": "relance_lacune",
+      "depth": 1,
+      "parent": "b45fcc7ff474e91f",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-15T16:50:29+00:00",
+      "updated": "2026-12-15T16:50:29+00:00",
+      "result": null
+    },
+    "4d3fc56b3884078e": {
+      "key": "4d3fc56b3884078e",
+      "topic": "immersive_gameplay",
+      "query": "door interaction physics settings",
+      "priority": 6.5,
+      "origin": "relance",
+      "depth": 1,
+      "parent": "e5b25e7d9ba2298e",
+      "reason": "lacune : aucun parametre chiffre dans la source (vdn-b920fa630ca6)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-15T16:50:40+00:00",
+      "updated": "2026-12-15T16:50:40+00:00",
+      "result": null
+    },
+    "d19adc9f55578164": {
+      "key": "d19adc9f55578164",
+      "topic": "immersive_gameplay",
+      "query": "door interaction physics tutorial",
+      "priority": 6.5,
+      "origin": "relance",
+      "depth": 1,
+      "parent": "e5b25e7d9ba2298e",
+      "reason": "lacune : aucune etape exploitable (vdn-b920fa630ca6)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-15T16:50:40+00:00",
+      "updated": "2026-12-15T16:50:40+00:00",
+      "result": null
+    },
+    "1596210e32f69601": {
+      "key": "1596210e32f69601",
+      "topic": "immersive_gameplay",
+      "query": "door interaction physics step by step implementation tutorial code",
+      "priority": 6.5,
+      "origin": "relance_lacune",
+      "depth": 1,
+      "parent": "e5b25e7d9ba2298e",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-15T16:50:40+00:00",
+      "updated": "2026-12-15T16:50:40+00:00",
+      "result": null
     }
   },
   "daily": {
-    "date": "2026-12-14",
-    "items": 8,
-    "fetch": 57
+    "date": "2026-12-15",
+    "items": 4,
+    "fetch": 32
   }
 }

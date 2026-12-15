@@ -36,7 +36,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/e661209abb7c-issue-with-fbx-animation-import|Issue with FBX Animation Import]] — niv. 2 · conf. faible — « I’m trying to import the following FBX animation into Roblox Studio using the animation editor’s “Import from FBX” feature. »
 - [[animation/4c01cb4a85c6-set-first-person-arms-transparency-back-to-transpa|Set first person arms transparency back to transparent]] — niv. 2 · conf. faible — « bodyPart.LocalTransparencyModifier = bodyPart.Transparency »
 
-## Candidat (70)
+## Candidat (71)
 
 - [[animation/bc5d173890e9-animation-blending-issue|Animation Blending Issue]] — niv. 1 · conf. faible — « You need to change the animation track’s priority via Enum.AnimationPriority »
 - [[animation/49bb7932b65f-animation-events|Animation events]] — niv. 1 · conf. faible — « You can define animation **event markers** across the timeline span and use `Class.AnimationTrack:GetMarkerReachedSignal()|GetMarkerReachedS… »
@@ -54,6 +54,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/c4ec9a89a5d5-next-steps|Next steps]] — niv. 1 · conf. faible — « - [Animation lesson](/docs/en-us/tutorials/curriculums/animator.md) — Learn how to **create keyframes for various poses**, then loop them in… »
 - [[animation/bbdbb4ec4598-play-your-animation|Play your animation]] — niv. 1 · conf. faible — « description: "Explains how to export and replace a default character animation with your custom animation." »
 - [[animation/5d7b122ad575-procedural-animation|Procedural animation]] — niv. 1 · conf. faible — « Use keyframed animations for motion you can author in advance, and use [inverse kinematics](/docs/en-us/animation/inverse-kinematics.md) whe… »
+- [[animation/11f17ca2f511-rig-generator|Rig Generator]] — niv. 1 · conf. faible — « The tool inserts character `Class.Model|Models` with the appropriate joints and humanoid structure to support [animation](/docs/en-us/animat… »
 - [[animation/05f8cbcbe632-setting-animation-priority-doesn-t-do-anything|Setting Animation Priority doesn't do anything]] — niv. 1 · conf. faible — « > AT = workspace.Humanoid:LoadAnimation(workspace.Animation) »
 - [[animation/fb9fb728a09f-setting-the-animation-priority-of-a-single-keyfram|Setting the animation priority of a single keyframe]] — niv. 1 · conf. faible — « Thus, is there a way to set the animation priority of a single keyframe (e.g. »
 - [[animation/bd4862e0125e-tutorials|Tutorials]] — niv. 1 · conf. faible — « [<h5>Import into Studio</h5>](/docs/en-us/art/accessories/creating-rigid/importing.md) »
