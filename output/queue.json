@@ -916,11 +916,32 @@
       "depth": 0,
       "parent": null,
       "reason": "requete de base du sujet",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-15T20:12:16+00:00",
-      "updated": "2026-11-15T20:12:16+00:00",
-      "result": null
+      "updated": "2026-12-16T08:04:56+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 3,
+        "rejected": 5,
+        "duplicates": 3,
+        "updated": 0,
+        "notes": [
+          "vdn-fb376e3b923b",
+          "vdn-b886b667ef6e",
+          "vdn-f0a590dbe049"
+        ],
+        "followups": [
+          "rock mesh SurfaceAppearance tutorial",
+          "rock mesh SurfaceAppearance settings",
+          "rock mesh SurfaceAppearance step by step implementation tutorial code",
+          "rock mesh SurfaceAppearance Roblox Studio implementation compatibility"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1797408282.9757402,
+      "finished_ts": 1797408296.1633236
     },
     "6db08ce50bd09eed": {
       "key": "6db08ce50bd09eed",
@@ -2132,11 +2153,31 @@
       "depth": 0,
       "parent": null,
       "reason": "requete de base du sujet",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-15T20:12:16+00:00",
-      "updated": "2026-11-15T20:12:16+00:00",
-      "result": null
+      "updated": "2026-12-16T08:04:30+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 3,
+        "rejected": 5,
+        "duplicates": 2,
+        "updated": 0,
+        "notes": [
+          "vdn-d3392e4e595d",
+          "vdn-00454565e17a",
+          "vdn-02c1d552f0ed"
+        ],
+        "followups": [
+          "bones weight painting settings",
+          "bones weight painting step by step implementation tutorial code",
+          "bones weight painting Roblox Studio implementation compatibility"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1797408257.584165,
+      "finished_ts": 1797408270.3902788
     },
     "c1b087c9e615c1d5": {
       "key": "c1b087c9e615c1d5",
@@ -2257,11 +2298,30 @@
       "depth": 0,
       "parent": null,
       "reason": "requete de base du sujet",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-15T20:12:16+00:00",
-      "updated": "2026-11-15T20:12:16+00:00",
-      "result": null
+      "updated": "2026-12-16T08:04:42+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 1,
+        "rejected": 7,
+        "duplicates": 2,
+        "updated": 0,
+        "notes": [
+          "vdn-c76fe3c6d175"
+        ],
+        "followups": [
+          "reverb SoundService ambient settings",
+          "reverb SoundService ambient tutorial",
+          "reverb SoundService ambient step by step implementation tutorial code",
+          "reverb SoundService ambient Roblox Studio implementation compatibility"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1797408270.4037645,
+      "finished_ts": 1797408282.9620218
     },
     "ba59d43c374560fa": {
       "key": "ba59d43c374560fa",
@@ -8965,11 +9025,28 @@
       "depth": 1,
       "parent": "30252af6d8bbc1c3",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-ea06d020f681)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-14T05:07:01+00:00",
-      "updated": "2026-12-14T05:07:01+00:00",
-      "result": null
+      "updated": "2026-12-16T08:05:08+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 1,
+        "rejected": 7,
+        "duplicates": 2,
+        "updated": 0,
+        "notes": [
+          "vdn-daf5e0c5b2c2"
+        ],
+        "followups": [
+          "interaction prompt immersive settings step by step implementation tutorial code",
+          "interaction prompt immersive settings Roblox Studio implementation compatibility"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1797408296.1772454,
+      "finished_ts": 1797408308.8474882
     },
     "eaabcfcf9be848a8": {
       "key": "eaabcfcf9be848a8",
@@ -9375,10 +9452,205 @@
       "created": "2026-12-15T16:50:40+00:00",
       "updated": "2026-12-15T16:50:40+00:00",
       "result": null
+    },
+    "883a1e3272d43d5f": {
+      "key": "883a1e3272d43d5f",
+      "topic": "rigging",
+      "query": "bones weight painting settings",
+      "priority": 6.5,
+      "origin": "relance",
+      "depth": 1,
+      "parent": "7070f44295c6a080",
+      "reason": "lacune : aucun parametre chiffre dans la source (vdn-d3392e4e595d)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-16T08:04:30+00:00",
+      "updated": "2026-12-16T08:04:30+00:00",
+      "result": null
+    },
+    "2c06172a2cbabc72": {
+      "key": "2c06172a2cbabc72",
+      "topic": "rigging",
+      "query": "bones weight painting step by step implementation tutorial code",
+      "priority": 6.5,
+      "origin": "relance_lacune",
+      "depth": 1,
+      "parent": "7070f44295c6a080",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-16T08:04:30+00:00",
+      "updated": "2026-12-16T08:04:30+00:00",
+      "result": null
+    },
+    "b36de64967f71b9f": {
+      "key": "b36de64967f71b9f",
+      "topic": "rigging",
+      "query": "bones weight painting Roblox Studio implementation compatibility",
+      "priority": 6.5,
+      "origin": "relance_lacune",
+      "depth": 1,
+      "parent": "7070f44295c6a080",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-16T08:04:30+00:00",
+      "updated": "2026-12-16T08:04:30+00:00",
+      "result": null
+    },
+    "e59810186231f0c6": {
+      "key": "e59810186231f0c6",
+      "topic": "spatial_audio",
+      "query": "reverb SoundService ambient settings",
+      "priority": 6.5,
+      "origin": "relance",
+      "depth": 1,
+      "parent": "c344d15bf596cdc7",
+      "reason": "lacune : aucun parametre chiffre dans la source (vdn-c76fe3c6d175)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-16T08:04:42+00:00",
+      "updated": "2026-12-16T08:04:42+00:00",
+      "result": null
+    },
+    "13f71793ff12a1df": {
+      "key": "13f71793ff12a1df",
+      "topic": "spatial_audio",
+      "query": "reverb SoundService ambient tutorial",
+      "priority": 6.5,
+      "origin": "relance",
+      "depth": 1,
+      "parent": "c344d15bf596cdc7",
+      "reason": "lacune : aucune etape exploitable (vdn-c76fe3c6d175)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-16T08:04:42+00:00",
+      "updated": "2026-12-16T08:04:42+00:00",
+      "result": null
+    },
+    "c6a99a915f39cc02": {
+      "key": "c6a99a915f39cc02",
+      "topic": "spatial_audio",
+      "query": "reverb SoundService ambient step by step implementation tutorial code",
+      "priority": 6.5,
+      "origin": "relance_lacune",
+      "depth": 1,
+      "parent": "c344d15bf596cdc7",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-16T08:04:42+00:00",
+      "updated": "2026-12-16T08:04:42+00:00",
+      "result": null
+    },
+    "0b20f5bed52d4f6c": {
+      "key": "0b20f5bed52d4f6c",
+      "topic": "spatial_audio",
+      "query": "reverb SoundService ambient Roblox Studio implementation compatibility",
+      "priority": 6.5,
+      "origin": "relance_lacune",
+      "depth": 1,
+      "parent": "c344d15bf596cdc7",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-16T08:04:42+00:00",
+      "updated": "2026-12-16T08:04:42+00:00",
+      "result": null
+    },
+    "5c9abca7f44aa92b": {
+      "key": "5c9abca7f44aa92b",
+      "topic": "rocks",
+      "query": "rock mesh SurfaceAppearance tutorial",
+      "priority": 6.5,
+      "origin": "relance",
+      "depth": 1,
+      "parent": "e488da8cd88abdb1",
+      "reason": "lacune : aucune etape exploitable (vdn-fb376e3b923b)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-16T08:04:56+00:00",
+      "updated": "2026-12-16T08:04:56+00:00",
+      "result": null
+    },
+    "dff61caa1d337136": {
+      "key": "dff61caa1d337136",
+      "topic": "rocks",
+      "query": "rock mesh SurfaceAppearance settings",
+      "priority": 6.5,
+      "origin": "relance",
+      "depth": 1,
+      "parent": "e488da8cd88abdb1",
+      "reason": "lacune : aucun parametre chiffre dans la source (vdn-f0a590dbe049)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-16T08:04:56+00:00",
+      "updated": "2026-12-16T08:04:56+00:00",
+      "result": null
+    },
+    "0f3bf1b988115fb5": {
+      "key": "0f3bf1b988115fb5",
+      "topic": "rocks",
+      "query": "rock mesh SurfaceAppearance step by step implementation tutorial code",
+      "priority": 6.5,
+      "origin": "relance_lacune",
+      "depth": 1,
+      "parent": "e488da8cd88abdb1",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-16T08:04:56+00:00",
+      "updated": "2026-12-16T08:04:56+00:00",
+      "result": null
+    },
+    "4ef9f1d308207de9": {
+      "key": "4ef9f1d308207de9",
+      "topic": "rocks",
+      "query": "rock mesh SurfaceAppearance Roblox Studio implementation compatibility",
+      "priority": 6.5,
+      "origin": "relance_lacune",
+      "depth": 1,
+      "parent": "e488da8cd88abdb1",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-16T08:04:56+00:00",
+      "updated": "2026-12-16T08:04:56+00:00",
+      "result": null
+    },
+    "15b6267284f2eeaa": {
+      "key": "15b6267284f2eeaa",
+      "topic": "immersive_gameplay",
+      "query": "interaction prompt immersive settings step by step implementation tutorial code",
+      "priority": 6.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "8b7dcaf3ebb23f16",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-16T08:05:08+00:00",
+      "updated": "2026-12-16T08:05:08+00:00",
+      "result": null
+    },
+    "a0d891d26523ab41": {
+      "key": "a0d891d26523ab41",
+      "topic": "immersive_gameplay",
+      "query": "interaction prompt immersive settings Roblox Studio implementation compatibility",
+      "priority": 6.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "8b7dcaf3ebb23f16",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-16T08:05:08+00:00",
+      "updated": "2026-12-16T08:05:08+00:00",
+      "result": null
     }
   },
   "daily": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "items": 4,
     "fetch": 32
   }

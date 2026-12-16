@@ -1,127 +1,88 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-15T16:49:52+00:00",
-  "finished": "2026-12-15T16:50:40+00:00",
+  "started": "2026-12-16T08:04:17+00:00",
+  "finished": "2026-12-16T08:05:09+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "skinned mesh rig",
+      "query": "bones weight painting",
       "topic": "rigging",
       "depth": 0,
       "origin": "seed",
       "status": "done",
-      "created": 1,
-      "rejected": 7,
-      "duplicates": 3,
+      "created": 3,
+      "rejected": 5,
+      "duplicates": 2,
       "fetched": 8,
       "notes": [
         {
-          "id": "vdn-11f17ca2f511",
-          "path": "knowledge/animation/11f17ca2f511-rig-generator.md",
-          "status": "candidat",
+          "id": "vdn-d3392e4e595d",
+          "path": "knowledge/animation/d3392e4e595d-bone-weight-for-studio-meshpart.md",
+          "status": "documente",
           "topic": "rigging",
-          "query": "skinned mesh rig",
-          "url": "https://create.roblox.com/docs/studio/rig-builder",
+          "query": "bones weight painting",
+          "url": "https://devforum.roblox.com/t/1167034",
           "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee",
-            "aucune etape exploitable"
+            "aucun parametre chiffre dans la source"
           ]
+        },
+        {
+          "id": "vdn-00454565e17a",
+          "path": "knowledge/animation/00454565e17a-skinned-mesh-bone-weights-not-matching-blender.md",
+          "status": "documente",
+          "topic": "rigging",
+          "query": "bones weight painting",
+          "url": "https://devforum.roblox.com/t/2508081",
+          "missing": [
+            "aucun parametre chiffre dans la source"
+          ]
+        },
+        {
+          "id": "vdn-02c1d552f0ed",
+          "path": "knowledge/animation/02c1d552f0ed-missing-bones-that-have-weights-when-importing-imp.md",
+          "status": "documente",
+          "topic": "rigging",
+          "query": "bones weight painting",
+          "url": "https://devforum.roblox.com/t/3027663",
+          "missing": []
         }
       ],
       "followups": [
         {
-          "query": "Model settings",
-          "reason": "lacune : aucun parametre chiffre dans la source (vdn-11f17ca2f511)",
+          "query": "bones weight painting settings",
+          "reason": "lacune : aucun parametre chiffre dans la source (vdn-d3392e4e595d)",
           "topic": "rigging"
         },
         {
-          "query": "Model limitations",
-          "reason": "lacune : aucune limite Roblox citee (vdn-11f17ca2f511)",
-          "topic": "rigging"
-        },
-        {
-          "query": "Model tutorial",
-          "reason": "lacune : aucune etape exploitable (vdn-11f17ca2f511)",
-          "topic": "traversal"
-        },
-        {
-          "query": "skinned mesh rig step by step implementation tutorial code",
+          "query": "bones weight painting step by step implementation tutorial code",
           "reason": "sources pertinentes mais sans etapes techniques suffisantes",
           "topic": "rigging"
         },
         {
-          "query": "skinned mesh rig Roblox Studio implementation compatibility",
+          "query": "bones weight painting Roblox Studio implementation compatibility",
           "reason": "compatibilite Roblox non etablie",
-          "topic": "character"
+          "topic": "rigging"
         }
       ]
     },
     {
-      "query": "spatial audio emitter",
+      "query": "reverb SoundService ambient",
       "topic": "spatial_audio",
       "depth": 0,
       "origin": "seed",
       "status": "done",
       "created": 1,
       "rejected": 7,
-      "duplicates": 0,
+      "duplicates": 2,
       "fetched": 8,
       "notes": [
         {
-          "id": "vdn-0ffae478d5f9",
-          "path": "knowledge/audio/0ffae478d5f9-particle-emitters.md",
-          "status": "documente",
-          "topic": "spatial_audio",
-          "query": "spatial audio emitter",
-          "url": "https://create.roblox.com/docs/effects/particle-emitters",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee"
-          ]
-        }
-      ],
-      "followups": [
-        {
-          "query": "ParticleEmitter settings",
-          "reason": "lacune : aucun parametre chiffre dans la source (vdn-0ffae478d5f9)",
-          "topic": "spatial_audio"
-        },
-        {
-          "query": "ParticleEmitter limitations",
-          "reason": "lacune : aucune limite Roblox citee (vdn-0ffae478d5f9)",
-          "topic": "spatial_audio"
-        },
-        {
-          "query": "ParticleEmitter Transparency",
-          "reason": "API citee par la source : ParticleEmitter.Transparency (vdn-0ffae478d5f9)",
-          "topic": "spruce"
-        },
-        {
-          "query": "spatial audio emitter step by step implementation tutorial code",
-          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-          "topic": "spatial_audio"
-        }
-      ]
-    },
-    {
-      "query": "rock scatter performance",
-      "topic": "rocks",
-      "depth": 0,
-      "origin": "seed",
-      "status": "done",
-      "created": 1,
-      "rejected": 7,
-      "duplicates": 3,
-      "fetched": 8,
-      "notes": [
-        {
-          "id": "vdn-45ea0203e278",
-          "path": "knowledge/vegetation/45ea0203e278-elytras-drg-pakfixes-pak-mods-that-fix-bugs-and-pe.md",
+          "id": "vdn-c76fe3c6d175",
+          "path": "knowledge/audio/c76fe3c6d175-grimmbient-grimm-dark-ambient-dungeon-synth-and-de.md",
           "status": "candidat",
-          "topic": "rocks",
-          "query": "rock scatter performance",
-          "url": "https://github.com/elytras/drg-pakfixes",
+          "topic": "spatial_audio",
+          "query": "reverb SoundService ambient",
+          "url": "https://github.com/grimmbient/grimm",
           "missing": [
             "aucun parametre chiffre dans la source",
             "aucune limite Roblox citee",
@@ -131,117 +92,180 @@
       ],
       "followups": [
         {
-          "query": "rock scatter performance settings",
-          "reason": "lacune : aucun parametre chiffre dans la source (vdn-45ea0203e278)",
+          "query": "reverb SoundService ambient settings",
+          "reason": "lacune : aucun parametre chiffre dans la source (vdn-c76fe3c6d175)",
+          "topic": "spatial_audio"
+        },
+        {
+          "query": "reverb SoundService ambient tutorial",
+          "reason": "lacune : aucune etape exploitable (vdn-c76fe3c6d175)",
+          "topic": "spatial_audio"
+        },
+        {
+          "query": "reverb SoundService ambient step by step implementation tutorial code",
+          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+          "topic": "spatial_audio"
+        },
+        {
+          "query": "reverb SoundService ambient Roblox Studio implementation compatibility",
+          "reason": "compatibilite Roblox non etablie",
+          "topic": "spatial_audio"
+        }
+      ]
+    },
+    {
+      "query": "rock mesh SurfaceAppearance",
+      "topic": "rocks",
+      "depth": 0,
+      "origin": "seed",
+      "status": "done",
+      "created": 3,
+      "rejected": 5,
+      "duplicates": 3,
+      "fetched": 8,
+      "notes": [
+        {
+          "id": "vdn-fb376e3b923b",
+          "path": "knowledge/vegetation/fb376e3b923b-weird-mesh-shenanigans-when-generating-rocks.md",
+          "status": "candidat",
+          "topic": "rocks",
+          "query": "rock mesh SurfaceAppearance",
+          "url": "https://devforum.roblox.com/t/4557778",
+          "missing": [
+            "aucune limite Roblox citee",
+            "aucune etape exploitable"
+          ]
+        },
+        {
+          "id": "vdn-b886b667ef6e",
+          "path": "knowledge/vegetation/b886b667ef6e-starknightt-sedona-sunset-a-first-person-walk-up-a.md",
+          "status": "candidat",
+          "topic": "rocks",
+          "query": "rock mesh SurfaceAppearance",
+          "url": "https://github.com/starknightt/sedona-sunset",
+          "missing": [
+            "aucune limite Roblox citee",
+            "aucune etape exploitable"
+          ]
+        },
+        {
+          "id": "vdn-f0a590dbe049",
+          "path": "knowledge/vegetation/f0a590dbe049-iamtechartist-stained-glass-game-vfx-real-time-gam.md",
+          "status": "candidat",
+          "topic": "rocks",
+          "query": "rock mesh SurfaceAppearance",
+          "url": "https://github.com/iamtechartist/stained-glass-game-vfx",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee",
+            "aucune etape exploitable"
+          ]
+        }
+      ],
+      "followups": [
+        {
+          "query": "rock mesh SurfaceAppearance tutorial",
+          "reason": "lacune : aucune etape exploitable (vdn-fb376e3b923b)",
           "topic": "rocks"
         },
         {
-          "query": "rock scatter performance tutorial",
-          "reason": "lacune : aucune etape exploitable (vdn-45ea0203e278)",
+          "query": "rock mesh SurfaceAppearance settings",
+          "reason": "lacune : aucun parametre chiffre dans la source (vdn-f0a590dbe049)",
           "topic": "rocks"
         },
         {
-          "query": "rock scatter performance step by step implementation tutorial code",
+          "query": "rock mesh SurfaceAppearance step by step implementation tutorial code",
           "reason": "sources pertinentes mais sans etapes techniques suffisantes",
           "topic": "rocks"
         },
         {
-          "query": "rock scatter performance Roblox Studio implementation compatibility",
+          "query": "rock mesh SurfaceAppearance Roblox Studio implementation compatibility",
           "reason": "compatibilite Roblox non etablie",
           "topic": "rocks"
         }
       ]
     },
     {
-      "query": "door interaction physics",
+      "query": "interaction prompt immersive settings",
       "topic": "immersive_gameplay",
-      "depth": 0,
-      "origin": "seed",
+      "depth": 1,
+      "origin": "relance",
       "status": "done",
       "created": 1,
       "rejected": 7,
-      "duplicates": 0,
+      "duplicates": 2,
       "fetched": 8,
       "notes": [
         {
-          "id": "vdn-b920fa630ca6",
-          "path": "knowledge/gameplay/b920fa630ca6-any-way-to-stop-physics-interaction-between-object.md",
-          "status": "candidat",
+          "id": "vdn-daf5e0c5b2c2",
+          "path": "knowledge/gameplay/daf5e0c5b2c2-how-to-make-your-smooth-terrain-landscapes-more-im.md",
+          "status": "documente",
           "topic": "immersive_gameplay",
-          "query": "door interaction physics",
-          "url": "https://devforum.roblox.com/t/2863350",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee",
-            "aucune etape exploitable"
-          ]
+          "query": "interaction prompt immersive settings",
+          "url": "https://devforum.roblox.com/t/252172",
+          "missing": []
         }
       ],
       "followups": [
         {
-          "query": "door interaction physics settings",
-          "reason": "lacune : aucun parametre chiffre dans la source (vdn-b920fa630ca6)",
-          "topic": "immersive_gameplay"
-        },
-        {
-          "query": "door interaction physics tutorial",
-          "reason": "lacune : aucune etape exploitable (vdn-b920fa630ca6)",
-          "topic": "immersive_gameplay"
-        },
-        {
-          "query": "door interaction physics step by step implementation tutorial code",
+          "query": "interaction prompt immersive settings step by step implementation tutorial code",
           "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+          "topic": "immersive_gameplay"
+        },
+        {
+          "query": "interaction prompt immersive settings Roblox Studio implementation compatibility",
+          "reason": "compatibilite Roblox non etablie",
           "topic": "immersive_gameplay"
         }
       ]
     }
   ],
-  "created": 4,
+  "created": 8,
   "fetched": 32,
-  "rejected": 28,
-  "followups_added": 16,
+  "rejected": 24,
+  "followups_added": 13,
   "seeded": 0,
   "recovered": 0,
   "errors": [],
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 43,
+      "pending": 52,
       "running": 0,
-      "done": 290,
+      "done": 294,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "items": 4,
       "fetch": 32
     },
     "next": [
       {
-        "query": "bones weight painting",
+        "query": "custom rig Motor6D",
         "topic": "rigging",
         "priority": 7.0,
         "depth": 0,
         "origin": "seed"
       },
       {
-        "query": "reverb SoundService ambient",
+        "query": "AudioEmitter AudioListener step by step implementation tutorial code",
         "topic": "spatial_audio",
-        "priority": 7.0,
-        "depth": 0,
-        "origin": "seed"
+        "priority": 6.5,
+        "depth": 1,
+        "origin": "relance_lacune"
       },
       {
-        "query": "rock mesh SurfaceAppearance",
-        "topic": "rocks",
-        "priority": 7.0,
-        "depth": 0,
-        "origin": "seed"
-      },
-      {
-        "query": "interaction prompt immersive settings",
+        "query": "interaction prompt immersive tutorial",
         "topic": "immersive_gameplay",
+        "priority": 6.5,
+        "depth": 1,
+        "origin": "relance"
+      },
+      {
+        "query": "photogrammetry rock import tutorial",
+        "topic": "rocks",
         "priority": 6.5,
         "depth": 1,
         "origin": "relance"

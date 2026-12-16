@@ -2,11 +2,12 @@
 
 Classement : statut, puis confiance, puis niveau de la source (1 = doc officielle). Les fiches rejetées sont en bas, gardées pour l'historique.
 
-## Documenté (3)
+## Documenté (4)
 
 - [[gameplay/4500a9943930-class-humanoid|Class: Humanoid]] — niv. 1 · conf. moyenne — « This is a read-only property that describes the [Material](/docs/reference/engine/enums/Material.md) the »
 - [[gameplay/0e2647f71d95-custom-characters|Custom characters]] — niv. 1 · conf. moyenne — « You can import custom meshes to create everything from NPCs to an animated cloth of a sail boat. »
 - [[gameplay/65401376af00-create-your-first-game|Create your first game]] — niv. 1 · conf. faible — « Change the third projectile's material to have the right amount of mass to travel to your third platform's targets. »
+- [[gameplay/daf5e0c5b2c2-how-to-make-your-smooth-terrain-landscapes-more-im|How to make your smooth terrain landscapes more immersive]] — niv. 2 · conf. faible — « I’ll be running over only the smooth terrain process today as well as meshes which will follow the smooth terrain segment, enjoy! »
 
 ## Candidat (25)
 

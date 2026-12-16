@@ -1637,17 +1637,18 @@
     },
     "roblox_docs:rocks": {
       "terms": {
-        "n": 1,
-        "reward": 0.045,
-        "returned": 4,
+        "n": 2,
+        "reward": 0.059,
+        "returned": 8,
         "accepted": 0,
         "new": 0,
-        "offtopic": 0,
-        "duplicates": 0,
+        "offtopic": 1,
+        "duplicates": 3,
         "errors": 0,
         "empty": 0,
         "recent": [
-          0.045
+          0.045,
+          0.014
         ],
         "best_mean": 0.045
       },
@@ -1685,19 +1686,20 @@
     },
     "devforum:rocks": {
       "terms": {
-        "n": 1,
-        "reward": 0.0,
-        "returned": 4,
-        "accepted": 0,
-        "new": 0,
-        "offtopic": 0,
+        "n": 2,
+        "reward": 0.044,
+        "returned": 8,
+        "accepted": 1,
+        "new": 1,
+        "offtopic": 3,
         "duplicates": 0,
         "errors": 0,
         "empty": 0,
         "recent": [
-          0.0
+          0.0,
+          0.044
         ],
-        "best_mean": 0.0
+        "best_mean": 0.022
       },
       "synonyms": {
         "n": 1,
@@ -1733,19 +1735,20 @@
     },
     "github:rocks": {
       "terms": {
-        "n": 1,
-        "reward": 0.0,
-        "returned": 0,
-        "accepted": 0,
-        "new": 0,
-        "offtopic": 0,
+        "n": 2,
+        "reward": 0.378,
+        "returned": 4,
+        "accepted": 2,
+        "new": 2,
+        "offtopic": 1,
         "duplicates": 0,
         "errors": 0,
         "empty": 1,
         "recent": [
-          0.0
+          0.0,
+          0.378
         ],
-        "best_mean": 0.0
+        "best_mean": 0.189
       },
       "synonyms": {
         "n": 1,
@@ -2724,17 +2727,18 @@
         "best_mean": 0.284
       },
       "facet": {
-        "n": 1,
+        "n": 2,
         "reward": 0.1,
-        "returned": 4,
+        "returned": 8,
         "accepted": 1,
         "new": 1,
-        "offtopic": 3,
-        "duplicates": 0,
+        "offtopic": 5,
+        "duplicates": 2,
         "errors": 0,
         "empty": 0,
         "recent": [
-          0.1
+          0.1,
+          0.0
         ],
         "best_mean": 0.1
       }
@@ -2771,18 +2775,19 @@
         "best_mean": 0.0
       },
       "facet": {
-        "n": 2,
-        "reward": 0.376,
-        "returned": 8,
-        "accepted": 3,
-        "new": 3,
-        "offtopic": 5,
+        "n": 3,
+        "reward": 0.452,
+        "returned": 12,
+        "accepted": 4,
+        "new": 4,
+        "offtopic": 8,
         "duplicates": 0,
         "errors": 0,
         "empty": 0,
         "recent": [
           0.264,
-          0.112
+          0.112,
+          0.076
         ],
         "best_mean": 0.264
       }
@@ -2805,16 +2810,17 @@
         "best_mean": 0.0
       },
       "synonyms": {
-        "n": 1,
+        "n": 2,
         "reward": 0.0,
-        "returned": 4,
+        "returned": 8,
         "accepted": 0,
         "new": 0,
-        "offtopic": 0,
+        "offtopic": 2,
         "duplicates": 0,
         "errors": 0,
         "empty": 0,
         "recent": [
+          0.0,
           0.0
         ],
         "best_mean": 0.0
@@ -2867,33 +2873,35 @@
         "best_mean": 0.06
       },
       "facet": {
-        "n": 1,
+        "n": 2,
         "reward": 0.2,
-        "returned": 4,
+        "returned": 8,
         "accepted": 1,
         "new": 1,
-        "offtopic": 3,
-        "duplicates": 0,
+        "offtopic": 5,
+        "duplicates": 2,
         "errors": 0,
         "empty": 0,
         "recent": [
-          0.2
+          0.2,
+          0.0
         ],
         "best_mean": 0.2
       }
     },
     "devforum:spatial_audio": {
       "terms": {
-        "n": 1,
+        "n": 2,
         "reward": 0.0,
-        "returned": 1,
+        "returned": 5,
         "accepted": 0,
         "new": 0,
-        "offtopic": 1,
+        "offtopic": 5,
         "duplicates": 0,
         "errors": 0,
         "empty": 0,
         "recent": [
+          0.0,
           0.0
         ],
         "best_mean": 0.0
@@ -2931,19 +2939,20 @@
     },
     "github:spatial_audio": {
       "terms": {
-        "n": 1,
-        "reward": 0.0,
-        "returned": 0,
-        "accepted": 0,
-        "new": 0,
-        "offtopic": 0,
+        "n": 2,
+        "reward": 0.156,
+        "returned": 4,
+        "accepted": 1,
+        "new": 1,
+        "offtopic": 1,
         "duplicates": 0,
         "errors": 0,
         "empty": 1,
         "recent": [
-          0.0
+          0.0,
+          0.156
         ],
-        "best_mean": 0.0
+        "best_mean": 0.078
       },
       "synonyms": {
         "n": 1,
@@ -3006,6 +3015,21 @@
           0.23
         ],
         "best_mean": 0.23
+      },
+      "facet": {
+        "n": 1,
+        "reward": 0.0,
+        "returned": 4,
+        "accepted": 0,
+        "new": 0,
+        "offtopic": 2,
+        "duplicates": 2,
+        "errors": 0,
+        "empty": 0,
+        "recent": [
+          0.0
+        ],
+        "best_mean": 0.0
       }
     },
     "devforum:rigging": {
@@ -3038,6 +3062,21 @@
           0.0
         ],
         "best_mean": 0.0
+      },
+      "facet": {
+        "n": 1,
+        "reward": 0.556,
+        "returned": 4,
+        "accepted": 3,
+        "new": 3,
+        "offtopic": 1,
+        "duplicates": 0,
+        "errors": 0,
+        "empty": 0,
+        "recent": [
+          0.556
+        ],
+        "best_mean": 0.556
       }
     },
     "github:rigging": {
@@ -3063,6 +3102,21 @@
         "accepted": 0,
         "new": 0,
         "offtopic": 3,
+        "duplicates": 0,
+        "errors": 0,
+        "empty": 0,
+        "recent": [
+          0.0
+        ],
+        "best_mean": 0.0
+      },
+      "facet": {
+        "n": 1,
+        "reward": 0.0,
+        "returned": 4,
+        "accepted": 0,
+        "new": 0,
+        "offtopic": 2,
         "duplicates": 0,
         "errors": 0,
         "empty": 0,

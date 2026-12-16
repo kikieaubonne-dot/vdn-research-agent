@@ -1863,6 +1863,38 @@
   "https://devforum.roblox.com/t/2863350": {
    "id": "vdn-b920fa630ca6",
    "path": "knowledge/gameplay/b920fa630ca6-any-way-to-stop-physics-interaction-between-object.md"
+  },
+  "https://devforum.roblox.com/t/1167034": {
+   "id": "vdn-d3392e4e595d",
+   "path": "knowledge/animation/d3392e4e595d-bone-weight-for-studio-meshpart.md"
+  },
+  "https://devforum.roblox.com/t/2508081": {
+   "id": "vdn-00454565e17a",
+   "path": "knowledge/animation/00454565e17a-skinned-mesh-bone-weights-not-matching-blender.md"
+  },
+  "https://devforum.roblox.com/t/3027663": {
+   "id": "vdn-02c1d552f0ed",
+   "path": "knowledge/animation/02c1d552f0ed-missing-bones-that-have-weights-when-importing-imp.md"
+  },
+  "https://github.com/grimmbient/grimm": {
+   "id": "vdn-c76fe3c6d175",
+   "path": "knowledge/audio/c76fe3c6d175-grimmbient-grimm-dark-ambient-dungeon-synth-and-de.md"
+  },
+  "https://devforum.roblox.com/t/4557778": {
+   "id": "vdn-fb376e3b923b",
+   "path": "knowledge/vegetation/fb376e3b923b-weird-mesh-shenanigans-when-generating-rocks.md"
+  },
+  "https://github.com/starknightt/sedona-sunset": {
+   "id": "vdn-b886b667ef6e",
+   "path": "knowledge/vegetation/b886b667ef6e-starknightt-sedona-sunset-a-first-person-walk-up-a.md"
+  },
+  "https://github.com/iamtechartist/stained-glass-game-vfx": {
+   "id": "vdn-f0a590dbe049",
+   "path": "knowledge/vegetation/f0a590dbe049-iamtechartist-stained-glass-game-vfx-real-time-gam.md"
+  },
+  "https://devforum.roblox.com/t/252172": {
+   "id": "vdn-daf5e0c5b2c2",
+   "path": "knowledge/gameplay/daf5e0c5b2c2-how-to-make-your-smooth-terrain-landscapes-more-im.md"
   }
  },
  "fingerprints": {
@@ -3985,6 +4017,27 @@
   "19d3f8a0db55e98b": "vdn-a6d156b296a1",
   "b3dadf15e0001262": "vdn-a6d156b296a1",
   "ce0873bd0ada6b7f": "vdn-b920fa630ca6",
-  "93c1cea5c2976ac4": "vdn-b920fa630ca6"
+  "93c1cea5c2976ac4": "vdn-b920fa630ca6",
+  "8177cc909ba7df55": "vdn-22032c39bccf",
+  "f2a18dc880bd504d": "vdn-22032c39bccf",
+  "a194c141e391ffa0": "vdn-00454565e17a",
+  "e372ed6cc239b84f": "vdn-00454565e17a",
+  "bcec8fda852d82ad": "vdn-02c1d552f0ed",
+  "4fa64541a53a9f6d": "vdn-02c1d552f0ed",
+  "edf93e7cbec4aa5a": "vdn-02c1d552f0ed",
+  "028355644d64b955": "vdn-917533e91261",
+  "4a53282e23b39cd6": "vdn-917533e91261",
+  "a9d5e2879fbdb83f": "vdn-b2afc70ce7c1",
+  "80d785b7e6b4610f": "vdn-b2afc70ce7c1",
+  "6031f301ae26630b": "vdn-b2afc70ce7c1",
+  "4e6c008a161e49f5": "vdn-b2afc70ce7c1",
+  "8123b6f3ce1e9c78": "vdn-c76fe3c6d175",
+  "43b122b04ea4aa0d": "vdn-fb376e3b923b",
+  "62508a3ef2cc4ad6": "vdn-09cd494d8d00",
+  "dfe334e256727c14": "vdn-b886b667ef6e",
+  "a445e96da21b7062": "vdn-b886b667ef6e",
+  "d27cc9a6a7341962": "vdn-b886b667ef6e",
+  "3bf88d0f4ba99aa0": "vdn-023b684f9ebf",
+  "b7e34db5bc31ede1": "vdn-023b684f9ebf"
  }
 }

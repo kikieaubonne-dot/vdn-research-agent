@@ -2,7 +2,7 @@
 
 Classement : statut, puis confiance, puis niveau de la source (1 = doc officielle). Les fiches rejetées sont en bas, gardées pour l'historique.
 
-## Documenté (31)
+## Documenté (34)
 
 - [[animation/c5e3853e32ee-animation-editor|Animation Editor]] — niv. 1 · conf. moyenne — « You can move these joints to [create poses](#create-poses) and then smoothly animate the rig from pose to pose. »
 - [[animation/901178697d43-animation-graph-editor|Animation Graph Editor]] — niv. 1 · conf. moyenne — « - **Animation Graph Editor**: Use this tool to take those clips and organize them into a logic tree to drive sophisticated gameplay behavior… »
@@ -15,14 +15,17 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/8a2ae33e44e7-import-emotes|Import emotes]] — niv. 1 · conf. moyenne — « description: "Use the Animation Editor to import and convert animations into emotes." »
 - [[animation/9214ce5c650c-import-into-studio|Import into Studio]] — niv. 1 · conf. moyenne — « Studio's Importer lets you import 3D assets into your projects, such as avatar clothing, accessories, and Roblox's [template heads](/docs/en… »
 - [[animation/7724b2f0d570-material-compatibility-with-meshes|Material Compatibility With Meshes]] — niv. 1 · conf. moyenne — « As a Roblox developer, it is currently impossible for special meshes to use the use the brick material of the brick it’s modifying. »
+- [[animation/02c1d552f0ed-missing-bones-that-have-weights-when-importing-imp|Missing Bones (that have weights) when Importing - Import 3D's Show Rig Bones]] — niv. 1 · conf. moyenne — « Edit: This is a visual bug with the Show Rig Bones part of Import 3D. »
 - [[animation/918b1424af74-play-character-animations|Play character animations]] — niv. 1 · conf. moyenne — « url: /docs/en-us/tutorials/use-case-tutorials/animation/play-character-animations »
 - [[animation/431b23ac4fb9-rig-a-humanoid-model|Rig a humanoid model]] — niv. 1 · conf. moyenne — « Models made up of multiple meshes require additional steps to rig in a third-party modeling tool such as [Blender](https://www.blender.org) … »
 - [[animation/53c44795646f-start-learning-with-tutorials|Start learning with tutorials]] — niv. 1 · conf. moyenne — « - Learn how to set global and local lighting properties to enhance [indoor](/docs/en-us/tutorials/use-case-tutorials/lighting/enhance-indoor… »
 - [[animation/e638bf90fc40-exported-an-animation-only-for-it-to-be-a-keyframe|Exported an animation, only for it to be a "KeyframeSequence"]] — niv. 1 · conf. faible — « How would I export my Moon Animator 2 animation into The inbuild roblox’s animation rather than a “KeyframeSequence”. »
+- [[animation/00454565e17a-skinned-mesh-bone-weights-not-matching-blender|Skinned mesh bone weights not matching blender]] — niv. 1 · conf. faible — « The weird behaviour only seems to occur with the bone assigned to the first vertex group: »
 - [[animation/96828d651de1-animate-script-not-working-unless-i-refresh-animat|Animate script not working unless I refresh Animation's AnimationId property]] — niv. 2 · conf. faible — « I noticed that whenever I change the RunAnim’s AnimationId property during a playtest, everything works fine and the run animation is change… »
 - [[animation/b13f0888058c-any-good-tutorial-to-make-realistic-trees|Any good tutorial to make Realistic Trees?]] — niv. 2 · conf. faible — « Unfortunately Roblox Studio does not support as many details, but you can play with the settings to reduce the number of vertices. »
 - [[animation/b5983a949ae1-blender-export-rig-issue|Blender export rig issue]] — niv. 2 · conf. faible — « If you’re using Den_S’s, their forum post the Roblox plugin is from explains how to install the Blender plugin, enable it in preferences and… »
 - [[animation/1a66b4f33bae-blender-export-trouble|Blender export trouble]] — niv. 2 · conf. faible — « I have made a barrel in Blender and want to export it into Roblox Studio. »
+- [[animation/d3392e4e595d-bone-weight-for-studio-meshpart|Bone Weight for Studio Meshpart]] — niv. 2 · conf. faible — « Studio allows us to add bones, to AvatarImport rigs post-import. »
 - [[animation/6c179d42aba4-fbx-import-help|FBX Import help]] — niv. 2 · conf. faible — « FBX Import comes out all wrong and i’m trying to fix it »
 - [[animation/0390e6c7fe73-first-person-animation|First Person Animation]] — niv. 2 · conf. faible — « You will need this plugin: https://create.roblox.com/store/asset/716953901/Blender-rig-exporteranimation-importer?externalSource=www&assetTy… »
 - [[animation/c8a336cbfc57-how-do-you-export-roblox-animations-into-blender|How do you export Roblox animations into blender]] — niv. 2 · conf. faible — « I’ve developed a plugin for Roblox that can export any Roblox rig into Blender and generate a Blender Armature (rig) equivalent to the Roblo… »

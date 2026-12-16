@@ -326,7 +326,7 @@
     "terrain heightmap import": 2,
     "MeshPart RenderFidelity": 2,
     "instance streaming level detail": 2,
-    "rock mesh SurfaceAppearance": 1,
+    "rock mesh SurfaceAppearance": 2,
     "terrain decoration grass": 2,
     "Blender export Roblox fbx": 2,
     "MicroProfiler rendering": 2,
@@ -596,9 +596,12 @@
     "skinned mesh rig": 1,
     "spatial audio emitter": 1,
     "rock scatter performance": 1,
-    "door interaction physics": 1
+    "door interaction physics": 1,
+    "bones weight painting": 1,
+    "reverb SoundService ambient": 1,
+    "interaction prompt immersive settings": 1
   },
-  "runs": 299,
+  "runs": 303,
   "errors": [],
   "rotation": 4
 }
