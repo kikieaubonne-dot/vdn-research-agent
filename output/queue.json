@@ -2188,11 +2188,33 @@
       "depth": 0,
       "parent": null,
       "reason": "requete de base du sujet",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-15T20:12:16+00:00",
-      "updated": "2026-11-15T20:12:16+00:00",
-      "result": null
+      "updated": "2026-12-16T18:57:32+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 4,
+        "rejected": 4,
+        "duplicates": 3,
+        "updated": 0,
+        "notes": [
+          "vdn-cfbab3cddd3a",
+          "vdn-3df17c05e6bb",
+          "vdn-35dd93606a10",
+          "vdn-00b3507b1c8e"
+        ],
+        "followups": [
+          "custom rig Motor6D settings",
+          "custom rig Motor6D tutorial",
+          "custom rig Motor6D step by step implementation tutorial code",
+          "custom rig Motor6D Roblox Studio implementation compatibility"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1797447438.257868,
+      "finished_ts": 1797447452.532703
     },
     "8165a9226ba5d8ec": {
       "key": "8165a9226ba5d8ec",
@@ -9010,11 +9032,27 @@
       "depth": 1,
       "parent": "182dd5540cfcc38f",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-14T05:06:51+00:00",
-      "updated": "2026-12-14T05:06:51+00:00",
-      "result": null
+      "updated": "2026-12-16T18:57:41+00:00",
+      "result": {
+        "returned": 8,
+        "fetched": 6,
+        "created": 1,
+        "rejected": 5,
+        "duplicates": 2,
+        "updated": 0,
+        "notes": [
+          "vdn-2781b6aeb5da"
+        ],
+        "followups": [
+          "AudioEmitter AudioListener step settings"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1797447452.6021316,
+      "finished_ts": 1797447461.4026284
     },
     "8b7dcaf3ebb23f16": {
       "key": "8b7dcaf3ebb23f16",
@@ -9057,11 +9095,25 @@
       "depth": 1,
       "parent": "30252af6d8bbc1c3",
       "reason": "lacune : aucune etape exploitable (vdn-ea06d020f681)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-14T05:07:01+00:00",
-      "updated": "2026-12-14T05:07:01+00:00",
-      "result": null
+      "updated": "2026-12-16T18:57:50+00:00",
+      "result": {
+        "returned": 9,
+        "fetched": 6,
+        "created": 0,
+        "rejected": 6,
+        "duplicates": 3,
+        "updated": 0,
+        "notes": [],
+        "followups": [
+          "interaction prompt immersive tutorial Roblox Studio implementation compatibility"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1797447461.4108772,
+      "finished_ts": 1797447470.3975525
     },
     "86e4540bcbd80c32": {
       "key": "86e4540bcbd80c32",
@@ -9162,11 +9214,29 @@
       "depth": 1,
       "parent": "6db08ce50bd09eed",
       "reason": "lacune : aucune etape exploitable (vdn-34298357d6c7)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-14T22:43:31+00:00",
-      "updated": "2026-12-14T22:43:31+00:00",
-      "result": null
+      "updated": "2026-12-16T18:58:03+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 7,
+        "created": 3,
+        "rejected": 4,
+        "duplicates": 5,
+        "updated": 0,
+        "notes": [
+          "vdn-367f971eb87d",
+          "vdn-464308eb3b68",
+          "vdn-486240bbfe78"
+        ],
+        "followups": [
+          "photogrammetry rock import tutorial step by step implementation tutorial code"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1797447470.4083006,
+      "finished_ts": 1797447483.5131195
     },
     "d2710ac3ad850d46": {
       "key": "d2710ac3ad850d46",
@@ -9647,11 +9717,116 @@
       "created": "2026-12-16T08:05:08+00:00",
       "updated": "2026-12-16T08:05:08+00:00",
       "result": null
+    },
+    "7b66ada3baaae4f7": {
+      "key": "7b66ada3baaae4f7",
+      "topic": "rigging",
+      "query": "custom rig Motor6D settings",
+      "priority": 6.5,
+      "origin": "relance",
+      "depth": 1,
+      "parent": "c1b087c9e615c1d5",
+      "reason": "lacune : aucun parametre chiffre dans la source (vdn-cfbab3cddd3a)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-16T18:57:32+00:00",
+      "updated": "2026-12-16T18:57:32+00:00",
+      "result": null
+    },
+    "c716d6a1e93a10bf": {
+      "key": "c716d6a1e93a10bf",
+      "topic": "rigging",
+      "query": "custom rig Motor6D tutorial",
+      "priority": 6.5,
+      "origin": "relance",
+      "depth": 1,
+      "parent": "c1b087c9e615c1d5",
+      "reason": "lacune : aucune etape exploitable (vdn-cfbab3cddd3a)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-16T18:57:32+00:00",
+      "updated": "2026-12-16T18:57:32+00:00",
+      "result": null
+    },
+    "c0068530f67758e8": {
+      "key": "c0068530f67758e8",
+      "topic": "rigging",
+      "query": "custom rig Motor6D step by step implementation tutorial code",
+      "priority": 6.5,
+      "origin": "relance_lacune",
+      "depth": 1,
+      "parent": "c1b087c9e615c1d5",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-16T18:57:32+00:00",
+      "updated": "2026-12-16T18:57:32+00:00",
+      "result": null
+    },
+    "8f3d05c3535e4230": {
+      "key": "8f3d05c3535e4230",
+      "topic": "rigging",
+      "query": "custom rig Motor6D Roblox Studio implementation compatibility",
+      "priority": 6.5,
+      "origin": "relance_lacune",
+      "depth": 1,
+      "parent": "c1b087c9e615c1d5",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-16T18:57:32+00:00",
+      "updated": "2026-12-16T18:57:32+00:00",
+      "result": null
+    },
+    "b8e28e2f520ef2b4": {
+      "key": "b8e28e2f520ef2b4",
+      "topic": "spatial_audio",
+      "query": "AudioEmitter AudioListener step settings",
+      "priority": 6.0,
+      "origin": "relance",
+      "depth": 2,
+      "parent": "0c07842180d90beb",
+      "reason": "lacune : aucun parametre chiffre dans la source (vdn-2781b6aeb5da)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-16T18:57:41+00:00",
+      "updated": "2026-12-16T18:57:41+00:00",
+      "result": null
+    },
+    "831fefe54cd95dc7": {
+      "key": "831fefe54cd95dc7",
+      "topic": "immersive_gameplay",
+      "query": "interaction prompt immersive tutorial Roblox Studio implementation compatibility",
+      "priority": 6.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "eaabcfcf9be848a8",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-16T18:57:50+00:00",
+      "updated": "2026-12-16T18:57:50+00:00",
+      "result": null
+    },
+    "3f1e0c282ac309f1": {
+      "key": "3f1e0c282ac309f1",
+      "topic": "rocks",
+      "query": "photogrammetry rock import tutorial step by step implementation tutorial code",
+      "priority": 6.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "a0979c0231d7df59",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-16T18:58:03+00:00",
+      "updated": "2026-12-16T18:58:03+00:00",
+      "result": null
     }
   },
   "daily": {
     "date": "2026-12-16",
-    "items": 4,
-    "fetch": 32
+    "items": 8,
+    "fetch": 59
   }
 }

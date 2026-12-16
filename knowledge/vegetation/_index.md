@@ -2,11 +2,12 @@
 
 Classement : statut, puis confiance, puis niveau de la source (1 = doc officielle). Les fiches rejetées sont en bas, gardées pour l'historique.
 
-## Documenté (9)
+## Documenté (10)
 
 - [[vegetation/3a744e9c3550-class-bone|Class: Bone]] — niv. 1 · conf. moyenne — « [Bone](/docs/reference/engine/classes/Bone.md) objects can change the behavior of affected parts during posing »
 - [[vegetation/5bbf6043ed9c-class-surfaceappearance|Class: SurfaceAppearance]] — niv. 1 · conf. moyenne — « set of **Physically‑Based Rendering** (PBR) texture images, or maps, on a »
 - [[vegetation/17ce482dd88d-skin-a-simple-mesh|Skin a simple mesh]] — niv. 1 · conf. moyenne — « You can create a skinned mesh using a third party modeling tool such as [Blender](https://www.blender.org) or [Maya](https://www.autodesk.co… »
+- [[vegetation/367f971eb87d-blender-tutorial-how-to-make-stylized-cartoonish-r|Blender Tutorial! How To Make Stylized Cartoonish Rocks For Your Game!]] — niv. 2 · conf. faible — « Make sure add the high poly mesh file in the bake settings. »
 - [[vegetation/aef6e9d2f6a8-do-normal-maps-have-the-same-effect-in-roblox|Do normal maps have the same effect in Roblox?]] — niv. 2 · conf. faible — « Of you use very high poly models with small details I recommend you bake them »
 - [[spruce/416e116697cfeae6caad-foliage-using-surfaceappearance-become-highly|Foliage Using SurfaceAppearance Become Highly Transparent at Distance in Roblox Player (Graphics +9) but Renders Correctly in Studio]] — niv. 2 · conf. faible
 - [[vegetation/352b770054bb-help-with-setting-part-rotation-to-bones|Help with setting part rotation to bones!]] — niv. 2 · conf. faible — « local defaultCFrame = rootPart.CFrame:Inverse() * bone.WorldCFrame »
@@ -14,7 +15,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[spruce/c20177c2856493a2bece-surfaceappearance-alphamode-transparency-rend|SurfaceAppearance AlphaMode.Transparency renders in bands on opaque MeshParts]] — niv. 2 · conf. faible
 - [[spruce/7de7a1a415ccdf51b0fe-texture-atlases-creating-foliage-texture-and-|Texture Atlases - Creating Foliage Texture and Meshes]] — niv. 2 · conf. faible
 
-## Candidat (16)
+## Candidat (18)
 
 - [[vegetation/6d81bcadd882-is-setting-a-bones-transform-faster-then-setting-i|Is setting a bones Transform faster then setting it's WorldPosition?]] — niv. 1 · conf. faible — « table.insert(bones, {bone = b, originalPos = b.WorldPosition}) »
 - [[vegetation/d5dda0d02f6d-manage-level-of-detail-settings-on-roblox|Manage level of detail settings on Roblox]] — niv. 1 · conf. faible — « ## Manage level of detail settings on Roblox: Introduction to LOD ([0:00](https://www.youtube.com/watch?v=Wwj8EkMWFhI&t=0s)) »
@@ -29,7 +30,9 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[vegetation/7e073d17a2e1-nixy1234-dfdfd-all-paths-in-this-configuration-fil|Nixy1234/dfdfd — # All paths in this configuration file are relative to Dynmap's data-folder: minecraft_server/dynmap/ # All map templates are defined in the te]] — niv. 3 · conf. faible — « webpath: web # The path were the /dynmapexp command exports OBJ ZIP files exportpath: export # The network-interface the webserver will bind… »
 - [[vegetation/b886b667ef6e-starknightt-sedona-sunset-a-first-person-walk-up-a|StarKnightt/sedona-sunset — A first-person walk up a dry wash between red rock buttes in Sedona at golden hour. Every mesh, texture and sound generated procedur]] — niv. 3 · conf. faible — « | 2253×1267, fewer atmosphere samples | 81 fps | **74 fps** | »
 - [[vegetation/a96745dd31f7-toys0125-dynamicbonesstudio-a-useful-tool-for-quic|Toys0125/DynamicBonesStudio — A useful tool for quickly setting up and manipulating dynamic bones with VRChat Avatars]] — niv. 3 · conf. faible — « A useful tool for quickly setting up and manipulating dynamic bones with VRChat Avatars »
+- [[vegetation/486240bbfe78-vietducng-metashape-photogrammetry-metashape-step|VietDucNg/Metashape-photogrammetry — Metashape step-by-step tutorial for creating point clouds, orthomosaic, DEM and meshed model from aerial images]] — niv. 3 · conf. faible — « _[Metashape](https://www.agisoft.com/)_ step-by-step tutorial using GUI and Python console for photogrammetry (point clouds, DEM, mesh, text… »
 - [[vegetation/f7672435c747-elderlansouza-c4d-colmap-tracking-importer-cinema|elderlansouza/c4d-colmap-tracking-importer — Cinema 4D Python importer for COLMAP/GLOMAP camera tracking. Builds Redshift-compatible animated cameras, imports s]] — niv. 3 · conf. faible — « ⚠️ **Note**: To visualise the point cloud in the Cinema 4D viewport, you must manually set the **Matrix object Distribution to Vertex**. »
+- [[vegetation/464308eb3b68-florentpoux-3d-data-materials-runnable-python-behi|florentPoux/3d-data-materials — Runnable Python behind my 3D data science tutorials. Point clouds, LiDAR, Gaussian splatting, meshing and spatial AI.]] — niv. 3 · conf. faible — « Filter, densify and Poisson-mesh a trained 3D Gaussian splat, then bake a real texture. »
 - [[vegetation/f0a590dbe049-iamtechartist-stained-glass-game-vfx-real-time-gam|iamtechartist/stained-glass-game-vfx — Real-time game VFX in three.js (WebGPU + TSL): a stained-glass shield that shatters and re-forms into a sword, rock spike]] — niv. 3 · conf. faible
 - [[spruce/4b3e4c63ddab358ee1df-nightcycle-quick-part|nightcycle/quick-part]] — niv. 3 · conf. faible
 

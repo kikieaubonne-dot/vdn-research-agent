@@ -1668,18 +1668,19 @@
         "best_mean": 0.0
       },
       "facet": {
-        "n": 2,
-        "reward": 0.412,
-        "returned": 8,
+        "n": 3,
+        "reward": 0.762,
+        "returned": 12,
         "accepted": 0,
         "new": 0,
-        "offtopic": 2,
-        "duplicates": 6,
+        "offtopic": 3,
+        "duplicates": 9,
         "errors": 0,
         "empty": 0,
         "recent": [
           0.35,
-          0.062
+          0.062,
+          0.35
         ],
         "best_mean": 0.35
       }
@@ -1702,19 +1703,20 @@
         "best_mean": 0.022
       },
       "synonyms": {
-        "n": 1,
-        "reward": 0.0,
-        "returned": 4,
-        "accepted": 0,
-        "new": 0,
-        "offtopic": 0,
-        "duplicates": 0,
+        "n": 2,
+        "reward": 0.196,
+        "returned": 8,
+        "accepted": 1,
+        "new": 1,
+        "offtopic": 1,
+        "duplicates": 2,
         "errors": 0,
         "empty": 0,
         "recent": [
-          0.0
+          0.0,
+          0.196
         ],
-        "best_mean": 0.0
+        "best_mean": 0.098
       },
       "facet": {
         "n": 2,
@@ -1751,19 +1753,20 @@
         "best_mean": 0.189
       },
       "synonyms": {
-        "n": 1,
-        "reward": 0.0,
-        "returned": 0,
-        "accepted": 0,
-        "new": 0,
-        "offtopic": 0,
+        "n": 2,
+        "reward": 0.344,
+        "returned": 4,
+        "accepted": 2,
+        "new": 2,
+        "offtopic": 2,
         "duplicates": 0,
         "errors": 0,
         "empty": 1,
         "recent": [
-          0.0
+          0.0,
+          0.344
         ],
-        "best_mean": 0.0
+        "best_mean": 0.172
       },
       "facet": {
         "n": 2,
@@ -2696,16 +2699,17 @@
     },
     "roblox_docs:immersive_gameplay": {
       "terms": {
-        "n": 1,
+        "n": 2,
         "reward": 0.0,
-        "returned": 4,
+        "returned": 8,
         "accepted": 0,
         "new": 0,
-        "offtopic": 4,
-        "duplicates": 0,
+        "offtopic": 6,
+        "duplicates": 2,
         "errors": 0,
         "empty": 0,
         "recent": [
+          0.0,
           0.0
         ],
         "best_mean": 0.0
@@ -2745,16 +2749,17 @@
     },
     "devforum:immersive_gameplay": {
       "terms": {
-        "n": 1,
+        "n": 2,
         "reward": 0.0,
-        "returned": 4,
+        "returned": 8,
         "accepted": 0,
         "new": 0,
-        "offtopic": 4,
-        "duplicates": 0,
+        "offtopic": 7,
+        "duplicates": 1,
         "errors": 0,
         "empty": 0,
         "recent": [
+          0.0,
           0.0
         ],
         "best_mean": 0.0
@@ -2826,16 +2831,17 @@
         "best_mean": 0.0
       },
       "facet": {
-        "n": 1,
+        "n": 2,
         "reward": 0.0,
-        "returned": 4,
+        "returned": 5,
         "accepted": 0,
         "new": 0,
-        "offtopic": 0,
+        "offtopic": 1,
         "duplicates": 0,
         "errors": 0,
         "empty": 0,
         "recent": [
+          0.0,
           0.0
         ],
         "best_mean": 0.0
@@ -2858,17 +2864,18 @@
         "best_mean": 0.0
       },
       "synonyms": {
-        "n": 1,
+        "n": 2,
         "reward": 0.06,
-        "returned": 4,
+        "returned": 8,
         "accepted": 1,
         "new": 1,
-        "offtopic": 3,
-        "duplicates": 0,
+        "offtopic": 6,
+        "duplicates": 1,
         "errors": 0,
         "empty": 0,
         "recent": [
-          0.06
+          0.06,
+          0.0
         ],
         "best_mean": 0.06
       },
@@ -2907,19 +2914,20 @@
         "best_mean": 0.0
       },
       "synonyms": {
-        "n": 1,
-        "reward": 0.0,
-        "returned": 4,
-        "accepted": 0,
-        "new": 0,
-        "offtopic": 4,
-        "duplicates": 0,
+        "n": 2,
+        "reward": 0.082,
+        "returned": 8,
+        "accepted": 1,
+        "new": 1,
+        "offtopic": 6,
+        "duplicates": 1,
         "errors": 0,
         "empty": 0,
         "recent": [
-          0.0
+          0.0,
+          0.082
         ],
-        "best_mean": 0.0
+        "best_mean": 0.041
       },
       "facet": {
         "n": 1,
@@ -2955,7 +2963,7 @@
         "best_mean": 0.078
       },
       "synonyms": {
-        "n": 1,
+        "n": 2,
         "reward": 0.0,
         "returned": 4,
         "accepted": 0,
@@ -2963,8 +2971,9 @@
         "offtopic": 0,
         "duplicates": 0,
         "errors": 0,
-        "empty": 0,
+        "empty": 1,
         "recent": [
+          0.0,
           0.0
         ],
         "best_mean": 0.0
@@ -2987,17 +2996,18 @@
     },
     "roblox_docs:rigging": {
       "terms": {
-        "n": 1,
-        "reward": 0.55,
-        "returned": 4,
-        "accepted": 1,
-        "new": 1,
+        "n": 2,
+        "reward": 0.78,
+        "returned": 8,
+        "accepted": 2,
+        "new": 2,
         "offtopic": 0,
-        "duplicates": 3,
+        "duplicates": 6,
         "errors": 0,
         "empty": 0,
         "recent": [
-          0.55
+          0.55,
+          0.23
         ],
         "best_mean": 0.55
       },
@@ -3064,34 +3074,36 @@
         "best_mean": 0.0
       },
       "facet": {
-        "n": 1,
-        "reward": 0.556,
-        "returned": 4,
-        "accepted": 3,
-        "new": 3,
-        "offtopic": 1,
+        "n": 2,
+        "reward": 0.792,
+        "returned": 8,
+        "accepted": 5,
+        "new": 5,
+        "offtopic": 3,
         "duplicates": 0,
         "errors": 0,
         "empty": 0,
         "recent": [
-          0.556
+          0.556,
+          0.236
         ],
         "best_mean": 0.556
       }
     },
     "github:rigging": {
       "terms": {
-        "n": 1,
-        "reward": 1.0,
-        "returned": 2,
-        "accepted": 2,
-        "new": 2,
-        "offtopic": 0,
+        "n": 2,
+        "reward": 1.3328,
+        "returned": 6,
+        "accepted": 3,
+        "new": 3,
+        "offtopic": 2,
         "duplicates": 0,
         "errors": 0,
         "empty": 0,
         "recent": [
-          1.0
+          1.0,
+          0.3328
         ],
         "best_mean": 1.0
       },

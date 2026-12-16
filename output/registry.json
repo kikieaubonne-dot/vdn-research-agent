@@ -1895,6 +1895,38 @@
   "https://devforum.roblox.com/t/252172": {
    "id": "vdn-daf5e0c5b2c2",
    "path": "knowledge/gameplay/daf5e0c5b2c2-how-to-make-your-smooth-terrain-landscapes-more-im.md"
+  },
+  "https://create.roblox.com/docs/reference/engine/classes/Motor6D": {
+   "id": "vdn-cfbab3cddd3a",
+   "path": "knowledge/animation/cfbab3cddd3a-class-motor6d.md"
+  },
+  "https://devforum.roblox.com/t/815565": {
+   "id": "vdn-3df17c05e6bb",
+   "path": "knowledge/animation/3df17c05e6bb-custom-rig-motor6d-part-change-position.md"
+  },
+  "https://devforum.roblox.com/t/2487602": {
+   "id": "vdn-35dd93606a10",
+   "path": "knowledge/animation/35dd93606a10-custom-rig-has-weird-motor6d-orientation-on-client.md"
+  },
+  "https://github.com/angavrilov/angavrilov-rigs": {
+   "id": "vdn-00b3507b1c8e",
+   "path": "knowledge/animation/00b3507b1c8e-angavrilov-angavrilov-rigs-custom-rigify-rigs-feat.md"
+  },
+  "https://devforum.roblox.com/t/4686533": {
+   "id": "vdn-2781b6aeb5da",
+   "path": "knowledge/audio/2781b6aeb5da-gaps-in-step-shadows-caused-by-objects-above-steps.md"
+  },
+  "https://devforum.roblox.com/t/1229799": {
+   "id": "vdn-367f971eb87d",
+   "path": "knowledge/vegetation/367f971eb87d-blender-tutorial-how-to-make-stylized-cartoonish-r.md"
+  },
+  "https://github.com/florentpoux/3d-data-materials": {
+   "id": "vdn-464308eb3b68",
+   "path": "knowledge/vegetation/464308eb3b68-florentpoux-3d-data-materials-runnable-python-behi.md"
+  },
+  "https://github.com/vietducng/metashape-photogrammetry": {
+   "id": "vdn-486240bbfe78",
+   "path": "knowledge/vegetation/486240bbfe78-vietducng-metashape-photogrammetry-metashape-step.md"
   }
  },
  "fingerprints": {
@@ -4038,6 +4070,33 @@
   "a445e96da21b7062": "vdn-b886b667ef6e",
   "d27cc9a6a7341962": "vdn-b886b667ef6e",
   "3bf88d0f4ba99aa0": "vdn-023b684f9ebf",
-  "b7e34db5bc31ede1": "vdn-023b684f9ebf"
+  "b7e34db5bc31ede1": "vdn-023b684f9ebf",
+  "920367c7047b7425": "vdn-3df17c05e6bb",
+  "debbeaac6130e74e": "vdn-35dd93606a10",
+  "d31a01fe566a4b0a": "vdn-00b3507b1c8e",
+  "dd6c309631f686d4": "vdn-00b3507b1c8e",
+  "cd15ea7e93b82186": "vdn-00b3507b1c8e",
+  "f43e48e50a14af4d": "vdn-00b3507b1c8e",
+  "283dcd94b3949a6b": "vdn-00b3507b1c8e",
+  "9c91fc2e0555bc7b": "vdn-00b3507b1c8e",
+  "22754ff00fe630ce": "vdn-00b3507b1c8e",
+  "1540e1a4e12c10d8": "vdn-00b3507b1c8e",
+  "cffcea93aa10dee0": "vdn-c309cd8be4b3",
+  "9f6afb833f1f91d3": "vdn-c309cd8be4b3",
+  "d45a6f5fc4768b3b": "vdn-c309cd8be4b3",
+  "a556870bacaf7cd2": "vdn-c309cd8be4b3",
+  "4028b45231bdb545": "vdn-9763b1e42277",
+  "6ab990fd58d8bfac": "vdn-9763b1e42277",
+  "aa915fa594f488e0": "vdn-9763b1e42277",
+  "b88066c51c106571": "vdn-367f971eb87d",
+  "515d17fd27d61f5b": "vdn-367f971eb87d",
+  "f985eb97fbcd118a": "vdn-464308eb3b68",
+  "a33e9de112d137a9": "vdn-464308eb3b68",
+  "883681139b24f6d6": "vdn-464308eb3b68",
+  "1ecee20ed111356b": "vdn-486240bbfe78",
+  "c4a01f4ac1ca6829": "vdn-486240bbfe78",
+  "313cc3a3b67613cc": "vdn-486240bbfe78",
+  "7ce7a977c896a7f1": "vdn-486240bbfe78",
+  "48e793565e24c898": "vdn-486240bbfe78"
  }
 }
