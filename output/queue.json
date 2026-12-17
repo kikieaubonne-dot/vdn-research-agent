@@ -9124,11 +9124,25 @@
       "depth": 1,
       "parent": "4a0637a018f4a6b2",
       "reason": "lacune : aucune etape exploitable (vdn-51e13ab450ad)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-14T22:43:08+00:00",
-      "updated": "2026-12-14T22:43:08+00:00",
-      "result": null
+      "updated": "2026-12-17T07:19:55+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 0,
+        "rejected": 8,
+        "duplicates": 1,
+        "updated": 0,
+        "notes": [],
+        "followups": [
+          "Sound RollOff distance tutorial Roblox Studio implementation compatibility"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1797491984.4183338,
+      "finished_ts": 1797491995.847662
     },
     "2e4458d3e7fb4535": {
       "key": "2e4458d3e7fb4535",
@@ -9216,11 +9230,23 @@
       "depth": 1,
       "parent": "4e355a35b67cd229",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-14T22:43:18+00:00",
-      "updated": "2026-12-14T22:43:18+00:00",
-      "result": null
+      "updated": "2026-12-17T07:19:58+00:00",
+      "result": {
+        "returned": 10,
+        "fetched": 1,
+        "created": 0,
+        "rejected": 1,
+        "duplicates": 9,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1797491996.1376266,
+      "finished_ts": 1797491998.0919027
     },
     "b1b8711d57ad4a4d": {
       "key": "b1b8711d57ad4a4d",
@@ -9295,11 +9321,25 @@
       "depth": 1,
       "parent": "ba59d43c374560fa",
       "reason": "lacune : aucune etape exploitable (vdn-fa7c26ccf33c)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-14T22:43:42+00:00",
-      "updated": "2026-12-14T22:43:42+00:00",
-      "result": null
+      "updated": "2026-12-17T07:20:10+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 0,
+        "rejected": 8,
+        "duplicates": 3,
+        "updated": 0,
+        "notes": [],
+        "followups": [
+          "stealth detection system tutorial Roblox Studio implementation compatibility"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1797491998.1032586,
+      "finished_ts": 1797492010.7713428
     },
     "ddadaaaa1ecb12bc": {
       "key": "ddadaaaa1ecb12bc",
@@ -9384,11 +9424,26 @@
       "depth": 1,
       "parent": "617f4a9ba92674d7",
       "reason": "lacune : aucune etape exploitable (vdn-11f17ca2f511)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-15T16:50:05+00:00",
-      "updated": "2026-12-15T16:50:05+00:00",
-      "result": null
+      "updated": "2026-12-17T07:20:22+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 0,
+        "rejected": 8,
+        "duplicates": 4,
+        "updated": 0,
+        "notes": [],
+        "followups": [
+          "Model tutorial step by step implementation tutorial code",
+          "Model tutorial Roblox Studio implementation compatibility"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1797492010.7830265,
+      "finished_ts": 1797492022.9720411
     },
     "d4231224a8d4ab82": {
       "key": "d4231224a8d4ab82",
@@ -9929,11 +9984,71 @@
       "created": "2026-12-17T00:57:54+00:00",
       "updated": "2026-12-17T00:57:54+00:00",
       "result": null
+    },
+    "d36c3b9c54ed184c": {
+      "key": "d36c3b9c54ed184c",
+      "topic": "spatial_audio",
+      "query": "Sound RollOff distance tutorial Roblox Studio implementation compatibility",
+      "priority": 6.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "86e4540bcbd80c32",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-17T07:19:55+00:00",
+      "updated": "2026-12-17T07:19:55+00:00",
+      "result": null
+    },
+    "197d35d5b2746062": {
+      "key": "197d35d5b2746062",
+      "topic": "immersive_gameplay",
+      "query": "stealth detection system tutorial Roblox Studio implementation compatibility",
+      "priority": 6.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "d2710ac3ad850d46",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-17T07:20:10+00:00",
+      "updated": "2026-12-17T07:20:10+00:00",
+      "result": null
+    },
+    "7fc0b56cf3ec0469": {
+      "key": "7fc0b56cf3ec0469",
+      "topic": "traversal",
+      "query": "Model tutorial step by step implementation tutorial code",
+      "priority": 6.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "343d4d69ee34b312",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-17T07:20:22+00:00",
+      "updated": "2026-12-17T07:20:22+00:00",
+      "result": null
+    },
+    "b0f5d6349a70f722": {
+      "key": "b0f5d6349a70f722",
+      "topic": "traversal",
+      "query": "Model tutorial Roblox Studio implementation compatibility",
+      "priority": 6.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "343d4d69ee34b312",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-17T07:20:22+00:00",
+      "updated": "2026-12-17T07:20:22+00:00",
+      "result": null
     }
   },
   "daily": {
     "date": "2026-12-17",
-    "items": 4,
-    "fetch": 28
+    "items": 8,
+    "fetch": 53
   }
 }

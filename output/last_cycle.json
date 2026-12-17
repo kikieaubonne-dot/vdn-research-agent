@@ -1,158 +1,89 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-17T00:57:06+00:00",
-  "finished": "2026-12-17T00:57:54+00:00",
+  "started": "2026-12-17T07:19:44+00:00",
+  "finished": "2026-12-17T07:20:23+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "Sound RollOff distance step by step implementation tutorial code",
+      "query": "Sound RollOff distance tutorial",
       "topic": "spatial_audio",
       "depth": 1,
-      "origin": "relance_lacune",
+      "origin": "relance",
       "status": "done",
       "created": 0,
       "rejected": 8,
       "duplicates": 1,
       "fetched": 8,
       "notes": [],
-      "followups": []
-    },
-    {
-      "query": "Blender rig R15 tutorial",
-      "topic": "rigging",
-      "depth": 1,
-      "origin": "relance",
-      "status": "done",
-      "created": 5,
-      "rejected": 2,
-      "duplicates": 5,
-      "fetched": 7,
-      "notes": [
-        {
-          "id": "vdn-1fc288358238",
-          "path": "knowledge/animation/1fc288358238-r15-blender-rig-needed.md",
-          "status": "candidat",
-          "topic": "rigging",
-          "query": "Blender rig R15 tutorial",
-          "url": "https://devforum.roblox.com/t/3633689",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee",
-            "aucune etape exploitable"
-          ]
-        },
-        {
-          "id": "vdn-db444140454e",
-          "path": "knowledge/animation/db444140454e-r15-morph-rig-auto-morph-script-tutorial.md",
-          "status": "candidat",
-          "topic": "rigging",
-          "query": "Blender rig R15 tutorial",
-          "url": "https://devforum.roblox.com/t/314066",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee",
-            "aucune etape exploitable"
-          ]
-        },
-        {
-          "id": "vdn-195cbdd59d21",
-          "path": "knowledge/animation/195cbdd59d21-agmmnn-awesome-blender-a-curated-list-of-awesome-b.md",
-          "status": "candidat",
-          "topic": "rigging",
-          "query": "Blender rig R15 tutorial",
-          "url": "https://github.com/agmmnn/awesome-blender",
-          "missing": [
-            "aucune limite Roblox citee",
-            "aucune etape exploitable"
-          ]
-        },
-        {
-          "id": "vdn-ca8b5eaca0f1",
-          "path": "knowledge/animation/ca8b5eaca0f1-njanakiev-blender-scripting-introduction-to-blende.md",
-          "status": "candidat",
-          "topic": "rigging",
-          "query": "Blender rig R15 tutorial",
-          "url": "https://github.com/njanakiev/blender-scripting",
-          "missing": [
-            "aucune limite Roblox citee"
-          ]
-        },
-        {
-          "id": "vdn-b0d1741d06ce",
-          "path": "knowledge/animation/b0d1741d06ce-cgartpython-blender-plus-python-a-tutorial-series.md",
-          "status": "candidat",
-          "topic": "rigging",
-          "query": "Blender rig R15 tutorial",
-          "url": "https://github.com/cgartpython/blender_plus_python",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee"
-          ]
-        }
-      ],
       "followups": [
         {
-          "query": "Blender rig R15 tutorial step by step implementation tutorial code",
-          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-          "topic": "rigging"
-        }
-      ]
-    },
-    {
-      "query": "photogrammetry rock import settings",
-      "topic": "rocks",
-      "depth": 1,
-      "origin": "relance",
-      "status": "done",
-      "created": 1,
-      "rejected": 5,
-      "duplicates": 6,
-      "fetched": 6,
-      "notes": [
-        {
-          "id": "vdn-ed75f5de5874",
-          "path": "knowledge/vegetation/ed75f5de5874-can-i-import-the-hair-particle-setting-from-blende.md",
-          "status": "documente",
-          "topic": "rocks",
-          "query": "photogrammetry rock import settings",
-          "url": "https://devforum.roblox.com/t/1007600",
-          "missing": [
-            "aucun parametre chiffre dans la source"
-          ]
-        }
-      ],
-      "followups": [
-        {
-          "query": "photogrammetry rock import settings Roblox Studio implementation compatibility",
+          "query": "Sound RollOff distance tutorial Roblox Studio implementation compatibility",
           "reason": "compatibilite Roblox non etablie",
-          "topic": "rocks"
+          "topic": "spatial_audio"
         }
       ]
     },
     {
-      "query": "stealth detection system step by step implementation tutorial code",
-      "topic": "immersive_gameplay",
+      "query": "Blender rig R15 export step by step implementation tutorial code",
+      "topic": "rigging",
       "depth": 1,
       "origin": "relance_lacune",
       "status": "done",
       "created": 0,
-      "rejected": 7,
-      "duplicates": 5,
-      "fetched": 7,
+      "rejected": 1,
+      "duplicates": 9,
+      "fetched": 1,
+      "notes": [],
+      "followups": []
+    },
+    {
+      "query": "stealth detection system tutorial",
+      "topic": "immersive_gameplay",
+      "depth": 1,
+      "origin": "relance",
+      "status": "done",
+      "created": 0,
+      "rejected": 8,
+      "duplicates": 3,
+      "fetched": 8,
       "notes": [],
       "followups": [
         {
-          "query": "stealth detection system step by step implementation tutorial code Roblox Studio implementation compatibility",
+          "query": "stealth detection system tutorial Roblox Studio implementation compatibility",
           "reason": "compatibilite Roblox non etablie",
           "topic": "immersive_gameplay"
         }
       ]
+    },
+    {
+      "query": "Model tutorial",
+      "topic": "traversal",
+      "depth": 1,
+      "origin": "relance",
+      "status": "done",
+      "created": 0,
+      "rejected": 8,
+      "duplicates": 4,
+      "fetched": 8,
+      "notes": [],
+      "followups": [
+        {
+          "query": "Model tutorial step by step implementation tutorial code",
+          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+          "topic": "traversal"
+        },
+        {
+          "query": "Model tutorial Roblox Studio implementation compatibility",
+          "reason": "compatibilite Roblox non etablie",
+          "topic": "traversal"
+        }
+      ]
     }
   ],
-  "created": 6,
-  "fetched": 28,
-  "rejected": 22,
-  "followups_added": 3,
+  "created": 0,
+  "fetched": 25,
+  "rejected": 25,
+  "followups_added": 4,
   "seeded": 0,
   "recovered": 0,
   "errors": [],
@@ -161,40 +92,26 @@
     "counts": {
       "pending": 54,
       "running": 0,
-      "done": 302,
+      "done": 306,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
       "date": "2026-12-17",
-      "items": 4,
-      "fetch": 28
+      "items": 8,
+      "fetch": 53
     },
     "next": [
       {
-        "query": "Sound RollOff distance tutorial",
-        "topic": "spatial_audio",
-        "priority": 6.5,
-        "depth": 1,
-        "origin": "relance"
-      },
-      {
-        "query": "Blender rig R15 export step by step implementation tutorial code",
+        "query": "Blender rig R15 settings",
         "topic": "rigging",
         "priority": 6.5,
         "depth": 1,
-        "origin": "relance_lacune"
-      },
-      {
-        "query": "stealth detection system tutorial",
-        "topic": "immersive_gameplay",
-        "priority": 6.5,
-        "depth": 1,
         "origin": "relance"
       },
       {
-        "query": "Model tutorial",
-        "topic": "traversal",
+        "query": "stealth detection system settings",
+        "topic": "immersive_gameplay",
         "priority": 6.5,
         "depth": 1,
         "origin": "relance"
@@ -205,6 +122,20 @@
         "priority": 6.5,
         "depth": 1,
         "origin": "relance_lacune"
+      },
+      {
+        "query": "ParticleEmitter limitations",
+        "topic": "spatial_audio",
+        "priority": 6.5,
+        "depth": 1,
+        "origin": "relance"
+      },
+      {
+        "query": "ParticleEmitter Transparency",
+        "topic": "spruce",
+        "priority": 6.5,
+        "depth": 1,
+        "origin": "relance"
       }
     ]
   }
