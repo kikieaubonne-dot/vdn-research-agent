@@ -1,40 +1,62 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-17T19:45:07+00:00",
-  "finished": "2026-12-17T19:45:51+00:00",
+  "started": "2026-12-17T23:38:43+00:00",
+  "finished": "2026-12-17T23:39:33+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "Model limitations",
+      "query": "Model settings",
       "topic": "rigging",
       "depth": 1,
       "origin": "relance",
       "status": "done",
-      "created": 2,
-      "rejected": 6,
-      "duplicates": 2,
+      "created": 4,
+      "rejected": 4,
+      "duplicates": 3,
       "fetched": 8,
       "notes": [
         {
-          "id": "vdn-45a476a3e637",
-          "path": "knowledge/animation/45a476a3e637-3d-model-number-of-triangles-exceeds-the-limit.md",
+          "id": "vdn-24b4f1df2039",
+          "path": "knowledge/animation/24b4f1df2039-issues-with-setting-the-transparency-of-the-childr.md",
+          "status": "documente",
+          "topic": "rigging",
+          "query": "Model settings",
+          "url": "https://devforum.roblox.com/t/2527459",
+          "missing": []
+        },
+        {
+          "id": "vdn-134b33f1a7ce",
+          "path": "knowledge/animation/134b33f1a7ce-dragger-setting-that-uses-only-model-primary-part.md",
           "status": "candidat",
           "topic": "rigging",
-          "query": "Model limitations",
-          "url": "https://devforum.roblox.com/t/1004393",
+          "query": "Model settings",
+          "url": "https://devforum.roblox.com/t/465390",
           "missing": [
             "aucun parametre chiffre dans la source",
             "aucune etape exploitable"
           ]
         },
         {
-          "id": "vdn-fada23152c09",
-          "path": "knowledge/animation/fada23152c09-place-model-distance-limit-part-touch.md",
+          "id": "vdn-bb31dcbbbbab",
+          "path": "knowledge/animation/bb31dcbbbbab-problems-with-setting-model-position-to-raycast-re.md",
           "status": "candidat",
           "topic": "rigging",
-          "query": "Model limitations",
-          "url": "https://devforum.roblox.com/t/3130163",
+          "query": "Model settings",
+          "url": "https://devforum.roblox.com/t/2889386",
           "missing": [
+            "aucune limite Roblox citee",
+            "aucune etape exploitable"
+          ]
+        },
+        {
+          "id": "vdn-754847942d84",
+          "path": "knowledge/animation/754847942d84-ukgovernmentbeis-control-arena-controlarena-is-a-c.md",
+          "status": "candidat",
+          "topic": "rigging",
+          "query": "Model settings",
+          "url": "https://github.com/ukgovernmentbeis/control-arena",
+          "missing": [
+            "aucun parametre chiffre dans la source",
             "aucune limite Roblox citee",
             "aucune etape exploitable"
           ]
@@ -42,66 +64,60 @@
       ],
       "followups": [
         {
-          "query": "Model limitations Roblox Studio implementation compatibility",
+          "query": "Model settings tutorial",
+          "reason": "lacune : aucune etape exploitable (vdn-134b33f1a7ce)",
+          "topic": "traversal"
+        },
+        {
+          "query": "Model settings step by step implementation tutorial code",
+          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+          "topic": "traversal"
+        },
+        {
+          "query": "Model settings Roblox Studio implementation compatibility",
           "reason": "compatibilite Roblox non etablie",
           "topic": "rendering"
         }
       ]
     },
     {
-      "query": "ParticleEmitter Transparency",
-      "topic": "spruce",
+      "query": "ParticleEmitter settings",
+      "topic": "spatial_audio",
       "depth": 1,
       "origin": "relance",
       "status": "done",
-      "created": 2,
-      "rejected": 1,
-      "duplicates": 2,
-      "fetched": 3,
-      "notes": [
+      "created": 0,
+      "rejected": 6,
+      "duplicates": 4,
+      "fetched": 6,
+      "notes": [],
+      "followups": [
         {
-          "id": "vdn-938f47aac7d6",
-          "path": "knowledge/vegetation/938f47aac7d6-particleemitter-isn-t-changing-transparency.md",
-          "status": "documente",
-          "topic": "spruce",
-          "query": "ParticleEmitter Transparency",
-          "url": "https://devforum.roblox.com/t/850539",
-          "missing": [
-            "aucune limite Roblox citee"
-          ]
-        },
-        {
-          "id": "vdn-befa61a86720",
-          "path": "knowledge/vegetation/befa61a86720-how-to-tween-transparency-of-multiple-particleemit.md",
-          "status": "documente",
-          "topic": "spruce",
-          "query": "ParticleEmitter Transparency",
-          "url": "https://devforum.roblox.com/t/2651140",
-          "missing": []
+          "query": "ParticleEmitter settings step by step implementation tutorial code",
+          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+          "topic": "traversal"
         }
-      ],
-      "followups": []
+      ]
     },
     {
-      "query": "spatial audio emitter step by step implementation tutorial code",
-      "topic": "spatial_audio",
+      "query": "rock scatter performance settings",
+      "topic": "rocks",
       "depth": 1,
-      "origin": "relance_lacune",
+      "origin": "relance",
       "status": "done",
       "created": 1,
       "rejected": 7,
-      "duplicates": 1,
+      "duplicates": 3,
       "fetched": 8,
       "notes": [
         {
-          "id": "vdn-193bea9e09f9",
-          "path": "knowledge/audio/193bea9e09f9-2d-particle-emitters.md",
+          "id": "vdn-ea27d1ee61ed",
+          "path": "knowledge/vegetation/ea27d1ee61ed-setting-a-value-to-nil-performance-issue.md",
           "status": "candidat",
-          "topic": "spatial_audio",
-          "query": "spatial audio emitter step by step implementation tutorial code",
-          "url": "https://create.roblox.com/docs/ui/2D-particle-emitters",
+          "topic": "rocks",
+          "query": "rock scatter performance settings",
+          "url": "https://devforum.roblox.com/t/1271028",
           "missing": [
-            "aucun parametre chiffre dans la source",
             "aucune limite Roblox citee",
             "aucune etape exploitable"
           ]
@@ -109,88 +125,77 @@
       ],
       "followups": [
         {
-          "query": "ParticleEmitter2D settings",
-          "reason": "lacune : aucun parametre chiffre dans la source (vdn-193bea9e09f9)",
-          "topic": "spatial_audio"
+          "query": "rock scatter performance settings step by step implementation tutorial code",
+          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+          "topic": "rocks"
         },
         {
-          "query": "ParticleEmitter2D limitations",
-          "reason": "lacune : aucune limite Roblox citee (vdn-193bea9e09f9)",
-          "topic": "spatial_audio"
-        },
-        {
-          "query": "ParticleEmitter2D tutorial",
-          "reason": "lacune : aucune etape exploitable (vdn-193bea9e09f9)",
-          "topic": "traversal"
-        }
-      ]
-    },
-    {
-      "query": "rock scatter performance tutorial",
-      "topic": "rocks",
-      "depth": 1,
-      "origin": "relance",
-      "status": "done",
-      "created": 0,
-      "rejected": 8,
-      "duplicates": 4,
-      "fetched": 8,
-      "notes": [],
-      "followups": [
-        {
-          "query": "rock scatter performance tutorial Roblox Studio implementation compatibility",
+          "query": "rock scatter performance settings Roblox Studio implementation compatibility",
           "reason": "compatibilite Roblox non etablie",
           "topic": "rocks"
         }
       ]
+    },
+    {
+      "query": "door interaction physics step by step implementation tutorial code",
+      "topic": "immersive_gameplay",
+      "depth": 1,
+      "origin": "relance_lacune",
+      "status": "done",
+      "created": 0,
+      "rejected": 8,
+      "duplicates": 2,
+      "fetched": 8,
+      "notes": [],
+      "followups": []
     }
   ],
   "created": 5,
-  "fetched": 27,
-  "rejected": 22,
-  "followups_added": 5,
+  "fetched": 30,
+  "rejected": 25,
+  "followups_added": 6,
   "seeded": 0,
   "recovered": 0,
   "errors": [],
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 59,
+      "pending": 61,
       "running": 0,
-      "done": 314,
+      "done": 318,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
       "date": "2026-12-17",
-      "items": 16,
-      "fetch": 110
+      "items": 20,
+      "fetch": 140
     },
     "next": [
       {
-        "query": "Model settings",
+        "query": "skinned mesh rig step by step implementation tutorial code",
         "topic": "rigging",
         "priority": 6.5,
         "depth": 1,
-        "origin": "relance"
+        "origin": "relance_lacune"
       },
       {
-        "query": "ParticleEmitter settings",
-        "topic": "spatial_audio",
-        "priority": 6.5,
-        "depth": 1,
-        "origin": "relance"
-      },
-      {
-        "query": "rock scatter performance settings",
+        "query": "rock scatter performance step by step implementation tutorial code",
         "topic": "rocks",
         "priority": 6.5,
         "depth": 1,
+        "origin": "relance_lacune"
+      },
+      {
+        "query": "door interaction physics settings",
+        "topic": "immersive_gameplay",
+        "priority": 6.5,
+        "depth": 1,
         "origin": "relance"
       },
       {
-        "query": "door interaction physics step by step implementation tutorial code",
-        "topic": "immersive_gameplay",
+        "query": "reverb SoundService ambient Roblox Studio implementation compatibility",
+        "topic": "spatial_audio",
         "priority": 6.5,
         "depth": 1,
         "origin": "relance_lacune"

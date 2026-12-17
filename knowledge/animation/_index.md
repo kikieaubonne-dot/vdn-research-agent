@@ -2,7 +2,7 @@
 
 Classement : statut, puis confiance, puis niveau de la source (1 = doc officielle). Les fiches rejetées sont en bas, gardées pour l'historique.
 
-## Documenté (35)
+## Documenté (36)
 
 - [[animation/c5e3853e32ee-animation-editor|Animation Editor]] — niv. 1 · conf. moyenne — « You can move these joints to [create poses](#create-poses) and then smoothly animate the rig from pose to pose. »
 - [[animation/901178697d43-animation-graph-editor|Animation Graph Editor]] — niv. 1 · conf. moyenne — « - **Animation Graph Editor**: Use this tool to take those clips and organize them into a logic tree to drive sophisticated gameplay behavior… »
@@ -38,9 +38,10 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/71e8e0979263-import-3d-tool-does-not-always-reflect-changes-to|Import 3D tool does not always reflect changes to import settings]] — niv. 2 · conf. faible — « When importing an object via the Import 3D tool: »
 - [[animation/86134768c90b-import-multiple-fbx-animations|Import Multiple FBX Animations]] — niv. 2 · conf. faible — « I want to import all of the animations from an FBX file into the animation editor in studio. »
 - [[animation/e661209abb7c-issue-with-fbx-animation-import|Issue with FBX Animation Import]] — niv. 2 · conf. faible — « I’m trying to import the following FBX animation into Roblox Studio using the animation editor’s “Import from FBX” feature. »
+- [[animation/24b4f1df2039-issues-with-setting-the-transparency-of-the-childr|Issues with setting the transparency of the children in a model]] — niv. 2 · conf. faible — « local npcLocation: Model = game.ReplicatedStorage:WaitForChild("Rig") »
 - [[animation/4c01cb4a85c6-set-first-person-arms-transparency-back-to-transpa|Set first person arms transparency back to transparent]] — niv. 2 · conf. faible — « bodyPart.LocalTransparencyModifier = bodyPart.Transparency »
 
-## Candidat (85)
+## Candidat (88)
 
 - [[animation/bc5d173890e9-animation-blending-issue|Animation Blending Issue]] — niv. 1 · conf. faible — « You need to change the animation track’s priority via Enum.AnimationPriority »
 - [[animation/49bb7932b65f-animation-events|Animation events]] — niv. 1 · conf. faible — « You can define animation **event markers** across the timeline span and use `Class.AnimationTrack:GetMarkerReachedSignal()|GetMarkerReachedS… »
@@ -59,6 +60,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/54e55ed30ffd-next-steps|Next steps]] — niv. 1 · conf. faible — « The basic **Animation Editor** tools are an excellent start while learning to create animations, but Studio offers many additional animation… »
 - [[animation/c4ec9a89a5d5-next-steps|Next steps]] — niv. 1 · conf. faible — « - [Animation lesson](/docs/en-us/tutorials/curriculums/animator.md) — Learn how to **create keyframes for various poses**, then loop them in… »
 - [[animation/bbdbb4ec4598-play-your-animation|Play your animation]] — niv. 1 · conf. faible — « description: "Explains how to export and replace a default character animation with your custom animation." »
+- [[animation/bb31dcbbbbab-problems-with-setting-model-position-to-raycast-re|Problems with setting model position to raycast result position using :PivotTo()]] — niv. 1 · conf. faible — « so when i try setting Model Position to raycast result position using PivotTo() this happens: »
 - [[animation/5d7b122ad575-procedural-animation|Procedural animation]] — niv. 1 · conf. faible — « Use keyframed animations for motion you can author in advance, and use [inverse kinematics](/docs/en-us/animation/inverse-kinematics.md) whe… »
 - [[animation/db444140454e-r15-morph-rig-auto-morph-script-tutorial|R15 Morph Rig & Auto-Morph Script Tutorial]] — niv. 1 · conf. faible — « This tutorial will be going over how to properly create an R15 morph rig that is able to be used in conjunction with an R15 auto-morph scrip… »
 - [[animation/11f17ca2f511-rig-generator|Rig Generator]] — niv. 1 · conf. faible — « The tool inserts character `Class.Model|Models` with the appropriate joints and humanoid structure to support [animation](/docs/en-us/animat… »
@@ -85,6 +87,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[traversal/968a46a8b1f239345201-creating-an-advanced-ledge-climbing-system|Creating an advanced ledge climbing system]] — niv. 2 · conf. faible
 - [[animation/3df17c05e6bb-custom-rig-motor6d-part-change-position|Custom Rig Motor6D part change position]] — niv. 2 · conf. faible — « I’m trying to build a custom character rig in order to use a 3d mesh made in blender. »
 - [[animation/1793c3ecde46-do-i-export-the-rig-from-blender-when-animating|Do i export the rig from blender when animating?]] — niv. 2 · conf. faible — « The default animations dont work on my r15 rig, if i animate in blender, do i make a seperate rig in blender and export that to studio aswel… »
+- [[animation/134b33f1a7ce-dragger-setting-that-uses-only-model-primary-part|Dragger setting that uses only model primary part for collision checking]] — niv. 2 · conf. faible — « There should be a toggleable setting that causes move tools to use the bounding box of the primary part of the model for all collision calcu… »
 - [[animation/90e57905cb55-fps-tools-using-viewmodels-tutorial-with-working-a|FPS Tools Using ViewModels Tutorial (With Working ADS!)[R6/R15 Compatible]]] — niv. 2 · conf. faible — « Step 2: Coding the ViewModel & Creating Basic Animation »
 - [[animation/8452dd0a0624-free-r15-blender-rig-for-animation|Free R15 Blender Rig for Animation]] — niv. 2 · conf. faible — « Nice job making this rig bro, way easier to use than paint rig »
 - [[animation/5202c19072b5-help-with-animator|Help with Animator]] — niv. 2 · conf. faible — « For that you can use the animation track returned by the load animation like in the code sample and it should work. »
@@ -118,6 +121,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/1a0f40b62446-repex13-blender-roblox-morph-tools-blender-scripts|Repex13/blender-roblox-morph-tools — Blender scripts that turn rigged characters into Roblox R15 morphs: clean, scale, map bones, fix weights, export FBX and ve]] — niv. 3 · conf. faible — « Blender scripts that turn rigged characters into Roblox R15 morphs: clean, scale, map bones, fix weights, export FBX and verify. »
 - [[animation/ae116c82d070-skycoder42-qtmvvm-a-mvvm-oriented-library-for-qt-t|Skycoder42/QtMvvm — A mvvm oriented library for Qt, to create Projects for Widgets and Quick in parallel]] — niv. 3 · conf. faible — « - Easy file based import and exports, as well as a fronted for the local Network-Exchange »
 - [[animation/7d7a0742b01f-tefmeister-blender-cubekit-pixel-style-cube-voxel|TefMeister/blender-cubekit — Pixel-style cube (voxel) models for games, built in Blender by script: one cube size, named settings, pick any cube, stop-motion an]] — niv. 3 · conf. faible — « Pixel-style cube (voxel) models for games, built in Blender by script: one cube size, named settings, pick any cube, stop-motion animation, … »
+- [[animation/754847942d84-ukgovernmentbeis-control-arena-controlarena-is-a-c|UKGovernmentBEIS/control-arena — ControlArena is a collection of settings, model organisms and protocols - for running control experiments.]] — niv. 3 · conf. faible — « from control_arena.eval import ControlEvalConfig, get_control_task_product »
 - [[animation/195cbdd59d21-agmmnn-awesome-blender-a-curated-list-of-awesome-b|agmmnn/awesome-blender — 🪐 A curated list of awesome Blender add-ons, AI/MCP tools, tutorials, and 3D resources.]] — niv. 3 · conf. faible — « <li><a href="#%ef%b8%8f-textureuv">🗺️ Texture/UV</a></li> »
 - [[animation/00b3507b1c8e-angavrilov-angavrilov-rigs-custom-rigify-rigs-feat|angavrilov/angavrilov-rigs — Custom Rigify rigs (feature set package)]] — niv. 3 · conf. faible — « This provides a set of experimental Rigify rig types, some of which may be »
 - [[animation/f539071d8938-aravkp-godot-dungeon-crawler-fps-first-person-acti|aravkp/godot-dungeon-crawler-fps — First-person action prototype in Godot 4.7.1: rigged arms viewmodel, wall running, destructible dungeon corridors and an enem]] — niv. 3 · conf. faible — « Only the texture pack's licence (CC0) and the sky panorama's restriction are »

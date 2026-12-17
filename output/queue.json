@@ -9432,11 +9432,32 @@
       "depth": 1,
       "parent": "617f4a9ba92674d7",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-11f17ca2f511)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-15T16:50:05+00:00",
-      "updated": "2026-12-15T16:50:05+00:00",
-      "result": null
+      "updated": "2026-12-17T23:38:56+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 4,
+        "rejected": 4,
+        "duplicates": 3,
+        "updated": 0,
+        "notes": [
+          "vdn-24b4f1df2039",
+          "vdn-134b33f1a7ce",
+          "vdn-bb31dcbbbbab",
+          "vdn-754847942d84"
+        ],
+        "followups": [
+          "Model settings tutorial",
+          "Model settings step by step implementation tutorial code",
+          "Model settings Roblox Studio implementation compatibility"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1797550723.5141752,
+      "finished_ts": 1797550736.8907502
     },
     "1d06a0d76f000e6e": {
       "key": "1d06a0d76f000e6e",
@@ -9553,11 +9574,25 @@
       "depth": 1,
       "parent": "8165a9226ba5d8ec",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-0ffae478d5f9)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-15T16:50:16+00:00",
-      "updated": "2026-12-15T16:50:16+00:00",
-      "result": null
+      "updated": "2026-12-17T23:39:06+00:00",
+      "result": {
+        "returned": 10,
+        "fetched": 6,
+        "created": 0,
+        "rejected": 6,
+        "duplicates": 4,
+        "updated": 0,
+        "notes": [],
+        "followups": [
+          "ParticleEmitter settings step by step implementation tutorial code"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1797550736.9023204,
+      "finished_ts": 1797550746.8538828
     },
     "0797fc291d86fad9": {
       "key": "0797fc291d86fad9",
@@ -9663,11 +9698,28 @@
       "depth": 1,
       "parent": "b45fcc7ff474e91f",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-45ea0203e278)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-15T16:50:29+00:00",
-      "updated": "2026-12-15T16:50:29+00:00",
-      "result": null
+      "updated": "2026-12-17T23:39:20+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 1,
+        "rejected": 7,
+        "duplicates": 3,
+        "updated": 0,
+        "notes": [
+          "vdn-ea27d1ee61ed"
+        ],
+        "followups": [
+          "rock scatter performance settings step by step implementation tutorial code",
+          "rock scatter performance settings Roblox Studio implementation compatibility"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1797550746.8650625,
+      "finished_ts": 1797550760.4855595
     },
     "19309e62e2ded411": {
       "key": "19309e62e2ded411",
@@ -9767,11 +9819,23 @@
       "depth": 1,
       "parent": "e5b25e7d9ba2298e",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-15T16:50:40+00:00",
-      "updated": "2026-12-15T16:50:40+00:00",
-      "result": null
+      "updated": "2026-12-17T23:39:33+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 0,
+        "rejected": 8,
+        "duplicates": 2,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1797550760.4977422,
+      "finished_ts": 1797550773.0372293
     },
     "883a1e3272d43d5f": {
       "key": "883a1e3272d43d5f",
@@ -10372,11 +10436,101 @@
       "created": "2026-12-17T19:45:50+00:00",
       "updated": "2026-12-17T19:45:50+00:00",
       "result": null
+    },
+    "68ecea6becbeebed": {
+      "key": "68ecea6becbeebed",
+      "topic": "traversal",
+      "query": "Model settings tutorial",
+      "priority": 6.0,
+      "origin": "relance",
+      "depth": 2,
+      "parent": "c786642b4b01b5b4",
+      "reason": "lacune : aucune etape exploitable (vdn-134b33f1a7ce)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-17T23:38:56+00:00",
+      "updated": "2026-12-17T23:38:56+00:00",
+      "result": null
+    },
+    "da00f9bc4d715847": {
+      "key": "da00f9bc4d715847",
+      "topic": "traversal",
+      "query": "Model settings step by step implementation tutorial code",
+      "priority": 6.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "c786642b4b01b5b4",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-17T23:38:56+00:00",
+      "updated": "2026-12-17T23:38:56+00:00",
+      "result": null
+    },
+    "700c5387ea7b770d": {
+      "key": "700c5387ea7b770d",
+      "topic": "rendering",
+      "query": "Model settings Roblox Studio implementation compatibility",
+      "priority": 6.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "c786642b4b01b5b4",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-17T23:38:56+00:00",
+      "updated": "2026-12-17T23:38:56+00:00",
+      "result": null
+    },
+    "7b1a95d98fe96ad0": {
+      "key": "7b1a95d98fe96ad0",
+      "topic": "traversal",
+      "query": "ParticleEmitter settings step by step implementation tutorial code",
+      "priority": 6.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "e9740bd9f4763606",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-17T23:39:06+00:00",
+      "updated": "2026-12-17T23:39:06+00:00",
+      "result": null
+    },
+    "9748f1ca426ac7f9": {
+      "key": "9748f1ca426ac7f9",
+      "topic": "rocks",
+      "query": "rock scatter performance settings step by step implementation tutorial code",
+      "priority": 6.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "40f5d7fb4df1c9d3",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-17T23:39:20+00:00",
+      "updated": "2026-12-17T23:39:20+00:00",
+      "result": null
+    },
+    "4ebe7d851fc47d41": {
+      "key": "4ebe7d851fc47d41",
+      "topic": "rocks",
+      "query": "rock scatter performance settings Roblox Studio implementation compatibility",
+      "priority": 6.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "40f5d7fb4df1c9d3",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-17T23:39:20+00:00",
+      "updated": "2026-12-17T23:39:20+00:00",
+      "result": null
     }
   },
   "daily": {
     "date": "2026-12-17",
-    "items": 16,
-    "fetch": 110
+    "items": 20,
+    "fetch": 140
   }
 }

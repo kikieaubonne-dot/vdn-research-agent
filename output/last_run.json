@@ -1,5 +1,5 @@
 {
-  "started_utc": "2026-12-17T19:45:36+00:00",
+  "started_utc": "2026-12-17T23:39:20+00:00",
   "version": "5.0",
   "queries": 1,
   "trials": 3,
@@ -8,55 +8,21 @@
   "accepted": 0,
   "created": 0,
   "updated": 0,
-  "duplicates": 4,
+  "duplicates": 2,
   "rejected": 8,
   "errors": [],
   "rejection_reasons": {
-    "hors sujet": 6,
     "pas assez de contenu technique": 6,
-    "aucun lien avec Roblox ou la chaîne Blender": 3
+    "hors sujet": 5,
+    "aucun lien avec Roblox ou la chaîne Blender": 1
   },
   "trials_detail": [
     {
       "provider": "roblox_docs",
-      "topic": "rocks",
-      "origin": "relance",
+      "topic": "immersive_gameplay",
+      "origin": "relance_lacune",
       "strategy": "synonyms",
-      "query": "rocks scatter performance tutorial",
-      "returned": 4,
-      "accepted": 0,
-      "new": 0,
-      "updated": 0,
-      "duplicates": 3,
-      "offtopic": 1,
-      "error": null,
-      "technical_mean": 0.28,
-      "duration_s": 1.08,
-      "reward": 0.062
-    },
-    {
-      "provider": "devforum",
-      "topic": "rocks",
-      "origin": "relance",
-      "strategy": "facet",
-      "query": "rock scatter performance bug",
-      "returned": 4,
-      "accepted": 0,
-      "new": 0,
-      "updated": 0,
-      "duplicates": 0,
-      "offtopic": 4,
-      "error": null,
-      "technical_mean": 0.02,
-      "duration_s": 5.42,
-      "reward": 0.0
-    },
-    {
-      "provider": "github",
-      "topic": "rocks",
-      "origin": "relance",
-      "strategy": "facet",
-      "query": "rock scatter performance bug",
+      "query": "door interaction physics step",
       "returned": 4,
       "accepted": 0,
       "new": 0,
@@ -64,90 +30,121 @@
       "duplicates": 1,
       "offtopic": 3,
       "error": null,
-      "technical_mean": 0.12,
-      "duration_s": 8.06,
+      "technical_mean": 0.147,
+      "duration_s": 3.34,
+      "reward": 0.0
+    },
+    {
+      "provider": "devforum",
+      "topic": "immersive_gameplay",
+      "origin": "relance_lacune",
+      "strategy": "synonyms",
+      "query": "door interaction physics step",
+      "returned": 4,
+      "accepted": 0,
+      "new": 0,
+      "updated": 0,
+      "duplicates": 1,
+      "offtopic": 3,
+      "error": null,
+      "technical_mean": 0.04,
+      "duration_s": 4.23,
+      "reward": 0.0
+    },
+    {
+      "provider": "github",
+      "topic": "immersive_gameplay",
+      "origin": "relance_lacune",
+      "strategy": "facet",
+      "query": "door interaction physics bug",
+      "returned": 4,
+      "accepted": 0,
+      "new": 0,
+      "updated": 0,
+      "duplicates": 0,
+      "offtopic": 2,
+      "error": null,
+      "technical_mean": 0.14,
+      "duration_s": 4.91,
       "reward": 0.0
     }
   ],
   "created_notes": [],
   "rejected_candidates": [
     {
-      "topical": 0.375,
-      "technical": 0.28,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.375 < 0.5)"
-      ]
-    },
-    {
-      "topical": 0.125,
+      "topical": 0.5,
       "technical": 0.04,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.125 < 0.5)",
         "pas assez de contenu technique (0.04)"
       ]
     },
     {
-      "topical": 0.375,
+      "topical": 0.333,
+      "technical": 0.4,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.333 < 0.5)"
+      ]
+    },
+    {
+      "topical": 0.5,
+      "technical": 0.0,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "pas assez de contenu technique (0.0)"
+      ]
+    },
+    {
+      "topical": 0.333,
       "technical": 0.04,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.375 < 0.5)",
+        "hors sujet (pertinence 0.333 < 0.5)",
         "pas assez de contenu technique (0.04)"
       ]
     },
     {
-      "topical": 0.375,
-      "technical": 0.0,
+      "topical": 0.5,
+      "technical": 0.04,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.375 < 0.5)",
-        "pas assez de contenu technique (0.0)"
+        "pas assez de contenu technique (0.04)"
       ]
     },
     {
-      "topical": 0.375,
-      "technical": 0.0,
+      "topical": 0.167,
+      "technical": 0.04,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.375 < 0.5)",
-        "pas assez de contenu technique (0.0)"
+        "hors sujet (pertinence 0.167 < 0.5)",
+        "pas assez de contenu technique (0.04)"
       ]
     },
     {
-      "topical": 0.75,
-      "technical": 0.08,
-      "roblox": false,
-      "noise": [],
-      "reasons": [
-        "aucun lien avec Roblox ou la chaîne Blender",
-        "pas assez de contenu technique (0.08)"
-      ]
-    },
-    {
-      "topical": 0.625,
-      "technical": 0.0,
-      "roblox": false,
-      "noise": [],
-      "reasons": [
-        "aucun lien avec Roblox ou la chaîne Blender",
-        "pas assez de contenu technique (0.0)"
-      ]
-    },
-    {
-      "topical": 0.375,
+      "topical": 0.333,
       "technical": 0.28,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.333 < 0.5)"
+      ]
+    },
+    {
+      "topical": 0.167,
+      "technical": 0.0,
       "roblox": false,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.375 < 0.5)",
-        "aucun lien avec Roblox ou la chaîne Blender"
+        "hors sujet (pertinence 0.167 < 0.5)",
+        "aucun lien avec Roblox ou la chaîne Blender",
+        "pas assez de contenu technique (0.0)"
       ]
     }
   ],
@@ -156,5 +153,5 @@
     "devforum",
     "github"
   ],
-  "finished_utc": "2026-12-17T19:45:50+00:00"
+  "finished_utc": "2026-12-17T23:39:33+00:00"
 }
