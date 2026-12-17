@@ -1,28 +1,45 @@
 {
-  "started_utc": "2026-12-16T18:57:50+00:00",
+  "started_utc": "2026-12-17T00:57:41+00:00",
   "version": "5.0",
   "queries": 1,
   "trials": 3,
   "returned": 12,
   "fetched": 7,
-  "accepted": 3,
-  "created": 3,
+  "accepted": 0,
+  "created": 0,
   "updated": 0,
   "duplicates": 5,
-  "rejected": 4,
+  "rejected": 7,
   "errors": [],
   "rejection_reasons": {
     "hors sujet": 3,
-    "pas assez de contenu technique": 3,
-    "aucun lien avec Roblox ou la chaîne Blender": 2
+    "pas assez de contenu technique": 4,
+    "aucun lien avec Roblox ou la chaîne Blender": 4
   },
   "trials_detail": [
     {
       "provider": "roblox_docs",
-      "topic": "rocks",
-      "origin": "relance",
-      "strategy": "facet",
-      "query": "photogrammetry rock import settings",
+      "topic": "immersive_gameplay",
+      "origin": "relance_lacune",
+      "strategy": "synonyms",
+      "query": "stealth detection system step",
+      "returned": 4,
+      "accepted": 0,
+      "new": 0,
+      "updated": 0,
+      "duplicates": 2,
+      "offtopic": 2,
+      "error": null,
+      "technical_mean": 0.0,
+      "duration_s": 2.32,
+      "reward": 0.0
+    },
+    {
+      "provider": "devforum",
+      "topic": "immersive_gameplay",
+      "origin": "relance_lacune",
+      "strategy": "synonyms",
+      "query": "stealth detection system step",
       "returned": 4,
       "accepted": 0,
       "new": 0,
@@ -30,79 +47,38 @@
       "duplicates": 3,
       "offtopic": 1,
       "error": null,
-      "technical_mean": 1.0,
-      "duration_s": 1.19,
-      "reward": 0.35
-    },
-    {
-      "provider": "devforum",
-      "topic": "rocks",
-      "origin": "relance",
-      "strategy": "synonyms",
-      "query": "photogrammetry rocks import tutorial",
-      "returned": 4,
-      "accepted": 1,
-      "new": 1,
-      "updated": 0,
-      "duplicates": 2,
-      "offtopic": 1,
-      "error": null,
-      "technical_mean": 0.24,
-      "duration_s": 2.89,
-      "reward": 0.196
+      "technical_mean": 0.04,
+      "duration_s": 1.67,
+      "reward": 0.0
     },
     {
       "provider": "github",
-      "topic": "rocks",
-      "origin": "relance",
-      "strategy": "synonyms",
-      "query": "photogrammetry rocks import tutorial",
+      "topic": "immersive_gameplay",
+      "origin": "relance_lacune",
+      "strategy": "terms",
+      "query": "stealth detection system step",
       "returned": 4,
-      "accepted": 2,
-      "new": 2,
+      "accepted": 0,
+      "new": 0,
       "updated": 0,
       "duplicates": 0,
-      "offtopic": 2,
+      "offtopic": 4,
       "error": null,
-      "technical_mean": 0.36,
-      "duration_s": 8.95,
-      "reward": 0.344
+      "technical_mean": 0.3,
+      "duration_s": 8.29,
+      "reward": 0.0
     }
   ],
-  "created_notes": [
-    {
-      "id": "vdn-367f971eb87d",
-      "path": "knowledge/vegetation/367f971eb87d-blender-tutorial-how-to-make-stylized-cartoonish-r.md",
-      "status": "documente",
-      "topic": "rocks",
-      "query": "photogrammetry rock import tutorial",
-      "url": "https://devforum.roblox.com/t/1229799"
-    },
-    {
-      "id": "vdn-464308eb3b68",
-      "path": "knowledge/vegetation/464308eb3b68-florentpoux-3d-data-materials-runnable-python-behi.md",
-      "status": "candidat",
-      "topic": "rocks",
-      "query": "photogrammetry rock import tutorial",
-      "url": "https://github.com/florentpoux/3d-data-materials"
-    },
-    {
-      "id": "vdn-486240bbfe78",
-      "path": "knowledge/vegetation/486240bbfe78-vietducng-metashape-photogrammetry-metashape-step.md",
-      "status": "candidat",
-      "topic": "rocks",
-      "query": "photogrammetry rock import tutorial",
-      "url": "https://github.com/vietducng/metashape-photogrammetry"
-    }
-  ],
+  "created_notes": [],
   "rejected_candidates": [
     {
-      "topical": 0.375,
-      "technical": 1.0,
+      "topical": 0.333,
+      "technical": 0.0,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.375 < 0.5)"
+        "hors sujet (pertinence 0.333 < 0.5)",
+        "pas assez de contenu technique (0.0)"
       ]
     },
     {
@@ -115,25 +91,51 @@
       ]
     },
     {
-      "topical": 0.25,
+      "topical": 0.167,
+      "technical": 0.04,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.167 < 0.5)",
+        "pas assez de contenu technique (0.04)"
+      ]
+    },
+    {
+      "topical": 0.833,
+      "technical": 0.24,
+      "roblox": false,
+      "noise": [],
+      "reasons": [
+        "aucun lien avec Roblox ou la chaîne Blender"
+      ]
+    },
+    {
+      "topical": 0.333,
       "technical": 0.0,
       "roblox": false,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.25 < 0.5)",
+        "hors sujet (pertinence 0.333 < 0.5)",
         "aucun lien avec Roblox ou la chaîne Blender",
         "pas assez de contenu technique (0.0)"
       ]
     },
     {
-      "topical": 0.25,
-      "technical": 0.0,
+      "topical": 0.833,
+      "technical": 0.44,
       "roblox": false,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.25 < 0.5)",
-        "aucun lien avec Roblox ou la chaîne Blender",
-        "pas assez de contenu technique (0.0)"
+        "aucun lien avec Roblox ou la chaîne Blender"
+      ]
+    },
+    {
+      "topical": 0.667,
+      "technical": 0.52,
+      "roblox": false,
+      "noise": [],
+      "reasons": [
+        "aucun lien avec Roblox ou la chaîne Blender"
       ]
     }
   ],
@@ -142,5 +144,5 @@
     "devforum",
     "github"
   ],
-  "finished_utc": "2026-12-16T18:58:03+00:00"
+  "finished_utc": "2026-12-17T00:57:54+00:00"
 }

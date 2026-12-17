@@ -1927,6 +1927,30 @@
   "https://github.com/vietducng/metashape-photogrammetry": {
    "id": "vdn-486240bbfe78",
    "path": "knowledge/vegetation/486240bbfe78-vietducng-metashape-photogrammetry-metashape-step.md"
+  },
+  "https://devforum.roblox.com/t/3633689": {
+   "id": "vdn-1fc288358238",
+   "path": "knowledge/animation/1fc288358238-r15-blender-rig-needed.md"
+  },
+  "https://devforum.roblox.com/t/314066": {
+   "id": "vdn-db444140454e",
+   "path": "knowledge/animation/db444140454e-r15-morph-rig-auto-morph-script-tutorial.md"
+  },
+  "https://github.com/agmmnn/awesome-blender": {
+   "id": "vdn-195cbdd59d21",
+   "path": "knowledge/animation/195cbdd59d21-agmmnn-awesome-blender-a-curated-list-of-awesome-b.md"
+  },
+  "https://github.com/njanakiev/blender-scripting": {
+   "id": "vdn-ca8b5eaca0f1",
+   "path": "knowledge/animation/ca8b5eaca0f1-njanakiev-blender-scripting-introduction-to-blende.md"
+  },
+  "https://github.com/cgartpython/blender_plus_python": {
+   "id": "vdn-b0d1741d06ce",
+   "path": "knowledge/animation/b0d1741d06ce-cgartpython-blender-plus-python-a-tutorial-series.md"
+  },
+  "https://devforum.roblox.com/t/1007600": {
+   "id": "vdn-ed75f5de5874",
+   "path": "knowledge/vegetation/ed75f5de5874-can-i-import-the-hair-particle-setting-from-blende.md"
   }
  },
  "fingerprints": {
@@ -4097,6 +4121,46 @@
   "c4a01f4ac1ca6829": "vdn-486240bbfe78",
   "313cc3a3b67613cc": "vdn-486240bbfe78",
   "7ce7a977c896a7f1": "vdn-486240bbfe78",
-  "48e793565e24c898": "vdn-486240bbfe78"
+  "48e793565e24c898": "vdn-486240bbfe78",
+  "abcbf085bef8974e": "vdn-1fc288358238",
+  "fe108e5760ce40c2": "vdn-1fc288358238",
+  "07fa7e43c6d7500c": "vdn-db444140454e",
+  "853fcec7ca3d4786": "vdn-db444140454e",
+  "cae32e70a9ea26f0": "vdn-db444140454e",
+  "c6bb5dcb9e8337dd": "vdn-db444140454e",
+  "7f37e3928b2a6aa5": "vdn-195cbdd59d21",
+  "de64c4f817114998": "vdn-195cbdd59d21",
+  "26cc656c95fa1810": "vdn-195cbdd59d21",
+  "0149f5f0f107a787": "vdn-195cbdd59d21",
+  "514e950f9854df9f": "vdn-195cbdd59d21",
+  "f210006cff637783": "vdn-195cbdd59d21",
+  "0feafc16217e1b68": "vdn-195cbdd59d21",
+  "6a888c932c98525c": "vdn-195cbdd59d21",
+  "1ea8d675b047bd1e": "vdn-ca8b5eaca0f1",
+  "cef5539d9e37d21e": "vdn-ca8b5eaca0f1",
+  "7cffb3a7dc82d5b0": "vdn-ca8b5eaca0f1",
+  "5d7db6f818dc29e3": "vdn-ca8b5eaca0f1",
+  "e99e8aa3106a1d1b": "vdn-ca8b5eaca0f1",
+  "1e0c77a7d99fa935": "vdn-ca8b5eaca0f1",
+  "5c1c18a5aafbf852": "vdn-ca8b5eaca0f1",
+  "e9036b441f0dc188": "vdn-ca8b5eaca0f1",
+  "9eb3613c15e52646": "vdn-e999f4d599e9",
+  "b2bdb6934ba0d405": "vdn-e999f4d599e9",
+  "73b52c95301cf386": "vdn-e999f4d599e9",
+  "c6b69bb6d55e90e3": "vdn-e999f4d599e9",
+  "925218265228385e": "vdn-e999f4d599e9",
+  "4b7df2a5f2bd2ab2": "vdn-e999f4d599e9",
+  "989e50b607910bf9": "vdn-e999f4d599e9",
+  "80eb673ba31cfb5b": "vdn-e999f4d599e9",
+  "422419a4fb5b71f8": "vdn-b0d1741d06ce",
+  "d32a7b80bf107aa8": "vdn-b0d1741d06ce",
+  "8d585b1b6f803cd5": "vdn-21b2653dfa22",
+  "f3649b2f26fcb927": "vdn-34bb27301788",
+  "122d635b285d0c1e": "vdn-34bb27301788",
+  "b82559775b0c10f4": "vdn-34bb27301788",
+  "4e04340183445e26": "vdn-90e8c42b1f70",
+  "def659218d2c93c0": "vdn-90e8c42b1f70",
+  "e1de86cdbb90a919": "vdn-90e8c42b1f70",
+  "40bc6fd92ea975d7": "vdn-90e8c42b1f70"
  }
 }

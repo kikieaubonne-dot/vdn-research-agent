@@ -1,251 +1,196 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-16T18:57:18+00:00",
-  "finished": "2026-12-16T18:58:03+00:00",
+  "started": "2026-12-17T00:57:06+00:00",
+  "finished": "2026-12-17T00:57:54+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "custom rig Motor6D",
-      "topic": "rigging",
-      "depth": 0,
-      "origin": "seed",
-      "status": "done",
-      "created": 4,
-      "rejected": 4,
-      "duplicates": 3,
-      "fetched": 8,
-      "notes": [
-        {
-          "id": "vdn-cfbab3cddd3a",
-          "path": "knowledge/animation/cfbab3cddd3a-class-motor6d.md",
-          "status": "candidat",
-          "topic": "rigging",
-          "query": "custom rig Motor6D",
-          "url": "https://create.roblox.com/docs/reference/engine/classes/Motor6D",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee",
-            "aucune etape exploitable"
-          ]
-        },
-        {
-          "id": "vdn-3df17c05e6bb",
-          "path": "knowledge/animation/3df17c05e6bb-custom-rig-motor6d-part-change-position.md",
-          "status": "candidat",
-          "topic": "rigging",
-          "query": "custom rig Motor6D",
-          "url": "https://devforum.roblox.com/t/815565",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee"
-          ]
-        },
-        {
-          "id": "vdn-35dd93606a10",
-          "path": "knowledge/animation/35dd93606a10-custom-rig-has-weird-motor6d-orientation-on-client.md",
-          "status": "candidat",
-          "topic": "rigging",
-          "query": "custom rig Motor6D",
-          "url": "https://devforum.roblox.com/t/2487602",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee",
-            "aucune etape exploitable"
-          ]
-        },
-        {
-          "id": "vdn-00b3507b1c8e",
-          "path": "knowledge/animation/00b3507b1c8e-angavrilov-angavrilov-rigs-custom-rigify-rigs-feat.md",
-          "status": "candidat",
-          "topic": "rigging",
-          "query": "custom rig Motor6D",
-          "url": "https://github.com/angavrilov/angavrilov-rigs",
-          "missing": [
-            "aucune etape exploitable"
-          ]
-        }
-      ],
-      "followups": [
-        {
-          "query": "custom rig Motor6D settings",
-          "reason": "lacune : aucun parametre chiffre dans la source (vdn-cfbab3cddd3a)",
-          "topic": "rigging"
-        },
-        {
-          "query": "custom rig Motor6D tutorial",
-          "reason": "lacune : aucune etape exploitable (vdn-cfbab3cddd3a)",
-          "topic": "rigging"
-        },
-        {
-          "query": "custom rig Motor6D step by step implementation tutorial code",
-          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-          "topic": "rigging"
-        },
-        {
-          "query": "custom rig Motor6D Roblox Studio implementation compatibility",
-          "reason": "compatibilite Roblox non etablie",
-          "topic": "rigging"
-        }
-      ]
-    },
-    {
-      "query": "AudioEmitter AudioListener step by step implementation tutorial code",
+      "query": "Sound RollOff distance step by step implementation tutorial code",
       "topic": "spatial_audio",
       "depth": 1,
       "origin": "relance_lacune",
       "status": "done",
-      "created": 1,
-      "rejected": 5,
-      "duplicates": 2,
-      "fetched": 6,
-      "notes": [
-        {
-          "id": "vdn-2781b6aeb5da",
-          "path": "knowledge/audio/2781b6aeb5da-gaps-in-step-shadows-caused-by-objects-above-steps.md",
-          "status": "candidat",
-          "topic": "spatial_audio",
-          "query": "AudioEmitter AudioListener step by step implementation tutorial code",
-          "url": "https://devforum.roblox.com/t/4686533",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee",
-            "aucune etape exploitable"
-          ]
-        }
-      ],
-      "followups": [
-        {
-          "query": "AudioEmitter AudioListener step settings",
-          "reason": "lacune : aucun parametre chiffre dans la source (vdn-2781b6aeb5da)",
-          "topic": "spatial_audio"
-        }
-      ]
-    },
-    {
-      "query": "interaction prompt immersive tutorial",
-      "topic": "immersive_gameplay",
-      "depth": 1,
-      "origin": "relance",
-      "status": "done",
       "created": 0,
-      "rejected": 6,
-      "duplicates": 3,
-      "fetched": 6,
+      "rejected": 8,
+      "duplicates": 1,
+      "fetched": 8,
       "notes": [],
-      "followups": [
-        {
-          "query": "interaction prompt immersive tutorial Roblox Studio implementation compatibility",
-          "reason": "compatibilite Roblox non etablie",
-          "topic": "immersive_gameplay"
-        }
-      ]
+      "followups": []
     },
     {
-      "query": "photogrammetry rock import tutorial",
-      "topic": "rocks",
+      "query": "Blender rig R15 tutorial",
+      "topic": "rigging",
       "depth": 1,
       "origin": "relance",
       "status": "done",
-      "created": 3,
-      "rejected": 4,
+      "created": 5,
+      "rejected": 2,
       "duplicates": 5,
       "fetched": 7,
       "notes": [
         {
-          "id": "vdn-367f971eb87d",
-          "path": "knowledge/vegetation/367f971eb87d-blender-tutorial-how-to-make-stylized-cartoonish-r.md",
-          "status": "documente",
-          "topic": "rocks",
-          "query": "photogrammetry rock import tutorial",
-          "url": "https://devforum.roblox.com/t/1229799",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee"
-          ]
-        },
-        {
-          "id": "vdn-464308eb3b68",
-          "path": "knowledge/vegetation/464308eb3b68-florentpoux-3d-data-materials-runnable-python-behi.md",
+          "id": "vdn-1fc288358238",
+          "path": "knowledge/animation/1fc288358238-r15-blender-rig-needed.md",
           "status": "candidat",
-          "topic": "rocks",
-          "query": "photogrammetry rock import tutorial",
-          "url": "https://github.com/florentpoux/3d-data-materials",
-          "missing": [
-            "aucune limite Roblox citee"
-          ]
-        },
-        {
-          "id": "vdn-486240bbfe78",
-          "path": "knowledge/vegetation/486240bbfe78-vietducng-metashape-photogrammetry-metashape-step.md",
-          "status": "candidat",
-          "topic": "rocks",
-          "query": "photogrammetry rock import tutorial",
-          "url": "https://github.com/vietducng/metashape-photogrammetry",
+          "topic": "rigging",
+          "query": "Blender rig R15 tutorial",
+          "url": "https://devforum.roblox.com/t/3633689",
           "missing": [
             "aucun parametre chiffre dans la source",
             "aucune limite Roblox citee",
             "aucune etape exploitable"
           ]
+        },
+        {
+          "id": "vdn-db444140454e",
+          "path": "knowledge/animation/db444140454e-r15-morph-rig-auto-morph-script-tutorial.md",
+          "status": "candidat",
+          "topic": "rigging",
+          "query": "Blender rig R15 tutorial",
+          "url": "https://devforum.roblox.com/t/314066",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee",
+            "aucune etape exploitable"
+          ]
+        },
+        {
+          "id": "vdn-195cbdd59d21",
+          "path": "knowledge/animation/195cbdd59d21-agmmnn-awesome-blender-a-curated-list-of-awesome-b.md",
+          "status": "candidat",
+          "topic": "rigging",
+          "query": "Blender rig R15 tutorial",
+          "url": "https://github.com/agmmnn/awesome-blender",
+          "missing": [
+            "aucune limite Roblox citee",
+            "aucune etape exploitable"
+          ]
+        },
+        {
+          "id": "vdn-ca8b5eaca0f1",
+          "path": "knowledge/animation/ca8b5eaca0f1-njanakiev-blender-scripting-introduction-to-blende.md",
+          "status": "candidat",
+          "topic": "rigging",
+          "query": "Blender rig R15 tutorial",
+          "url": "https://github.com/njanakiev/blender-scripting",
+          "missing": [
+            "aucune limite Roblox citee"
+          ]
+        },
+        {
+          "id": "vdn-b0d1741d06ce",
+          "path": "knowledge/animation/b0d1741d06ce-cgartpython-blender-plus-python-a-tutorial-series.md",
+          "status": "candidat",
+          "topic": "rigging",
+          "query": "Blender rig R15 tutorial",
+          "url": "https://github.com/cgartpython/blender_plus_python",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee"
+          ]
         }
       ],
       "followups": [
         {
-          "query": "photogrammetry rock import tutorial step by step implementation tutorial code",
+          "query": "Blender rig R15 tutorial step by step implementation tutorial code",
           "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+          "topic": "rigging"
+        }
+      ]
+    },
+    {
+      "query": "photogrammetry rock import settings",
+      "topic": "rocks",
+      "depth": 1,
+      "origin": "relance",
+      "status": "done",
+      "created": 1,
+      "rejected": 5,
+      "duplicates": 6,
+      "fetched": 6,
+      "notes": [
+        {
+          "id": "vdn-ed75f5de5874",
+          "path": "knowledge/vegetation/ed75f5de5874-can-i-import-the-hair-particle-setting-from-blende.md",
+          "status": "documente",
+          "topic": "rocks",
+          "query": "photogrammetry rock import settings",
+          "url": "https://devforum.roblox.com/t/1007600",
+          "missing": [
+            "aucun parametre chiffre dans la source"
+          ]
+        }
+      ],
+      "followups": [
+        {
+          "query": "photogrammetry rock import settings Roblox Studio implementation compatibility",
+          "reason": "compatibilite Roblox non etablie",
           "topic": "rocks"
+        }
+      ]
+    },
+    {
+      "query": "stealth detection system step by step implementation tutorial code",
+      "topic": "immersive_gameplay",
+      "depth": 1,
+      "origin": "relance_lacune",
+      "status": "done",
+      "created": 0,
+      "rejected": 7,
+      "duplicates": 5,
+      "fetched": 7,
+      "notes": [],
+      "followups": [
+        {
+          "query": "stealth detection system step by step implementation tutorial code Roblox Studio implementation compatibility",
+          "reason": "compatibilite Roblox non etablie",
+          "topic": "immersive_gameplay"
         }
       ]
     }
   ],
-  "created": 8,
-  "fetched": 27,
-  "rejected": 19,
-  "followups_added": 7,
+  "created": 6,
+  "fetched": 28,
+  "rejected": 22,
+  "followups_added": 3,
   "seeded": 0,
   "recovered": 0,
   "errors": [],
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 55,
+      "pending": 54,
       "running": 0,
-      "done": 298,
+      "done": 302,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
-      "date": "2026-12-16",
-      "items": 8,
-      "fetch": 59
+      "date": "2026-12-17",
+      "items": 4,
+      "fetch": 28
     },
     "next": [
       {
-        "query": "Sound RollOff distance step by step implementation tutorial code",
+        "query": "Sound RollOff distance tutorial",
         "topic": "spatial_audio",
         "priority": 6.5,
         "depth": 1,
-        "origin": "relance_lacune"
+        "origin": "relance"
       },
       {
-        "query": "Blender rig R15 tutorial",
+        "query": "Blender rig R15 export step by step implementation tutorial code",
         "topic": "rigging",
         "priority": 6.5,
         "depth": 1,
-        "origin": "relance"
+        "origin": "relance_lacune"
       },
       {
-        "query": "photogrammetry rock import settings",
-        "topic": "rocks",
-        "priority": 6.5,
-        "depth": 1,
-        "origin": "relance"
-      },
-      {
-        "query": "stealth detection system step by step implementation tutorial code",
+        "query": "stealth detection system tutorial",
         "topic": "immersive_gameplay",
         "priority": 6.5,
         "depth": 1,
-        "origin": "relance_lacune"
+        "origin": "relance"
       },
       {
         "query": "Model tutorial",
@@ -253,6 +198,13 @@
         "priority": 6.5,
         "depth": 1,
         "origin": "relance"
+      },
+      {
+        "query": "skinned mesh rig Roblox Studio implementation compatibility",
+        "topic": "character",
+        "priority": 6.5,
+        "depth": 1,
+        "origin": "relance_lacune"
       }
     ]
   }

@@ -9139,11 +9139,23 @@
       "depth": 1,
       "parent": "4a0637a018f4a6b2",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-14T22:43:08+00:00",
-      "updated": "2026-12-14T22:43:08+00:00",
-      "result": null
+      "updated": "2026-12-17T00:57:19+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 0,
+        "rejected": 8,
+        "duplicates": 1,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1797469026.9997857,
+      "finished_ts": 1797469039.2992487
     },
     "c13432271086367c": {
       "key": "c13432271086367c",
@@ -9169,11 +9181,31 @@
       "depth": 1,
       "parent": "4e355a35b67cd229",
       "reason": "lacune : aucune etape exploitable (vdn-094c6617b6c5)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-14T22:43:18+00:00",
-      "updated": "2026-12-14T22:43:18+00:00",
-      "result": null
+      "updated": "2026-12-17T00:57:31+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 7,
+        "created": 5,
+        "rejected": 2,
+        "duplicates": 5,
+        "updated": 0,
+        "notes": [
+          "vdn-1fc288358238",
+          "vdn-db444140454e",
+          "vdn-195cbdd59d21",
+          "vdn-ca8b5eaca0f1",
+          "vdn-b0d1741d06ce"
+        ],
+        "followups": [
+          "Blender rig R15 tutorial step by step implementation tutorial code"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1797469039.3134613,
+      "finished_ts": 1797469051.816213
     },
     "ac8382873aef3ef7": {
       "key": "ac8382873aef3ef7",
@@ -9199,11 +9231,27 @@
       "depth": 1,
       "parent": "6db08ce50bd09eed",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-34298357d6c7)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-14T22:43:31+00:00",
-      "updated": "2026-12-14T22:43:31+00:00",
-      "result": null
+      "updated": "2026-12-17T00:57:41+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 6,
+        "created": 1,
+        "rejected": 5,
+        "duplicates": 6,
+        "updated": 0,
+        "notes": [
+          "vdn-ed75f5de5874"
+        ],
+        "followups": [
+          "photogrammetry rock import settings Roblox Studio implementation compatibility"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1797469051.8306143,
+      "finished_ts": 1797469061.7464826
     },
     "a0979c0231d7df59": {
       "key": "a0979c0231d7df59",
@@ -9277,11 +9325,25 @@
       "depth": 1,
       "parent": "ba59d43c374560fa",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-14T22:43:42+00:00",
-      "updated": "2026-12-14T22:43:42+00:00",
-      "result": null
+      "updated": "2026-12-17T00:57:54+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 7,
+        "created": 0,
+        "rejected": 7,
+        "duplicates": 5,
+        "updated": 0,
+        "notes": [],
+        "followups": [
+          "stealth detection system step by step implementation tutorial code Roblox Studio implementation compatibility"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1797469061.7602692,
+      "finished_ts": 1797469074.1084409
     },
     "c786642b4b01b5b4": {
       "key": "c786642b4b01b5b4",
@@ -9822,11 +9884,56 @@
       "created": "2026-12-16T18:58:03+00:00",
       "updated": "2026-12-16T18:58:03+00:00",
       "result": null
+    },
+    "2e4a935ade3d9bb2": {
+      "key": "2e4a935ade3d9bb2",
+      "topic": "rigging",
+      "query": "Blender rig R15 tutorial step by step implementation tutorial code",
+      "priority": 6.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "4beaf1fe6f44a72f",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-17T00:57:31+00:00",
+      "updated": "2026-12-17T00:57:31+00:00",
+      "result": null
+    },
+    "9bc0683d894a76b0": {
+      "key": "9bc0683d894a76b0",
+      "topic": "rocks",
+      "query": "photogrammetry rock import settings Roblox Studio implementation compatibility",
+      "priority": 6.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "b1b8711d57ad4a4d",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-17T00:57:41+00:00",
+      "updated": "2026-12-17T00:57:41+00:00",
+      "result": null
+    },
+    "49984b4c04b56f77": {
+      "key": "49984b4c04b56f77",
+      "topic": "immersive_gameplay",
+      "query": "stealth detection system step by step implementation tutorial code Roblox Studio implementation compatibility",
+      "priority": 6.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "52b2e4340fb49208",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-17T00:57:54+00:00",
+      "updated": "2026-12-17T00:57:54+00:00",
+      "result": null
     }
   },
   "daily": {
-    "date": "2026-12-16",
-    "items": 8,
-    "fetch": 59
+    "date": "2026-12-17",
+    "items": 4,
+    "fetch": 28
   }
 }

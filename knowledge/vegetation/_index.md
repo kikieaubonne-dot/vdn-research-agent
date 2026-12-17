@@ -2,12 +2,13 @@
 
 Classement : statut, puis confiance, puis niveau de la source (1 = doc officielle). Les fiches rejetées sont en bas, gardées pour l'historique.
 
-## Documenté (10)
+## Documenté (11)
 
 - [[vegetation/3a744e9c3550-class-bone|Class: Bone]] — niv. 1 · conf. moyenne — « [Bone](/docs/reference/engine/classes/Bone.md) objects can change the behavior of affected parts during posing »
 - [[vegetation/5bbf6043ed9c-class-surfaceappearance|Class: SurfaceAppearance]] — niv. 1 · conf. moyenne — « set of **Physically‑Based Rendering** (PBR) texture images, or maps, on a »
 - [[vegetation/17ce482dd88d-skin-a-simple-mesh|Skin a simple mesh]] — niv. 1 · conf. moyenne — « You can create a skinned mesh using a third party modeling tool such as [Blender](https://www.blender.org) or [Maya](https://www.autodesk.co… »
 - [[vegetation/367f971eb87d-blender-tutorial-how-to-make-stylized-cartoonish-r|Blender Tutorial! How To Make Stylized Cartoonish Rocks For Your Game!]] — niv. 2 · conf. faible — « Make sure add the high poly mesh file in the bake settings. »
+- [[vegetation/ed75f5de5874-can-i-import-the-hair-particle-setting-from-blende|Can I Import The Hair Particle Setting From Blender Into Roblox?]] — niv. 2 · conf. faible — « Is there any way I can import the hair particle into studio? »
 - [[vegetation/aef6e9d2f6a8-do-normal-maps-have-the-same-effect-in-roblox|Do normal maps have the same effect in Roblox?]] — niv. 2 · conf. faible — « Of you use very high poly models with small details I recommend you bake them »
 - [[spruce/416e116697cfeae6caad-foliage-using-surfaceappearance-become-highly|Foliage Using SurfaceAppearance Become Highly Transparent at Distance in Roblox Player (Graphics +9) but Renders Correctly in Studio]] — niv. 2 · conf. faible
 - [[vegetation/352b770054bb-help-with-setting-part-rotation-to-bones|Help with setting part rotation to bones!]] — niv. 2 · conf. faible — « local defaultCFrame = rootPart.CFrame:Inverse() * bone.WorldCFrame »
