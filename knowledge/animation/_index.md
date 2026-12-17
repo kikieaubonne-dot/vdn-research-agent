@@ -2,7 +2,7 @@
 
 Classement : statut, puis confiance, puis niveau de la source (1 = doc officielle). Les fiches rejetées sont en bas, gardées pour l'historique.
 
-## Documenté (34)
+## Documenté (35)
 
 - [[animation/c5e3853e32ee-animation-editor|Animation Editor]] — niv. 1 · conf. moyenne — « You can move these joints to [create poses](#create-poses) and then smoothly animate the rig from pose to pose. »
 - [[animation/901178697d43-animation-graph-editor|Animation Graph Editor]] — niv. 1 · conf. moyenne — « - **Animation Graph Editor**: Use this tool to take those clips and organize them into a logic tree to drive sophisticated gameplay behavior… »
@@ -18,6 +18,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/02c1d552f0ed-missing-bones-that-have-weights-when-importing-imp|Missing Bones (that have weights) when Importing - Import 3D's Show Rig Bones]] — niv. 1 · conf. moyenne — « Edit: This is a visual bug with the Show Rig Bones part of Import 3D. »
 - [[animation/918b1424af74-play-character-animations|Play character animations]] — niv. 1 · conf. moyenne — « url: /docs/en-us/tutorials/use-case-tutorials/animation/play-character-animations »
 - [[animation/431b23ac4fb9-rig-a-humanoid-model|Rig a humanoid model]] — niv. 1 · conf. moyenne — « Models made up of multiple meshes require additional steps to rig in a third-party modeling tool such as [Blender](https://www.blender.org) … »
+- [[animation/1072dfa8a441-rigging-and-caging-models-blender|Rigging and caging models (Blender)]] — niv. 1 · conf. moyenne — « You can use a third party modeling tool, such as [Blender](https://www.blender.org) or [Maya](https://www.autodesk.com/products/maya/overvie… »
 - [[animation/53c44795646f-start-learning-with-tutorials|Start learning with tutorials]] — niv. 1 · conf. moyenne — « - Learn how to set global and local lighting properties to enhance [indoor](/docs/en-us/tutorials/use-case-tutorials/lighting/enhance-indoor… »
 - [[animation/e638bf90fc40-exported-an-animation-only-for-it-to-be-a-keyframe|Exported an animation, only for it to be a "KeyframeSequence"]] — niv. 1 · conf. faible — « How would I export my Moon Animator 2 animation into The inbuild roblox’s animation rather than a “KeyframeSequence”. »
 - [[animation/00454565e17a-skinned-mesh-bone-weights-not-matching-blender|Skinned mesh bone weights not matching blender]] — niv. 1 · conf. faible — « The weird behaviour only seems to occur with the bone assigned to the first vertex group: »
@@ -39,7 +40,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/e661209abb7c-issue-with-fbx-animation-import|Issue with FBX Animation Import]] — niv. 2 · conf. faible — « I’m trying to import the following FBX animation into Roblox Studio using the animation editor’s “Import from FBX” feature. »
 - [[animation/4c01cb4a85c6-set-first-person-arms-transparency-back-to-transpa|Set first person arms transparency back to transparent]] — niv. 2 · conf. faible — « bodyPart.LocalTransparencyModifier = bodyPart.Transparency »
 
-## Candidat (80)
+## Candidat (83)
 
 - [[animation/bc5d173890e9-animation-blending-issue|Animation Blending Issue]] — niv. 1 · conf. faible — « You need to change the animation track’s priority via Enum.AnimationPriority »
 - [[animation/49bb7932b65f-animation-events|Animation events]] — niv. 1 · conf. faible — « You can define animation **event markers** across the timeline span and use `Class.AnimationTrack:GetMarkerReachedSignal()|GetMarkerReachedS… »
@@ -84,6 +85,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/3df17c05e6bb-custom-rig-motor6d-part-change-position|Custom Rig Motor6D part change position]] — niv. 2 · conf. faible — « I’m trying to build a custom character rig in order to use a 3d mesh made in blender. »
 - [[animation/1793c3ecde46-do-i-export-the-rig-from-blender-when-animating|Do i export the rig from blender when animating?]] — niv. 2 · conf. faible — « The default animations dont work on my r15 rig, if i animate in blender, do i make a seperate rig in blender and export that to studio aswel… »
 - [[animation/90e57905cb55-fps-tools-using-viewmodels-tutorial-with-working-a|FPS Tools Using ViewModels Tutorial (With Working ADS!)[R6/R15 Compatible]]] — niv. 2 · conf. faible — « Step 2: Coding the ViewModel & Creating Basic Animation »
+- [[animation/8452dd0a0624-free-r15-blender-rig-for-animation|Free R15 Blender Rig for Animation]] — niv. 2 · conf. faible — « Nice job making this rig bro, way easier to use than paint rig »
 - [[animation/5202c19072b5-help-with-animator|Help with Animator]] — niv. 2 · conf. faible — « For that you can use the animation track returned by the load animation like in the code sample and it should work. »
 - [[animation/c8713a79ef8e-how-can-i-change-the-animation-priority-inside-of|How can I change the animation priority inside of Moon Animator?]] — niv. 2 · conf. faible — « How can I change the animation priority inside of Moon Animator? »
 - [[animation/e4e6085d9485-how-can-i-go-about-setting-up-skinned-mesh-viewmod|How can I go about setting up Skinned Mesh Viewmodel]] — niv. 2 · conf. faible — « How can I go about setting up a skinned mesh view model? »
@@ -119,8 +121,10 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/f539071d8938-aravkp-godot-dungeon-crawler-fps-first-person-acti|aravkp/godot-dungeon-crawler-fps — First-person action prototype in Godot 4.7.1: rigged arms viewmodel, wall running, destructible dungeon corridors and an enem]] — niv. 3 · conf. faible — « Only the texture pack's licence (CC0) and the sky panorama's restriction are »
 - [[animation/ee99bfffa417-dillydog580-animate-roblox-characters-ai-driven-ro|dillydog580/animate-roblox-characters — AI-driven Roblox R6/R15 animation skill for Codex and Claude, using authentic Blender rigs, audited keyframing, Roblox e]] — niv. 3 · conf. faible — « AI-driven Roblox R6/R15 animation skill for Codex and Claude, using authentic Blender rigs, audited keyframing, Roblox export, and verified … »
 - [[animation/d2de553bf31b-liyansong0015-dsh-sao-link-start-full-screen-sao-i|liyansong0015/dsh-sao-link-start — Full-screen SAO-inspired startup animation for DeepSeek Harness with adjustable beam, dial, language and character settings. ]] — niv. 3 · conf. faible — « Original high-fidelity rendering by default; optional compatibility mode for low-end GPUs and a tunnel-only intro. »
+- [[animation/2f624ed0d8e0-nendotools-ac-track-tools-a-blender-add-on-designe|nendotools/ac-track-tools — A Blender add-on designed to simplify track configuration and setting management with various UI Panels and tools.]] — niv. 3 · conf. faible
 - [[animation/ca8b5eaca0f1-njanakiev-blender-scripting-introduction-to-blende|njanakiev/blender-scripting — Introduction to blender scripting]] — niv. 3 · conf. faible — « Then the subdivision surface modifier is added to the object to increase the resolution of the mesh and afterwards all the faces of the obje… »
 - [[animation/b7dd232478c4-recp-assetkit-blender-blender-extension-to-import|recp/assetkit-blender — Blender Extension to import/export assets via high performance AssetKit]] — niv. 3 · conf. faible — « Blender Extension to import/export assets via high performance AssetKit »
+- [[animation/809af8c7eecf-walkoncross-blender-bvh-addon-enhanced-zyf-enhance|walkoncross/blender_bvh_addon_enhanced-zyf — Enhanced version of blender's bvh add-on with more settings supported. The bvh's rest pose should have the same han]] — niv. 3 · conf. faible — « - **Translation**: choose to load translation (a.k.a position) for all bones/only root bone/none from the MOTION part of .bvh file »
 
 ## Rejetées / obsolètes (8)
 

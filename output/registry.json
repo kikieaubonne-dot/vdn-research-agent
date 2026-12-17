@@ -1951,6 +1951,30 @@
   "https://devforum.roblox.com/t/1007600": {
    "id": "vdn-ed75f5de5874",
    "path": "knowledge/vegetation/ed75f5de5874-can-i-import-the-hair-particle-setting-from-blende.md"
+  },
+  "https://create.roblox.com/docs/art/accessories/rig-and-cage-existing-models": {
+   "id": "vdn-1072dfa8a441",
+   "path": "knowledge/animation/1072dfa8a441-rigging-and-caging-models-blender.md"
+  },
+  "https://devforum.roblox.com/t/1157516": {
+   "id": "vdn-8452dd0a0624",
+   "path": "knowledge/animation/8452dd0a0624-free-r15-blender-rig-for-animation.md"
+  },
+  "https://github.com/walkoncross/blender_bvh_addon_enhanced-zyf": {
+   "id": "vdn-809af8c7eecf",
+   "path": "knowledge/animation/809af8c7eecf-walkoncross-blender-bvh-addon-enhanced-zyf-enhance.md"
+  },
+  "https://github.com/nendotools/ac-track-tools": {
+   "id": "vdn-2f624ed0d8e0",
+   "path": "knowledge/animation/2f624ed0d8e0-nendotools-ac-track-tools-a-blender-add-on-designe.md"
+  },
+  "https://github.com/techinz/browsers-benchmark": {
+   "id": "vdn-e68846d728e9",
+   "path": "knowledge/gameplay/e68846d728e9-techinz-browsers-benchmark-browser-automation-engi.md"
+  },
+  "https://devforum.roblox.com/t/2742503": {
+   "id": "vdn-11630d9087d5",
+   "path": "knowledge/audio/11630d9087d5-snow-particleemitter.md"
   }
  },
  "fingerprints": {
@@ -4163,6 +4187,27 @@
   "e1de86cdbb90a919": "vdn-90e8c42b1f70",
   "40bc6fd92ea975d7": "vdn-90e8c42b1f70",
   "8ea201cec284938c": "vdn-0f89dc17ea7e",
-  "6e08b618fce1ad4f": "vdn-ffb72f51e549"
+  "6e08b618fce1ad4f": "vdn-ffb72f51e549",
+  "2930397c4e2b1780": "vdn-1072dfa8a441",
+  "273c9ceb201fd4bc": "vdn-1072dfa8a441",
+  "efeea7963a01c8c6": "vdn-1072dfa8a441",
+  "55706053efda02ad": "vdn-1072dfa8a441",
+  "d04f45e21319d9e5": "vdn-1072dfa8a441",
+  "d3e456605b6d5f73": "vdn-1072dfa8a441",
+  "a261c83c816a28d1": "vdn-1072dfa8a441",
+  "81bee1decb32622a": "vdn-1072dfa8a441",
+  "b5758812b23584d2": "vdn-8452dd0a0624",
+  "1bab07553be74a97": "vdn-8452dd0a0624",
+  "dee1749cc0bfc1bf": "vdn-8452dd0a0624",
+  "0339cd8eade4eb63": "vdn-012cf2236db8",
+  "d54a76bb455a68d3": "vdn-809af8c7eecf",
+  "322cbd17323e093e": "vdn-809af8c7eecf",
+  "c417e66b8e3960e1": "vdn-e68846d728e9",
+  "836d63d7c1d6dc32": "vdn-be519ce6a015",
+  "6fb70f856e8dbcfd": "vdn-93a20a42f17a",
+  "3dd5b0f32cf6d3a5": "vdn-55c670d65f28",
+  "c25b7706b9f68968": "vdn-55c670d65f28",
+  "b8276d9ce5df008d": "vdn-d0b4ba2d0da1",
+  "52ca1b70e5deeff9": "vdn-d0b4ba2d0da1"
  }
 }

@@ -9180,11 +9180,32 @@
       "depth": 1,
       "parent": "4e355a35b67cd229",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-094c6617b6c5)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-14T22:43:18+00:00",
-      "updated": "2026-12-14T22:43:18+00:00",
-      "result": null
+      "updated": "2026-12-17T15:06:45+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 6,
+        "created": 4,
+        "rejected": 2,
+        "duplicates": 6,
+        "updated": 0,
+        "notes": [
+          "vdn-1072dfa8a441",
+          "vdn-8452dd0a0624",
+          "vdn-809af8c7eecf",
+          "vdn-2f624ed0d8e0"
+        ],
+        "followups": [
+          "Accessory settings",
+          "Accessory limitations",
+          "Blender rig R15 settings step by step implementation tutorial code"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1797519994.8931317,
+      "finished_ts": 1797520005.501292
     },
     "4beaf1fe6f44a72f": {
       "key": "4beaf1fe6f44a72f",
@@ -9350,11 +9371,28 @@
       "depth": 1,
       "parent": "ba59d43c374560fa",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-23c1ec03dc7c)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-14T22:43:42+00:00",
-      "updated": "2026-12-14T22:43:42+00:00",
-      "result": null
+      "updated": "2026-12-17T15:06:57+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 1,
+        "rejected": 7,
+        "duplicates": 4,
+        "updated": 0,
+        "notes": [
+          "vdn-e68846d728e9"
+        ],
+        "followups": [
+          "stealth detection system settings step by step implementation tutorial code",
+          "stealth detection system settings Roblox Studio implementation compatibility"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1797520005.5113282,
+      "finished_ts": 1797520017.9459705
     },
     "52b2e4340fb49208": {
       "key": "52b2e4340fb49208",
@@ -9469,11 +9507,25 @@
       "depth": 1,
       "parent": "617f4a9ba92674d7",
       "reason": "compatibilite Roblox non etablie",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-15T16:50:05+00:00",
-      "updated": "2026-12-15T16:50:05+00:00",
-      "result": null
+      "updated": "2026-12-17T15:07:11+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 0,
+        "rejected": 8,
+        "duplicates": 4,
+        "updated": 0,
+        "notes": [],
+        "followups": [
+          "skinned mesh rig Roblox Studio implementation compatibility step by step implementation tutorial code"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1797520017.956435,
+      "finished_ts": 1797520031.9208398
     },
     "e9740bd9f4763606": {
       "key": "e9740bd9f4763606",
@@ -9499,11 +9551,28 @@
       "depth": 1,
       "parent": "8165a9226ba5d8ec",
       "reason": "lacune : aucune limite Roblox citee (vdn-0ffae478d5f9)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-15T16:50:16+00:00",
-      "updated": "2026-12-15T16:50:16+00:00",
-      "result": null
+      "updated": "2026-12-17T15:07:26+00:00",
+      "result": {
+        "returned": 8,
+        "fetched": 8,
+        "created": 1,
+        "rejected": 7,
+        "duplicates": 0,
+        "updated": 0,
+        "notes": [
+          "vdn-11630d9087d5"
+        ],
+        "followups": [
+          "ParticleEmitter limitations step by step implementation tutorial code",
+          "ParticleEmitter limitations Roblox Studio implementation compatibility"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1797520031.9312937,
+      "finished_ts": 1797520046.007037
     },
     "69b43ea0359be304": {
       "key": "69b43ea0359be304",
@@ -10044,11 +10113,131 @@
       "created": "2026-12-17T07:20:22+00:00",
       "updated": "2026-12-17T07:20:22+00:00",
       "result": null
+    },
+    "327dc086f1b95606": {
+      "key": "327dc086f1b95606",
+      "topic": "rigging",
+      "query": "Accessory settings",
+      "priority": 6.0,
+      "origin": "relance",
+      "depth": 2,
+      "parent": "c13432271086367c",
+      "reason": "lacune : aucun parametre chiffre dans la source (vdn-1072dfa8a441)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-17T15:06:45+00:00",
+      "updated": "2026-12-17T15:06:45+00:00",
+      "result": null
+    },
+    "4f57da69dfb172b6": {
+      "key": "4f57da69dfb172b6",
+      "topic": "rigging",
+      "query": "Accessory limitations",
+      "priority": 6.0,
+      "origin": "relance",
+      "depth": 2,
+      "parent": "c13432271086367c",
+      "reason": "lacune : aucune limite Roblox citee (vdn-1072dfa8a441)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-17T15:06:45+00:00",
+      "updated": "2026-12-17T15:06:45+00:00",
+      "result": null
+    },
+    "3ecf284dc58d3e85": {
+      "key": "3ecf284dc58d3e85",
+      "topic": "rigging",
+      "query": "Blender rig R15 settings step by step implementation tutorial code",
+      "priority": 6.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "c13432271086367c",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-17T15:06:45+00:00",
+      "updated": "2026-12-17T15:06:45+00:00",
+      "result": null
+    },
+    "dc84b96980d90534": {
+      "key": "dc84b96980d90534",
+      "topic": "immersive_gameplay",
+      "query": "stealth detection system settings step by step implementation tutorial code",
+      "priority": 6.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "ddadaaaa1ecb12bc",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-17T15:06:57+00:00",
+      "updated": "2026-12-17T15:06:57+00:00",
+      "result": null
+    },
+    "ae486a649a94db96": {
+      "key": "ae486a649a94db96",
+      "topic": "immersive_gameplay",
+      "query": "stealth detection system settings Roblox Studio implementation compatibility",
+      "priority": 6.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "ddadaaaa1ecb12bc",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-17T15:06:57+00:00",
+      "updated": "2026-12-17T15:06:57+00:00",
+      "result": null
+    },
+    "76f375fcbfb526c3": {
+      "key": "76f375fcbfb526c3",
+      "topic": "character",
+      "query": "skinned mesh rig Roblox Studio implementation compatibility step by step implementation tutorial code",
+      "priority": 6.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "ad1d9279df914d47",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-17T15:07:11+00:00",
+      "updated": "2026-12-17T15:07:11+00:00",
+      "result": null
+    },
+    "607818c413bf2d2f": {
+      "key": "607818c413bf2d2f",
+      "topic": "traversal",
+      "query": "ParticleEmitter limitations step by step implementation tutorial code",
+      "priority": 6.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "0797fc291d86fad9",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-17T15:07:26+00:00",
+      "updated": "2026-12-17T15:07:26+00:00",
+      "result": null
+    },
+    "c24a32a9b78986c4": {
+      "key": "c24a32a9b78986c4",
+      "topic": "rendering",
+      "query": "ParticleEmitter limitations Roblox Studio implementation compatibility",
+      "priority": 6.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "0797fc291d86fad9",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-17T15:07:26+00:00",
+      "updated": "2026-12-17T15:07:26+00:00",
+      "result": null
     }
   },
   "daily": {
     "date": "2026-12-17",
-    "items": 8,
-    "fetch": 53
+    "items": 12,
+    "fetch": 83
   }
 }

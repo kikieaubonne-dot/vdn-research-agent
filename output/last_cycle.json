@@ -1,65 +1,131 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-17T07:19:44+00:00",
-  "finished": "2026-12-17T07:20:23+00:00",
+  "started": "2026-12-17T15:06:34+00:00",
+  "finished": "2026-12-17T15:07:26+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "Sound RollOff distance tutorial",
-      "topic": "spatial_audio",
+      "query": "Blender rig R15 settings",
+      "topic": "rigging",
       "depth": 1,
       "origin": "relance",
       "status": "done",
-      "created": 0,
-      "rejected": 8,
-      "duplicates": 1,
-      "fetched": 8,
-      "notes": [],
+      "created": 4,
+      "rejected": 2,
+      "duplicates": 6,
+      "fetched": 6,
+      "notes": [
+        {
+          "id": "vdn-1072dfa8a441",
+          "path": "knowledge/animation/1072dfa8a441-rigging-and-caging-models-blender.md",
+          "status": "documente",
+          "topic": "rigging",
+          "query": "Blender rig R15 settings",
+          "url": "https://create.roblox.com/docs/art/accessories/rig-and-cage-existing-models",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee"
+          ]
+        },
+        {
+          "id": "vdn-8452dd0a0624",
+          "path": "knowledge/animation/8452dd0a0624-free-r15-blender-rig-for-animation.md",
+          "status": "candidat",
+          "topic": "rigging",
+          "query": "Blender rig R15 settings",
+          "url": "https://devforum.roblox.com/t/1157516",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee",
+            "aucune etape exploitable"
+          ]
+        },
+        {
+          "id": "vdn-809af8c7eecf",
+          "path": "knowledge/animation/809af8c7eecf-walkoncross-blender-bvh-addon-enhanced-zyf-enhance.md",
+          "status": "candidat",
+          "topic": "rigging",
+          "query": "Blender rig R15 settings",
+          "url": "https://github.com/walkoncross/blender_bvh_addon_enhanced-zyf",
+          "missing": [
+            "aucun parametre chiffre dans la source"
+          ]
+        },
+        {
+          "id": "vdn-2f624ed0d8e0",
+          "path": "knowledge/animation/2f624ed0d8e0-nendotools-ac-track-tools-a-blender-add-on-designe.md",
+          "status": "candidat",
+          "topic": "rigging",
+          "query": "Blender rig R15 settings",
+          "url": "https://github.com/nendotools/ac-track-tools",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee",
+            "aucune etape exploitable"
+          ]
+        }
+      ],
       "followups": [
         {
-          "query": "Sound RollOff distance tutorial Roblox Studio implementation compatibility",
-          "reason": "compatibilite Roblox non etablie",
-          "topic": "spatial_audio"
+          "query": "Accessory settings",
+          "reason": "lacune : aucun parametre chiffre dans la source (vdn-1072dfa8a441)",
+          "topic": "rigging"
+        },
+        {
+          "query": "Accessory limitations",
+          "reason": "lacune : aucune limite Roblox citee (vdn-1072dfa8a441)",
+          "topic": "rigging"
+        },
+        {
+          "query": "Blender rig R15 settings step by step implementation tutorial code",
+          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+          "topic": "rigging"
         }
       ]
     },
     {
-      "query": "Blender rig R15 export step by step implementation tutorial code",
-      "topic": "rigging",
-      "depth": 1,
-      "origin": "relance_lacune",
-      "status": "done",
-      "created": 0,
-      "rejected": 1,
-      "duplicates": 9,
-      "fetched": 1,
-      "notes": [],
-      "followups": []
-    },
-    {
-      "query": "stealth detection system tutorial",
+      "query": "stealth detection system settings",
       "topic": "immersive_gameplay",
       "depth": 1,
       "origin": "relance",
       "status": "done",
-      "created": 0,
-      "rejected": 8,
-      "duplicates": 3,
+      "created": 1,
+      "rejected": 7,
+      "duplicates": 4,
       "fetched": 8,
-      "notes": [],
+      "notes": [
+        {
+          "id": "vdn-e68846d728e9",
+          "path": "knowledge/gameplay/e68846d728e9-techinz-browsers-benchmark-browser-automation-engi.md",
+          "status": "candidat",
+          "topic": "immersive_gameplay",
+          "query": "stealth detection system settings",
+          "url": "https://github.com/techinz/browsers-benchmark",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee",
+            "aucune etape exploitable"
+          ]
+        }
+      ],
       "followups": [
         {
-          "query": "stealth detection system tutorial Roblox Studio implementation compatibility",
+          "query": "stealth detection system settings step by step implementation tutorial code",
+          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+          "topic": "immersive_gameplay"
+        },
+        {
+          "query": "stealth detection system settings Roblox Studio implementation compatibility",
           "reason": "compatibilite Roblox non etablie",
           "topic": "immersive_gameplay"
         }
       ]
     },
     {
-      "query": "Model tutorial",
-      "topic": "traversal",
+      "query": "skinned mesh rig Roblox Studio implementation compatibility",
+      "topic": "character",
       "depth": 1,
-      "origin": "relance",
+      "origin": "relance_lacune",
       "status": "done",
       "created": 0,
       "rejected": 8,
@@ -68,64 +134,75 @@
       "notes": [],
       "followups": [
         {
-          "query": "Model tutorial step by step implementation tutorial code",
+          "query": "skinned mesh rig Roblox Studio implementation compatibility step by step implementation tutorial code",
+          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+          "topic": "character"
+        }
+      ]
+    },
+    {
+      "query": "ParticleEmitter limitations",
+      "topic": "spatial_audio",
+      "depth": 1,
+      "origin": "relance",
+      "status": "done",
+      "created": 1,
+      "rejected": 7,
+      "duplicates": 0,
+      "fetched": 8,
+      "notes": [
+        {
+          "id": "vdn-11630d9087d5",
+          "path": "knowledge/audio/11630d9087d5-snow-particleemitter.md",
+          "status": "candidat",
+          "topic": "spatial_audio",
+          "query": "ParticleEmitter limitations",
+          "url": "https://devforum.roblox.com/t/2742503",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee"
+          ]
+        }
+      ],
+      "followups": [
+        {
+          "query": "ParticleEmitter limitations step by step implementation tutorial code",
           "reason": "sources pertinentes mais sans etapes techniques suffisantes",
           "topic": "traversal"
         },
         {
-          "query": "Model tutorial Roblox Studio implementation compatibility",
+          "query": "ParticleEmitter limitations Roblox Studio implementation compatibility",
           "reason": "compatibilite Roblox non etablie",
-          "topic": "traversal"
+          "topic": "rendering"
         }
       ]
     }
   ],
-  "created": 0,
-  "fetched": 25,
-  "rejected": 25,
-  "followups_added": 4,
+  "created": 6,
+  "fetched": 30,
+  "rejected": 24,
+  "followups_added": 8,
   "seeded": 0,
   "recovered": 0,
   "errors": [],
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 54,
+      "pending": 58,
       "running": 0,
-      "done": 306,
+      "done": 310,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
       "date": "2026-12-17",
-      "items": 8,
-      "fetch": 53
+      "items": 12,
+      "fetch": 83
     },
     "next": [
       {
-        "query": "Blender rig R15 settings",
+        "query": "Model limitations",
         "topic": "rigging",
-        "priority": 6.5,
-        "depth": 1,
-        "origin": "relance"
-      },
-      {
-        "query": "stealth detection system settings",
-        "topic": "immersive_gameplay",
-        "priority": 6.5,
-        "depth": 1,
-        "origin": "relance"
-      },
-      {
-        "query": "skinned mesh rig Roblox Studio implementation compatibility",
-        "topic": "character",
-        "priority": 6.5,
-        "depth": 1,
-        "origin": "relance_lacune"
-      },
-      {
-        "query": "ParticleEmitter limitations",
-        "topic": "spatial_audio",
         "priority": 6.5,
         "depth": 1,
         "origin": "relance"
@@ -136,6 +213,27 @@
         "priority": 6.5,
         "depth": 1,
         "origin": "relance"
+      },
+      {
+        "query": "spatial audio emitter step by step implementation tutorial code",
+        "topic": "spatial_audio",
+        "priority": 6.5,
+        "depth": 1,
+        "origin": "relance_lacune"
+      },
+      {
+        "query": "rock scatter performance tutorial",
+        "topic": "rocks",
+        "priority": 6.5,
+        "depth": 1,
+        "origin": "relance"
+      },
+      {
+        "query": "door interaction physics step by step implementation tutorial code",
+        "topic": "immersive_gameplay",
+        "priority": 6.5,
+        "depth": 1,
+        "origin": "relance_lacune"
       }
     ]
   }

@@ -1,62 +1,61 @@
 {
-  "started_utc": "2026-12-17T07:20:10+00:00",
+  "started_utc": "2026-12-17T15:07:11+00:00",
   "version": "5.0",
   "queries": 1,
   "trials": 3,
-  "returned": 12,
+  "returned": 8,
   "fetched": 8,
-  "accepted": 0,
-  "created": 0,
+  "accepted": 1,
+  "created": 1,
   "updated": 0,
-  "duplicates": 4,
-  "rejected": 8,
+  "duplicates": 0,
+  "rejected": 7,
   "errors": [],
   "rejection_reasons": {
-    "hors sujet": 4,
-    "pas assez de contenu technique": 7,
+    "pas assez de contenu technique": 5,
     "aucun lien avec Roblox ou la chaîne Blender": 4
   },
   "trials_detail": [
     {
       "provider": "roblox_docs",
-      "topic": "traversal",
+      "topic": "spatial_audio",
       "origin": "relance",
-      "strategy": "facet",
-      "query": "Model tutorial limit",
-      "returned": 4,
+      "strategy": "synonyms",
+      "query": "ParticleEmitter",
+      "returned": 0,
       "accepted": 0,
       "new": 0,
       "updated": 0,
-      "duplicates": 2,
-      "offtopic": 2,
+      "duplicates": 0,
+      "offtopic": 0,
       "error": null,
       "technical_mean": 0.0,
-      "duration_s": 2.07,
+      "duration_s": 0.01,
       "reward": 0.0
     },
     {
       "provider": "devforum",
-      "topic": "traversal",
+      "topic": "spatial_audio",
       "origin": "relance",
-      "strategy": "facet",
-      "query": "Model tutorial limit",
+      "strategy": "terms",
+      "query": "ParticleEmitter",
       "returned": 4,
-      "accepted": 0,
-      "new": 0,
+      "accepted": 1,
+      "new": 1,
       "updated": 0,
-      "duplicates": 2,
-      "offtopic": 2,
+      "duplicates": 0,
+      "offtopic": 3,
       "error": null,
-      "technical_mean": 0.0,
-      "duration_s": 2.87,
-      "reward": 0.0
+      "technical_mean": 0.07,
+      "duration_s": 5.39,
+      "reward": 0.028
     },
     {
       "provider": "github",
-      "topic": "traversal",
+      "topic": "spatial_audio",
       "origin": "relance",
-      "strategy": "facet",
-      "query": "Model tutorial limit",
+      "strategy": "synonyms",
+      "query": "ParticleEmitter",
       "returned": 4,
       "accepted": 0,
       "new": 0,
@@ -64,90 +63,85 @@
       "duplicates": 0,
       "offtopic": 4,
       "error": null,
-      "technical_mean": 0.04,
-      "duration_s": 7.21,
+      "technical_mean": 0.18,
+      "duration_s": 8.66,
       "reward": 0.0
     }
   ],
-  "created_notes": [],
+  "created_notes": [
+    {
+      "id": "vdn-11630d9087d5",
+      "path": "knowledge/audio/11630d9087d5-snow-particleemitter.md",
+      "status": "candidat",
+      "topic": "spatial_audio",
+      "query": "ParticleEmitter limitations",
+      "url": "https://devforum.roblox.com/t/2742503"
+    }
+  ],
   "rejected_candidates": [
     {
-      "topical": 0.0,
+      "topical": 0.5,
       "technical": 0.0,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.0 < 0.5)",
-        "pas assez de contenu technique (0.0)"
-      ]
-    },
-    {
-      "topical": 0.0,
-      "technical": 0.0,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.0 < 0.5)",
-        "pas assez de contenu technique (0.0)"
-      ]
-    },
-    {
-      "topical": 0.25,
-      "technical": 0.0,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.25 < 0.5)",
-        "pas assez de contenu technique (0.0)"
-      ]
-    },
-    {
-      "topical": 0.25,
-      "technical": 0.0,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.25 < 0.5)",
         "pas assez de contenu technique (0.0)"
       ]
     },
     {
       "topical": 0.5,
-      "technical": 0.0,
-      "roblox": false,
+      "technical": 0.04,
+      "roblox": true,
       "noise": [],
       "reasons": [
-        "aucun lien avec Roblox ou la chaîne Blender",
-        "pas assez de contenu technique (0.0)"
+        "pas assez de contenu technique (0.04)"
       ]
     },
     {
       "topical": 0.5,
       "technical": 0.0,
-      "roblox": false,
+      "roblox": true,
       "noise": [],
       "reasons": [
-        "aucun lien avec Roblox ou la chaîne Blender",
         "pas assez de contenu technique (0.0)"
       ]
     },
     {
       "topical": 0.5,
-      "technical": 0.0,
-      "roblox": false,
-      "noise": [],
-      "reasons": [
-        "aucun lien avec Roblox ou la chaîne Blender",
-        "pas assez de contenu technique (0.0)"
-      ]
-    },
-    {
-      "topical": 0.5,
-      "technical": 0.16,
+      "technical": 0.32,
       "roblox": false,
       "noise": [],
       "reasons": [
         "aucun lien avec Roblox ou la chaîne Blender"
+      ]
+    },
+    {
+      "topical": 0.5,
+      "technical": 0.36,
+      "roblox": false,
+      "noise": [],
+      "reasons": [
+        "aucun lien avec Roblox ou la chaîne Blender"
+      ]
+    },
+    {
+      "topical": 0.5,
+      "technical": 0.04,
+      "roblox": false,
+      "noise": [],
+      "reasons": [
+        "aucun lien avec Roblox ou la chaîne Blender",
+        "pas assez de contenu technique (0.04)"
+      ]
+    },
+    {
+      "topical": 0.5,
+      "technical": 0.0,
+      "roblox": false,
+      "noise": [],
+      "reasons": [
+        "aucun lien avec Roblox ou la chaîne Blender",
+        "pas assez de contenu technique (0.0)"
       ]
     }
   ],
@@ -156,5 +150,5 @@
     "devforum",
     "github"
   ],
-  "finished_utc": "2026-12-17T07:20:22+00:00"
+  "finished_utc": "2026-12-17T15:07:26+00:00"
 }

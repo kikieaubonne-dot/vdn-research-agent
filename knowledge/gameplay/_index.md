@@ -9,7 +9,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[gameplay/65401376af00-create-your-first-game|Create your first game]] — niv. 1 · conf. faible — « Change the third projectile's material to have the right amount of mass to travel to your third platform's targets. »
 - [[gameplay/daf5e0c5b2c2-how-to-make-your-smooth-terrain-landscapes-more-im|How to make your smooth terrain landscapes more immersive]] — niv. 2 · conf. faible — « I’ll be running over only the smooth terrain process today as well as meshes which will follow the smooth terrain segment, enjoy! »
 
-## Candidat (25)
+## Candidat (26)
 
 - [[gameplay/76a9d2233147-animation-smoothing|Animation smoothing]] — niv. 1 · conf. faible — « animTable[name][idx].anim = Instance.new("Animation") »
 - [[gameplay/b920fa630ca6-any-way-to-stop-physics-interaction-between-object|Any way to stop physics interaction between objects except gravity and collision?]] — niv. 1 · conf. faible — « Clean this part from all children and set Collision Group to Default. »
@@ -36,4 +36,5 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[gameplay/8bf656dd2188-aiagentstarter-zombie-hunter-first-person-3d-zombi|aiagentstarter/zombie-hunter — First-person 3D zombie night street — slash by waving at the camera. Three.js, hand tracking, no build step.]] — niv. 3 · conf. faible — « crawler use a **crawl** animation; check **In Place** if shown). »
 - [[gameplay/429ee16a736d-mbushuev-fighting-force-recharged-compatibility-an|mbushuev/fighting-force-recharged — Compatibility and gameplay patch for Fighting Force (1997) on Windows 10/11: widescreen, 60 FPS rendering, modern controls, ]] — niv. 3 · conf. faible — « Compatibility and gameplay patch for Fighting Force (1997) on Windows 10/11: widescreen, 60 FPS rendering, modern controls, free and first-p… »
 - [[gameplay/20871b10ce2c-naufalalamsyah453-savagewindrecomp-tbench-personal|naufalalamsyah453/SavageWindRecomp-Tbench — Personal fork of Savage Wind Recomp with mouse input fixes (side buttons + camera lag).]] — niv. 3 · conf. faible — « Savage Wind Configuration can import that save: open **Settings > Saves** and choose »
+- [[gameplay/e68846d728e9-techinz-browsers-benchmark-browser-automation-engi|techinz/browsers-benchmark — Browser automation engine benchmark - Test bypass rates, performance & stealth against Cloudflare, DataDome, reCAPTCHA, Kasada, Imp]] — niv. 3 · conf. faible — « from utils.targets.detection.page import BOT, HUMAN, SUSPICIOUS, detection, wait_for »
 
