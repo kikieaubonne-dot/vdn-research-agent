@@ -615,9 +615,13 @@
     "Blender rig R15 settings": 1,
     "stealth detection system settings": 1,
     "skinned mesh rig Roblox Studio implementation compatibility": 1,
-    "ParticleEmitter limitations": 1
+    "ParticleEmitter limitations": 1,
+    "Model limitations": 1,
+    "ParticleEmitter Transparency": 1,
+    "spatial audio emitter step by step implementation tutorial code": 1,
+    "rock scatter performance tutorial": 1
   },
-  "runs": 319,
+  "runs": 323,
   "errors": [],
   "rotation": 4
 }

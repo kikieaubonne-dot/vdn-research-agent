@@ -9447,11 +9447,28 @@
       "depth": 1,
       "parent": "617f4a9ba92674d7",
       "reason": "lacune : aucune limite Roblox citee (vdn-11f17ca2f511)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-15T16:50:05+00:00",
-      "updated": "2026-12-15T16:50:05+00:00",
-      "result": null
+      "updated": "2026-12-17T19:45:19+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 2,
+        "rejected": 6,
+        "duplicates": 2,
+        "updated": 0,
+        "notes": [
+          "vdn-45a476a3e637",
+          "vdn-fada23152c09"
+        ],
+        "followups": [
+          "Model limitations Roblox Studio implementation compatibility"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1797536707.8970134,
+      "finished_ts": 1797536719.8828993
     },
     "343d4d69ee34b312": {
       "key": "343d4d69ee34b312",
@@ -9583,11 +9600,26 @@
       "depth": 1,
       "parent": "8165a9226ba5d8ec",
       "reason": "API citee par la source : ParticleEmitter.Transparency (vdn-0ffae478d5f9)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-15T16:50:16+00:00",
-      "updated": "2026-12-15T16:50:16+00:00",
-      "result": null
+      "updated": "2026-12-17T19:45:24+00:00",
+      "result": {
+        "returned": 5,
+        "fetched": 3,
+        "created": 2,
+        "rejected": 1,
+        "duplicates": 2,
+        "updated": 0,
+        "notes": [
+          "vdn-938f47aac7d6",
+          "vdn-befa61a86720"
+        ],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1797536719.8946736,
+      "finished_ts": 1797536724.546776
     },
     "a95bacad6110a306": {
       "key": "a95bacad6110a306",
@@ -9598,11 +9630,29 @@
       "depth": 1,
       "parent": "8165a9226ba5d8ec",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-15T16:50:16+00:00",
-      "updated": "2026-12-15T16:50:16+00:00",
-      "result": null
+      "updated": "2026-12-17T19:45:36+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 1,
+        "rejected": 7,
+        "duplicates": 1,
+        "updated": 0,
+        "notes": [
+          "vdn-193bea9e09f9"
+        ],
+        "followups": [
+          "ParticleEmitter2D settings",
+          "ParticleEmitter2D limitations",
+          "ParticleEmitter2D tutorial"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1797536724.5586998,
+      "finished_ts": 1797536736.0474603
     },
     "40f5d7fb4df1c9d3": {
       "key": "40f5d7fb4df1c9d3",
@@ -9628,11 +9678,25 @@
       "depth": 1,
       "parent": "b45fcc7ff474e91f",
       "reason": "lacune : aucune etape exploitable (vdn-45ea0203e278)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-15T16:50:29+00:00",
-      "updated": "2026-12-15T16:50:29+00:00",
-      "result": null
+      "updated": "2026-12-17T19:45:50+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 0,
+        "rejected": 8,
+        "duplicates": 4,
+        "updated": 0,
+        "notes": [],
+        "followups": [
+          "rock scatter performance tutorial Roblox Studio implementation compatibility"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1797536736.0593746,
+      "finished_ts": 1797536750.6561747
     },
     "b8502e1d6d727f6c": {
       "key": "b8502e1d6d727f6c",
@@ -10233,11 +10297,86 @@
       "created": "2026-12-17T15:07:26+00:00",
       "updated": "2026-12-17T15:07:26+00:00",
       "result": null
+    },
+    "1950ac20a4e6abc4": {
+      "key": "1950ac20a4e6abc4",
+      "topic": "rendering",
+      "query": "Model limitations Roblox Studio implementation compatibility",
+      "priority": 6.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "1d06a0d76f000e6e",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-17T19:45:19+00:00",
+      "updated": "2026-12-17T19:45:19+00:00",
+      "result": null
+    },
+    "1bc8b42f5cae7a65": {
+      "key": "1bc8b42f5cae7a65",
+      "topic": "spatial_audio",
+      "query": "ParticleEmitter2D settings",
+      "priority": 6.0,
+      "origin": "relance",
+      "depth": 2,
+      "parent": "a95bacad6110a306",
+      "reason": "lacune : aucun parametre chiffre dans la source (vdn-193bea9e09f9)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-17T19:45:36+00:00",
+      "updated": "2026-12-17T19:45:36+00:00",
+      "result": null
+    },
+    "975e02f28e9d0ec0": {
+      "key": "975e02f28e9d0ec0",
+      "topic": "spatial_audio",
+      "query": "ParticleEmitter2D limitations",
+      "priority": 6.0,
+      "origin": "relance",
+      "depth": 2,
+      "parent": "a95bacad6110a306",
+      "reason": "lacune : aucune limite Roblox citee (vdn-193bea9e09f9)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-17T19:45:36+00:00",
+      "updated": "2026-12-17T19:45:36+00:00",
+      "result": null
+    },
+    "8bae59e25c2b7b1c": {
+      "key": "8bae59e25c2b7b1c",
+      "topic": "traversal",
+      "query": "ParticleEmitter2D tutorial",
+      "priority": 6.0,
+      "origin": "relance",
+      "depth": 2,
+      "parent": "a95bacad6110a306",
+      "reason": "lacune : aucune etape exploitable (vdn-193bea9e09f9)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-17T19:45:36+00:00",
+      "updated": "2026-12-17T19:45:36+00:00",
+      "result": null
+    },
+    "75883b073979e17d": {
+      "key": "75883b073979e17d",
+      "topic": "rocks",
+      "query": "rock scatter performance tutorial Roblox Studio implementation compatibility",
+      "priority": 6.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "19309e62e2ded411",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-17T19:45:50+00:00",
+      "updated": "2026-12-17T19:45:50+00:00",
+      "result": null
     }
   },
   "daily": {
     "date": "2026-12-17",
-    "items": 12,
-    "fetch": 83
+    "items": 16,
+    "fetch": 110
   }
 }

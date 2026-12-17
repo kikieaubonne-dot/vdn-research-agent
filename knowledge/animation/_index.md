@@ -40,7 +40,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/e661209abb7c-issue-with-fbx-animation-import|Issue with FBX Animation Import]] — niv. 2 · conf. faible — « I’m trying to import the following FBX animation into Roblox Studio using the animation editor’s “Import from FBX” feature. »
 - [[animation/4c01cb4a85c6-set-first-person-arms-transparency-back-to-transpa|Set first person arms transparency back to transparent]] — niv. 2 · conf. faible — « bodyPart.LocalTransparencyModifier = bodyPart.Transparency »
 
-## Candidat (83)
+## Candidat (85)
 
 - [[animation/bc5d173890e9-animation-blending-issue|Animation Blending Issue]] — niv. 1 · conf. faible — « You need to change the animation track’s priority via Enum.AnimationPriority »
 - [[animation/49bb7932b65f-animation-events|Animation events]] — niv. 1 · conf. faible — « You can define animation **event markers** across the timeline span and use `Class.AnimationTrack:GetMarkerReachedSignal()|GetMarkerReachedS… »
@@ -68,6 +68,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/37a4e3563a2a-updating-default-animations-after-changing-animati|Updating default animations after changing AnimationIds within the Animate Script]] — niv. 1 · conf. faible — « Basically, my goal is to be able to, from without the Animate script, update the animationid’s of the relevant Animation instances (idle, wa… »
 - [[animation/0d00c8d38dfc-use-animations|Use animations]] — niv. 1 · conf. faible — « Once you have [created an animation](/docs/en-us/animation/editor.md), you need to use scripts to include them in your game. »
 - [[animation/0b316a523626-work-with-the-animation-editor|Work with the Animation Editor]] — niv. 1 · conf. faible — « description: "Explains how to work with the Animation Editor to create a custom animation." »
+- [[animation/45a476a3e637-3d-model-number-of-triangles-exceeds-the-limit|3d model - number of triangles exceeds the limit]] — niv. 2 · conf. faible — « I am trying to import a custom avatar and the following message appears: »
 - [[animation/d4b50b016657-a-animation-event-and-face-editor-tutorial|A Animation Event and Face editor Tutorial]] — niv. 2 · conf. faible — « If you have a model with a live head, you can import the model into Studio, equip face accessories, and create and save animations. »
 - [[animation/cce01531011d-animating-fps-viewmodel-arms|Animating fps viewmodel arms]] — niv. 2 · conf. faible — « I always make every element of my viewmodels anchored and only move the model by :SetPrimaryPartCFrame() and animation utilizing AnimationCo… »
 - [[animation/c8a62e72f6e2-animation-editor-bugs|Animation Editor Bugs]] — niv. 2 · conf. faible — « Reproducing: Create an animation with a keyframe at the start and a different set of rotations/positions at the end. »
@@ -97,6 +98,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/6e258226bbf7-import-from-roblox-in-animation-editor-clears-clip|Import from Roblox in Animation Editor clears Clipboard]] — niv. 2 · conf. faible — « Copy an animation id to your clipboard (or anything really), insert a rig, open the Animation Editor and import an animation from Roblox. »
 - [[animation/8d7fe56a4e24-import-option-for-marketplace-animations-in-animat|Import option for Marketplace animations in Animation Editor]] — niv. 2 · conf. faible — « Please add a quick asset “Import” feature under the “Export” button. »
 - [[animation/6099c3899f79-model-animation-tutorial-blender-and-studio|Model Animation Tutorial ( Blender and Studio )]] — niv. 2 · conf. faible — « Joints are the bones, basically what you will use to animate your characters. »
+- [[animation/fada23152c09-place-model-distance-limit-part-touch|Place model distance limit / part touch?]] — niv. 2 · conf. faible — « clonedBrick.Close.Cooler.Transparency = .5 »
 - [[animation/56c111b389f7-problem-with-animation-for-right-hand-only|Problem with animation for right hand only]] — niv. 2 · conf. faible — « When I create my Idle animation for my Pistol, this issue is occurring: »
 - [[animation/1fc288358238-r15-blender-rig-needed|R15 Blender Rig Needed!]] — niv. 2 · conf. faible — « So i made this free rig for everyone to use – If you notice anything wrong with the rig, feel free to inform me about them. »
 - [[animation/2cd968b8062d-running-render-step-with-animations|Running render step with animations]] — niv. 2 · conf. faible — « My issue is that the npc animation is jittery because the heartbeat causes the animation to start again before it finishes, so I’m wondering… »

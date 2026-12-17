@@ -6,8 +6,9 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 
 - [[audio/0ffae478d5f9-particle-emitters|Particle emitters]] — niv. 1 · conf. moyenne — « The `Class.ParticleEmitter.Texture|Texture` property renders the image that each particle displays. »
 
-## Candidat (4)
+## Candidat (5)
 
+- [[audio/193bea9e09f9-2d-particle-emitters|2D particle emitters]] — niv. 1 · conf. faible — « The `Class.ParticleEmitter2D.Color|Color` property tints each particle's texture to either a specific hue, or to a gradient `Datatype.ColorS… »
 - [[audio/11630d9087d5-snow-particleemitter|Snow ParticleEmitter]] — niv. 1 · conf. faible — « I am using the ParticleEmitter because I want to use a texture for the snow. »
 - [[audio/51e13ab450ad-sound-objects|Sound objects]] — niv. 1 · conf. faible — « emitter.Texture = "rbxassetid://1266170131" »
 - [[audio/2781b6aeb5da-gaps-in-step-shadows-caused-by-objects-above-steps|Gaps in step shadows caused by objects above steps]] — niv. 2 · conf. faible — « I would expect the steps to not have gaps in their shadows caused by objects above. »

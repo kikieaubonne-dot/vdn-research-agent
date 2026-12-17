@@ -1975,6 +1975,26 @@
   "https://devforum.roblox.com/t/2742503": {
    "id": "vdn-11630d9087d5",
    "path": "knowledge/audio/11630d9087d5-snow-particleemitter.md"
+  },
+  "https://devforum.roblox.com/t/1004393": {
+   "id": "vdn-45a476a3e637",
+   "path": "knowledge/animation/45a476a3e637-3d-model-number-of-triangles-exceeds-the-limit.md"
+  },
+  "https://devforum.roblox.com/t/3130163": {
+   "id": "vdn-fada23152c09",
+   "path": "knowledge/animation/fada23152c09-place-model-distance-limit-part-touch.md"
+  },
+  "https://devforum.roblox.com/t/850539": {
+   "id": "vdn-938f47aac7d6",
+   "path": "knowledge/vegetation/938f47aac7d6-particleemitter-isn-t-changing-transparency.md"
+  },
+  "https://devforum.roblox.com/t/2651140": {
+   "id": "vdn-befa61a86720",
+   "path": "knowledge/vegetation/befa61a86720-how-to-tween-transparency-of-multiple-particleemit.md"
+  },
+  "https://create.roblox.com/docs/ui/2D-particle-emitters": {
+   "id": "vdn-193bea9e09f9",
+   "path": "knowledge/audio/193bea9e09f9-2d-particle-emitters.md"
   }
  },
  "fingerprints": {
@@ -4208,6 +4228,32 @@
   "3dd5b0f32cf6d3a5": "vdn-55c670d65f28",
   "c25b7706b9f68968": "vdn-55c670d65f28",
   "b8276d9ce5df008d": "vdn-d0b4ba2d0da1",
-  "52ca1b70e5deeff9": "vdn-d0b4ba2d0da1"
+  "52ca1b70e5deeff9": "vdn-d0b4ba2d0da1",
+  "9e6ac2198d25e72b": "vdn-45a476a3e637",
+  "0ddc3be08dfaf7fe": "vdn-45a476a3e637",
+  "e1e32c572041a5d8": "vdn-fada23152c09",
+  "db9534d4dee7377b": "vdn-fada23152c09",
+  "5dd2e257a5eaa33a": "vdn-fada23152c09",
+  "1452d7142330e53b": "vdn-fada23152c09",
+  "b61dca3d0e6fbbf4": "vdn-8b724640c0ea",
+  "3a5c0c4690699ba6": "vdn-8b724640c0ea",
+  "337420bf68002cd7": "vdn-78a9668a100b",
+  "ba1595bcae67e5ea": "vdn-78a9668a100b",
+  "c225cc0d4d420c82": "vdn-938f47aac7d6",
+  "a9e20bd3e7430a04": "vdn-938f47aac7d6",
+  "d3d18fdd44c75683": "vdn-befa61a86720",
+  "79bb711fc7a1cac7": "vdn-befa61a86720",
+  "2e620aee45152177": "vdn-befa61a86720",
+  "066b21fd751f8310": "vdn-befa61a86720",
+  "b0e61ded93206542": "vdn-befa61a86720",
+  "c14794810f470254": "vdn-380351a8bb4b",
+  "ec386114e04e1988": "vdn-193bea9e09f9",
+  "ba51e5a35a908e50": "vdn-193bea9e09f9",
+  "bad1bc738111df93": "vdn-20d74a41ff0e",
+  "61c47f2f2d8dd91b": "vdn-20d74a41ff0e",
+  "85fa892b97e23553": "vdn-20d74a41ff0e",
+  "909178ebe803221d": "vdn-20d74a41ff0e",
+  "252ba0f552c426f0": "vdn-e36429064df7",
+  "54bfe2dd26ecf516": "vdn-e36429064df7"
  }
 }

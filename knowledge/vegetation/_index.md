@@ -2,16 +2,18 @@
 
 Classement : statut, puis confiance, puis niveau de la source (1 = doc officielle). Les fiches rejetées sont en bas, gardées pour l'historique.
 
-## Documenté (11)
+## Documenté (13)
 
 - [[vegetation/3a744e9c3550-class-bone|Class: Bone]] — niv. 1 · conf. moyenne — « [Bone](/docs/reference/engine/classes/Bone.md) objects can change the behavior of affected parts during posing »
 - [[vegetation/5bbf6043ed9c-class-surfaceappearance|Class: SurfaceAppearance]] — niv. 1 · conf. moyenne — « set of **Physically‑Based Rendering** (PBR) texture images, or maps, on a »
+- [[vegetation/befa61a86720-how-to-tween-transparency-of-multiple-particleemit|How to tween transparency of multiple ParticleEmitters? (Using for loop)]] — niv. 1 · conf. moyenne — « I found only how to tween transparency of one ParticleEmitter on the Developer Hub (using NumberValue), but what if I want multiple effects … »
 - [[vegetation/17ce482dd88d-skin-a-simple-mesh|Skin a simple mesh]] — niv. 1 · conf. moyenne — « You can create a skinned mesh using a third party modeling tool such as [Blender](https://www.blender.org) or [Maya](https://www.autodesk.co… »
 - [[vegetation/367f971eb87d-blender-tutorial-how-to-make-stylized-cartoonish-r|Blender Tutorial! How To Make Stylized Cartoonish Rocks For Your Game!]] — niv. 2 · conf. faible — « Make sure add the high poly mesh file in the bake settings. »
 - [[vegetation/ed75f5de5874-can-i-import-the-hair-particle-setting-from-blende|Can I Import The Hair Particle Setting From Blender Into Roblox?]] — niv. 2 · conf. faible — « Is there any way I can import the hair particle into studio? »
 - [[vegetation/aef6e9d2f6a8-do-normal-maps-have-the-same-effect-in-roblox|Do normal maps have the same effect in Roblox?]] — niv. 2 · conf. faible — « Of you use very high poly models with small details I recommend you bake them »
 - [[spruce/416e116697cfeae6caad-foliage-using-surfaceappearance-become-highly|Foliage Using SurfaceAppearance Become Highly Transparent at Distance in Roblox Player (Graphics +9) but Renders Correctly in Studio]] — niv. 2 · conf. faible
 - [[vegetation/352b770054bb-help-with-setting-part-rotation-to-bones|Help with setting part rotation to bones!]] — niv. 2 · conf. faible — « local defaultCFrame = rootPart.CFrame:Inverse() * bone.WorldCFrame »
+- [[vegetation/938f47aac7d6-particleemitter-isn-t-changing-transparency|ParticleEmitter isn't changing transparency]] — niv. 2 · conf. faible — « script.Parent.Particle1.ParticleEmitter.Transparency = script.Parent.Particle1.ParticleEmitter.Transparency + 0.01 »
 - [[vegetation/e59d4172fbca-surface-appearance-normal-maps-aren-t-showing-up|Surface Appearance Normal Maps aren't showing up]] — niv. 2 · conf. faible — « Hello, i’m DevMaximun, i’m making a game which is about space travelling , i made rigs for the game, the rigs use Surface Appearance for the… »
 - [[spruce/c20177c2856493a2bece-surfaceappearance-alphamode-transparency-rend|SurfaceAppearance AlphaMode.Transparency renders in bands on opaque MeshParts]] — niv. 2 · conf. faible
 - [[spruce/7de7a1a415ccdf51b0fe-texture-atlases-creating-foliage-texture-and-|Texture Atlases - Creating Foliage Texture and Meshes]] — niv. 2 · conf. faible
