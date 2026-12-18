@@ -1,40 +1,112 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-18T05:25:59+00:00",
-  "finished": "2026-12-18T05:26:53+00:00",
+  "started": "2026-12-18T12:49:16+00:00",
+  "finished": "2026-12-18T12:50:09+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "skinned mesh rig step by step implementation tutorial code",
-      "topic": "rigging",
-      "depth": 1,
-      "origin": "relance_lacune",
-      "status": "done",
-      "created": 0,
-      "rejected": 7,
-      "duplicates": 5,
-      "fetched": 7,
-      "notes": [],
-      "followups": []
-    },
-    {
-      "query": "rock scatter performance step by step implementation tutorial code",
+      "query": "rock scatter performance Roblox Studio implementation compatibility",
       "topic": "rocks",
       "depth": 1,
       "origin": "relance_lacune",
       "status": "done",
       "created": 1,
       "rejected": 7,
-      "duplicates": 3,
+      "duplicates": 4,
       "fetched": 8,
       "notes": [
         {
-          "id": "vdn-386d40c33a33",
-          "path": "knowledge/vegetation/386d40c33a33-creating-an-ultra-high-performance-open-source-map.md",
+          "id": "vdn-1b4fc8c21409",
+          "path": "knowledge/vegetation/1b4fc8c21409-elytras-drg-bitfixes-deep-rock-galactic-byte-patch.md",
           "status": "candidat",
           "topic": "rocks",
-          "query": "rock scatter performance step by step implementation tutorial code",
-          "url": "https://devforum.roblox.com/t/1998623",
+          "query": "rock scatter performance Roblox Studio implementation compatibility",
+          "url": "https://github.com/elytras/drg-bitfixes",
+          "missing": [
+            "aucun parametre chiffre dans la source"
+          ]
+        }
+      ],
+      "followups": []
+    },
+    {
+      "query": "door interaction physics tutorial",
+      "topic": "immersive_gameplay",
+      "depth": 1,
+      "origin": "relance",
+      "status": "done",
+      "created": 2,
+      "rejected": 6,
+      "duplicates": 1,
+      "fetched": 8,
+      "notes": [
+        {
+          "id": "vdn-e2d03476cc6c",
+          "path": "knowledge/gameplay/e2d03476cc6c-create-moving-objects.md",
+          "status": "candidat",
+          "topic": "immersive_gameplay",
+          "query": "door interaction physics tutorial",
+          "url": "https://create.roblox.com/docs/tutorials/use-case-tutorials/physics/create-moving-objects",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee"
+          ]
+        },
+        {
+          "id": "vdn-e68b1c92a9dc",
+          "path": "knowledge/gameplay/e68b1c92a9dc-create-spinning-objects.md",
+          "status": "candidat",
+          "topic": "immersive_gameplay",
+          "query": "door interaction physics tutorial",
+          "url": "https://create.roblox.com/docs/tutorials/use-case-tutorials/physics/create-spinning-objects",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee",
+            "aucune etape exploitable"
+          ]
+        }
+      ],
+      "followups": [
+        {
+          "query": "AngularVelocity settings",
+          "reason": "lacune : aucun parametre chiffre dans la source (vdn-e68b1c92a9dc)",
+          "topic": "immersive_gameplay"
+        },
+        {
+          "query": "AngularVelocity limitations",
+          "reason": "lacune : aucune limite Roblox citee (vdn-e68b1c92a9dc)",
+          "topic": "immersive_gameplay"
+        },
+        {
+          "query": "AngularVelocity tutorial",
+          "reason": "lacune : aucune etape exploitable (vdn-e68b1c92a9dc)",
+          "topic": "traversal"
+        },
+        {
+          "query": "door interaction physics tutorial Roblox Studio implementation compatibility",
+          "reason": "compatibilite Roblox non etablie",
+          "topic": "immersive_gameplay"
+        }
+      ]
+    },
+    {
+      "query": "bones weight painting step by step implementation tutorial code",
+      "topic": "rigging",
+      "depth": 1,
+      "origin": "relance_lacune",
+      "status": "done",
+      "created": 1,
+      "rejected": 7,
+      "duplicates": 4,
+      "fetched": 8,
+      "notes": [
+        {
+          "id": "vdn-6d11c5aafaa1",
+          "path": "knowledge/animation/6d11c5aafaa1-darko-mesaros-workshop-serverless-with-cdk-welcome.md",
+          "status": "candidat",
+          "topic": "rigging",
+          "query": "bones weight painting step by step implementation tutorial code",
+          "url": "https://github.com/darko-mesaros/workshop-serverless-with-cdk",
           "missing": [
             "aucun parametre chiffre dans la source",
             "aucune limite Roblox citee"
@@ -43,142 +115,75 @@
       ],
       "followups": [
         {
-          "query": "rock scatter performance step by step implementation tutorial code Roblox Studio implementation compatibility",
+          "query": "bones weight painting step by step implementation tutorial code Roblox Studio implementation compatibility",
           "reason": "compatibilite Roblox non etablie",
-          "topic": "rocks"
+          "topic": "rigging"
         }
       ]
     },
     {
-      "query": "door interaction physics settings",
-      "topic": "immersive_gameplay",
+      "query": "reverb SoundService ambient tutorial",
+      "topic": "spatial_audio",
       "depth": 1,
       "origin": "relance",
       "status": "done",
-      "created": 1,
-      "rejected": 7,
-      "duplicates": 2,
-      "fetched": 8,
-      "notes": [
-        {
-          "id": "vdn-3a7ea2807987",
-          "path": "knowledge/gameplay/3a7ea2807987-why-is-this-script-only-setting-some-doors-transpa.md",
-          "status": "documente",
-          "topic": "immersive_gameplay",
-          "query": "door interaction physics settings",
-          "url": "https://devforum.roblox.com/t/1354128",
-          "missing": [
-            "aucun parametre chiffre dans la source"
-          ]
-        }
-      ],
-      "followups": [
-        {
-          "query": "door interaction physics settings step by step implementation tutorial code",
-          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-          "topic": "immersive_gameplay"
-        },
-        {
-          "query": "door interaction physics settings Roblox Studio implementation compatibility",
-          "reason": "compatibilite Roblox non etablie",
-          "topic": "immersive_gameplay"
-        }
-      ]
-    },
-    {
-      "query": "reverb SoundService ambient Roblox Studio implementation compatibility",
-      "topic": "spatial_audio",
-      "depth": 1,
-      "origin": "relance_lacune",
-      "status": "done",
-      "created": 2,
-      "rejected": 5,
+      "created": 0,
+      "rejected": 8,
       "duplicates": 4,
-      "fetched": 7,
-      "notes": [
-        {
-          "id": "vdn-112ccbb7e0a3",
-          "path": "knowledge/audio/112ccbb7e0a3-szymontex-altiverbsurroundwrapper-vst3-wrapper-ena.md",
-          "status": "candidat",
-          "topic": "spatial_audio",
-          "query": "reverb SoundService ambient Roblox Studio implementation compatibility",
-          "url": "https://github.com/szymontex/altiverbsurroundwrapper",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune etape exploitable"
-          ]
-        },
-        {
-          "id": "vdn-a18357ebdd53",
-          "path": "knowledge/audio/a18357ebdd53-zackpaul15-darp-darp-amd-focused-xbox-series-to-wi.md",
-          "status": "candidat",
-          "topic": "spatial_audio",
-          "query": "reverb SoundService ambient Roblox Studio implementation compatibility",
-          "url": "https://github.com/zackpaul15/darp",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune etape exploitable"
-          ]
-        }
-      ],
-      "followups": [
-        {
-          "query": "reverb SoundService ambient Roblox Studio implementation compatibility step by step implementation tutorial code",
-          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-          "topic": "spatial_audio"
-        }
-      ]
+      "fetched": 8,
+      "notes": [],
+      "followups": []
     }
   ],
   "created": 4,
-  "fetched": 30,
-  "rejected": 26,
-  "followups_added": 4,
+  "fetched": 32,
+  "rejected": 28,
+  "followups_added": 5,
   "seeded": 0,
   "recovered": 0,
   "errors": [],
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 61,
+      "pending": 62,
       "running": 0,
-      "done": 322,
+      "done": 326,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
       "date": "2026-12-18",
-      "items": 4,
-      "fetch": 30
+      "items": 8,
+      "fetch": 62
     },
     "next": [
       {
-        "query": "rock scatter performance Roblox Studio implementation compatibility",
+        "query": "bones weight painting settings",
+        "topic": "rigging",
+        "priority": 6.5,
+        "depth": 1,
+        "origin": "relance"
+      },
+      {
+        "query": "reverb SoundService ambient step by step implementation tutorial code",
+        "topic": "spatial_audio",
+        "priority": 6.5,
+        "depth": 1,
+        "origin": "relance_lacune"
+      },
+      {
+        "query": "rock mesh SurfaceAppearance step by step implementation tutorial code",
         "topic": "rocks",
         "priority": 6.5,
         "depth": 1,
         "origin": "relance_lacune"
       },
       {
-        "query": "door interaction physics tutorial",
+        "query": "interaction prompt immersive settings step by step implementation tutorial code",
         "topic": "immersive_gameplay",
-        "priority": 6.5,
-        "depth": 1,
-        "origin": "relance"
-      },
-      {
-        "query": "bones weight painting step by step implementation tutorial code",
-        "topic": "rigging",
-        "priority": 6.5,
-        "depth": 1,
+        "priority": 6.0,
+        "depth": 2,
         "origin": "relance_lacune"
-      },
-      {
-        "query": "reverb SoundService ambient tutorial",
-        "topic": "spatial_audio",
-        "priority": 6.5,
-        "depth": 1,
-        "origin": "relance"
       },
       {
         "query": "Model tutorial step by step implementation tutorial code",

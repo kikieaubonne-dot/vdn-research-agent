@@ -2031,6 +2031,22 @@
   "https://github.com/zackpaul15/darp": {
    "id": "vdn-a18357ebdd53",
    "path": "knowledge/audio/a18357ebdd53-zackpaul15-darp-darp-amd-focused-xbox-series-to-wi.md"
+  },
+  "https://github.com/elytras/drg-bitfixes": {
+   "id": "vdn-1b4fc8c21409",
+   "path": "knowledge/vegetation/1b4fc8c21409-elytras-drg-bitfixes-deep-rock-galactic-byte-patch.md"
+  },
+  "https://create.roblox.com/docs/tutorials/use-case-tutorials/physics/create-moving-objects": {
+   "id": "vdn-e2d03476cc6c",
+   "path": "knowledge/gameplay/e2d03476cc6c-create-moving-objects.md"
+  },
+  "https://create.roblox.com/docs/tutorials/use-case-tutorials/physics/create-spinning-objects": {
+   "id": "vdn-e68b1c92a9dc",
+   "path": "knowledge/gameplay/e68b1c92a9dc-create-spinning-objects.md"
+  },
+  "https://github.com/darko-mesaros/workshop-serverless-with-cdk": {
+   "id": "vdn-6d11c5aafaa1",
+   "path": "knowledge/animation/6d11c5aafaa1-darko-mesaros-workshop-serverless-with-cdk-welcome.md"
   }
  },
  "fingerprints": {
@@ -4302,6 +4318,39 @@
   "e0caad95fc82b272": "vdn-2f0ce71460b1",
   "2e47b31ea03869ba": "vdn-2f0ce71460b1",
   "5eb005afc64f0d85": "vdn-a18357ebdd53",
-  "63bce62748e5de7a": "vdn-a18357ebdd53"
+  "63bce62748e5de7a": "vdn-a18357ebdd53",
+  "e07d63908329b30a": "vdn-1b4fc8c21409",
+  "04c83da31bc1594d": "vdn-1b4fc8c21409",
+  "362a3a8046ec3c4e": "vdn-1b4fc8c21409",
+  "7c1a29beb73e23a5": "vdn-1b4fc8c21409",
+  "588e6657a37e8765": "vdn-1b4fc8c21409",
+  "bded1b1a9e8bb721": "vdn-1b4fc8c21409",
+  "b02a546e5d29202c": "vdn-1b4fc8c21409",
+  "f3cad7b6f25c3ccf": "vdn-f2a6bb0163af",
+  "a6169a88105073ae": "vdn-f2a6bb0163af",
+  "1fbf40531179994e": "vdn-f2a6bb0163af",
+  "b6fc8579a26faecf": "vdn-f2a6bb0163af",
+  "b6048ce84fb0ca71": "vdn-f2a6bb0163af",
+  "abe258863a159397": "vdn-f2a6bb0163af",
+  "cbc3af2853dabd1c": "vdn-f2a6bb0163af",
+  "c4da696f42ebc8c4": "vdn-f2a6bb0163af",
+  "a3c98ccf516c5536": "vdn-e2d03476cc6c",
+  "51c0497b96197b72": "vdn-e68b1c92a9dc",
+  "9697ff7d7801967c": "vdn-0f997a4cf764",
+  "92a7ac0c49da57c9": "vdn-0f997a4cf764",
+  "976381320e4ec3ed": "vdn-0f997a4cf764",
+  "c866d52a14f00ff3": "vdn-0f997a4cf764",
+  "4118b0b7a5ddf77f": "vdn-6d11c5aafaa1",
+  "3c8c0515951cba1c": "vdn-6d11c5aafaa1",
+  "14d1aae20dcb0fe3": "vdn-6d11c5aafaa1",
+  "20daab4922703e74": "vdn-6d11c5aafaa1",
+  "597a78cb0c4675e4": "vdn-6d11c5aafaa1",
+  "621e9170c7caee9c": "vdn-6d11c5aafaa1",
+  "01049e45965fd47b": "vdn-6d11c5aafaa1",
+  "b04b0ef0baaeb86a": "vdn-6d11c5aafaa1",
+  "541ecb86adbf820e": "vdn-1f97bceaeb66",
+  "0b0512003a88382d": "vdn-f5c93f176536",
+  "67b4a9f922160f3f": "vdn-f5c93f176536",
+  "074f4eb649d775da": "vdn-9ad8271aa524"
  }
 }

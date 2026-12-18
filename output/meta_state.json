@@ -1705,19 +1705,20 @@
         "best_mean": 0.175
       },
       "facet": {
-        "n": 4,
+        "n": 5,
         "reward": 0.762,
-        "returned": 16,
+        "returned": 20,
         "accepted": 0,
         "new": 0,
-        "offtopic": 4,
-        "duplicates": 12,
+        "offtopic": 6,
+        "duplicates": 14,
         "errors": 0,
         "empty": 0,
         "recent": [
           0.35,
           0.062,
           0.35,
+          0.0,
           0.0
         ],
         "best_mean": 0.35
@@ -1742,20 +1743,21 @@
         "best_mean": 0.04906666666666667
       },
       "synonyms": {
-        "n": 4,
+        "n": 5,
         "reward": 0.456,
-        "returned": 16,
+        "returned": 20,
         "accepted": 3,
         "new": 3,
-        "offtopic": 5,
-        "duplicates": 4,
+        "offtopic": 7,
+        "duplicates": 6,
         "errors": 0,
         "empty": 0,
         "recent": [
           0.0,
           0.196,
           0.212,
-          0.048
+          0.048,
+          0.0
         ],
         "best_mean": 0.136
       },
@@ -1814,19 +1816,20 @@
         "best_mean": 0.172
       },
       "facet": {
-        "n": 3,
-        "reward": 0.346,
-        "returned": 12,
-        "accepted": 2,
-        "new": 2,
-        "offtopic": 8,
+        "n": 4,
+        "reward": 0.546,
+        "returned": 16,
+        "accepted": 3,
+        "new": 3,
+        "offtopic": 11,
         "duplicates": 1,
         "errors": 0,
         "empty": 0,
         "recent": [
           0.184,
           0.162,
-          0.0
+          0.0,
+          0.2
         ],
         "best_mean": 0.184
       }
@@ -2778,12 +2781,12 @@
         "best_mean": 0.0
       },
       "synonyms": {
-        "n": 4,
-        "reward": 0.284,
-        "returned": 16,
-        "accepted": 2,
-        "new": 2,
-        "offtopic": 11,
+        "n": 5,
+        "reward": 0.6,
+        "returned": 20,
+        "accepted": 4,
+        "new": 4,
+        "offtopic": 13,
         "duplicates": 3,
         "errors": 0,
         "empty": 0,
@@ -2791,7 +2794,8 @@
           0.284,
           0.0,
           0.0,
-          0.0
+          0.0,
+          0.316
         ],
         "best_mean": 0.284
       },
@@ -2850,13 +2854,13 @@
         "best_mean": 0.0
       },
       "facet": {
-        "n": 5,
+        "n": 6,
         "reward": 0.5768,
-        "returned": 20,
+        "returned": 24,
         "accepted": 5,
         "new": 5,
-        "offtopic": 12,
-        "duplicates": 3,
+        "offtopic": 15,
+        "duplicates": 4,
         "errors": 0,
         "empty": 0,
         "recent": [
@@ -2864,7 +2868,8 @@
           0.112,
           0.076,
           0.0,
-          0.1248
+          0.1248,
+          0.0
         ],
         "best_mean": 0.264
       }
@@ -2889,16 +2894,17 @@
         "best_mean": 0.0
       },
       "synonyms": {
-        "n": 3,
+        "n": 4,
         "reward": 0.0,
-        "returned": 12,
+        "returned": 16,
         "accepted": 0,
         "new": 0,
-        "offtopic": 5,
+        "offtopic": 6,
         "duplicates": 0,
         "errors": 0,
         "empty": 0,
         "recent": [
+          0.0,
           0.0,
           0.0,
           0.0
@@ -2944,17 +2950,18 @@
         "best_mean": 0.09493333333333333
       },
       "synonyms": {
-        "n": 3,
+        "n": 4,
         "reward": 0.06,
-        "returned": 8,
+        "returned": 12,
         "accepted": 1,
         "new": 1,
         "offtopic": 6,
-        "duplicates": 1,
+        "duplicates": 5,
         "errors": 0,
         "empty": 1,
         "recent": [
           0.06,
+          0.0,
           0.0,
           0.0
         ],
@@ -3017,16 +3024,17 @@
         "best_mean": 0.041
       },
       "facet": {
-        "n": 3,
+        "n": 4,
         "reward": 0.0,
-        "returned": 12,
+        "returned": 16,
         "accepted": 0,
         "new": 0,
-        "offtopic": 12,
+        "offtopic": 16,
         "duplicates": 0,
         "errors": 0,
         "empty": 0,
         "recent": [
+          0.0,
           0.0,
           0.0,
           0.0
@@ -3036,12 +3044,12 @@
     },
     "github:spatial_audio": {
       "terms": {
-        "n": 4,
+        "n": 5,
         "reward": 0.6633,
-        "returned": 11,
+        "returned": 15,
         "accepted": 3,
         "new": 3,
-        "offtopic": 3,
+        "offtopic": 7,
         "duplicates": 0,
         "errors": 0,
         "empty": 1,
@@ -3049,7 +3057,8 @@
           0.0,
           0.156,
           0.014,
-          0.4933
+          0.4933,
+          0.0
         ],
         "best_mean": 0.165825
       },
@@ -3126,18 +3135,19 @@
         "best_mean": 0.23
       },
       "facet": {
-        "n": 3,
+        "n": 4,
         "reward": 0.55,
-        "returned": 12,
+        "returned": 16,
         "accepted": 1,
         "new": 1,
-        "offtopic": 4,
-        "duplicates": 7,
+        "offtopic": 7,
+        "duplicates": 8,
         "errors": 0,
         "empty": 0,
         "recent": [
           0.0,
           0.55,
+          0.0,
           0.0
         ],
         "best_mean": 0.275
@@ -3179,32 +3189,33 @@
         "best_mean": 0.288
       },
       "facet": {
-        "n": 4,
-        "reward": 1.476,
-        "returned": 16,
+        "n": 5,
+        "reward": 1.538,
+        "returned": 20,
         "accepted": 8,
         "new": 8,
-        "offtopic": 6,
-        "duplicates": 2,
+        "offtopic": 7,
+        "duplicates": 5,
         "errors": 0,
         "empty": 0,
         "recent": [
           0.556,
           0.236,
           0.236,
-          0.448
+          0.448,
+          0.062
         ],
         "best_mean": 0.556
       }
     },
     "github:rigging": {
       "terms": {
-        "n": 6,
-        "reward": 2.4656,
-        "returned": 20,
-        "accepted": 8,
-        "new": 8,
-        "offtopic": 6,
+        "n": 7,
+        "reward": 2.6296,
+        "returned": 24,
+        "accepted": 9,
+        "new": 9,
+        "offtopic": 9,
         "duplicates": 3,
         "errors": 0,
         "empty": 0,
@@ -3214,7 +3225,8 @@
           0.732,
           0.0,
           0.3568,
-          0.044
+          0.044,
+          0.164
         ],
         "best_mean": 1.0
       },

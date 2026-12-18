@@ -10,12 +10,14 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[gameplay/daf5e0c5b2c2-how-to-make-your-smooth-terrain-landscapes-more-im|How to make your smooth terrain landscapes more immersive]] — niv. 2 · conf. faible — « I’ll be running over only the smooth terrain process today as well as meshes which will follow the smooth terrain segment, enjoy! »
 - [[gameplay/3a7ea2807987-why-is-this-script-only-setting-some-doors-transpa|Why is this script only setting some doors transparency?]] — niv. 2 · conf. faible — « This script is supposed to change the transparency when X is pressed, and then set the transparency back to 0 when X is pressed again. »
 
-## Candidat (26)
+## Candidat (28)
 
 - [[gameplay/76a9d2233147-animation-smoothing|Animation smoothing]] — niv. 1 · conf. faible — « animTable[name][idx].anim = Instance.new("Animation") »
 - [[gameplay/b920fa630ca6-any-way-to-stop-physics-interaction-between-object|Any way to stop physics interaction between objects except gravity and collision?]] — niv. 1 · conf. faible — « Clean this part from all children and set Collision Group to Default. »
 - [[gameplay/eb19a9fed396-class-camera|Class: Camera]] — niv. 1 · conf. faible — « The camera's render [CFrame](/docs/reference/engine/datatypes/CFrame.md) will only be changed to account for »
 - [[gameplay/1cc1e90f40db-control-the-user-s-camera|Control the user's camera]] — niv. 1 · conf. faible — « The split second it takes to do all of the calculations necessary is called the **render step**. »
+- [[gameplay/e2d03476cc6c-create-moving-objects|Create moving objects]] — niv. 1 · conf. faible — « For information on exporting meshes for use in Studio, see [Exporting Requirements](/docs/en-us/art/modeling/export-requirements.md). »
+- [[gameplay/e68b1c92a9dc-create-spinning-objects|Create spinning objects]] — niv. 1 · conf. faible — « However, if your block is a larger size and on grass terrain, you need to increase your `Class.AngularVelocity.MaxTorque` property because t… »
 - [[gameplay/20e7161fffdf-global-wind|Global wind]] — niv. 1 · conf. faible — « > **Info:** Note that the speed of [animated grass](/docs/en-us/parts/terrain.md#grass-animation) — but not its vector direction — will be r… »
 - [[gameplay/fa7c26ccf33c-hit-detection-with-lasers|Hit detection with lasers]] — niv. 1 · conf. faible — « It's time to use the `Class.WorldRoot:Raycast()|Raycast` function to check if the ray hits an object. »
 - [[gameplay/ea06d020f681-immersive-ads|Immersive ads]] — niv. 1 · conf. faible — « After you insert ad units into your game, the [Creator Dashboard](https://create.roblox.com/dashboard/creations) generates different types o… »
