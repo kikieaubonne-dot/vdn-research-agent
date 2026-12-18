@@ -9988,11 +9988,23 @@
       "depth": 1,
       "parent": "7070f44295c6a080",
       "reason": "compatibilite Roblox non etablie",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-16T08:04:30+00:00",
-      "updated": "2026-12-16T08:04:30+00:00",
-      "result": null
+      "updated": "2026-12-18T22:00:41+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 7,
+        "created": 0,
+        "rejected": 7,
+        "duplicates": 5,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1797631229.2915087,
+      "finished_ts": 1797631241.7714186
     },
     "e59810186231f0c6": {
       "key": "e59810186231f0c6",
@@ -10003,11 +10015,27 @@
       "depth": 1,
       "parent": "c344d15bf596cdc7",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-c76fe3c6d175)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-16T08:04:42+00:00",
-      "updated": "2026-12-16T08:04:42+00:00",
-      "result": null
+      "updated": "2026-12-18T22:00:53+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 1,
+        "rejected": 7,
+        "duplicates": 0,
+        "updated": 0,
+        "notes": [
+          "vdn-fc7160139af4"
+        ],
+        "followups": [
+          "reverb SoundService ambient settings step by step implementation tutorial code"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1797631241.7868514,
+      "finished_ts": 1797631253.947487
     },
     "13f71793ff12a1df": {
       "key": "13f71793ff12a1df",
@@ -10161,11 +10189,23 @@
       "depth": 1,
       "parent": "e488da8cd88abdb1",
       "reason": "compatibilite Roblox non etablie",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-16T08:04:56+00:00",
-      "updated": "2026-12-16T08:04:56+00:00",
-      "result": null
+      "updated": "2026-12-18T22:01:05+00:00",
+      "result": {
+        "returned": 11,
+        "fetched": 6,
+        "created": 0,
+        "rejected": 6,
+        "duplicates": 5,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1797631253.9635007,
+      "finished_ts": 1797631265.2454114
     },
     "15b6267284f2eeaa": {
       "key": "15b6267284f2eeaa",
@@ -10203,11 +10243,23 @@
       "depth": 2,
       "parent": "8b7dcaf3ebb23f16",
       "reason": "compatibilite Roblox non etablie",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-16T08:05:08+00:00",
-      "updated": "2026-12-16T08:05:08+00:00",
-      "result": null
+      "updated": "2026-12-18T22:01:18+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 0,
+        "rejected": 8,
+        "duplicates": 3,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1797631265.2606447,
+      "finished_ts": 1797631278.7619445
     },
     "7b66ada3baaae4f7": {
       "key": "7b66ada3baaae4f7",
@@ -10868,11 +10920,26 @@
       "created": "2026-12-18T18:08:42+00:00",
       "updated": "2026-12-18T18:08:42+00:00",
       "result": null
+    },
+    "84315c3794393d2d": {
+      "key": "84315c3794393d2d",
+      "topic": "spatial_audio",
+      "query": "reverb SoundService ambient settings step by step implementation tutorial code",
+      "priority": 6.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "e59810186231f0c6",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-18T22:00:53+00:00",
+      "updated": "2026-12-18T22:00:53+00:00",
+      "result": null
     }
   },
   "daily": {
     "date": "2026-12-18",
-    "items": 12,
-    "fetch": 92
+    "items": 16,
+    "fetch": 121
   }
 }

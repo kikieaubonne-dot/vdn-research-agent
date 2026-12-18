@@ -1,75 +1,69 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-18T18:08:30+00:00",
-  "finished": "2026-12-18T18:09:28+00:00",
+  "started": "2026-12-18T22:00:29+00:00",
+  "finished": "2026-12-18T22:01:19+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "bones weight painting settings",
+      "query": "bones weight painting Roblox Studio implementation compatibility",
       "topic": "rigging",
+      "depth": 1,
+      "origin": "relance_lacune",
+      "status": "done",
+      "created": 0,
+      "rejected": 7,
+      "duplicates": 5,
+      "fetched": 7,
+      "notes": [],
+      "followups": []
+    },
+    {
+      "query": "reverb SoundService ambient settings",
+      "topic": "spatial_audio",
       "depth": 1,
       "origin": "relance",
       "status": "done",
       "created": 1,
-      "rejected": 5,
-      "duplicates": 6,
-      "fetched": 6,
+      "rejected": 7,
+      "duplicates": 0,
+      "fetched": 8,
       "notes": [
         {
-          "id": "vdn-b00708d1fca2",
-          "path": "knowledge/animation/b00708d1fca2-setting-animation-weight-to-0-permenantly-freezes.md",
+          "id": "vdn-fc7160139af4",
+          "path": "knowledge/audio/fc7160139af4-data-store-error-codes-and-limits.md",
           "status": "candidat",
-          "topic": "rigging",
-          "query": "bones weight painting settings",
-          "url": "https://devforum.roblox.com/t/140723",
+          "topic": "spatial_audio",
+          "query": "reverb SoundService ambient settings",
+          "url": "https://create.roblox.com/docs/cloud-services/data-stores/error-codes-and-limits",
           "missing": [
             "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee",
             "aucune etape exploitable"
           ]
         }
       ],
       "followups": [
         {
-          "query": "bones weight painting tutorial",
-          "reason": "lacune : aucune etape exploitable (vdn-b00708d1fca2)",
-          "topic": "rigging"
-        },
-        {
-          "query": "bones weight painting settings Roblox Studio implementation compatibility",
-          "reason": "compatibilite Roblox non etablie",
-          "topic": "rigging"
+          "query": "reverb SoundService ambient settings step by step implementation tutorial code",
+          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+          "topic": "spatial_audio"
         }
       ]
     },
     {
-      "query": "reverb SoundService ambient step by step implementation tutorial code",
-      "topic": "spatial_audio",
-      "depth": 1,
-      "origin": "relance_lacune",
-      "status": "done",
-      "created": 0,
-      "rejected": 8,
-      "duplicates": 4,
-      "fetched": 8,
-      "notes": [],
-      "followups": []
-    },
-    {
-      "query": "rock mesh SurfaceAppearance step by step implementation tutorial code",
+      "query": "rock mesh SurfaceAppearance Roblox Studio implementation compatibility",
       "topic": "rocks",
       "depth": 1,
       "origin": "relance_lacune",
       "status": "done",
       "created": 0,
-      "rejected": 8,
-      "duplicates": 4,
-      "fetched": 8,
+      "rejected": 6,
+      "duplicates": 5,
+      "fetched": 6,
       "notes": [],
       "followups": []
     },
     {
-      "query": "interaction prompt immersive settings step by step implementation tutorial code",
+      "query": "interaction prompt immersive settings Roblox Studio implementation compatibility",
       "topic": "immersive_gameplay",
       "depth": 2,
       "origin": "relance_lacune",
@@ -83,50 +77,50 @@
     }
   ],
   "created": 1,
-  "fetched": 30,
-  "rejected": 29,
-  "followups_added": 2,
+  "fetched": 29,
+  "rejected": 28,
+  "followups_added": 1,
   "seeded": 0,
   "recovered": 0,
   "errors": [],
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 60,
+      "pending": 57,
       "running": 0,
-      "done": 330,
+      "done": 334,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
       "date": "2026-12-18",
-      "items": 12,
-      "fetch": 92
+      "items": 16,
+      "fetch": 121
     },
     "next": [
       {
-        "query": "bones weight painting Roblox Studio implementation compatibility",
-        "topic": "rigging",
-        "priority": 6.5,
-        "depth": 1,
-        "origin": "relance_lacune"
-      },
-      {
-        "query": "reverb SoundService ambient settings",
-        "topic": "spatial_audio",
+        "query": "rock mesh SurfaceAppearance tutorial",
+        "topic": "rocks",
         "priority": 6.5,
         "depth": 1,
         "origin": "relance"
       },
       {
-        "query": "rock mesh SurfaceAppearance Roblox Studio implementation compatibility",
-        "topic": "rocks",
+        "query": "custom rig Motor6D settings",
+        "topic": "rigging",
         "priority": 6.5,
         "depth": 1,
-        "origin": "relance_lacune"
+        "origin": "relance"
       },
       {
-        "query": "interaction prompt immersive settings Roblox Studio implementation compatibility",
+        "query": "AudioEmitter AudioListener step settings",
+        "topic": "spatial_audio",
+        "priority": 6.0,
+        "depth": 2,
+        "origin": "relance"
+      },
+      {
+        "query": "interaction prompt immersive tutorial Roblox Studio implementation compatibility",
         "topic": "immersive_gameplay",
         "priority": 6.0,
         "depth": 2,

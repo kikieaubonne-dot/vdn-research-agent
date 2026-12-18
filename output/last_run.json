@@ -1,5 +1,5 @@
 {
-  "started_utc": "2026-12-18T18:09:13+00:00",
+  "started_utc": "2026-12-18T22:01:05+00:00",
   "version": "5.0",
   "queries": 1,
   "trials": 3,
@@ -12,7 +12,7 @@
   "rejected": 8,
   "errors": [],
   "rejection_reasons": {
-    "hors sujet": 7,
+    "hors sujet": 5,
     "bruit : titre : « prompts »": 1,
     "pas assez de contenu technique": 6,
     "aucun lien avec Roblox ou la chaîne Blender": 3
@@ -22,7 +22,7 @@
       "provider": "roblox_docs",
       "topic": "immersive_gameplay",
       "origin": "relance_lacune",
-      "strategy": "synonyms",
+      "strategy": "terms",
       "query": "interaction prompt immersive settings",
       "returned": 4,
       "accepted": 0,
@@ -32,14 +32,14 @@
       "offtopic": 2,
       "error": null,
       "technical_mean": 0.2,
-      "duration_s": 2.39,
+      "duration_s": 2.36,
       "reward": 0.0
     },
     {
       "provider": "devforum",
       "topic": "immersive_gameplay",
       "origin": "relance_lacune",
-      "strategy": "terms",
+      "strategy": "synonyms",
       "query": "interaction prompt immersive settings",
       "returned": 4,
       "accepted": 0,
@@ -49,14 +49,14 @@
       "offtopic": 3,
       "error": null,
       "technical_mean": 0.013,
-      "duration_s": 4.29,
+      "duration_s": 4.34,
       "reward": 0.0
     },
     {
       "provider": "github",
       "topic": "immersive_gameplay",
       "origin": "relance_lacune",
-      "strategy": "facet",
+      "strategy": "terms",
       "query": "interaction prompt immersive settings",
       "returned": 4,
       "accepted": 0,
@@ -66,77 +66,75 @@
       "offtopic": 3,
       "error": null,
       "technical_mean": 0.12,
-      "duration_s": 8.02,
+      "duration_s": 6.73,
       "reward": 0.0
     }
   ],
   "created_notes": [],
   "rejected_candidates": [
     {
-      "topical": 0.286,
+      "topical": 0.333,
       "technical": 0.4,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.286 < 0.5)"
+        "hors sujet (pertinence 0.333 < 0.5)"
       ]
     },
     {
-      "topical": 0.429,
+      "topical": 0.5,
       "technical": 0.0,
       "roblox": true,
       "noise": [
         "titre : « prompts »"
       ],
       "reasons": [
-        "hors sujet (pertinence 0.429 < 0.5)",
         "bruit : titre : « prompts »",
         "pas assez de contenu technique (0.0)"
       ]
     },
     {
-      "topical": 0.286,
+      "topical": 0.333,
       "technical": 0.0,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.286 < 0.5)",
+        "hors sujet (pertinence 0.333 < 0.5)",
         "pas assez de contenu technique (0.0)"
       ]
     },
     {
-      "topical": 0.286,
+      "topical": 0.5,
       "technical": 0.0,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.286 < 0.5)",
         "pas assez de contenu technique (0.0)"
       ]
     },
     {
-      "topical": 0.429,
+      "topical": 0.333,
       "technical": 0.04,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.429 < 0.5)",
+        "hors sujet (pertinence 0.333 < 0.5)",
         "pas assez de contenu technique (0.04)"
       ]
     },
     {
-      "topical": 0.286,
+      "topical": 0.333,
       "technical": 0.04,
       "roblox": false,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.286 < 0.5)",
+        "hors sujet (pertinence 0.333 < 0.5)",
         "aucun lien avec Roblox ou la chaîne Blender",
         "pas assez de contenu technique (0.04)"
       ]
     },
     {
-      "topical": 0.714,
+      "topical": 0.5,
       "technical": 0.32,
       "roblox": false,
       "noise": [],
@@ -145,12 +143,12 @@
       ]
     },
     {
-      "topical": 0.286,
+      "topical": 0.333,
       "technical": 0.0,
       "roblox": false,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.286 < 0.5)",
+        "hors sujet (pertinence 0.333 < 0.5)",
         "aucun lien avec Roblox ou la chaîne Blender",
         "pas assez de contenu technique (0.0)"
       ]
@@ -161,5 +159,5 @@
     "devforum",
     "github"
   ],
-  "finished_utc": "2026-12-18T18:09:27+00:00"
+  "finished_utc": "2026-12-18T22:01:18+00:00"
 }
