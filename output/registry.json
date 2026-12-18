@@ -2047,6 +2047,10 @@
   "https://github.com/darko-mesaros/workshop-serverless-with-cdk": {
    "id": "vdn-6d11c5aafaa1",
    "path": "knowledge/animation/6d11c5aafaa1-darko-mesaros-workshop-serverless-with-cdk-welcome.md"
+  },
+  "https://devforum.roblox.com/t/140723": {
+   "id": "vdn-b00708d1fca2",
+   "path": "knowledge/animation/b00708d1fca2-setting-animation-weight-to-0-permenantly-freezes.md"
   }
  },
  "fingerprints": {
@@ -4351,6 +4355,30 @@
   "541ecb86adbf820e": "vdn-1f97bceaeb66",
   "0b0512003a88382d": "vdn-f5c93f176536",
   "67b4a9f922160f3f": "vdn-f5c93f176536",
-  "074f4eb649d775da": "vdn-9ad8271aa524"
+  "074f4eb649d775da": "vdn-9ad8271aa524",
+  "fea4809dd89055d7": "vdn-b00708d1fca2",
+  "392f298c85f08635": "vdn-b00708d1fca2",
+  "354d165d6b27c8d5": "vdn-b00708d1fca2",
+  "a8f4c94435e09963": "vdn-b00708d1fca2",
+  "bcc265b40d58a6e5": "vdn-0afe0932ab95",
+  "11e8c812cb783d29": "vdn-0afe0932ab95",
+  "fabc2836f2e26fa1": "vdn-0afe0932ab95",
+  "ab6640dee5fe2d8e": "vdn-0afe0932ab95",
+  "f906992b069e4ee9": "vdn-0afe0932ab95",
+  "74db72efc50c8068": "vdn-0afe0932ab95",
+  "2779f68921b641e3": "vdn-0afe0932ab95",
+  "18375df263b4e840": "vdn-b6fe2bf8507c",
+  "c35186ce43432c04": "vdn-c940a532a743",
+  "75120b6ebfc60317": "vdn-c940a532a743",
+  "8c83c70dffc942d8": "vdn-4da44eb8b504",
+  "d8110ab24455a24f": "vdn-4da44eb8b504",
+  "bb467c1039a1abce": "vdn-4da44eb8b504",
+  "b3d12e9d5cd47143": "vdn-4da44eb8b504",
+  "a9c98d69506fe405": "vdn-4da44eb8b504",
+  "2ba6a846b548ff05": "vdn-4da44eb8b504",
+  "3006411c9e6b13bc": "vdn-4da44eb8b504",
+  "2da4134df2ad7bd6": "vdn-e07b3da5d7dc",
+  "4616b835f91d6ab4": "vdn-e07b3da5d7dc",
+  "0ddf0368382bcac6": "vdn-e07b3da5d7dc"
  }
 }

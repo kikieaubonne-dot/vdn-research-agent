@@ -9925,11 +9925,28 @@
       "depth": 1,
       "parent": "7070f44295c6a080",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-d3392e4e595d)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-16T08:04:30+00:00",
-      "updated": "2026-12-16T08:04:30+00:00",
-      "result": null
+      "updated": "2026-12-18T18:08:42+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 6,
+        "created": 1,
+        "rejected": 5,
+        "duplicates": 6,
+        "updated": 0,
+        "notes": [
+          "vdn-b00708d1fca2"
+        ],
+        "followups": [
+          "bones weight painting tutorial",
+          "bones weight painting settings Roblox Studio implementation compatibility"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1797617310.024008,
+      "finished_ts": 1797617322.7045858
     },
     "2c06172a2cbabc72": {
       "key": "2c06172a2cbabc72",
@@ -10028,11 +10045,23 @@
       "depth": 1,
       "parent": "c344d15bf596cdc7",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-16T08:04:42+00:00",
-      "updated": "2026-12-16T08:04:42+00:00",
-      "result": null
+      "updated": "2026-12-18T18:08:57+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 0,
+        "rejected": 8,
+        "duplicates": 4,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1797617322.716577,
+      "finished_ts": 1797617337.4489155
     },
     "0b20f5bed52d4f6c": {
       "key": "0b20f5bed52d4f6c",
@@ -10105,11 +10134,23 @@
       "depth": 1,
       "parent": "e488da8cd88abdb1",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-16T08:04:56+00:00",
-      "updated": "2026-12-16T08:04:56+00:00",
-      "result": null
+      "updated": "2026-12-18T18:09:13+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 0,
+        "rejected": 8,
+        "duplicates": 4,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1797617337.4611177,
+      "finished_ts": 1797617353.1910777
     },
     "4ef9f1d308207de9": {
       "key": "4ef9f1d308207de9",
@@ -10135,11 +10176,23 @@
       "depth": 2,
       "parent": "8b7dcaf3ebb23f16",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-16T08:05:08+00:00",
-      "updated": "2026-12-16T08:05:08+00:00",
-      "result": null
+      "updated": "2026-12-18T18:09:27+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 0,
+        "rejected": 8,
+        "duplicates": 3,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1797617353.203483,
+      "finished_ts": 1797617367.9355443
     },
     "a0d891d26523ab41": {
       "key": "a0d891d26523ab41",
@@ -10785,11 +10838,41 @@
       "created": "2026-12-18T12:49:55+00:00",
       "updated": "2026-12-18T12:49:55+00:00",
       "result": null
+    },
+    "e67cea55c1608406": {
+      "key": "e67cea55c1608406",
+      "topic": "rigging",
+      "query": "bones weight painting tutorial",
+      "priority": 6.0,
+      "origin": "relance",
+      "depth": 2,
+      "parent": "883a1e3272d43d5f",
+      "reason": "lacune : aucune etape exploitable (vdn-b00708d1fca2)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-18T18:08:42+00:00",
+      "updated": "2026-12-18T18:08:42+00:00",
+      "result": null
+    },
+    "37aeee3704e14e67": {
+      "key": "37aeee3704e14e67",
+      "topic": "rigging",
+      "query": "bones weight painting settings Roblox Studio implementation compatibility",
+      "priority": 6.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "883a1e3272d43d5f",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-18T18:08:42+00:00",
+      "updated": "2026-12-18T18:08:42+00:00",
+      "result": null
     }
   },
   "daily": {
     "date": "2026-12-18",
-    "items": 8,
-    "fetch": 62
+    "items": 12,
+    "fetch": 92
   }
 }

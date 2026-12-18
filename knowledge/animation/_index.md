@@ -41,7 +41,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/24b4f1df2039-issues-with-setting-the-transparency-of-the-childr|Issues with setting the transparency of the children in a model]] — niv. 2 · conf. faible — « local npcLocation: Model = game.ReplicatedStorage:WaitForChild("Rig") »
 - [[animation/4c01cb4a85c6-set-first-person-arms-transparency-back-to-transpa|Set first person arms transparency back to transparent]] — niv. 2 · conf. faible — « bodyPart.LocalTransparencyModifier = bodyPart.Transparency »
 
-## Candidat (89)
+## Candidat (90)
 
 - [[animation/bc5d173890e9-animation-blending-issue|Animation Blending Issue]] — niv. 1 · conf. faible — « You need to change the animation track’s priority via Enum.AnimationPriority »
 - [[animation/49bb7932b65f-animation-events|Animation events]] — niv. 1 · conf. faible — « You can define animation **event markers** across the timeline span and use `Class.AnimationTrack:GetMarkerReachedSignal()|GetMarkerReachedS… »
@@ -106,6 +106,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/1fc288358238-r15-blender-rig-needed|R15 Blender Rig Needed!]] — niv. 2 · conf. faible — « So i made this free rig for everyone to use – If you notice anything wrong with the rig, feel free to inform me about them. »
 - [[animation/2cd968b8062d-running-render-step-with-animations|Running render step with animations]] — niv. 2 · conf. faible — « My issue is that the npc animation is jittery because the heartbeat causes the animation to start again before it finishes, so I’m wondering… »
 - [[animation/d5938ec1ff40-setting-moon-animation-priority|Setting Moon Animation Priority]] — niv. 2 · conf. faible — « I’m new in moon animator so i want to know how i can export my animation wit a certain priority if someone knows please make me know »
+- [[animation/b00708d1fca2-setting-animation-weight-to-0-permenantly-freezes|Setting animation weight to 0 permenantly freezes it]] — niv. 2 · conf. faible — « Setting the weight to 0 puts the animation in limbo: It can’t be resumed without playing the animation again, but Stopped doesn’t fire and I… »
 - [[animation/6a920079c07d-setting-the-priority-to-action-isn-t-stopping-my-a|Setting the priority to action isn't stopping my animation from blending]] — niv. 2 · conf. faible — « I already tried setting the priority of my animation to action, but it did nothing. »
 - [[animation/932ced3f9c1e-sprite-animator-tutorial|Sprite Animator Tutorial]] — niv. 2 · conf. faible — « This property can be used to switch the texture filtering method for image GUI objects. »
 - [[animation/27fdc1723b52-viewmodel-animation-problem|ViewModel Animation Problem]] — niv. 2 · conf. faible — « Hello Developers, I have been trying to make a viewmodel and I’m having some trouble, the way i set this viewmodel up is by cloning the view… »
