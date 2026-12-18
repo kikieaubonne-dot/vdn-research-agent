@@ -1687,19 +1687,20 @@
         "best_mean": 0.045
       },
       "synonyms": {
-        "n": 3,
+        "n": 4,
         "reward": 0.412,
-        "returned": 12,
+        "returned": 16,
         "accepted": 0,
         "new": 0,
-        "offtopic": 2,
-        "duplicates": 6,
+        "offtopic": 4,
+        "duplicates": 8,
         "errors": 0,
         "empty": 0,
         "recent": [
           0.0,
           0.35,
-          0.062
+          0.062,
+          0.0
         ],
         "best_mean": 0.175
       },
@@ -1724,20 +1725,21 @@
     },
     "devforum:rocks": {
       "terms": {
-        "n": 2,
-        "reward": 0.044,
-        "returned": 8,
-        "accepted": 1,
-        "new": 1,
-        "offtopic": 3,
-        "duplicates": 0,
+        "n": 3,
+        "reward": 0.1472,
+        "returned": 12,
+        "accepted": 2,
+        "new": 2,
+        "offtopic": 5,
+        "duplicates": 1,
         "errors": 0,
         "empty": 0,
         "recent": [
           0.0,
-          0.044
+          0.044,
+          0.1032
         ],
-        "best_mean": 0.022
+        "best_mean": 0.04906666666666667
       },
       "synonyms": {
         "n": 4,
@@ -1777,18 +1779,19 @@
     },
     "github:rocks": {
       "terms": {
-        "n": 3,
+        "n": 4,
         "reward": 0.378,
-        "returned": 8,
+        "returned": 12,
         "accepted": 2,
         "new": 2,
-        "offtopic": 4,
+        "offtopic": 7,
         "duplicates": 1,
         "errors": 0,
         "empty": 1,
         "recent": [
           0.0,
           0.378,
+          0.0,
           0.0
         ],
         "best_mean": 0.189
@@ -2793,17 +2796,18 @@
         "best_mean": 0.284
       },
       "facet": {
-        "n": 3,
+        "n": 4,
         "reward": 0.1,
-        "returned": 12,
+        "returned": 16,
         "accepted": 1,
         "new": 1,
-        "offtopic": 8,
-        "duplicates": 3,
+        "offtopic": 11,
+        "duplicates": 4,
         "errors": 0,
         "empty": 0,
         "recent": [
           0.1,
+          0.0,
           0.0,
           0.0
         ],
@@ -2846,36 +2850,38 @@
         "best_mean": 0.0
       },
       "facet": {
-        "n": 4,
-        "reward": 0.452,
-        "returned": 16,
-        "accepted": 4,
-        "new": 4,
-        "offtopic": 10,
-        "duplicates": 2,
+        "n": 5,
+        "reward": 0.5768,
+        "returned": 20,
+        "accepted": 5,
+        "new": 5,
+        "offtopic": 12,
+        "duplicates": 3,
         "errors": 0,
         "empty": 0,
         "recent": [
           0.264,
           0.112,
           0.076,
-          0.0
+          0.0,
+          0.1248
         ],
         "best_mean": 0.264
       }
     },
     "github:immersive_gameplay": {
       "terms": {
-        "n": 3,
+        "n": 4,
         "reward": 0.0,
-        "returned": 10,
+        "returned": 14,
         "accepted": 0,
         "new": 0,
-        "offtopic": 4,
+        "offtopic": 6,
         "duplicates": 0,
         "errors": 0,
         "empty": 0,
         "recent": [
+          0.0,
           0.0,
           0.0,
           0.0
@@ -2955,38 +2961,40 @@
         "best_mean": 0.06
       },
       "facet": {
-        "n": 3,
-        "reward": 0.2,
-        "returned": 12,
+        "n": 4,
+        "reward": 0.262,
+        "returned": 16,
         "accepted": 1,
         "new": 1,
-        "offtopic": 8,
-        "duplicates": 3,
+        "offtopic": 9,
+        "duplicates": 6,
         "errors": 0,
         "empty": 0,
         "recent": [
           0.2,
           0.0,
-          0.0
+          0.0,
+          0.062
         ],
         "best_mean": 0.2
       }
     },
     "devforum:spatial_audio": {
       "terms": {
-        "n": 3,
+        "n": 4,
         "reward": 0.028,
-        "returned": 9,
+        "returned": 13,
         "accepted": 1,
         "new": 1,
-        "offtopic": 8,
-        "duplicates": 0,
+        "offtopic": 11,
+        "duplicates": 1,
         "errors": 0,
         "empty": 0,
         "recent": [
           0.0,
           0.0,
-          0.028
+          0.028,
+          0.0
         ],
         "best_mean": 0.009333333333333334
       },
@@ -3028,21 +3036,22 @@
     },
     "github:spatial_audio": {
       "terms": {
-        "n": 3,
-        "reward": 0.17,
-        "returned": 8,
-        "accepted": 1,
-        "new": 1,
-        "offtopic": 2,
+        "n": 4,
+        "reward": 0.6633,
+        "returned": 11,
+        "accepted": 3,
+        "new": 3,
+        "offtopic": 3,
         "duplicates": 0,
         "errors": 0,
         "empty": 1,
         "recent": [
           0.0,
           0.156,
-          0.014
+          0.014,
+          0.4933
         ],
-        "best_mean": 0.078
+        "best_mean": 0.165825
       },
       "synonyms": {
         "n": 3,
@@ -3100,17 +3109,18 @@
         "best_mean": 0.55
       },
       "synonyms": {
-        "n": 2,
+        "n": 3,
         "reward": 0.23,
-        "returned": 8,
+        "returned": 12,
         "accepted": 1,
         "new": 1,
         "offtopic": 0,
-        "duplicates": 7,
+        "duplicates": 11,
         "errors": 0,
         "empty": 0,
         "recent": [
           0.23,
+          0.0,
           0.0
         ],
         "best_mean": 0.23
@@ -3152,18 +3162,19 @@
         "best_mean": 0.524
       },
       "synonyms": {
-        "n": 2,
+        "n": 3,
         "reward": 0.576,
-        "returned": 8,
+        "returned": 12,
         "accepted": 3,
         "new": 3,
-        "offtopic": 5,
-        "duplicates": 0,
+        "offtopic": 8,
+        "duplicates": 1,
         "errors": 0,
         "empty": 0,
         "recent": [
           0.0,
-          0.576
+          0.576,
+          0.0
         ],
         "best_mean": 0.288
       },
@@ -3224,16 +3235,17 @@
         "best_mean": 0.0836
       },
       "facet": {
-        "n": 1,
+        "n": 2,
         "reward": 0.0,
-        "returned": 4,
+        "returned": 8,
         "accepted": 0,
         "new": 0,
-        "offtopic": 2,
+        "offtopic": 6,
         "duplicates": 0,
         "errors": 0,
         "empty": 0,
         "recent": [
+          0.0,
           0.0
         ],
         "best_mean": 0.0

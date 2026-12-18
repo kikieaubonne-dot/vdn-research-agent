@@ -2015,6 +2015,22 @@
   "https://devforum.roblox.com/t/1271028": {
    "id": "vdn-ea27d1ee61ed",
    "path": "knowledge/vegetation/ea27d1ee61ed-setting-a-value-to-nil-performance-issue.md"
+  },
+  "https://devforum.roblox.com/t/1998623": {
+   "id": "vdn-386d40c33a33",
+   "path": "knowledge/vegetation/386d40c33a33-creating-an-ultra-high-performance-open-source-map.md"
+  },
+  "https://devforum.roblox.com/t/1354128": {
+   "id": "vdn-3a7ea2807987",
+   "path": "knowledge/gameplay/3a7ea2807987-why-is-this-script-only-setting-some-doors-transpa.md"
+  },
+  "https://github.com/szymontex/altiverbsurroundwrapper": {
+   "id": "vdn-112ccbb7e0a3",
+   "path": "knowledge/audio/112ccbb7e0a3-szymontex-altiverbsurroundwrapper-vst3-wrapper-ena.md"
+  },
+  "https://github.com/zackpaul15/darp": {
+   "id": "vdn-a18357ebdd53",
+   "path": "knowledge/audio/a18357ebdd53-zackpaul15-darp-darp-amd-focused-xbox-series-to-wi.md"
   }
  },
  "fingerprints": {
@@ -4281,6 +4297,11 @@
   "7b204c3c9d195cdb": "vdn-bb31dcbbbbab",
   "ff7dd258f5e0070e": "vdn-bb31dcbbbbab",
   "2e99e46febb42673": "vdn-b132c1098592",
-  "7db9eecb45546707": "vdn-46b80775646c"
+  "7db9eecb45546707": "vdn-46b80775646c",
+  "8d1fa79200fb0342": "vdn-112ccbb7e0a3",
+  "e0caad95fc82b272": "vdn-2f0ce71460b1",
+  "2e47b31ea03869ba": "vdn-2f0ce71460b1",
+  "5eb005afc64f0d85": "vdn-a18357ebdd53",
+  "63bce62748e5de7a": "vdn-a18357ebdd53"
  }
 }

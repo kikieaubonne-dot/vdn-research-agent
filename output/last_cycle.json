@@ -1,109 +1,27 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-17T23:38:43+00:00",
-  "finished": "2026-12-17T23:39:33+00:00",
+  "started": "2026-12-18T05:25:59+00:00",
+  "finished": "2026-12-18T05:26:53+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "Model settings",
+      "query": "skinned mesh rig step by step implementation tutorial code",
       "topic": "rigging",
       "depth": 1,
-      "origin": "relance",
-      "status": "done",
-      "created": 4,
-      "rejected": 4,
-      "duplicates": 3,
-      "fetched": 8,
-      "notes": [
-        {
-          "id": "vdn-24b4f1df2039",
-          "path": "knowledge/animation/24b4f1df2039-issues-with-setting-the-transparency-of-the-childr.md",
-          "status": "documente",
-          "topic": "rigging",
-          "query": "Model settings",
-          "url": "https://devforum.roblox.com/t/2527459",
-          "missing": []
-        },
-        {
-          "id": "vdn-134b33f1a7ce",
-          "path": "knowledge/animation/134b33f1a7ce-dragger-setting-that-uses-only-model-primary-part.md",
-          "status": "candidat",
-          "topic": "rigging",
-          "query": "Model settings",
-          "url": "https://devforum.roblox.com/t/465390",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune etape exploitable"
-          ]
-        },
-        {
-          "id": "vdn-bb31dcbbbbab",
-          "path": "knowledge/animation/bb31dcbbbbab-problems-with-setting-model-position-to-raycast-re.md",
-          "status": "candidat",
-          "topic": "rigging",
-          "query": "Model settings",
-          "url": "https://devforum.roblox.com/t/2889386",
-          "missing": [
-            "aucune limite Roblox citee",
-            "aucune etape exploitable"
-          ]
-        },
-        {
-          "id": "vdn-754847942d84",
-          "path": "knowledge/animation/754847942d84-ukgovernmentbeis-control-arena-controlarena-is-a-c.md",
-          "status": "candidat",
-          "topic": "rigging",
-          "query": "Model settings",
-          "url": "https://github.com/ukgovernmentbeis/control-arena",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee",
-            "aucune etape exploitable"
-          ]
-        }
-      ],
-      "followups": [
-        {
-          "query": "Model settings tutorial",
-          "reason": "lacune : aucune etape exploitable (vdn-134b33f1a7ce)",
-          "topic": "traversal"
-        },
-        {
-          "query": "Model settings step by step implementation tutorial code",
-          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-          "topic": "traversal"
-        },
-        {
-          "query": "Model settings Roblox Studio implementation compatibility",
-          "reason": "compatibilite Roblox non etablie",
-          "topic": "rendering"
-        }
-      ]
-    },
-    {
-      "query": "ParticleEmitter settings",
-      "topic": "spatial_audio",
-      "depth": 1,
-      "origin": "relance",
+      "origin": "relance_lacune",
       "status": "done",
       "created": 0,
-      "rejected": 6,
-      "duplicates": 4,
-      "fetched": 6,
+      "rejected": 7,
+      "duplicates": 5,
+      "fetched": 7,
       "notes": [],
-      "followups": [
-        {
-          "query": "ParticleEmitter settings step by step implementation tutorial code",
-          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-          "topic": "traversal"
-        }
-      ]
+      "followups": []
     },
     {
-      "query": "rock scatter performance settings",
+      "query": "rock scatter performance step by step implementation tutorial code",
       "topic": "rocks",
       "depth": 1,
-      "origin": "relance",
+      "origin": "relance_lacune",
       "status": "done",
       "created": 1,
       "rejected": 7,
@@ -111,49 +29,111 @@
       "fetched": 8,
       "notes": [
         {
-          "id": "vdn-ea27d1ee61ed",
-          "path": "knowledge/vegetation/ea27d1ee61ed-setting-a-value-to-nil-performance-issue.md",
+          "id": "vdn-386d40c33a33",
+          "path": "knowledge/vegetation/386d40c33a33-creating-an-ultra-high-performance-open-source-map.md",
           "status": "candidat",
           "topic": "rocks",
-          "query": "rock scatter performance settings",
-          "url": "https://devforum.roblox.com/t/1271028",
+          "query": "rock scatter performance step by step implementation tutorial code",
+          "url": "https://devforum.roblox.com/t/1998623",
           "missing": [
-            "aucune limite Roblox citee",
-            "aucune etape exploitable"
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee"
           ]
         }
       ],
       "followups": [
         {
-          "query": "rock scatter performance settings step by step implementation tutorial code",
-          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-          "topic": "rocks"
-        },
-        {
-          "query": "rock scatter performance settings Roblox Studio implementation compatibility",
+          "query": "rock scatter performance step by step implementation tutorial code Roblox Studio implementation compatibility",
           "reason": "compatibilite Roblox non etablie",
           "topic": "rocks"
         }
       ]
     },
     {
-      "query": "door interaction physics step by step implementation tutorial code",
+      "query": "door interaction physics settings",
       "topic": "immersive_gameplay",
+      "depth": 1,
+      "origin": "relance",
+      "status": "done",
+      "created": 1,
+      "rejected": 7,
+      "duplicates": 2,
+      "fetched": 8,
+      "notes": [
+        {
+          "id": "vdn-3a7ea2807987",
+          "path": "knowledge/gameplay/3a7ea2807987-why-is-this-script-only-setting-some-doors-transpa.md",
+          "status": "documente",
+          "topic": "immersive_gameplay",
+          "query": "door interaction physics settings",
+          "url": "https://devforum.roblox.com/t/1354128",
+          "missing": [
+            "aucun parametre chiffre dans la source"
+          ]
+        }
+      ],
+      "followups": [
+        {
+          "query": "door interaction physics settings step by step implementation tutorial code",
+          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+          "topic": "immersive_gameplay"
+        },
+        {
+          "query": "door interaction physics settings Roblox Studio implementation compatibility",
+          "reason": "compatibilite Roblox non etablie",
+          "topic": "immersive_gameplay"
+        }
+      ]
+    },
+    {
+      "query": "reverb SoundService ambient Roblox Studio implementation compatibility",
+      "topic": "spatial_audio",
       "depth": 1,
       "origin": "relance_lacune",
       "status": "done",
-      "created": 0,
-      "rejected": 8,
-      "duplicates": 2,
-      "fetched": 8,
-      "notes": [],
-      "followups": []
+      "created": 2,
+      "rejected": 5,
+      "duplicates": 4,
+      "fetched": 7,
+      "notes": [
+        {
+          "id": "vdn-112ccbb7e0a3",
+          "path": "knowledge/audio/112ccbb7e0a3-szymontex-altiverbsurroundwrapper-vst3-wrapper-ena.md",
+          "status": "candidat",
+          "topic": "spatial_audio",
+          "query": "reverb SoundService ambient Roblox Studio implementation compatibility",
+          "url": "https://github.com/szymontex/altiverbsurroundwrapper",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune etape exploitable"
+          ]
+        },
+        {
+          "id": "vdn-a18357ebdd53",
+          "path": "knowledge/audio/a18357ebdd53-zackpaul15-darp-darp-amd-focused-xbox-series-to-wi.md",
+          "status": "candidat",
+          "topic": "spatial_audio",
+          "query": "reverb SoundService ambient Roblox Studio implementation compatibility",
+          "url": "https://github.com/zackpaul15/darp",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune etape exploitable"
+          ]
+        }
+      ],
+      "followups": [
+        {
+          "query": "reverb SoundService ambient Roblox Studio implementation compatibility step by step implementation tutorial code",
+          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+          "topic": "spatial_audio"
+        }
+      ]
     }
   ],
-  "created": 5,
+  "created": 4,
   "fetched": 30,
-  "rejected": 25,
-  "followups_added": 6,
+  "rejected": 26,
+  "followups_added": 4,
   "seeded": 0,
   "recovered": 0,
   "errors": [],
@@ -162,43 +142,43 @@
     "counts": {
       "pending": 61,
       "running": 0,
-      "done": 318,
+      "done": 322,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
-      "date": "2026-12-17",
-      "items": 20,
-      "fetch": 140
+      "date": "2026-12-18",
+      "items": 4,
+      "fetch": 30
     },
     "next": [
       {
-        "query": "skinned mesh rig step by step implementation tutorial code",
-        "topic": "rigging",
-        "priority": 6.5,
-        "depth": 1,
-        "origin": "relance_lacune"
-      },
-      {
-        "query": "rock scatter performance step by step implementation tutorial code",
+        "query": "rock scatter performance Roblox Studio implementation compatibility",
         "topic": "rocks",
         "priority": 6.5,
         "depth": 1,
         "origin": "relance_lacune"
       },
       {
-        "query": "door interaction physics settings",
+        "query": "door interaction physics tutorial",
         "topic": "immersive_gameplay",
         "priority": 6.5,
         "depth": 1,
         "origin": "relance"
       },
       {
-        "query": "reverb SoundService ambient Roblox Studio implementation compatibility",
-        "topic": "spatial_audio",
+        "query": "bones weight painting step by step implementation tutorial code",
+        "topic": "rigging",
         "priority": 6.5,
         "depth": 1,
         "origin": "relance_lacune"
+      },
+      {
+        "query": "reverb SoundService ambient tutorial",
+        "topic": "spatial_audio",
+        "priority": 6.5,
+        "depth": 1,
+        "origin": "relance"
       },
       {
         "query": "Model tutorial step by step implementation tutorial code",

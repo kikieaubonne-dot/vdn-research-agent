@@ -9530,11 +9530,23 @@
       "depth": 1,
       "parent": "617f4a9ba92674d7",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-15T16:50:05+00:00",
-      "updated": "2026-12-15T16:50:05+00:00",
-      "result": null
+      "updated": "2026-12-18T05:26:13+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 7,
+        "created": 0,
+        "rejected": 7,
+        "duplicates": 5,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1797571559.8207104,
+      "finished_ts": 1797571573.4924638
     },
     "ad1d9279df914d47": {
       "key": "ad1d9279df914d47",
@@ -9759,11 +9771,27 @@
       "depth": 1,
       "parent": "b45fcc7ff474e91f",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-15T16:50:29+00:00",
-      "updated": "2026-12-15T16:50:29+00:00",
-      "result": null
+      "updated": "2026-12-18T05:26:27+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 1,
+        "rejected": 7,
+        "duplicates": 3,
+        "updated": 0,
+        "notes": [
+          "vdn-386d40c33a33"
+        ],
+        "followups": [
+          "rock scatter performance step by step implementation tutorial code Roblox Studio implementation compatibility"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1797571573.5042682,
+      "finished_ts": 1797571587.5876944
     },
     "f9e6fd04d5004d71": {
       "key": "f9e6fd04d5004d71",
@@ -9789,11 +9817,28 @@
       "depth": 1,
       "parent": "e5b25e7d9ba2298e",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-b920fa630ca6)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-15T16:50:40+00:00",
-      "updated": "2026-12-15T16:50:40+00:00",
-      "result": null
+      "updated": "2026-12-18T05:26:41+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 1,
+        "rejected": 7,
+        "duplicates": 2,
+        "updated": 0,
+        "notes": [
+          "vdn-3a7ea2807987"
+        ],
+        "followups": [
+          "door interaction physics settings step by step implementation tutorial code",
+          "door interaction physics settings Roblox Studio implementation compatibility"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1797571587.5997674,
+      "finished_ts": 1797571601.1133657
     },
     "d19adc9f55578164": {
       "key": "d19adc9f55578164",
@@ -9936,11 +9981,28 @@
       "depth": 1,
       "parent": "c344d15bf596cdc7",
       "reason": "compatibilite Roblox non etablie",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-16T08:04:42+00:00",
-      "updated": "2026-12-16T08:04:42+00:00",
-      "result": null
+      "updated": "2026-12-18T05:26:53+00:00",
+      "result": {
+        "returned": 11,
+        "fetched": 7,
+        "created": 2,
+        "rejected": 5,
+        "duplicates": 4,
+        "updated": 0,
+        "notes": [
+          "vdn-112ccbb7e0a3",
+          "vdn-a18357ebdd53"
+        ],
+        "followups": [
+          "reverb SoundService ambient Roblox Studio implementation compatibility step by step implementation tutorial code"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1797571601.125833,
+      "finished_ts": 1797571613.1756086
     },
     "5c9abca7f44aa92b": {
       "key": "5c9abca7f44aa92b",
@@ -10526,11 +10588,71 @@
       "created": "2026-12-17T23:39:20+00:00",
       "updated": "2026-12-17T23:39:20+00:00",
       "result": null
+    },
+    "44387c65f45683bb": {
+      "key": "44387c65f45683bb",
+      "topic": "rocks",
+      "query": "rock scatter performance step by step implementation tutorial code Roblox Studio implementation compatibility",
+      "priority": 6.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "b8502e1d6d727f6c",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-18T05:26:27+00:00",
+      "updated": "2026-12-18T05:26:27+00:00",
+      "result": null
+    },
+    "f40b28d591d154d8": {
+      "key": "f40b28d591d154d8",
+      "topic": "immersive_gameplay",
+      "query": "door interaction physics settings step by step implementation tutorial code",
+      "priority": 6.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "4d3fc56b3884078e",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-18T05:26:41+00:00",
+      "updated": "2026-12-18T05:26:41+00:00",
+      "result": null
+    },
+    "5e501bb6a3655b94": {
+      "key": "5e501bb6a3655b94",
+      "topic": "immersive_gameplay",
+      "query": "door interaction physics settings Roblox Studio implementation compatibility",
+      "priority": 6.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "4d3fc56b3884078e",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-18T05:26:41+00:00",
+      "updated": "2026-12-18T05:26:41+00:00",
+      "result": null
+    },
+    "01450ae2092e5cb3": {
+      "key": "01450ae2092e5cb3",
+      "topic": "spatial_audio",
+      "query": "reverb SoundService ambient Roblox Studio implementation compatibility step by step implementation tutorial code",
+      "priority": 6.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "0b20f5bed52d4f6c",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-18T05:26:53+00:00",
+      "updated": "2026-12-18T05:26:53+00:00",
+      "result": null
     }
   },
   "daily": {
-    "date": "2026-12-17",
-    "items": 20,
-    "fetch": 140
+    "date": "2026-12-18",
+    "items": 4,
+    "fetch": 30
   }
 }
