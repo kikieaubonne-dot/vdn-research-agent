@@ -10325,11 +10325,25 @@
       "depth": 1,
       "parent": "c1b087c9e615c1d5",
       "reason": "lacune : aucune etape exploitable (vdn-cfbab3cddd3a)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-16T18:57:32+00:00",
-      "updated": "2026-12-16T18:57:32+00:00",
-      "result": null
+      "updated": "2026-12-19T18:29:19+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 6,
+        "created": 0,
+        "rejected": 6,
+        "duplicates": 6,
+        "updated": 0,
+        "notes": [],
+        "followups": [
+          "custom rig Motor6D tutorial Roblox Studio implementation compatibility"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1797704948.9864507,
+      "finished_ts": 1797704959.2191174
     },
     "c0068530f67758e8": {
       "key": "c0068530f67758e8",
@@ -10492,11 +10506,23 @@
       "depth": 2,
       "parent": "b1b8711d57ad4a4d",
       "reason": "compatibilite Roblox non etablie",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-17T00:57:41+00:00",
-      "updated": "2026-12-17T00:57:41+00:00",
-      "result": null
+      "updated": "2026-12-19T18:29:30+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 7,
+        "created": 0,
+        "rejected": 7,
+        "duplicates": 5,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1797704959.2351875,
+      "finished_ts": 1797704970.1044424
     },
     "49984b4c04b56f77": {
       "key": "49984b4c04b56f77",
@@ -10617,11 +10643,23 @@
       "depth": 2,
       "parent": "343d4d69ee34b312",
       "reason": "compatibilite Roblox non etablie",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-17T07:20:22+00:00",
-      "updated": "2026-12-17T07:20:22+00:00",
-      "result": null
+      "updated": "2026-12-19T18:29:40+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 6,
+        "created": 0,
+        "rejected": 6,
+        "duplicates": 6,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1797704970.120659,
+      "finished_ts": 1797704980.1010277
     },
     "327dc086f1b95606": {
       "key": "327dc086f1b95606",
@@ -10692,11 +10730,23 @@
       "depth": 2,
       "parent": "ddadaaaa1ecb12bc",
       "reason": "compatibilite Roblox non etablie",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-17T15:06:57+00:00",
-      "updated": "2026-12-17T15:06:57+00:00",
-      "result": null
+      "updated": "2026-12-19T18:29:52+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 0,
+        "rejected": 8,
+        "duplicates": 4,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1797704980.117092,
+      "finished_ts": 1797704992.7463994
     },
     "76f375fcbfb526c3": {
       "key": "76f375fcbfb526c3",
@@ -11102,11 +11152,26 @@
       "created": "2026-12-19T01:20:14+00:00",
       "updated": "2026-12-19T01:20:14+00:00",
       "result": null
+    },
+    "09589816625d3edd": {
+      "key": "09589816625d3edd",
+      "topic": "rigging",
+      "query": "custom rig Motor6D tutorial Roblox Studio implementation compatibility",
+      "priority": 6.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "c716d6a1e93a10bf",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-19T18:29:19+00:00",
+      "updated": "2026-12-19T18:29:19+00:00",
+      "result": null
     }
   },
   "daily": {
     "date": "2026-12-19",
-    "items": 12,
-    "fetch": 82
+    "items": 16,
+    "fetch": 109
   }
 }

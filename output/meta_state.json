@@ -451,19 +451,20 @@
         "best_mean": 0.039733333333333336
       },
       "synonyms": {
-        "n": 3,
+        "n": 4,
         "reward": 0.0712,
-        "returned": 12,
+        "returned": 16,
         "accepted": 1,
         "new": 1,
-        "offtopic": 7,
-        "duplicates": 4,
+        "offtopic": 8,
+        "duplicates": 7,
         "errors": 0,
         "empty": 0,
         "recent": [
           0.0,
           0.0,
-          0.0712
+          0.0712,
+          0.0
         ],
         "best_mean": 0.023733333333333332
       },
@@ -517,16 +518,17 @@
         "best_mean": 0.0
       },
       "synonyms": {
-        "n": 3,
+        "n": 4,
         "reward": 0.0,
-        "returned": 12,
+        "returned": 16,
         "accepted": 0,
         "new": 0,
-        "offtopic": 9,
+        "offtopic": 13,
         "duplicates": 0,
         "errors": 0,
         "empty": 0,
         "recent": [
+          0.0,
           0.0,
           0.0,
           0.0
@@ -1691,13 +1693,13 @@
         "best_mean": 0.045
       },
       "synonyms": {
-        "n": 5,
+        "n": 6,
         "reward": 0.426,
-        "returned": 20,
+        "returned": 24,
         "accepted": 0,
         "new": 0,
-        "offtopic": 5,
-        "duplicates": 11,
+        "offtopic": 6,
+        "duplicates": 14,
         "errors": 0,
         "empty": 0,
         "recent": [
@@ -1705,7 +1707,8 @@
           0.35,
           0.062,
           0.0,
-          0.014
+          0.014,
+          0.0
         ],
         "best_mean": 0.175
       },
@@ -1772,13 +1775,13 @@
         "best_mean": 0.136
       },
       "facet": {
-        "n": 5,
-        "reward": 0.3368,
-        "returned": 20,
+        "n": 6,
+        "reward": 0.3948,
+        "returned": 24,
         "accepted": 1,
         "new": 1,
-        "offtopic": 16,
-        "duplicates": 3,
+        "offtopic": 19,
+        "duplicates": 4,
         "errors": 0,
         "empty": 0,
         "recent": [
@@ -1786,25 +1789,27 @@
           0.0,
           0.0,
           0.09,
-          0.09
+          0.09,
+          0.058
         ],
         "best_mean": 0.1568
       }
     },
     "github:rocks": {
       "terms": {
-        "n": 5,
+        "n": 6,
         "reward": 0.378,
-        "returned": 16,
+        "returned": 20,
         "accepted": 2,
         "new": 2,
-        "offtopic": 11,
-        "duplicates": 1,
+        "offtopic": 14,
+        "duplicates": 2,
         "errors": 0,
         "empty": 1,
         "recent": [
           0.0,
           0.378,
+          0.0,
           0.0,
           0.0,
           0.0
@@ -2157,16 +2162,17 @@
         "best_mean": 0.0
       },
       "synonyms": {
-        "n": 3,
+        "n": 4,
         "reward": 0.0,
-        "returned": 12,
+        "returned": 16,
         "accepted": 0,
         "new": 0,
-        "offtopic": 6,
-        "duplicates": 6,
+        "offtopic": 7,
+        "duplicates": 9,
         "errors": 0,
         "empty": 0,
         "recent": [
+          0.0,
           0.0,
           0.0,
           0.0
@@ -2782,13 +2788,13 @@
     },
     "roblox_docs:immersive_gameplay": {
       "terms": {
-        "n": 5,
+        "n": 6,
         "reward": 0.1832,
-        "returned": 20,
+        "returned": 24,
         "accepted": 1,
         "new": 1,
-        "offtopic": 12,
-        "duplicates": 7,
+        "offtopic": 14,
+        "duplicates": 9,
         "errors": 0,
         "empty": 0,
         "recent": [
@@ -2796,7 +2802,8 @@
           0.0,
           0.0,
           0.0,
-          0.1832
+          0.1832,
+          0.0
         ],
         "best_mean": 0.03664
       },
@@ -2881,13 +2888,13 @@
         "best_mean": 0.0
       },
       "facet": {
-        "n": 7,
+        "n": 8,
         "reward": 0.5768,
-        "returned": 28,
+        "returned": 32,
         "accepted": 5,
         "new": 5,
-        "offtopic": 18,
-        "duplicates": 5,
+        "offtopic": 20,
+        "duplicates": 7,
         "errors": 0,
         "empty": 0,
         "recent": [
@@ -2896,6 +2903,7 @@
           0.076,
           0.0,
           0.1248,
+          0.0,
           0.0,
           0.0
         ],
@@ -2924,16 +2932,17 @@
         "best_mean": 0.0
       },
       "synonyms": {
-        "n": 5,
+        "n": 6,
         "reward": 0.0,
-        "returned": 20,
+        "returned": 24,
         "accepted": 0,
         "new": 0,
-        "offtopic": 9,
+        "offtopic": 13,
         "duplicates": 0,
         "errors": 0,
         "empty": 0,
         "recent": [
+          0.0,
           0.0,
           0.0,
           0.0,
@@ -3184,18 +3193,19 @@
         "best_mean": 0.23
       },
       "facet": {
-        "n": 5,
+        "n": 6,
         "reward": 0.55,
-        "returned": 20,
+        "returned": 24,
         "accepted": 1,
         "new": 1,
         "offtopic": 8,
-        "duplicates": 11,
+        "duplicates": 15,
         "errors": 0,
         "empty": 0,
         "recent": [
           0.0,
           0.55,
+          0.0,
           0.0,
           0.0,
           0.0
@@ -3243,13 +3253,13 @@
         "best_mean": 0.288
       },
       "facet": {
-        "n": 6,
+        "n": 7,
         "reward": 1.678,
-        "returned": 24,
+        "returned": 28,
         "accepted": 9,
         "new": 9,
-        "offtopic": 8,
-        "duplicates": 7,
+        "offtopic": 10,
+        "duplicates": 9,
         "errors": 0,
         "empty": 0,
         "recent": [
@@ -3258,7 +3268,8 @@
           0.236,
           0.448,
           0.062,
-          0.14
+          0.14,
+          0.0
         ],
         "best_mean": 0.556
       }
@@ -3287,18 +3298,19 @@
         "best_mean": 1.0
       },
       "synonyms": {
-        "n": 3,
+        "n": 4,
         "reward": 0.1672,
-        "returned": 12,
+        "returned": 16,
         "accepted": 1,
         "new": 1,
-        "offtopic": 9,
+        "offtopic": 13,
         "duplicates": 0,
         "errors": 0,
         "empty": 0,
         "recent": [
           0.0,
           0.1672,
+          0.0,
           0.0
         ],
         "best_mean": 0.0836
