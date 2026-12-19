@@ -10491,11 +10491,23 @@
       "depth": 2,
       "parent": "4beaf1fe6f44a72f",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-17T00:57:31+00:00",
-      "updated": "2026-12-17T00:57:31+00:00",
-      "result": null
+      "updated": "2026-12-19T22:12:07+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 3,
+        "created": 0,
+        "rejected": 3,
+        "duplicates": 9,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1797718321.8872135,
+      "finished_ts": 1797718327.8924046
     },
     "9bc0683d894a76b0": {
       "key": "9bc0683d894a76b0",
@@ -10715,11 +10727,23 @@
       "depth": 2,
       "parent": "ddadaaaa1ecb12bc",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-17T15:06:57+00:00",
-      "updated": "2026-12-17T15:06:57+00:00",
-      "result": null
+      "updated": "2026-12-19T22:12:18+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 7,
+        "created": 0,
+        "rejected": 7,
+        "duplicates": 5,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1797718327.9032652,
+      "finished_ts": 1797718338.9957774
     },
     "ae486a649a94db96": {
       "key": "ae486a649a94db96",
@@ -10757,11 +10781,25 @@
       "depth": 2,
       "parent": "ad1d9279df914d47",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-17T15:07:11+00:00",
-      "updated": "2026-12-17T15:07:11+00:00",
-      "result": null
+      "updated": "2026-12-19T22:12:32+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 1,
+        "rejected": 7,
+        "duplicates": 4,
+        "updated": 0,
+        "notes": [
+          "vdn-f2d71358fea2"
+        ],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1797718339.0065646,
+      "finished_ts": 1797718352.4353268
     },
     "607818c413bf2d2f": {
       "key": "607818c413bf2d2f",
@@ -10772,11 +10810,23 @@
       "depth": 2,
       "parent": "0797fc291d86fad9",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-17T15:07:26+00:00",
-      "updated": "2026-12-17T15:07:26+00:00",
-      "result": null
+      "updated": "2026-12-19T22:12:38+00:00",
+      "result": {
+        "returned": 9,
+        "fetched": 4,
+        "created": 0,
+        "rejected": 4,
+        "duplicates": 5,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1797718352.446678,
+      "finished_ts": 1797718358.6840827
     },
     "c24a32a9b78986c4": {
       "key": "c24a32a9b78986c4",
@@ -11171,7 +11221,7 @@
   },
   "daily": {
     "date": "2026-12-19",
-    "items": 16,
-    "fetch": 109
+    "items": 20,
+    "fetch": 131
   }
 }

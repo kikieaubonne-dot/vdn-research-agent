@@ -289,3 +289,4 @@
 {"utc": "2026-12-14T05:06:47+00:00", "event": "regression", "arm": "devforum:performance:facet", "recent_mean": 0.1324, "best_mean": 0.518, "action": "retour à « terms »"}
 {"utc": "2026-12-14T05:06:47+00:00", "event": "regression", "arm": "github:performance:synonyms", "recent_mean": 0.14, "best_mean": 0.2888, "action": "retour à « terms »"}
 {"utc": "2026-12-14T05:06:47+00:00", "event": "regression", "arm": "github:performance:facet", "recent_mean": 0.0429, "best_mean": 0.726, "action": "retour à « terms »"}
+{"utc": "2026-12-19T22:12:18+00:00", "event": "regression", "arm": "devforum:immersive_gameplay:facet", "recent_mean": 0.025, "best_mean": 0.264, "action": "retour à « terms »"}

@@ -2067,6 +2067,10 @@
   "https://create.roblox.com/docs/marketplace/validation-system": {
    "id": "vdn-5aa3823a6ff6",
    "path": "knowledge/gameplay/5aa3823a6ff6-ugc-validation-system.md"
+  },
+  "https://devforum.roblox.com/t/1898093": {
+   "id": "vdn-f2d71358fea2",
+   "path": "knowledge/characters/f2d71358fea2-skinned-mesh-rig-breaks-in-roblox.md"
   }
  },
  "fingerprints": {
@@ -4417,6 +4421,14 @@
   "486b31215cc37c92": "vdn-58dc110060ce",
   "ba2b40e420921ab8": "vdn-58dc110060ce",
   "fde887bf85da2d78": "vdn-166553a03070",
-  "67dd4c382931095b": "vdn-c5d10c22b89e"
+  "67dd4c382931095b": "vdn-c5d10c22b89e",
+  "8276049d0dd2b045": "vdn-58b9c6310bcf",
+  "02d4ae17b661e9b4": "vdn-58b9c6310bcf",
+  "5261e4863df3b3b6": "vdn-58b9c6310bcf",
+  "41fe0c9c7e0cf278": "vdn-58b9c6310bcf",
+  "73f1ba1ef71dc158": "vdn-58b9c6310bcf",
+  "95cdf6e1d850d4be": "vdn-58b9c6310bcf",
+  "b9d317cac5026ce5": "vdn-58b9c6310bcf",
+  "40613183ead4d65a": "vdn-58b9c6310bcf"
  }
 }

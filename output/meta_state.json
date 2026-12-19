@@ -200,6 +200,21 @@
           0.0
         ],
         "best_mean": 0.0
+      },
+      "facet": {
+        "n": 1,
+        "reward": 0.064,
+        "returned": 4,
+        "accepted": 1,
+        "new": 1,
+        "offtopic": 3,
+        "duplicates": 0,
+        "errors": 0,
+        "empty": 0,
+        "recent": [
+          0.064
+        ],
+        "best_mean": 0.064
       }
     },
     "github:character": {
@@ -233,6 +248,21 @@
         "best_mean": 0.0
       },
       "synonyms": {
+        "n": 1,
+        "reward": 0.0,
+        "returned": 4,
+        "accepted": 0,
+        "new": 0,
+        "offtopic": 4,
+        "duplicates": 0,
+        "errors": 0,
+        "empty": 0,
+        "recent": [
+          0.0
+        ],
+        "best_mean": 0.0
+      },
+      "facet": {
         "n": 1,
         "reward": 0.0,
         "returned": 4,
@@ -469,16 +499,17 @@
         "best_mean": 0.023733333333333332
       },
       "facet": {
-        "n": 3,
+        "n": 4,
         "reward": 0.0,
-        "returned": 12,
+        "returned": 16,
         "accepted": 0,
         "new": 0,
-        "offtopic": 7,
-        "duplicates": 5,
+        "offtopic": 8,
+        "duplicates": 8,
         "errors": 0,
         "empty": 0,
         "recent": [
+          0.0,
           0.0,
           0.0,
           0.0
@@ -536,16 +567,17 @@
         "best_mean": 0.0
       },
       "facet": {
-        "n": 3,
+        "n": 4,
         "reward": 0.0,
-        "returned": 12,
+        "returned": 13,
         "accepted": 0,
         "new": 0,
-        "offtopic": 8,
+        "offtopic": 9,
         "duplicates": 0,
         "errors": 0,
         "empty": 0,
         "recent": [
+          0.0,
           0.0,
           0.0,
           0.0
@@ -1886,6 +1918,21 @@
           0.0
         ],
         "best_mean": 0.0
+      },
+      "facet": {
+        "n": 1,
+        "reward": 0.0,
+        "returned": 4,
+        "accepted": 0,
+        "new": 0,
+        "offtopic": 0,
+        "duplicates": 4,
+        "errors": 0,
+        "empty": 0,
+        "recent": [
+          0.0
+        ],
+        "best_mean": 0.0
       }
     },
     "roblox_docs:manor": {
@@ -2180,16 +2227,17 @@
         "best_mean": 0.0
       },
       "facet": {
-        "n": 3,
+        "n": 4,
         "reward": 0.0,
-        "returned": 12,
+        "returned": 16,
         "accepted": 0,
         "new": 0,
-        "offtopic": 8,
-        "duplicates": 4,
+        "offtopic": 10,
+        "duplicates": 6,
         "errors": 0,
         "empty": 0,
         "recent": [
+          0.0,
           0.0,
           0.0,
           0.0
@@ -2808,13 +2856,13 @@
         "best_mean": 0.03664
       },
       "synonyms": {
-        "n": 7,
+        "n": 8,
         "reward": 0.6,
-        "returned": 28,
+        "returned": 32,
         "accepted": 4,
         "new": 4,
-        "offtopic": 17,
-        "duplicates": 7,
+        "offtopic": 19,
+        "duplicates": 9,
         "errors": 0,
         "empty": 0,
         "recent": [
@@ -2823,6 +2871,7 @@
           0.0,
           0.0,
           0.316,
+          0.0,
           0.0,
           0.0
         ],
@@ -2850,16 +2899,17 @@
     },
     "devforum:immersive_gameplay": {
       "terms": {
-        "n": 5,
+        "n": 6,
         "reward": 0.0,
-        "returned": 20,
+        "returned": 24,
         "accepted": 0,
         "new": 0,
-        "offtopic": 13,
-        "duplicates": 7,
+        "offtopic": 15,
+        "duplicates": 9,
         "errors": 0,
         "empty": 0,
         "recent": [
+          0.0,
           0.0,
           0.0,
           0.0,
@@ -2952,19 +3002,20 @@
         "best_mean": 0.0
       },
       "facet": {
-        "n": 6,
+        "n": 7,
         "reward": 0.052,
-        "returned": 21,
+        "returned": 25,
         "accepted": 1,
         "new": 1,
-        "offtopic": 13,
-        "duplicates": 0,
+        "offtopic": 16,
+        "duplicates": 1,
         "errors": 0,
         "empty": 0,
         "recent": [
           0.0,
           0.0,
           0.052,
+          0.0,
           0.0,
           0.0,
           0.0
@@ -3175,17 +3226,18 @@
         "best_mean": 0.55
       },
       "synonyms": {
-        "n": 4,
+        "n": 5,
         "reward": 0.23,
-        "returned": 16,
+        "returned": 20,
         "accepted": 1,
         "new": 1,
         "offtopic": 3,
-        "duplicates": 12,
+        "duplicates": 16,
         "errors": 0,
         "empty": 0,
         "recent": [
           0.23,
+          0.0,
           0.0,
           0.0,
           0.0
@@ -3235,20 +3287,21 @@
         "best_mean": 0.524
       },
       "synonyms": {
-        "n": 4,
+        "n": 5,
         "reward": 0.724,
-        "returned": 16,
+        "returned": 20,
         "accepted": 4,
         "new": 4,
-        "offtopic": 9,
-        "duplicates": 3,
+        "offtopic": 11,
+        "duplicates": 5,
         "errors": 0,
         "empty": 0,
         "recent": [
           0.0,
           0.576,
           0.0,
-          0.148
+          0.148,
+          0.0
         ],
         "best_mean": 0.288
       },
@@ -3276,24 +3329,24 @@
     },
     "github:rigging": {
       "terms": {
-        "n": 10,
-        "reward": 2.6824,
-        "returned": 36,
+        "n": 11,
+        "reward": 3.0324,
+        "returned": 40,
         "accepted": 9,
         "new": 9,
-        "offtopic": 20,
-        "duplicates": 4,
+        "offtopic": 21,
+        "duplicates": 7,
         "errors": 0,
         "empty": 0,
         "recent": [
-          0.732,
           0.0,
           0.3568,
           0.044,
           0.164,
           0.0528,
           0.0,
-          0.0
+          0.0,
+          0.35
         ],
         "best_mean": 1.0
       },

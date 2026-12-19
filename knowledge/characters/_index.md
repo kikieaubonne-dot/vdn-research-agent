@@ -7,9 +7,10 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[character/184af5877c67f7ef9f5c-apexgen-terminator|Apexgen Terminator]] — niv. 2 · conf. faible
 - [[character/6e77cfbf4f0e59f1e1a1-custom-rig-importing-issues-rootpart-offset-b|Custom Rig Importing Issues (RootPart Offset & Bone Visual Glitches)]] — niv. 2 · conf. faible
 
-## Candidat (1)
+## Candidat (2)
 
 - [[character/e89c3407eecec9e33b00-colosseum-build|Colosseum build]] — niv. 2 · conf. faible
+- [[characters/f2d71358fea2-skinned-mesh-rig-breaks-in-roblox|Skinned Mesh Rig Breaks in Roblox]] — niv. 2 · conf. faible
 
 ## Rejetées / obsolètes (9)
 

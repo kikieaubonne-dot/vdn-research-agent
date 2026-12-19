@@ -1,31 +1,25 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-19T18:29:08+00:00",
-  "finished": "2026-12-19T18:29:53+00:00",
+  "started": "2026-12-19T22:12:01+00:00",
+  "finished": "2026-12-19T22:12:39+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "custom rig Motor6D tutorial",
+      "query": "Blender rig R15 tutorial step by step implementation tutorial code",
       "topic": "rigging",
-      "depth": 1,
-      "origin": "relance",
+      "depth": 2,
+      "origin": "relance_lacune",
       "status": "done",
       "created": 0,
-      "rejected": 6,
-      "duplicates": 6,
-      "fetched": 6,
+      "rejected": 3,
+      "duplicates": 9,
+      "fetched": 3,
       "notes": [],
-      "followups": [
-        {
-          "query": "custom rig Motor6D tutorial Roblox Studio implementation compatibility",
-          "reason": "compatibilite Roblox non etablie",
-          "topic": "rigging"
-        }
-      ]
+      "followups": []
     },
     {
-      "query": "photogrammetry rock import settings Roblox Studio implementation compatibility",
-      "topic": "rocks",
+      "query": "stealth detection system settings step by step implementation tutorial code",
+      "topic": "immersive_gameplay",
       "depth": 2,
       "origin": "relance_lacune",
       "status": "done",
@@ -37,85 +31,99 @@
       "followups": []
     },
     {
-      "query": "Model tutorial Roblox Studio implementation compatibility",
+      "query": "skinned mesh rig Roblox Studio implementation compatibility step by step implementation tutorial code",
+      "topic": "character",
+      "depth": 2,
+      "origin": "relance_lacune",
+      "status": "done",
+      "created": 1,
+      "rejected": 7,
+      "duplicates": 4,
+      "fetched": 8,
+      "notes": [
+        {
+          "id": "vdn-f2d71358fea2",
+          "path": "knowledge/characters/f2d71358fea2-skinned-mesh-rig-breaks-in-roblox.md",
+          "status": "candidat",
+          "topic": "character",
+          "query": "skinned mesh rig Roblox Studio implementation compatibility step by step implementation tutorial code",
+          "url": "https://devforum.roblox.com/t/1898093",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee",
+            "aucune etape exploitable"
+          ]
+        }
+      ],
+      "followups": []
+    },
+    {
+      "query": "ParticleEmitter limitations step by step implementation tutorial code",
       "topic": "traversal",
       "depth": 2,
       "origin": "relance_lacune",
       "status": "done",
       "created": 0,
-      "rejected": 6,
-      "duplicates": 6,
-      "fetched": 6,
-      "notes": [],
-      "followups": []
-    },
-    {
-      "query": "stealth detection system settings Roblox Studio implementation compatibility",
-      "topic": "immersive_gameplay",
-      "depth": 2,
-      "origin": "relance_lacune",
-      "status": "done",
-      "created": 0,
-      "rejected": 8,
-      "duplicates": 4,
-      "fetched": 8,
+      "rejected": 4,
+      "duplicates": 5,
+      "fetched": 4,
       "notes": [],
       "followups": []
     }
   ],
-  "created": 0,
-  "fetched": 27,
-  "rejected": 27,
-  "followups_added": 1,
+  "created": 1,
+  "fetched": 22,
+  "rejected": 21,
+  "followups_added": 0,
   "seeded": 0,
   "recovered": 0,
   "errors": [],
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 43,
+      "pending": 39,
       "running": 0,
-      "done": 350,
+      "done": 354,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
       "date": "2026-12-19",
-      "items": 16,
-      "fetch": 109
+      "items": 20,
+      "fetch": 131
     },
     "next": [
       {
-        "query": "Blender rig R15 tutorial step by step implementation tutorial code",
+        "query": "Accessory settings",
         "topic": "rigging",
         "priority": 6.0,
         "depth": 2,
-        "origin": "relance_lacune"
-      },
-      {
-        "query": "stealth detection system settings step by step implementation tutorial code",
-        "topic": "immersive_gameplay",
-        "priority": 6.0,
-        "depth": 2,
-        "origin": "relance_lacune"
-      },
-      {
-        "query": "skinned mesh rig Roblox Studio implementation compatibility step by step implementation tutorial code",
-        "topic": "character",
-        "priority": 6.0,
-        "depth": 2,
-        "origin": "relance_lacune"
-      },
-      {
-        "query": "ParticleEmitter limitations step by step implementation tutorial code",
-        "topic": "traversal",
-        "priority": 6.0,
-        "depth": 2,
-        "origin": "relance_lacune"
+        "origin": "relance"
       },
       {
         "query": "ParticleEmitter limitations Roblox Studio implementation compatibility",
         "topic": "rendering",
+        "priority": 6.0,
+        "depth": 2,
+        "origin": "relance_lacune"
+      },
+      {
+        "query": "ParticleEmitter2D settings",
+        "topic": "spatial_audio",
+        "priority": 6.0,
+        "depth": 2,
+        "origin": "relance"
+      },
+      {
+        "query": "ParticleEmitter2D tutorial",
+        "topic": "traversal",
+        "priority": 6.0,
+        "depth": 2,
+        "origin": "relance"
+      },
+      {
+        "query": "rock scatter performance tutorial Roblox Studio implementation compatibility",
+        "topic": "rocks",
         "priority": 6.0,
         "depth": 2,
         "origin": "relance_lacune"
