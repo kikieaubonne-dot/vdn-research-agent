@@ -639,9 +639,13 @@
     "bones weight painting Roblox Studio implementation compatibility": 1,
     "reverb SoundService ambient settings": 1,
     "rock mesh SurfaceAppearance Roblox Studio implementation compatibility": 1,
-    "interaction prompt immersive settings Roblox Studio implementation compatibility": 1
+    "interaction prompt immersive settings Roblox Studio implementation compatibility": 1,
+    "rock mesh SurfaceAppearance tutorial": 1,
+    "custom rig Motor6D settings": 1,
+    "AudioEmitter AudioListener step settings": 1,
+    "interaction prompt immersive tutorial Roblox Studio implementation compatibility": 1
   },
-  "runs": 343,
+  "runs": 347,
   "errors": [],
   "rotation": 4
 }

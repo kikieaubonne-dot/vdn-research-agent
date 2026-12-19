@@ -41,7 +41,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/24b4f1df2039-issues-with-setting-the-transparency-of-the-childr|Issues with setting the transparency of the children in a model]] — niv. 2 · conf. faible — « local npcLocation: Model = game.ReplicatedStorage:WaitForChild("Rig") »
 - [[animation/4c01cb4a85c6-set-first-person-arms-transparency-back-to-transpa|Set first person arms transparency back to transparent]] — niv. 2 · conf. faible — « bodyPart.LocalTransparencyModifier = bodyPart.Transparency »
 
-## Candidat (90)
+## Candidat (91)
 
 - [[animation/bc5d173890e9-animation-blending-issue|Animation Blending Issue]] — niv. 1 · conf. faible — « You need to change the animation track’s priority via Enum.AnimationPriority »
 - [[animation/49bb7932b65f-animation-events|Animation events]] — niv. 1 · conf. faible — « You can define animation **event markers** across the timeline span and use `Class.AnimationTrack:GetMarkerReachedSignal()|GetMarkerReachedS… »
@@ -59,6 +59,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/3098dc8294e9-new-settings-available-in-the-animation-editor|New Settings Available in the Animation Editor]] — niv. 1 · conf. faible — « I would seriously like to see more improvements with the animation editor to help newer animators to get into a better use of the default an… »
 - [[animation/54e55ed30ffd-next-steps|Next steps]] — niv. 1 · conf. faible — « The basic **Animation Editor** tools are an excellent start while learning to create animations, but Studio offers many additional animation… »
 - [[animation/c4ec9a89a5d5-next-steps|Next steps]] — niv. 1 · conf. faible — « - [Animation lesson](/docs/en-us/tutorials/curriculums/animator.md) — Learn how to **create keyframes for various poses**, then loop them in… »
+- [[animation/c6d456649361-only-1-motor6d-moving-on-rig|Only 1 Motor6D moving on Rig]] — niv. 1 · conf. faible — « I may be wrong but maybe try setting the animation priority to the highest and the animation weight to 1, if that doesn’t fix it then you pr… »
 - [[animation/bbdbb4ec4598-play-your-animation|Play your animation]] — niv. 1 · conf. faible — « description: "Explains how to export and replace a default character animation with your custom animation." »
 - [[animation/bb31dcbbbbab-problems-with-setting-model-position-to-raycast-re|Problems with setting model position to raycast result position using :PivotTo()]] — niv. 1 · conf. faible — « so when i try setting Model Position to raycast result position using PivotTo() this happens: »
 - [[animation/5d7b122ad575-procedural-animation|Procedural animation]] — niv. 1 · conf. faible — « Use keyframed animations for motion you can author in advance, and use [inverse kinematics](/docs/en-us/animation/inverse-kinematics.md) whe… »

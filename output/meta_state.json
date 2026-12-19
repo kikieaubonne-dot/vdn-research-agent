@@ -1688,20 +1688,21 @@
         "best_mean": 0.045
       },
       "synonyms": {
-        "n": 4,
-        "reward": 0.412,
-        "returned": 16,
+        "n": 5,
+        "reward": 0.426,
+        "returned": 20,
         "accepted": 0,
         "new": 0,
-        "offtopic": 4,
-        "duplicates": 8,
+        "offtopic": 5,
+        "duplicates": 11,
         "errors": 0,
         "empty": 0,
         "recent": [
           0.0,
           0.35,
           0.062,
-          0.0
+          0.0,
+          0.014
         ],
         "best_mean": 0.175
       },
@@ -1765,19 +1766,20 @@
         "best_mean": 0.136
       },
       "facet": {
-        "n": 4,
-        "reward": 0.2468,
-        "returned": 16,
+        "n": 5,
+        "reward": 0.3368,
+        "returned": 20,
         "accepted": 1,
         "new": 1,
-        "offtopic": 13,
-        "duplicates": 2,
+        "offtopic": 16,
+        "duplicates": 3,
         "errors": 0,
         "empty": 0,
         "recent": [
           0.1568,
           0.0,
           0.0,
+          0.09,
           0.09
         ],
         "best_mean": 0.1568
@@ -1785,18 +1787,19 @@
     },
     "github:rocks": {
       "terms": {
-        "n": 4,
+        "n": 5,
         "reward": 0.378,
-        "returned": 12,
+        "returned": 16,
         "accepted": 2,
         "new": 2,
-        "offtopic": 7,
+        "offtopic": 11,
         "duplicates": 1,
         "errors": 0,
         "empty": 1,
         "recent": [
           0.0,
           0.378,
+          0.0,
           0.0,
           0.0
         ],
@@ -2808,17 +2811,18 @@
         "best_mean": 0.284
       },
       "facet": {
-        "n": 4,
+        "n": 5,
         "reward": 0.1,
-        "returned": 16,
+        "returned": 20,
         "accepted": 1,
         "new": 1,
-        "offtopic": 11,
-        "duplicates": 4,
+        "offtopic": 13,
+        "duplicates": 6,
         "errors": 0,
         "empty": 0,
         "recent": [
           0.1,
+          0.0,
           0.0,
           0.0,
           0.0
@@ -2864,13 +2868,13 @@
         "best_mean": 0.0
       },
       "facet": {
-        "n": 6,
+        "n": 7,
         "reward": 0.5768,
-        "returned": 24,
+        "returned": 28,
         "accepted": 5,
         "new": 5,
-        "offtopic": 15,
-        "duplicates": 4,
+        "offtopic": 18,
+        "duplicates": 5,
         "errors": 0,
         "empty": 0,
         "recent": [
@@ -2879,6 +2883,7 @@
           0.076,
           0.0,
           0.1248,
+          0.0,
           0.0
         ],
         "best_mean": 0.264
@@ -2905,16 +2910,17 @@
         "best_mean": 0.0
       },
       "synonyms": {
-        "n": 4,
+        "n": 5,
         "reward": 0.0,
-        "returned": 16,
+        "returned": 20,
         "accepted": 0,
         "new": 0,
-        "offtopic": 6,
+        "offtopic": 9,
         "duplicates": 0,
         "errors": 0,
         "empty": 0,
         "recent": [
+          0.0,
           0.0,
           0.0,
           0.0,
@@ -2963,17 +2969,18 @@
         "best_mean": 0.09493333333333333
       },
       "synonyms": {
-        "n": 4,
+        "n": 5,
         "reward": 0.06,
-        "returned": 12,
+        "returned": 16,
         "accepted": 1,
         "new": 1,
-        "offtopic": 6,
-        "duplicates": 5,
+        "offtopic": 8,
+        "duplicates": 7,
         "errors": 0,
         "empty": 1,
         "recent": [
           0.06,
+          0.0,
           0.0,
           0.0,
           0.0
@@ -3040,16 +3047,17 @@
         "best_mean": 0.041
       },
       "facet": {
-        "n": 4,
+        "n": 5,
         "reward": 0.0,
-        "returned": 16,
+        "returned": 20,
         "accepted": 0,
         "new": 0,
-        "offtopic": 16,
-        "duplicates": 0,
+        "offtopic": 18,
+        "duplicates": 2,
         "errors": 0,
         "empty": 0,
         "recent": [
+          0.0,
           0.0,
           0.0,
           0.0,
@@ -3098,7 +3106,7 @@
         "best_mean": 0.0
       },
       "facet": {
-        "n": 4,
+        "n": 5,
         "reward": 0.19,
         "returned": 14,
         "accepted": 0,
@@ -3106,11 +3114,12 @@
         "offtopic": 4,
         "duplicates": 0,
         "errors": 0,
-        "empty": 0,
+        "empty": 1,
         "recent": [
           0.0,
           0.0,
           0.19,
+          0.0,
           0.0
         ],
         "best_mean": 0.06333333333333334
@@ -3155,18 +3164,19 @@
         "best_mean": 0.23
       },
       "facet": {
-        "n": 4,
+        "n": 5,
         "reward": 0.55,
-        "returned": 16,
+        "returned": 20,
         "accepted": 1,
         "new": 1,
-        "offtopic": 7,
-        "duplicates": 8,
+        "offtopic": 8,
+        "duplicates": 11,
         "errors": 0,
         "empty": 0,
         "recent": [
           0.0,
           0.55,
+          0.0,
           0.0,
           0.0
         ],
@@ -3211,13 +3221,13 @@
         "best_mean": 0.288
       },
       "facet": {
-        "n": 5,
-        "reward": 1.538,
-        "returned": 20,
-        "accepted": 8,
-        "new": 8,
-        "offtopic": 7,
-        "duplicates": 5,
+        "n": 6,
+        "reward": 1.678,
+        "returned": 24,
+        "accepted": 9,
+        "new": 9,
+        "offtopic": 8,
+        "duplicates": 7,
         "errors": 0,
         "empty": 0,
         "recent": [
@@ -3225,31 +3235,32 @@
           0.236,
           0.236,
           0.448,
-          0.062
+          0.062,
+          0.14
         ],
         "best_mean": 0.556
       }
     },
     "github:rigging": {
       "terms": {
-        "n": 8,
+        "n": 9,
         "reward": 2.6824,
-        "returned": 28,
+        "returned": 32,
         "accepted": 9,
         "new": 9,
-        "offtopic": 12,
+        "offtopic": 16,
         "duplicates": 4,
         "errors": 0,
         "empty": 0,
         "recent": [
-          1.0,
           0.3328,
           0.732,
           0.0,
           0.3568,
           0.044,
           0.164,
-          0.0528
+          0.0528,
+          0.0
         ],
         "best_mean": 1.0
       },

@@ -2055,6 +2055,10 @@
   "https://create.roblox.com/docs/cloud-services/data-stores/error-codes-and-limits": {
    "id": "vdn-fc7160139af4",
    "path": "knowledge/audio/fc7160139af4-data-store-error-codes-and-limits.md"
+  },
+  "https://devforum.roblox.com/t/3082952": {
+   "id": "vdn-c6d456649361",
+   "path": "knowledge/animation/c6d456649361-only-1-motor6d-moving-on-rig.md"
   }
  },
  "fingerprints": {
@@ -4383,6 +4387,11 @@
   "3006411c9e6b13bc": "vdn-4da44eb8b504",
   "2da4134df2ad7bd6": "vdn-e07b3da5d7dc",
   "4616b835f91d6ab4": "vdn-e07b3da5d7dc",
-  "0ddf0368382bcac6": "vdn-e07b3da5d7dc"
+  "0ddf0368382bcac6": "vdn-e07b3da5d7dc",
+  "7b2eef0f902a0df0": "vdn-6476e1ecd9cf",
+  "4c8fd6effdb346f8": "vdn-c6d456649361",
+  "d94a818f87ef7c67": "vdn-80013dfd7e74",
+  "9332cb25db0cc54f": "vdn-495cadd42904",
+  "3ec03f9c40487e2e": "vdn-495cadd42904"
  }
 }

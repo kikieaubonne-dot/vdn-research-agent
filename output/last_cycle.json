@@ -1,69 +1,70 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-18T22:00:29+00:00",
-  "finished": "2026-12-18T22:01:19+00:00",
+  "started": "2026-12-19T01:19:48+00:00",
+  "finished": "2026-12-19T01:20:34+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "bones weight painting Roblox Studio implementation compatibility",
-      "topic": "rigging",
+      "query": "rock mesh SurfaceAppearance tutorial",
+      "topic": "rocks",
       "depth": 1,
-      "origin": "relance_lacune",
+      "origin": "relance",
       "status": "done",
       "created": 0,
-      "rejected": 7,
-      "duplicates": 5,
-      "fetched": 7,
+      "rejected": 8,
+      "duplicates": 4,
+      "fetched": 8,
       "notes": [],
       "followups": []
     },
     {
-      "query": "reverb SoundService ambient settings",
-      "topic": "spatial_audio",
+      "query": "custom rig Motor6D settings",
+      "topic": "rigging",
       "depth": 1,
       "origin": "relance",
       "status": "done",
       "created": 1,
-      "rejected": 7,
-      "duplicates": 0,
-      "fetched": 8,
+      "rejected": 6,
+      "duplicates": 5,
+      "fetched": 7,
       "notes": [
         {
-          "id": "vdn-fc7160139af4",
-          "path": "knowledge/audio/fc7160139af4-data-store-error-codes-and-limits.md",
+          "id": "vdn-c6d456649361",
+          "path": "knowledge/animation/c6d456649361-only-1-motor6d-moving-on-rig.md",
           "status": "candidat",
-          "topic": "spatial_audio",
-          "query": "reverb SoundService ambient settings",
-          "url": "https://create.roblox.com/docs/cloud-services/data-stores/error-codes-and-limits",
+          "topic": "rigging",
+          "query": "custom rig Motor6D settings",
+          "url": "https://devforum.roblox.com/t/3082952",
           "missing": [
             "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee",
             "aucune etape exploitable"
           ]
         }
       ],
       "followups": [
         {
-          "query": "reverb SoundService ambient settings step by step implementation tutorial code",
+          "query": "custom rig Motor6D settings step by step implementation tutorial code",
           "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-          "topic": "spatial_audio"
+          "topic": "rigging"
         }
       ]
     },
     {
-      "query": "rock mesh SurfaceAppearance Roblox Studio implementation compatibility",
-      "topic": "rocks",
-      "depth": 1,
-      "origin": "relance_lacune",
+      "query": "AudioEmitter AudioListener step settings",
+      "topic": "spatial_audio",
+      "depth": 2,
+      "origin": "relance",
       "status": "done",
       "created": 0,
-      "rejected": 6,
-      "duplicates": 5,
-      "fetched": 6,
+      "rejected": 4,
+      "duplicates": 4,
+      "fetched": 4,
       "notes": [],
       "followups": []
     },
     {
-      "query": "interaction prompt immersive settings Roblox Studio implementation compatibility",
+      "query": "interaction prompt immersive tutorial Roblox Studio implementation compatibility",
       "topic": "immersive_gameplay",
       "depth": 2,
       "origin": "relance_lacune",
@@ -77,8 +78,8 @@
     }
   ],
   "created": 1,
-  "fetched": 29,
-  "rejected": 28,
+  "fetched": 27,
+  "rejected": 26,
   "followups_added": 1,
   "seeded": 0,
   "recovered": 0,
@@ -86,42 +87,42 @@
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 57,
+      "pending": 54,
       "running": 0,
-      "done": 334,
+      "done": 338,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
-      "date": "2026-12-18",
-      "items": 16,
-      "fetch": 121
+      "date": "2026-12-19",
+      "items": 4,
+      "fetch": 27
     },
     "next": [
       {
-        "query": "rock mesh SurfaceAppearance tutorial",
+        "query": "rock mesh SurfaceAppearance settings",
         "topic": "rocks",
         "priority": 6.5,
         "depth": 1,
         "origin": "relance"
       },
       {
-        "query": "custom rig Motor6D settings",
+        "query": "custom rig Motor6D Roblox Studio implementation compatibility",
         "topic": "rigging",
         "priority": 6.5,
         "depth": 1,
-        "origin": "relance"
+        "origin": "relance_lacune"
       },
       {
-        "query": "AudioEmitter AudioListener step settings",
-        "topic": "spatial_audio",
+        "query": "stealth detection system step by step implementation tutorial code Roblox Studio implementation compatibility",
+        "topic": "immersive_gameplay",
         "priority": 6.0,
         "depth": 2,
-        "origin": "relance"
+        "origin": "relance_lacune"
       },
       {
-        "query": "interaction prompt immersive tutorial Roblox Studio implementation compatibility",
-        "topic": "immersive_gameplay",
+        "query": "Sound RollOff distance tutorial Roblox Studio implementation compatibility",
+        "topic": "spatial_audio",
         "priority": 6.0,
         "depth": 2,
         "origin": "relance_lacune"
