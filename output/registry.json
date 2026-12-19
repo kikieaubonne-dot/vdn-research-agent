@@ -2059,6 +2059,10 @@
   "https://devforum.roblox.com/t/3082952": {
    "id": "vdn-c6d456649361",
    "path": "knowledge/animation/c6d456649361-only-1-motor6d-moving-on-rig.md"
+  },
+  "https://devforum.roblox.com/t/1143569": {
+   "id": "vdn-c3163288980d",
+   "path": "knowledge/animation/c3163288980d-how-to-make-custom-tool-animation-with-motor6d-not.md"
   }
  },
  "fingerprints": {
@@ -4392,6 +4396,13 @@
   "4c8fd6effdb346f8": "vdn-c6d456649361",
   "d94a818f87ef7c67": "vdn-80013dfd7e74",
   "9332cb25db0cc54f": "vdn-495cadd42904",
-  "3ec03f9c40487e2e": "vdn-495cadd42904"
+  "3ec03f9c40487e2e": "vdn-495cadd42904",
+  "24a2e61a0fa38958": "vdn-0ca74c1079e2",
+  "27ea080cd0988233": "vdn-b7d4b9300e82",
+  "dc1c1c9056f71979": "vdn-b7d4b9300e82",
+  "d8dafbd86047e2dd": "vdn-54d4ecb2b79f",
+  "0e5c57bf6dd91320": "vdn-8cb9398e82de",
+  "c114ce70c3f37f60": "vdn-8cb9398e82de",
+  "214d8cd09872d6fb": "vdn-216083cf0292"
  }
 }

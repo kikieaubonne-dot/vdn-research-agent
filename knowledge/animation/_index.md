@@ -41,7 +41,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/24b4f1df2039-issues-with-setting-the-transparency-of-the-childr|Issues with setting the transparency of the children in a model]] — niv. 2 · conf. faible — « local npcLocation: Model = game.ReplicatedStorage:WaitForChild("Rig") »
 - [[animation/4c01cb4a85c6-set-first-person-arms-transparency-back-to-transpa|Set first person arms transparency back to transparent]] — niv. 2 · conf. faible — « bodyPart.LocalTransparencyModifier = bodyPart.Transparency »
 
-## Candidat (91)
+## Candidat (92)
 
 - [[animation/bc5d173890e9-animation-blending-issue|Animation Blending Issue]] — niv. 1 · conf. faible — « You need to change the animation track’s priority via Enum.AnimationPriority »
 - [[animation/49bb7932b65f-animation-events|Animation events]] — niv. 1 · conf. faible — « You can define animation **event markers** across the timeline span and use `Class.AnimationTrack:GetMarkerReachedSignal()|GetMarkerReachedS… »
@@ -97,6 +97,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[traversal/5466d1866451bdfac82f-how-do-i-create-a-ledge-climbing-system|How do I create a ledge climbing system?]] — niv. 2 · conf. faible
 - [[animation/c21d4af8f129-how-do-i-export-a-keyframesequence-to-a-file|How do I export a KeyframeSequence to a file?]] — niv. 2 · conf. faible — « The only thing I have is the animations and rig, but I don’t know how to import it. »
 - [[animation/4f5ae312ddad-how-do-i-make-an-animation-out-of-a-keyframesequen|How do I make an Animation out of a KeyFrameSequence?]] — niv. 2 · conf. faible — « I’ve read that you can create a temporary animation with it (Code: »
+- [[animation/c3163288980d-how-to-make-custom-tool-animation-with-motor6d-not|How to make custom tool animation with Motor6D (Not a tutorial)]] — niv. 2 · conf. faible — « I created an animation for my gun reload, and I use a motor6D to animate the tool, the problem is that when I play the anims, it completly b… »
 - [[animation/cb328174acf3-how-would-i-export-a-blender-cutscene-to-moon-anim|How would I export a blender cutscene to moon animator?]] — niv. 2 · conf. faible — « Title self explanatory, but I wanna know how to animate the camera and a rig and export them to moon. »
 - [[animation/228567d633d9-import-fbx-animation-issue|Import fbx animation issue]] — niv. 2 · conf. faible
 - [[animation/6e258226bbf7-import-from-roblox-in-animation-editor-clears-clip|Import from Roblox in Animation Editor clears Clipboard]] — niv. 2 · conf. faible — « Copy an animation id to your clipboard (or anything really), insert a rig, open the Animation Editor and import an animation from Roblox. »

@@ -10159,11 +10159,23 @@
       "depth": 1,
       "parent": "e488da8cd88abdb1",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-f0a590dbe049)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-16T08:04:56+00:00",
-      "updated": "2026-12-16T08:04:56+00:00",
-      "result": null
+      "updated": "2026-12-19T07:56:53+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 7,
+        "created": 0,
+        "rejected": 7,
+        "duplicates": 5,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1797667001.6619573,
+      "finished_ts": 1797667013.3721051
     },
     "0f3bf1b988115fb5": {
       "key": "0f3bf1b988115fb5",
@@ -10343,11 +10355,25 @@
       "depth": 1,
       "parent": "c1b087c9e615c1d5",
       "reason": "compatibilite Roblox non etablie",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-16T18:57:32+00:00",
-      "updated": "2026-12-16T18:57:32+00:00",
-      "result": null
+      "updated": "2026-12-19T07:57:04+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 7,
+        "created": 1,
+        "rejected": 6,
+        "duplicates": 5,
+        "updated": 0,
+        "notes": [
+          "vdn-c3163288980d"
+        ],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1797667013.3874245,
+      "finished_ts": 1797667024.5726976
     },
     "b8e28e2f520ef2b4": {
       "key": "b8e28e2f520ef2b4",
@@ -10457,11 +10483,23 @@
       "depth": 2,
       "parent": "52b2e4340fb49208",
       "reason": "compatibilite Roblox non etablie",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-17T00:57:54+00:00",
-      "updated": "2026-12-17T00:57:54+00:00",
-      "result": null
+      "updated": "2026-12-19T07:57:16+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 7,
+        "created": 0,
+        "rejected": 7,
+        "duplicates": 5,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1797667024.5887604,
+      "finished_ts": 1797667036.012538
     },
     "d36c3b9c54ed184c": {
       "key": "d36c3b9c54ed184c",
@@ -10472,11 +10510,23 @@
       "depth": 2,
       "parent": "86e4540bcbd80c32",
       "reason": "compatibilite Roblox non etablie",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-17T07:19:55+00:00",
-      "updated": "2026-12-17T07:19:55+00:00",
-      "result": null
+      "updated": "2026-12-19T07:57:27+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 0,
+        "rejected": 8,
+        "duplicates": 1,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1797667036.0283995,
+      "finished_ts": 1797667047.4272795
     },
     "197d35d5b2746062": {
       "key": "197d35d5b2746062",
@@ -11006,7 +11056,7 @@
   },
   "daily": {
     "date": "2026-12-19",
-    "items": 4,
-    "fetch": 27
+    "items": 8,
+    "fetch": 56
   }
 }
