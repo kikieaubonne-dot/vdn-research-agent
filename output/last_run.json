@@ -1,5 +1,5 @@
 {
-  "started_utc": "2026-12-19T07:57:16+00:00",
+  "started_utc": "2026-12-19T14:14:14+00:00",
   "version": "5.0",
   "queries": 1,
   "trials": 3,
@@ -8,38 +8,55 @@
   "accepted": 0,
   "created": 0,
   "updated": 0,
-  "duplicates": 1,
+  "duplicates": 4,
   "rejected": 8,
   "errors": [],
   "rejection_reasons": {
-    "hors sujet": 5,
-    "pas assez de contenu technique": 4,
-    "aucun lien avec Roblox ou la chaîne Blender": 1
+    "hors sujet": 4,
+    "pas assez de contenu technique": 7,
+    "aucun lien avec Roblox ou la chaîne Blender": 3
   },
   "trials_detail": [
     {
       "provider": "roblox_docs",
-      "topic": "spatial_audio",
+      "topic": "traversal",
       "origin": "relance_lacune",
       "strategy": "terms",
-      "query": "Sound RollOff distance tutorial",
+      "query": "Model tutorial step code",
       "returned": 4,
       "accepted": 0,
       "new": 0,
       "updated": 0,
-      "duplicates": 1,
-      "offtopic": 3,
+      "duplicates": 2,
+      "offtopic": 2,
       "error": null,
-      "technical_mean": 0.12,
-      "duration_s": 3.14,
+      "technical_mean": 0.08,
+      "duration_s": 2.36,
       "reward": 0.0
     },
     {
       "provider": "devforum",
-      "topic": "spatial_audio",
+      "topic": "traversal",
       "origin": "relance_lacune",
-      "strategy": "synonyms",
-      "query": "Sound RollOff lod tutorial",
+      "strategy": "terms",
+      "query": "Model tutorial step code",
+      "returned": 4,
+      "accepted": 0,
+      "new": 0,
+      "updated": 0,
+      "duplicates": 2,
+      "offtopic": 2,
+      "error": null,
+      "technical_mean": 0.02,
+      "duration_s": 3.11,
+      "reward": 0.0
+    },
+    {
+      "provider": "github",
+      "topic": "traversal",
+      "origin": "relance_lacune",
+      "strategy": "terms",
+      "query": "Model tutorial step code",
       "returned": 4,
       "accepted": 0,
       "new": 0,
@@ -47,102 +64,89 @@
       "duplicates": 0,
       "offtopic": 4,
       "error": null,
-      "technical_mean": 0.21,
-      "duration_s": 5.67,
+      "technical_mean": 0.0,
+      "duration_s": 7.38,
       "reward": 0.0
-    },
-    {
-      "provider": "github",
-      "topic": "spatial_audio",
-      "origin": "relance_lacune",
-      "strategy": "terms",
-      "query": "Sound RollOff distance tutorial",
-      "returned": 4,
-      "accepted": 0,
-      "new": 0,
-      "updated": 0,
-      "duplicates": 0,
-      "offtopic": 1,
-      "error": null,
-      "technical_mean": 0.16,
-      "duration_s": 2.55,
-      "reward": 0.014
     }
   ],
   "created_notes": [],
   "rejected_candidates": [
     {
-      "topical": 0.167,
+      "topical": 0.375,
+      "technical": 0.0,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.375 < 0.5)",
+        "pas assez de contenu technique (0.0)"
+      ]
+    },
+    {
+      "topical": 0.25,
       "technical": 0.16,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.167 < 0.5)"
+        "hors sujet (pertinence 0.25 < 0.5)"
       ]
     },
     {
-      "topical": 0.167,
+      "topical": 0.25,
       "technical": 0.0,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.167 < 0.5)",
+        "hors sujet (pertinence 0.25 < 0.5)",
         "pas assez de contenu technique (0.0)"
       ]
     },
     {
-      "topical": 0.417,
-      "technical": 0.2,
+      "topical": 0.125,
+      "technical": 0.04,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.417 < 0.5)"
-      ]
-    },
-    {
-      "topical": 0.083,
-      "technical": 0.84,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.083 < 0.5)"
-      ]
-    },
-    {
-      "topical": 0.667,
-      "technical": 0.0,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "pas assez de contenu technique (0.0)"
+        "hors sujet (pertinence 0.125 < 0.5)",
+        "pas assez de contenu technique (0.04)"
       ]
     },
     {
       "topical": 0.5,
       "technical": 0.0,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "pas assez de contenu technique (0.0)"
-      ]
-    },
-    {
-      "topical": 0.5,
-      "technical": 0.0,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "pas assez de contenu technique (0.0)"
-      ]
-    },
-    {
-      "topical": 0.417,
-      "technical": 0.16,
       "roblox": false,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.417 < 0.5)",
-        "aucun lien avec Roblox ou la chaîne Blender"
+        "aucun lien avec Roblox ou la chaîne Blender",
+        "pas assez de contenu technique (0.0)"
+      ]
+    },
+    {
+      "topical": 0.5,
+      "technical": 0.0,
+      "roblox": false,
+      "noise": [],
+      "reasons": [
+        "aucun lien avec Roblox ou la chaîne Blender",
+        "pas assez de contenu technique (0.0)"
+      ]
+    },
+    {
+      "topical": 0.5,
+      "technical": 0.0,
+      "roblox": false,
+      "noise": [],
+      "reasons": [
+        "aucun lien avec Roblox ou la chaîne Blender",
+        "pas assez de contenu technique (0.0)"
+      ]
+    },
+    {
+      "topical": 0.5,
+      "technical": 0.0,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "pas assez de contenu technique (0.0)"
       ]
     }
   ],
@@ -151,5 +155,5 @@
     "devforum",
     "github"
   ],
-  "finished_utc": "2026-12-19T07:57:27+00:00"
+  "finished_utc": "2026-12-19T14:14:26+00:00"
 }

@@ -1,78 +1,77 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-19T07:56:41+00:00",
-  "finished": "2026-12-19T07:57:28+00:00",
+  "started": "2026-12-19T14:13:43+00:00",
+  "finished": "2026-12-19T14:14:27+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "rock mesh SurfaceAppearance settings",
-      "topic": "rocks",
-      "depth": 1,
-      "origin": "relance",
-      "status": "done",
-      "created": 0,
-      "rejected": 7,
-      "duplicates": 5,
-      "fetched": 7,
-      "notes": [],
-      "followups": []
-    },
-    {
-      "query": "custom rig Motor6D Roblox Studio implementation compatibility",
+      "query": "custom rig Motor6D step by step implementation tutorial code",
       "topic": "rigging",
       "depth": 1,
       "origin": "relance_lacune",
       "status": "done",
+      "created": 0,
+      "rejected": 5,
+      "duplicates": 7,
+      "fetched": 5,
+      "notes": [],
+      "followups": []
+    },
+    {
+      "query": "photogrammetry rock import tutorial step by step implementation tutorial code",
+      "topic": "rocks",
+      "depth": 2,
+      "origin": "relance_lacune",
+      "status": "done",
+      "created": 0,
+      "rejected": 5,
+      "duplicates": 7,
+      "fetched": 5,
+      "notes": [],
+      "followups": []
+    },
+    {
+      "query": "stealth detection system tutorial Roblox Studio implementation compatibility",
+      "topic": "immersive_gameplay",
+      "depth": 2,
+      "origin": "relance_lacune",
+      "status": "done",
       "created": 1,
-      "rejected": 6,
-      "duplicates": 5,
-      "fetched": 7,
+      "rejected": 7,
+      "duplicates": 3,
+      "fetched": 8,
       "notes": [
         {
-          "id": "vdn-c3163288980d",
-          "path": "knowledge/animation/c3163288980d-how-to-make-custom-tool-animation-with-motor6d-not.md",
-          "status": "candidat",
-          "topic": "rigging",
-          "query": "custom rig Motor6D Roblox Studio implementation compatibility",
-          "url": "https://devforum.roblox.com/t/1143569",
+          "id": "vdn-5aa3823a6ff6",
+          "path": "knowledge/gameplay/5aa3823a6ff6-ugc-validation-system.md",
+          "status": "documente",
+          "topic": "immersive_gameplay",
+          "query": "stealth detection system tutorial Roblox Studio implementation compatibility",
+          "url": "https://create.roblox.com/docs/marketplace/validation-system",
           "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune etape exploitable"
+            "aucun parametre chiffre dans la source"
           ]
         }
       ],
       "followups": []
     },
     {
-      "query": "stealth detection system step by step implementation tutorial code Roblox Studio implementation compatibility",
-      "topic": "immersive_gameplay",
-      "depth": 2,
-      "origin": "relance_lacune",
-      "status": "done",
-      "created": 0,
-      "rejected": 7,
-      "duplicates": 5,
-      "fetched": 7,
-      "notes": [],
-      "followups": []
-    },
-    {
-      "query": "Sound RollOff distance tutorial Roblox Studio implementation compatibility",
-      "topic": "spatial_audio",
+      "query": "Model tutorial step by step implementation tutorial code",
+      "topic": "traversal",
       "depth": 2,
       "origin": "relance_lacune",
       "status": "done",
       "created": 0,
       "rejected": 8,
-      "duplicates": 1,
+      "duplicates": 4,
       "fetched": 8,
       "notes": [],
       "followups": []
     }
   ],
   "created": 1,
-  "fetched": 29,
-  "rejected": 28,
+  "fetched": 26,
+  "rejected": 25,
   "followups_added": 0,
   "seeded": 0,
   "recovered": 0,
@@ -80,42 +79,42 @@
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 50,
+      "pending": 46,
       "running": 0,
-      "done": 342,
+      "done": 346,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
       "date": "2026-12-19",
-      "items": 8,
-      "fetch": 56
+      "items": 12,
+      "fetch": 82
     },
     "next": [
       {
-        "query": "custom rig Motor6D step by step implementation tutorial code",
+        "query": "custom rig Motor6D tutorial",
         "topic": "rigging",
         "priority": 6.5,
         "depth": 1,
-        "origin": "relance_lacune"
+        "origin": "relance"
       },
       {
-        "query": "photogrammetry rock import tutorial step by step implementation tutorial code",
+        "query": "photogrammetry rock import settings Roblox Studio implementation compatibility",
         "topic": "rocks",
         "priority": 6.0,
         "depth": 2,
         "origin": "relance_lacune"
       },
       {
-        "query": "stealth detection system tutorial Roblox Studio implementation compatibility",
-        "topic": "immersive_gameplay",
+        "query": "Model tutorial Roblox Studio implementation compatibility",
+        "topic": "traversal",
         "priority": 6.0,
         "depth": 2,
         "origin": "relance_lacune"
       },
       {
-        "query": "Model tutorial step by step implementation tutorial code",
-        "topic": "traversal",
+        "query": "stealth detection system settings Roblox Studio implementation compatibility",
+        "topic": "immersive_gameplay",
         "priority": 6.0,
         "depth": 2,
         "origin": "relance_lacune"

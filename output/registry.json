@@ -2063,6 +2063,10 @@
   "https://devforum.roblox.com/t/1143569": {
    "id": "vdn-c3163288980d",
    "path": "knowledge/animation/c3163288980d-how-to-make-custom-tool-animation-with-motor6d-not.md"
+  },
+  "https://create.roblox.com/docs/marketplace/validation-system": {
+   "id": "vdn-5aa3823a6ff6",
+   "path": "knowledge/gameplay/5aa3823a6ff6-ugc-validation-system.md"
   }
  },
  "fingerprints": {
@@ -4403,6 +4407,7 @@
   "d8dafbd86047e2dd": "vdn-54d4ecb2b79f",
   "0e5c57bf6dd91320": "vdn-8cb9398e82de",
   "c114ce70c3f37f60": "vdn-8cb9398e82de",
-  "214d8cd09872d6fb": "vdn-216083cf0292"
+  "214d8cd09872d6fb": "vdn-216083cf0292",
+  "2b0eb4b431c96deb": "vdn-6f0166bddc07"
  }
 }

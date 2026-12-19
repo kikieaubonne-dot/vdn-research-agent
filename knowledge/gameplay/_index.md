@@ -2,10 +2,11 @@
 
 Classement : statut, puis confiance, puis niveau de la source (1 = doc officielle). Les fiches rejetées sont en bas, gardées pour l'historique.
 
-## Documenté (5)
+## Documenté (6)
 
 - [[gameplay/4500a9943930-class-humanoid|Class: Humanoid]] — niv. 1 · conf. moyenne — « This is a read-only property that describes the [Material](/docs/reference/engine/enums/Material.md) the »
 - [[gameplay/0e2647f71d95-custom-characters|Custom characters]] — niv. 1 · conf. moyenne — « You can import custom meshes to create everything from NPCs to an animated cloth of a sail boat. »
+- [[gameplay/5aa3823a6ff6-ugc-validation-system|UGC validation system]] — niv. 1 · conf. moyenne — « For requirements and upload steps specific to locomotion animations, see [Create and publish animation packs](/docs/en-us/avatar/animation-p… »
 - [[gameplay/65401376af00-create-your-first-game|Create your first game]] — niv. 1 · conf. faible — « Change the third projectile's material to have the right amount of mass to travel to your third platform's targets. »
 - [[gameplay/daf5e0c5b2c2-how-to-make-your-smooth-terrain-landscapes-more-im|How to make your smooth terrain landscapes more immersive]] — niv. 2 · conf. faible — « I’ll be running over only the smooth terrain process today as well as meshes which will follow the smooth terrain segment, enjoy! »
 - [[gameplay/3a7ea2807987-why-is-this-script-only-setting-some-doors-transpa|Why is this script only setting some doors transparency?]] — niv. 2 · conf. faible — « This script is supposed to change the transparency when X is pressed, and then set the transparency back to 0 when X is pressed again. »

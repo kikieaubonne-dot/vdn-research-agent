@@ -647,9 +647,13 @@
     "rock mesh SurfaceAppearance settings": 1,
     "custom rig Motor6D Roblox Studio implementation compatibility": 1,
     "stealth detection system step by step implementation tutorial code Roblox Studio implementation compatibility": 1,
-    "Sound RollOff distance tutorial Roblox Studio implementation compatibility": 1
+    "Sound RollOff distance tutorial Roblox Studio implementation compatibility": 1,
+    "custom rig Motor6D step by step implementation tutorial code": 1,
+    "photogrammetry rock import tutorial step by step implementation tutorial code": 1,
+    "stealth detection system tutorial Roblox Studio implementation compatibility": 1,
+    "Model tutorial step by step implementation tutorial code": 1
   },
-  "runs": 351,
+  "runs": 355,
   "errors": [],
   "rotation": 4
 }
