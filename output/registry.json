@@ -2071,6 +2071,22 @@
   "https://devforum.roblox.com/t/1898093": {
    "id": "vdn-f2d71358fea2",
    "path": "knowledge/characters/f2d71358fea2-skinned-mesh-rig-breaks-in-roblox.md"
+  },
+  "https://devforum.roblox.com/t/2995323": {
+   "id": "vdn-c232755ee727",
+   "path": "knowledge/animation/c232755ee727-how-can-i-get-past-this-accessory-texture-limit.md"
+  },
+  "https://devforum.roblox.com/t/3869718": {
+   "id": "vdn-b896ce85c479",
+   "path": "knowledge/animation/b896ce85c479-setting-up-a-limit-to-ik-controls.md"
+  },
+  "https://devforum.roblox.com/t/2881132": {
+   "id": "vdn-7f8fc038abc1",
+   "path": "knowledge/rendering/7f8fc038abc1-rebuild-r6-accessories-module-add-pbr-textures-par.md"
+  },
+  "https://devforum.roblox.com/t/5034773": {
+   "id": "vdn-ee3ff01b77fa",
+   "path": "knowledge/audio/ee3ff01b77fa-particleemitter2d-renders-blurry-flipbook-textures.md"
   }
  },
  "fingerprints": {
@@ -4429,6 +4445,29 @@
   "73f1ba1ef71dc158": "vdn-58b9c6310bcf",
   "95cdf6e1d850d4be": "vdn-58b9c6310bcf",
   "b9d317cac5026ce5": "vdn-58b9c6310bcf",
-  "40613183ead4d65a": "vdn-58b9c6310bcf"
+  "40613183ead4d65a": "vdn-58b9c6310bcf",
+  "537428a10e3f9db1": "vdn-c232755ee727",
+  "9f2e90e9eb67ac70": "vdn-c232755ee727",
+  "a9ac53245c3d85ee": "vdn-c232755ee727",
+  "a83cc703a15203b9": "vdn-c232755ee727",
+  "a7244f6c4c463c5d": "vdn-c232755ee727",
+  "8d2cbbb831217a05": "vdn-c232755ee727",
+  "7b82aa6c73598de4": "vdn-c232755ee727",
+  "193b04724ae639d9": "vdn-c232755ee727",
+  "24900bb8367d42d3": "vdn-b896ce85c479",
+  "b9eb4558df48094d": "vdn-7f8fc038abc1",
+  "02683c8d45d41f9a": "vdn-7f8fc038abc1",
+  "4db7edffc2c747b0": "vdn-7f8fc038abc1",
+  "9364454a9d8b3a8a": "vdn-ee3ff01b77fa",
+  "1828cc16afac67b2": "vdn-ee3ff01b77fa",
+  "6043cc6127904ac9": "vdn-ee3ff01b77fa",
+  "c77911377c55594f": "vdn-ee3ff01b77fa",
+  "b5ac73e038315edb": "vdn-ee3ff01b77fa",
+  "da3a0f009d604c4a": "vdn-ee3ff01b77fa",
+  "2abf1cdb5a1e0cf8": "vdn-ee3ff01b77fa",
+  "c43af8e63ab3780a": "vdn-ee3ff01b77fa",
+  "95c83cfc581ea6ce": "vdn-eaccd0136a7d",
+  "49b29ced52ee587c": "vdn-eaccd0136a7d",
+  "8a3f61836ddb4592": "vdn-eaccd0136a7d"
  }
 }

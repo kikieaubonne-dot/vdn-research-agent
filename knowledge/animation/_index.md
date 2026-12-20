@@ -2,7 +2,7 @@
 
 Classement : statut, puis confiance, puis niveau de la source (1 = doc officielle). Les fiches rejetées sont en bas, gardées pour l'historique.
 
-## Documenté (36)
+## Documenté (37)
 
 - [[animation/c5e3853e32ee-animation-editor|Animation Editor]] — niv. 1 · conf. moyenne — « You can move these joints to [create poses](#create-poses) and then smoothly animate the rig from pose to pose. »
 - [[animation/901178697d43-animation-graph-editor|Animation Graph Editor]] — niv. 1 · conf. moyenne — « - **Animation Graph Editor**: Use this tool to take those clips and organize them into a logic tree to drive sophisticated gameplay behavior… »
@@ -10,6 +10,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/5a8a37647cbd-create-character-animations|Create character animations]] — niv. 1 · conf. moyenne — « url: /docs/en-us/tutorials/use-case-tutorials/animation/create-an-animation »
 - [[animation/77a67eafabb0-export-avatar-animations-from-maya|Export avatar animations from Maya]] — niv. 1 · conf. moyenne — « title: "Export avatar animations from Maya" »
 - [[animation/240a9f115b98-export-settings|Export settings]] — niv. 1 · conf. moyenne — « url: /docs/en-us/art/modeling/export-requirements »
+- [[animation/c232755ee727-how-can-i-get-past-this-accessory-texture-limit|How Can I Get Past This "Accessory Texture Limit"?]] — niv. 1 · conf. moyenne — « This only happens to SpecialMeshes, and only happens when an Accessory is worn by a Rig. »
 - [[animation/b388cda6f2c8-how-to-make-head-and-arms-face-camera-lookvector-i|How to make head and arms face camera LookVector IN FIRST PERSON?]] — niv. 1 · conf. moyenne — « You can weld the arms and head together to make what we call a “ViewModel” or “Rig” and set the CFrame to the Camera CFrame in a RenderStepp… »
 - [[animation/2f197fbab3c3-import-fbx-model-issue|Import .fbx model issue]] — niv. 1 · conf. moyenne — « I’ve got this while I was trying to import a model. »
 - [[animation/8a2ae33e44e7-import-emotes|Import emotes]] — niv. 1 · conf. moyenne — « description: "Use the Animation Editor to import and convert animations into emotes." »
@@ -41,7 +42,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/24b4f1df2039-issues-with-setting-the-transparency-of-the-childr|Issues with setting the transparency of the children in a model]] — niv. 2 · conf. faible — « local npcLocation: Model = game.ReplicatedStorage:WaitForChild("Rig") »
 - [[animation/4c01cb4a85c6-set-first-person-arms-transparency-back-to-transpa|Set first person arms transparency back to transparent]] — niv. 2 · conf. faible — « bodyPart.LocalTransparencyModifier = bodyPart.Transparency »
 
-## Candidat (92)
+## Candidat (93)
 
 - [[animation/bc5d173890e9-animation-blending-issue|Animation Blending Issue]] — niv. 1 · conf. faible — « You need to change the animation track’s priority via Enum.AnimationPriority »
 - [[animation/49bb7932b65f-animation-events|Animation events]] — niv. 1 · conf. faible — « You can define animation **event markers** across the timeline span and use `Class.AnimationTrack:GetMarkerReachedSignal()|GetMarkerReachedS… »
@@ -110,6 +111,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/d5938ec1ff40-setting-moon-animation-priority|Setting Moon Animation Priority]] — niv. 2 · conf. faible — « I’m new in moon animator so i want to know how i can export my animation wit a certain priority if someone knows please make me know »
 - [[animation/b00708d1fca2-setting-animation-weight-to-0-permenantly-freezes|Setting animation weight to 0 permenantly freezes it]] — niv. 2 · conf. faible — « Setting the weight to 0 puts the animation in limbo: It can’t be resumed without playing the animation again, but Stopped doesn’t fire and I… »
 - [[animation/6a920079c07d-setting-the-priority-to-action-isn-t-stopping-my-a|Setting the priority to action isn't stopping my animation from blending]] — niv. 2 · conf. faible — « I already tried setting the priority of my animation to action, but it did nothing. »
+- [[animation/b896ce85c479-setting-up-a-limit-to-ik-controls|Setting up a limit to IK Controls]] — niv. 2 · conf. faible — « I’m planning on using custom rigs in my game and use procedural animation on them, i have set the IKControls already, but i want to set a li… »
 - [[animation/932ced3f9c1e-sprite-animator-tutorial|Sprite Animator Tutorial]] — niv. 2 · conf. faible — « This property can be used to switch the texture filtering method for image GUI objects. »
 - [[animation/27fdc1723b52-viewmodel-animation-problem|ViewModel Animation Problem]] — niv. 2 · conf. faible — « Hello Developers, I have been trying to make a viewmodel and I’m having some trouble, the way i set this viewmodel up is by cloning the view… »
 - [[animation/f026370cfc52-viewmodel-animations-how-do-i-do-it|Viewmodel Animations; How do I do it?]] — niv. 2 · conf. faible — « To fix this I just copy and pasted the in game viewmodel and animated the rig from there. »

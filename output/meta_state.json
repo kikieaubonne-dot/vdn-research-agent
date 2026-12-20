@@ -463,19 +463,20 @@
         "returned": 0
       },
       "terms": {
-        "n": 4,
+        "n": 5,
         "reward": 0.1192,
-        "returned": 16,
+        "returned": 20,
         "accepted": 1,
         "new": 1,
-        "offtopic": 9,
-        "duplicates": 6,
+        "offtopic": 12,
+        "duplicates": 7,
         "errors": 0,
         "empty": 0,
         "recent": [
           0.0,
           0.0,
           0.1192,
+          0.0,
           0.0
         ],
         "best_mean": 0.039733333333333336
@@ -531,7 +532,7 @@
         "returned": 3
       },
       "terms": {
-        "n": 4,
+        "n": 5,
         "reward": 0.0,
         "returned": 13,
         "accepted": 0,
@@ -539,8 +540,9 @@
         "offtopic": 11,
         "duplicates": 0,
         "errors": 0,
-        "empty": 0,
+        "empty": 1,
         "recent": [
+          0.0,
           0.0,
           0.0,
           0.0,
@@ -1302,12 +1304,12 @@
     },
     "roblox_docs:rendering": {
       "terms": {
-        "n": 13,
+        "n": 14,
         "reward": 0.2152,
-        "returned": 49,
+        "returned": 50,
         "accepted": 1,
         "new": 1,
-        "offtopic": 13,
+        "offtopic": 14,
         "duplicates": 31,
         "errors": 0,
         "empty": 0,
@@ -1392,13 +1394,13 @@
         "best_mean": 0.18519999999999998
       },
       "synonyms": {
-        "n": 7,
-        "reward": 0.368,
-        "returned": 28,
-        "accepted": 2,
-        "new": 2,
+        "n": 8,
+        "reward": 0.726,
+        "returned": 32,
+        "accepted": 3,
+        "new": 3,
         "offtopic": 10,
-        "duplicates": 12,
+        "duplicates": 15,
         "errors": 0,
         "empty": 0,
         "recent": [
@@ -1408,7 +1410,8 @@
           0.348,
           0.0,
           0.0,
-          0.0
+          0.0,
+          0.358
         ],
         "best_mean": 0.092
       },
@@ -1481,18 +1484,19 @@
         "best_mean": 0.3681142857142857
       },
       "facet": {
-        "n": 6,
+        "n": 7,
         "reward": 0.0613,
-        "returned": 7,
+        "returned": 9,
         "accepted": 0,
         "new": 0,
-        "offtopic": 4,
+        "offtopic": 6,
         "duplicates": 2,
         "errors": 0,
         "empty": 4,
         "recent": [
           0.0,
           0.0613,
+          0.0,
           0.0,
           0.0,
           0.0,
@@ -2191,22 +2195,23 @@
     },
     "roblox_docs:traversal": {
       "terms": {
-        "n": 4,
-        "reward": 0.0,
-        "returned": 16,
+        "n": 5,
+        "reward": 0.142,
+        "returned": 20,
         "accepted": 0,
         "new": 0,
-        "offtopic": 9,
-        "duplicates": 7,
+        "offtopic": 10,
+        "duplicates": 10,
         "errors": 0,
         "empty": 0,
         "recent": [
           0.0,
           0.0,
           0.0,
-          0.0
+          0.0,
+          0.142
         ],
-        "best_mean": 0.0
+        "best_mean": 0.028399999999999998
       },
       "synonyms": {
         "n": 4,
@@ -3064,13 +3069,13 @@
         "best_mean": 0.06
       },
       "facet": {
-        "n": 5,
+        "n": 6,
         "reward": 0.28200000000000003,
-        "returned": 20,
+        "returned": 24,
         "accepted": 2,
         "new": 2,
-        "offtopic": 12,
-        "duplicates": 6,
+        "offtopic": 15,
+        "duplicates": 7,
         "errors": 0,
         "empty": 0,
         "recent": [
@@ -3078,19 +3083,20 @@
           0.0,
           0.0,
           0.062,
-          0.02
+          0.02,
+          0.0
         ],
         "best_mean": 0.2
       }
     },
     "devforum:spatial_audio": {
       "terms": {
-        "n": 5,
-        "reward": 0.028,
-        "returned": 17,
-        "accepted": 1,
-        "new": 1,
-        "offtopic": 15,
+        "n": 6,
+        "reward": 0.208,
+        "returned": 21,
+        "accepted": 2,
+        "new": 2,
+        "offtopic": 18,
         "duplicates": 1,
         "errors": 0,
         "empty": 0,
@@ -3099,9 +3105,10 @@
           0.0,
           0.028,
           0.0,
-          0.0
+          0.0,
+          0.18
         ],
-        "best_mean": 0.009333333333333334
+        "best_mean": 0.034666666666666665
       },
       "synonyms": {
         "n": 6,
@@ -3166,7 +3173,7 @@
         "best_mean": 0.165825
       },
       "synonyms": {
-        "n": 4,
+        "n": 5,
         "reward": 0.0,
         "returned": 12,
         "accepted": 0,
@@ -3174,8 +3181,9 @@
         "offtopic": 4,
         "duplicates": 0,
         "errors": 0,
-        "empty": 1,
+        "empty": 2,
         "recent": [
+          0.0,
           0.0,
           0.0,
           0.0,
@@ -3205,13 +3213,13 @@
     },
     "roblox_docs:rigging": {
       "terms": {
-        "n": 7,
+        "n": 8,
         "reward": 0.896,
-        "returned": 28,
+        "returned": 32,
         "accepted": 2,
         "new": 2,
-        "offtopic": 4,
-        "duplicates": 22,
+        "offtopic": 5,
+        "duplicates": 25,
         "errors": 0,
         "empty": 0,
         "recent": [
@@ -3220,6 +3228,7 @@
           0.0,
           0.0,
           0.116,
+          0.0,
           0.0,
           0.0
         ],
@@ -3306,13 +3315,13 @@
         "best_mean": 0.288
       },
       "facet": {
-        "n": 7,
-        "reward": 1.678,
-        "returned": 28,
-        "accepted": 9,
-        "new": 9,
+        "n": 8,
+        "reward": 2.21,
+        "returned": 32,
+        "accepted": 11,
+        "new": 11,
         "offtopic": 10,
-        "duplicates": 9,
+        "duplicates": 11,
         "errors": 0,
         "empty": 0,
         "recent": [
@@ -3322,31 +3331,32 @@
           0.448,
           0.062,
           0.14,
-          0.0
+          0.0,
+          0.532
         ],
         "best_mean": 0.556
       }
     },
     "github:rigging": {
       "terms": {
-        "n": 11,
+        "n": 12,
         "reward": 3.0324,
-        "returned": 40,
+        "returned": 44,
         "accepted": 9,
         "new": 9,
-        "offtopic": 21,
+        "offtopic": 25,
         "duplicates": 7,
         "errors": 0,
         "empty": 0,
         "recent": [
-          0.0,
           0.3568,
           0.044,
           0.164,
           0.0528,
           0.0,
           0.0,
-          0.35
+          0.35,
+          0.0
         ],
         "best_mean": 1.0
       },

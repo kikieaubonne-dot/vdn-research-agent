@@ -1,45 +1,27 @@
 {
-  "started_utc": "2026-12-19T22:12:32+00:00",
+  "started_utc": "2026-12-20T01:00:22+00:00",
   "version": "5.0",
   "queries": 1,
   "trials": 3,
-  "returned": 9,
+  "returned": 8,
   "fetched": 4,
   "accepted": 0,
   "created": 0,
   "updated": 0,
-  "duplicates": 5,
+  "duplicates": 4,
   "rejected": 4,
   "errors": [],
   "rejection_reasons": {
     "hors sujet": 4,
-    "pas assez de contenu technique": 3,
-    "aucun lien avec Roblox ou la chaîne Blender": 1
+    "pas assez de contenu technique": 3
   },
   "trials_detail": [
     {
       "provider": "roblox_docs",
       "topic": "traversal",
-      "origin": "relance_lacune",
-      "strategy": "facet",
-      "query": "ParticleEmitter step tutorial limit",
-      "returned": 4,
-      "accepted": 0,
-      "new": 0,
-      "updated": 0,
-      "duplicates": 2,
-      "offtopic": 2,
-      "error": null,
-      "technical_mean": 0.08,
-      "duration_s": 2.39,
-      "reward": 0.0
-    },
-    {
-      "provider": "devforum",
-      "topic": "traversal",
-      "origin": "relance_lacune",
-      "strategy": "facet",
-      "query": "ParticleEmitter step tutorial limit",
+      "origin": "relance",
+      "strategy": "terms",
+      "query": "ParticleEmitter2D tutorial",
       "returned": 4,
       "accepted": 0,
       "new": 0,
@@ -47,43 +29,50 @@
       "duplicates": 3,
       "offtopic": 1,
       "error": null,
-      "technical_mean": 0.04,
-      "duration_s": 1.63,
+      "technical_mean": 0.48,
+      "duration_s": 1.15,
+      "reward": 0.142
+    },
+    {
+      "provider": "devforum",
+      "topic": "traversal",
+      "origin": "relance",
+      "strategy": "terms",
+      "query": "ParticleEmitter2D tutorial",
+      "returned": 4,
+      "accepted": 0,
+      "new": 0,
+      "updated": 0,
+      "duplicates": 1,
+      "offtopic": 3,
+      "error": null,
+      "technical_mean": 0.0,
+      "duration_s": 4.2,
       "reward": 0.0
     },
     {
       "provider": "github",
       "topic": "traversal",
-      "origin": "relance_lacune",
-      "strategy": "facet",
-      "query": "ParticleEmitter step tutorial limit",
-      "returned": 1,
+      "origin": "relance",
+      "strategy": "terms",
+      "query": "ParticleEmitter2D tutorial",
+      "returned": 0,
       "accepted": 0,
       "new": 0,
       "updated": 0,
       "duplicates": 0,
-      "offtopic": 1,
+      "offtopic": 0,
       "error": null,
       "technical_mean": 0.0,
-      "duration_s": 2.19,
+      "duration_s": 0.27,
       "reward": 0.0
     }
   ],
   "created_notes": [],
   "rejected_candidates": [
     {
-      "topical": 0.375,
-      "technical": 0.0,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.375 < 0.5)",
-        "pas assez de contenu technique (0.0)"
-      ]
-    },
-    {
       "topical": 0.25,
-      "technical": 0.16,
+      "technical": 0.48,
       "roblox": true,
       "noise": [],
       "reasons": [
@@ -91,23 +80,32 @@
       ]
     },
     {
-      "topical": 0.125,
-      "technical": 0.04,
+      "topical": 0.25,
+      "technical": 0.0,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.125 < 0.5)",
-        "pas assez de contenu technique (0.04)"
+        "hors sujet (pertinence 0.25 < 0.5)",
+        "pas assez de contenu technique (0.0)"
       ]
     },
     {
-      "topical": 0.0,
+      "topical": 0.25,
       "technical": 0.0,
-      "roblox": false,
+      "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.0 < 0.5)",
-        "aucun lien avec Roblox ou la chaîne Blender",
+        "hors sujet (pertinence 0.25 < 0.5)",
+        "pas assez de contenu technique (0.0)"
+      ]
+    },
+    {
+      "topical": 0.25,
+      "technical": 0.0,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.25 < 0.5)",
         "pas assez de contenu technique (0.0)"
       ]
     }
@@ -117,5 +115,5 @@
     "devforum",
     "github"
   ],
-  "finished_utc": "2026-12-19T22:12:38+00:00"
+  "finished_utc": "2026-12-20T01:00:28+00:00"
 }

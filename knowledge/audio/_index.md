@@ -2,9 +2,10 @@
 
 Classement : statut, puis confiance, puis niveau de la source (1 = doc officielle). Les fiches rejetées sont en bas, gardées pour l'historique.
 
-## Documenté (1)
+## Documenté (2)
 
 - [[audio/0ffae478d5f9-particle-emitters|Particle emitters]] — niv. 1 · conf. moyenne — « The `Class.ParticleEmitter.Texture|Texture` property renders the image that each particle displays. »
+- [[audio/ee3ff01b77fa-particleemitter2d-renders-blurry-flipbook-textures|ParticleEmitter2D renders blurry flipbook textures until Size is temporarily increased once]] — niv. 2 · conf. faible — « ParticleEmitter2D renders flipbook textures at a significantly lower resolution than expected, even when graphics quality is set to maximum. »
 
 ## Candidat (8)
 

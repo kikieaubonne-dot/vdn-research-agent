@@ -1,56 +1,40 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-19T22:12:01+00:00",
-  "finished": "2026-12-19T22:12:39+00:00",
+  "started": "2026-12-20T00:59:52+00:00",
+  "finished": "2026-12-20T01:00:28+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "Blender rig R15 tutorial step by step implementation tutorial code",
+      "query": "Accessory settings",
       "topic": "rigging",
       "depth": 2,
-      "origin": "relance_lacune",
+      "origin": "relance",
       "status": "done",
-      "created": 0,
-      "rejected": 3,
-      "duplicates": 9,
-      "fetched": 3,
-      "notes": [],
-      "followups": []
-    },
-    {
-      "query": "stealth detection system settings step by step implementation tutorial code",
-      "topic": "immersive_gameplay",
-      "depth": 2,
-      "origin": "relance_lacune",
-      "status": "done",
-      "created": 0,
-      "rejected": 7,
+      "created": 2,
+      "rejected": 5,
       "duplicates": 5,
       "fetched": 7,
-      "notes": [],
-      "followups": []
-    },
-    {
-      "query": "skinned mesh rig Roblox Studio implementation compatibility step by step implementation tutorial code",
-      "topic": "character",
-      "depth": 2,
-      "origin": "relance_lacune",
-      "status": "done",
-      "created": 1,
-      "rejected": 7,
-      "duplicates": 4,
-      "fetched": 8,
       "notes": [
         {
-          "id": "vdn-f2d71358fea2",
-          "path": "knowledge/characters/f2d71358fea2-skinned-mesh-rig-breaks-in-roblox.md",
+          "id": "vdn-c232755ee727",
+          "path": "knowledge/animation/c232755ee727-how-can-i-get-past-this-accessory-texture-limit.md",
+          "status": "documente",
+          "topic": "rigging",
+          "query": "Accessory settings",
+          "url": "https://devforum.roblox.com/t/2995323",
+          "missing": [
+            "aucun parametre chiffre dans la source"
+          ]
+        },
+        {
+          "id": "vdn-b896ce85c479",
+          "path": "knowledge/animation/b896ce85c479-setting-up-a-limit-to-ik-controls.md",
           "status": "candidat",
-          "topic": "character",
-          "query": "skinned mesh rig Roblox Studio implementation compatibility step by step implementation tutorial code",
-          "url": "https://devforum.roblox.com/t/1898093",
+          "topic": "rigging",
+          "query": "Accessory settings",
+          "url": "https://devforum.roblox.com/t/3869718",
           "missing": [
             "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee",
             "aucune etape exploitable"
           ]
         }
@@ -58,22 +42,70 @@
       "followups": []
     },
     {
-      "query": "ParticleEmitter limitations step by step implementation tutorial code",
-      "topic": "traversal",
+      "query": "ParticleEmitter limitations Roblox Studio implementation compatibility",
+      "topic": "rendering",
       "depth": 2,
       "origin": "relance_lacune",
       "status": "done",
+      "created": 1,
+      "rejected": 3,
+      "duplicates": 3,
+      "fetched": 4,
+      "notes": [
+        {
+          "id": "vdn-7f8fc038abc1",
+          "path": "knowledge/rendering/7f8fc038abc1-rebuild-r6-accessories-module-add-pbr-textures-par.md",
+          "status": "documente",
+          "topic": "rendering",
+          "query": "ParticleEmitter limitations Roblox Studio implementation compatibility",
+          "url": "https://devforum.roblox.com/t/2881132",
+          "missing": [
+            "aucun parametre chiffre dans la source"
+          ]
+        }
+      ],
+      "followups": []
+    },
+    {
+      "query": "ParticleEmitter2D settings",
+      "topic": "spatial_audio",
+      "depth": 2,
+      "origin": "relance",
+      "status": "done",
+      "created": 1,
+      "rejected": 6,
+      "duplicates": 1,
+      "fetched": 7,
+      "notes": [
+        {
+          "id": "vdn-ee3ff01b77fa",
+          "path": "knowledge/audio/ee3ff01b77fa-particleemitter2d-renders-blurry-flipbook-textures.md",
+          "status": "documente",
+          "topic": "spatial_audio",
+          "query": "ParticleEmitter2D settings",
+          "url": "https://devforum.roblox.com/t/5034773",
+          "missing": []
+        }
+      ],
+      "followups": []
+    },
+    {
+      "query": "ParticleEmitter2D tutorial",
+      "topic": "traversal",
+      "depth": 2,
+      "origin": "relance",
+      "status": "done",
       "created": 0,
       "rejected": 4,
-      "duplicates": 5,
+      "duplicates": 4,
       "fetched": 4,
       "notes": [],
       "followups": []
     }
   ],
-  "created": 1,
+  "created": 4,
   "fetched": 22,
-  "rejected": 21,
+  "rejected": 18,
   "followups_added": 0,
   "seeded": 0,
   "recovered": 0,
@@ -81,42 +113,35 @@
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 39,
+      "pending": 35,
       "running": 0,
-      "done": 354,
+      "done": 358,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
-      "date": "2026-12-19",
-      "items": 20,
-      "fetch": 131
+      "date": "2026-12-20",
+      "items": 4,
+      "fetch": 22
     },
     "next": [
       {
-        "query": "Accessory settings",
+        "query": "Blender rig R15 settings step by step implementation tutorial code",
         "topic": "rigging",
         "priority": 6.0,
         "depth": 2,
-        "origin": "relance"
+        "origin": "relance_lacune"
       },
       {
-        "query": "ParticleEmitter limitations Roblox Studio implementation compatibility",
+        "query": "Model limitations Roblox Studio implementation compatibility",
         "topic": "rendering",
         "priority": 6.0,
         "depth": 2,
         "origin": "relance_lacune"
       },
       {
-        "query": "ParticleEmitter2D settings",
+        "query": "ParticleEmitter2D limitations",
         "topic": "spatial_audio",
-        "priority": 6.0,
-        "depth": 2,
-        "origin": "relance"
-      },
-      {
-        "query": "ParticleEmitter2D tutorial",
-        "topic": "traversal",
         "priority": 6.0,
         "depth": 2,
         "origin": "relance"
@@ -127,6 +152,13 @@
         "priority": 6.0,
         "depth": 2,
         "origin": "relance_lacune"
+      },
+      {
+        "query": "Model settings tutorial",
+        "topic": "traversal",
+        "priority": 6.0,
+        "depth": 2,
+        "origin": "relance"
       }
     ]
   }
