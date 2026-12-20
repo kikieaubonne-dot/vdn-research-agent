@@ -1,53 +1,85 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-20T06:22:41+00:00",
-  "finished": "2026-12-20T06:23:12+00:00",
+  "started": "2026-12-20T13:21:38+00:00",
+  "finished": "2026-12-20T13:22:25+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "Blender rig R15 settings step by step implementation tutorial code",
+      "query": "Accessory limitations",
       "topic": "rigging",
       "depth": 2,
-      "origin": "relance_lacune",
+      "origin": "relance",
       "status": "done",
-      "created": 2,
-      "rejected": 2,
-      "duplicates": 8,
-      "fetched": 4,
+      "created": 5,
+      "rejected": 3,
+      "duplicates": 0,
+      "fetched": 8,
       "notes": [
         {
-          "id": "vdn-5f1688bf0fe7",
-          "path": "knowledge/animation/5f1688bf0fe7-help-with-setting-up-r15-rig-for-modelling.md",
-          "status": "candidat",
-          "topic": "rigging",
-          "query": "Blender rig R15 settings step by step implementation tutorial code",
-          "url": "https://devforum.roblox.com/t/3070368",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee",
-            "aucune etape exploitable"
-          ]
-        },
-        {
-          "id": "vdn-d51bdb3acdf3",
-          "path": "knowledge/animation/d51bdb3acdf3-setting-up-an-r15-block-rig-for-modelling-blender.md",
+          "id": "vdn-4782fa1e3cf5",
+          "path": "knowledge/animation/4782fa1e3cf5-rigid-accessories.md",
           "status": "documente",
           "topic": "rigging",
-          "query": "Blender rig R15 settings step by step implementation tutorial code",
-          "url": "https://devforum.roblox.com/t/783200",
+          "query": "Accessory limitations",
+          "url": "https://create.roblox.com/docs/avatar/rigid-accessories",
           "missing": [
             "aucun parametre chiffre dans la source",
             "aucune limite Roblox citee"
+          ]
+        },
+        {
+          "id": "vdn-9ae2ce6ac7e1",
+          "path": "knowledge/animation/9ae2ce6ac7e1-layered-accessories.md",
+          "status": "documente",
+          "topic": "rigging",
+          "query": "Accessory limitations",
+          "url": "https://create.roblox.com/docs/avatar/layered-accessories",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee"
+          ]
+        },
+        {
+          "id": "vdn-0a71fde4e8ba",
+          "path": "knowledge/animation/0a71fde4e8ba-rigid-accessory-specifications.md",
+          "status": "documente",
+          "topic": "rigging",
+          "query": "Accessory limitations",
+          "url": "https://create.roblox.com/docs/avatar/rigid-accessories/specifications",
+          "missing": []
+        },
+        {
+          "id": "vdn-22303de0252d",
+          "path": "knowledge/animation/22303de0252d-export-rigid-accessories.md",
+          "status": "documente",
+          "topic": "rigging",
+          "query": "Accessory limitations",
+          "url": "https://create.roblox.com/docs/avatar/rigid-accessories/export",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee"
+          ]
+        },
+        {
+          "id": "vdn-9cbd83781f3f",
+          "path": "knowledge/animation/9cbd83781f3f-issue-on-accessory-textures.md",
+          "status": "candidat",
+          "topic": "rigging",
+          "query": "Accessory limitations",
+          "url": "https://devforum.roblox.com/t/2969200",
+          "missing": [
+            "aucune limite Roblox citee",
+            "aucune etape exploitable"
           ]
         }
       ],
       "followups": []
     },
     {
-      "query": "Model limitations Roblox Studio implementation compatibility",
-      "topic": "rendering",
+      "query": "Model settings tutorial",
+      "topic": "traversal",
       "depth": 2,
-      "origin": "relance_lacune",
+      "origin": "relance",
       "status": "done",
       "created": 0,
       "rejected": 6,
@@ -57,21 +89,8 @@
       "followups": []
     },
     {
-      "query": "ParticleEmitter2D limitations",
-      "topic": "spatial_audio",
-      "depth": 2,
-      "origin": "relance",
-      "status": "done",
-      "created": 0,
-      "rejected": 0,
-      "duplicates": 1,
-      "fetched": 0,
-      "notes": [],
-      "followups": []
-    },
-    {
-      "query": "rock scatter performance tutorial Roblox Studio implementation compatibility",
-      "topic": "rocks",
+      "query": "Model settings Roblox Studio implementation compatibility",
+      "topic": "rendering",
       "depth": 2,
       "origin": "relance_lacune",
       "status": "done",
@@ -81,11 +100,24 @@
       "fetched": 7,
       "notes": [],
       "followups": []
+    },
+    {
+      "query": "rock scatter performance settings Roblox Studio implementation compatibility",
+      "topic": "rocks",
+      "depth": 2,
+      "origin": "relance_lacune",
+      "status": "done",
+      "created": 0,
+      "rejected": 8,
+      "duplicates": 4,
+      "fetched": 8,
+      "notes": [],
+      "followups": []
     }
   ],
-  "created": 2,
-  "fetched": 17,
-  "rejected": 15,
+  "created": 5,
+  "fetched": 29,
+  "rejected": 24,
   "followups_added": 0,
   "seeded": 0,
   "recovered": 0,
@@ -93,41 +125,27 @@
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 31,
+      "pending": 27,
       "running": 0,
-      "done": 362,
+      "done": 366,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
       "date": "2026-12-20",
-      "items": 8,
-      "fetch": 39
+      "items": 12,
+      "fetch": 68
     },
     "next": [
       {
-        "query": "Accessory limitations",
-        "topic": "rigging",
-        "priority": 6.0,
-        "depth": 2,
-        "origin": "relance"
-      },
-      {
-        "query": "Model settings tutorial",
+        "query": "Model settings step by step implementation tutorial code",
         "topic": "traversal",
-        "priority": 6.0,
-        "depth": 2,
-        "origin": "relance"
-      },
-      {
-        "query": "Model settings Roblox Studio implementation compatibility",
-        "topic": "rendering",
         "priority": 6.0,
         "depth": 2,
         "origin": "relance_lacune"
       },
       {
-        "query": "rock scatter performance settings Roblox Studio implementation compatibility",
+        "query": "rock scatter performance settings step by step implementation tutorial code",
         "topic": "rocks",
         "priority": 6.0,
         "depth": 2,
@@ -136,6 +154,20 @@
       {
         "query": "door interaction physics settings Roblox Studio implementation compatibility",
         "topic": "immersive_gameplay",
+        "priority": 6.0,
+        "depth": 2,
+        "origin": "relance_lacune"
+      },
+      {
+        "query": "reverb SoundService ambient Roblox Studio implementation compatibility step by step implementation tutorial code",
+        "topic": "spatial_audio",
+        "priority": 6.0,
+        "depth": 2,
+        "origin": "relance_lacune"
+      },
+      {
+        "query": "bones weight painting step by step implementation tutorial code Roblox Studio implementation compatibility",
+        "topic": "rigging",
         "priority": 6.0,
         "depth": 2,
         "origin": "relance_lacune"

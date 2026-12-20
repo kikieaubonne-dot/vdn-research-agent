@@ -2,24 +2,28 @@
 
 Classement : statut, puis confiance, puis niveau de la source (1 = doc officielle). Les fiches rejetées sont en bas, gardées pour l'historique.
 
-## Documenté (38)
+## Documenté (42)
 
 - [[animation/c5e3853e32ee-animation-editor|Animation Editor]] — niv. 1 · conf. moyenne — « You can move these joints to [create poses](#create-poses) and then smoothly animate the rig from pose to pose. »
 - [[animation/901178697d43-animation-graph-editor|Animation Graph Editor]] — niv. 1 · conf. moyenne — « - **Animation Graph Editor**: Use this tool to take those clips and organize them into a logic tree to drive sophisticated gameplay behavior… »
 - [[animation/47a5aeae2fef-blender-and-maya-texture-settings|Blender and Maya texture settings]] — niv. 1 · conf. moyenne — « description: "Learn to assign basic or PBR textures in Blender or Maya to natively import into Studio." »
 - [[animation/5a8a37647cbd-create-character-animations|Create character animations]] — niv. 1 · conf. moyenne — « url: /docs/en-us/tutorials/use-case-tutorials/animation/create-an-animation »
 - [[animation/77a67eafabb0-export-avatar-animations-from-maya|Export avatar animations from Maya]] — niv. 1 · conf. moyenne — « title: "Export avatar animations from Maya" »
+- [[animation/22303de0252d-export-rigid-accessories|Export rigid accessories]] — niv. 1 · conf. moyenne — « url: /docs/en-us/avatar/rigid-accessories/export »
 - [[animation/240a9f115b98-export-settings|Export settings]] — niv. 1 · conf. moyenne — « url: /docs/en-us/art/modeling/export-requirements »
 - [[animation/c232755ee727-how-can-i-get-past-this-accessory-texture-limit|How Can I Get Past This "Accessory Texture Limit"?]] — niv. 1 · conf. moyenne — « This only happens to SpecialMeshes, and only happens when an Accessory is worn by a Rig. »
 - [[animation/b388cda6f2c8-how-to-make-head-and-arms-face-camera-lookvector-i|How to make head and arms face camera LookVector IN FIRST PERSON?]] — niv. 1 · conf. moyenne — « You can weld the arms and head together to make what we call a “ViewModel” or “Rig” and set the CFrame to the Camera CFrame in a RenderStepp… »
 - [[animation/2f197fbab3c3-import-fbx-model-issue|Import .fbx model issue]] — niv. 1 · conf. moyenne — « I’ve got this while I was trying to import a model. »
 - [[animation/8a2ae33e44e7-import-emotes|Import emotes]] — niv. 1 · conf. moyenne — « description: "Use the Animation Editor to import and convert animations into emotes." »
 - [[animation/9214ce5c650c-import-into-studio|Import into Studio]] — niv. 1 · conf. moyenne — « Studio's Importer lets you import 3D assets into your projects, such as avatar clothing, accessories, and Roblox's [template heads](/docs/en… »
+- [[animation/9ae2ce6ac7e1-layered-accessories|Layered accessories]] — niv. 1 · conf. moyenne — « Once you have a custom layered accessory, you can import it into Studio and use the Avatar Setup tool to process your creation into an avata… »
 - [[animation/7724b2f0d570-material-compatibility-with-meshes|Material Compatibility With Meshes]] — niv. 1 · conf. moyenne — « As a Roblox developer, it is currently impossible for special meshes to use the use the brick material of the brick it’s modifying. »
 - [[animation/02c1d552f0ed-missing-bones-that-have-weights-when-importing-imp|Missing Bones (that have weights) when Importing - Import 3D's Show Rig Bones]] — niv. 1 · conf. moyenne — « Edit: This is a visual bug with the Show Rig Bones part of Import 3D. »
 - [[animation/918b1424af74-play-character-animations|Play character animations]] — niv. 1 · conf. moyenne — « url: /docs/en-us/tutorials/use-case-tutorials/animation/play-character-animations »
 - [[animation/431b23ac4fb9-rig-a-humanoid-model|Rig a humanoid model]] — niv. 1 · conf. moyenne — « Models made up of multiple meshes require additional steps to rig in a third-party modeling tool such as [Blender](https://www.blender.org) … »
 - [[animation/1072dfa8a441-rigging-and-caging-models-blender|Rigging and caging models (Blender)]] — niv. 1 · conf. moyenne — « You can use a third party modeling tool, such as [Blender](https://www.blender.org) or [Maya](https://www.autodesk.com/products/maya/overvie… »
+- [[animation/4782fa1e3cf5-rigid-accessories|Rigid accessories]] — niv. 1 · conf. moyenne — « Once you have a custom rigid accessory, you can import it into Studio and use the Avatar Setup tool to process your creation into an avatar … »
+- [[animation/0a71fde4e8ba-rigid-accessory-specifications|Rigid accessory specifications]] — niv. 1 · conf. moyenne — « Rigid accessories require a specific set of components and configuration standards to ensure they are able to attach to character bodies and… »
 - [[animation/53c44795646f-start-learning-with-tutorials|Start learning with tutorials]] — niv. 1 · conf. moyenne — « - Learn how to set global and local lighting properties to enhance [indoor](/docs/en-us/tutorials/use-case-tutorials/lighting/enhance-indoor… »
 - [[animation/e638bf90fc40-exported-an-animation-only-for-it-to-be-a-keyframe|Exported an animation, only for it to be a "KeyframeSequence"]] — niv. 1 · conf. faible — « How would I export my Moon Animator 2 animation into The inbuild roblox’s animation rather than a “KeyframeSequence”. »
 - [[animation/00454565e17a-skinned-mesh-bone-weights-not-matching-blender|Skinned mesh bone weights not matching blender]] — niv. 1 · conf. faible — « The weird behaviour only seems to occur with the bone assigned to the first vertex group: »
@@ -43,7 +47,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/4c01cb4a85c6-set-first-person-arms-transparency-back-to-transpa|Set first person arms transparency back to transparent]] — niv. 2 · conf. faible — « bodyPart.LocalTransparencyModifier = bodyPart.Transparency »
 - [[animation/d51bdb3acdf3-setting-up-an-r15-block-rig-for-modelling-blender|Setting up an R15 Block Rig for Modelling (Blender 2.8x+)]] — niv. 2 · conf. faible — « In this short guide we will walk through the process of setting up and creating models to fit the R15 Block rig. »
 
-## Candidat (94)
+## Candidat (95)
 
 - [[animation/bc5d173890e9-animation-blending-issue|Animation Blending Issue]] — niv. 1 · conf. faible — « You need to change the animation track’s priority via Enum.AnimationPriority »
 - [[animation/49bb7932b65f-animation-events|Animation events]] — niv. 1 · conf. faible — « You can define animation **event markers** across the timeline span and use `Class.AnimationTrack:GetMarkerReachedSignal()|GetMarkerReachedS… »
@@ -58,6 +62,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/0a9d12ab6395-export-animations|Export animations]] — niv. 1 · conf. faible — « To use the animation, it will need to be exported from the animation editor to the Roblox platform. »
 - [[animation/3415f7f6d341-intro-to-animation|Intro to animation]] — niv. 1 · conf. faible — « As you follow each chapter, you will learn how to create keyframes for various poses, then loop them into a swimming animation that you can … »
 - [[animation/a1e8285a8e0c-is-it-possible-to-set-animation-priority-in-moon-a|Is it possible to set animation priority in moon animator?]] — niv. 1 · conf. faible — « So just asking if I can set animation priority in it »
+- [[animation/9cbd83781f3f-issue-on-accessory-textures|Issue on accessory textures]] — niv. 1 · conf. faible — « Also make sure to increase the distance between UV islands to about 4 px so that you don’t get these weird stripes: »
 - [[animation/3098dc8294e9-new-settings-available-in-the-animation-editor|New Settings Available in the Animation Editor]] — niv. 1 · conf. faible — « I would seriously like to see more improvements with the animation editor to help newer animators to get into a better use of the default an… »
 - [[animation/54e55ed30ffd-next-steps|Next steps]] — niv. 1 · conf. faible — « The basic **Animation Editor** tools are an excellent start while learning to create animations, but Studio offers many additional animation… »
 - [[animation/c4ec9a89a5d5-next-steps|Next steps]] — niv. 1 · conf. faible — « - [Animation lesson](/docs/en-us/tutorials/curriculums/animator.md) — Learn how to **create keyframes for various poses**, then loop them in… »

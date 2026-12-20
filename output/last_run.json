@@ -1,19 +1,19 @@
 {
-  "started_utc": "2026-12-20T06:22:59+00:00",
+  "started_utc": "2026-12-20T13:22:11+00:00",
   "version": "5.0",
   "queries": 1,
   "trials": 3,
   "returned": 12,
-  "fetched": 7,
+  "fetched": 8,
   "accepted": 0,
   "created": 0,
   "updated": 0,
-  "duplicates": 5,
-  "rejected": 7,
+  "duplicates": 4,
+  "rejected": 8,
   "errors": [],
   "rejection_reasons": {
     "hors sujet": 7,
-    "pas assez de contenu technique": 5,
+    "pas assez de contenu technique": 7,
     "aucun lien avec Roblox ou la chaîne Blender": 4
   },
   "trials_detail": [
@@ -21,8 +21,8 @@
       "provider": "roblox_docs",
       "topic": "rocks",
       "origin": "relance_lacune",
-      "strategy": "terms",
-      "query": "rock scatter performance tutorial",
+      "strategy": "facet",
+      "query": "rock scatter performance settings",
       "returned": 4,
       "accepted": 0,
       "new": 0,
@@ -30,33 +30,33 @@
       "duplicates": 3,
       "offtopic": 1,
       "error": null,
-      "technical_mean": 0.28,
-      "duration_s": 1.12,
-      "reward": 0.062
+      "technical_mean": 0.12,
+      "duration_s": 1.07,
+      "reward": 0.0
     },
     {
       "provider": "devforum",
       "topic": "rocks",
       "origin": "relance_lacune",
-      "strategy": "synonyms",
-      "query": "rocks scatter performance tutorial",
+      "strategy": "facet",
+      "query": "rock scatter performance settings",
       "returned": 4,
       "accepted": 0,
       "new": 0,
       "updated": 0,
-      "duplicates": 2,
-      "offtopic": 2,
+      "duplicates": 1,
+      "offtopic": 3,
       "error": null,
-      "technical_mean": 0.02,
-      "duration_s": 3.55,
+      "technical_mean": 0.027,
+      "duration_s": 4.31,
       "reward": 0.0
     },
     {
       "provider": "github",
       "topic": "rocks",
       "origin": "relance_lacune",
-      "strategy": "synonyms",
-      "query": "rocks scatter performance tutorial",
+      "strategy": "facet",
+      "query": "rock scatter performance settings",
       "returned": 4,
       "accepted": 0,
       "new": 0,
@@ -64,8 +64,8 @@
       "duplicates": 0,
       "offtopic": 4,
       "error": null,
-      "technical_mean": 0.06,
-      "duration_s": 7.94,
+      "technical_mean": 0.22,
+      "duration_s": 7.71,
       "reward": 0.0
     }
   ],
@@ -73,11 +73,12 @@
   "rejected_candidates": [
     {
       "topical": 0.417,
-      "technical": 0.28,
+      "technical": 0.12,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.417 < 0.5)"
+        "hors sujet (pertinence 0.417 < 0.5)",
+        "pas assez de contenu technique (0.12)"
       ]
     },
     {
@@ -91,12 +92,33 @@
       ]
     },
     {
-      "topical": 0.083,
+      "topical": 0.333,
       "technical": 0.0,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.083 < 0.5)",
+        "hors sujet (pertinence 0.333 < 0.5)",
+        "pas assez de contenu technique (0.0)"
+      ]
+    },
+    {
+      "topical": 0.417,
+      "technical": 0.04,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.417 < 0.5)",
+        "pas assez de contenu technique (0.04)"
+      ]
+    },
+    {
+      "topical": 0.417,
+      "technical": 0.0,
+      "roblox": false,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.417 < 0.5)",
+        "aucun lien avec Roblox ou la chaîne Blender",
         "pas assez de contenu technique (0.0)"
       ]
     },
@@ -113,34 +135,22 @@
     },
     {
       "topical": 0.417,
-      "technical": 0.24,
+      "technical": 0.0,
       "roblox": false,
       "noise": [],
       "reasons": [
         "hors sujet (pertinence 0.417 < 0.5)",
+        "aucun lien avec Roblox ou la chaîne Blender",
+        "pas assez de contenu technique (0.0)"
+      ]
+    },
+    {
+      "topical": 0.5,
+      "technical": 0.88,
+      "roblox": false,
+      "noise": [],
+      "reasons": [
         "aucun lien avec Roblox ou la chaîne Blender"
-      ]
-    },
-    {
-      "topical": 0.417,
-      "technical": 0.0,
-      "roblox": false,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.417 < 0.5)",
-        "aucun lien avec Roblox ou la chaîne Blender",
-        "pas assez de contenu technique (0.0)"
-      ]
-    },
-    {
-      "topical": 0.417,
-      "technical": 0.0,
-      "roblox": false,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.417 < 0.5)",
-        "aucun lien avec Roblox ou la chaîne Blender",
-        "pas assez de contenu technique (0.0)"
       ]
     }
   ],
@@ -149,5 +159,5 @@
     "devforum",
     "github"
   ],
-  "finished_utc": "2026-12-20T06:23:12+00:00"
+  "finished_utc": "2026-12-20T13:22:24+00:00"
 }

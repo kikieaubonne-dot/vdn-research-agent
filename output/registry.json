@@ -2095,6 +2095,26 @@
   "https://devforum.roblox.com/t/783200": {
    "id": "vdn-d51bdb3acdf3",
    "path": "knowledge/animation/d51bdb3acdf3-setting-up-an-r15-block-rig-for-modelling-blender.md"
+  },
+  "https://create.roblox.com/docs/avatar/rigid-accessories": {
+   "id": "vdn-4782fa1e3cf5",
+   "path": "knowledge/animation/4782fa1e3cf5-rigid-accessories.md"
+  },
+  "https://create.roblox.com/docs/avatar/layered-accessories": {
+   "id": "vdn-9ae2ce6ac7e1",
+   "path": "knowledge/animation/9ae2ce6ac7e1-layered-accessories.md"
+  },
+  "https://create.roblox.com/docs/avatar/rigid-accessories/specifications": {
+   "id": "vdn-0a71fde4e8ba",
+   "path": "knowledge/animation/0a71fde4e8ba-rigid-accessory-specifications.md"
+  },
+  "https://create.roblox.com/docs/avatar/rigid-accessories/export": {
+   "id": "vdn-22303de0252d",
+   "path": "knowledge/animation/22303de0252d-export-rigid-accessories.md"
+  },
+  "https://devforum.roblox.com/t/2969200": {
+   "id": "vdn-9cbd83781f3f",
+   "path": "knowledge/animation/9cbd83781f3f-issue-on-accessory-textures.md"
   }
  },
  "fingerprints": {
@@ -4491,6 +4511,47 @@
   "e6059b07622aa082": "vdn-03e2eaf581e1",
   "a67068f7289e5528": "vdn-eceb6e2a0a25",
   "51df0c7b4ccaf718": "vdn-eceb6e2a0a25",
-  "bc6c532a095a3354": "vdn-eceb6e2a0a25"
+  "bc6c532a095a3354": "vdn-eceb6e2a0a25",
+  "88328978ae5e1c0a": "vdn-4782fa1e3cf5",
+  "1c8d836537da4473": "vdn-4782fa1e3cf5",
+  "d70e280452b770d4": "vdn-4782fa1e3cf5",
+  "7a1dee9725d63e3a": "vdn-4782fa1e3cf5",
+  "d05eb1dc3bbc7574": "vdn-4782fa1e3cf5",
+  "a159535b2fbbbad4": "vdn-9ae2ce6ac7e1",
+  "242e60eadd81f184": "vdn-9ae2ce6ac7e1",
+  "3634d1408f7686c1": "vdn-9ae2ce6ac7e1",
+  "177067f2dcfae944": "vdn-9ae2ce6ac7e1",
+  "e798f70e9e10d051": "vdn-0a71fde4e8ba",
+  "995373ddea4fbac1": "vdn-0a71fde4e8ba",
+  "55c16942ccc7332f": "vdn-0a71fde4e8ba",
+  "66c589e20e45bb47": "vdn-0a71fde4e8ba",
+  "ffe3673056d95bea": "vdn-0a71fde4e8ba",
+  "575254c47e9b8252": "vdn-0a71fde4e8ba",
+  "9ad53cb733c9e4c4": "vdn-0a71fde4e8ba",
+  "6f13e9e20206e0b2": "vdn-0a71fde4e8ba",
+  "cc3d38a2bc845fff": "vdn-22303de0252d",
+  "af915cf0e03084fa": "vdn-22303de0252d",
+  "30cca461d0a832ae": "vdn-22303de0252d",
+  "e3cc836bb28ae49d": "vdn-22303de0252d",
+  "b074064721959605": "vdn-22303de0252d",
+  "9f67c52da90a88a0": "vdn-22303de0252d",
+  "24f51538effb13d3": "vdn-22303de0252d",
+  "d60a1c4e8171f5b2": "vdn-22303de0252d",
+  "08e5e5770497f1ac": "vdn-9cbd83781f3f",
+  "2dad077a45f2cfc3": "vdn-9d0fbd2f6117",
+  "f17fd2d599d72757": "vdn-9d0fbd2f6117",
+  "d1360efa27b55a03": "vdn-9d0fbd2f6117",
+  "facb31a5ce081c0f": "vdn-9d0fbd2f6117",
+  "774adce8be5c228a": "vdn-9d0fbd2f6117",
+  "3125462886fc7fe7": "vdn-9d0fbd2f6117",
+  "2576785babe816c5": "vdn-9d0fbd2f6117",
+  "91a361bb3f56991e": "vdn-9d0fbd2f6117",
+  "75976667f0645b47": "vdn-5ee02a965e1f",
+  "d1b6acf3fe47e323": "vdn-5ee02a965e1f",
+  "00227cd21030b82e": "vdn-5ee02a965e1f",
+  "538def2a6e4b051c": "vdn-5ee02a965e1f",
+  "c2ce3970b034caff": "vdn-5ee02a965e1f",
+  "0930e2d99e93eedb": "vdn-5ee02a965e1f",
+  "59a6849d6d731721": "vdn-5ee02a965e1f"
  }
 }
