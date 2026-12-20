@@ -2087,6 +2087,14 @@
   "https://devforum.roblox.com/t/5034773": {
    "id": "vdn-ee3ff01b77fa",
    "path": "knowledge/audio/ee3ff01b77fa-particleemitter2d-renders-blurry-flipbook-textures.md"
+  },
+  "https://devforum.roblox.com/t/3070368": {
+   "id": "vdn-5f1688bf0fe7",
+   "path": "knowledge/animation/5f1688bf0fe7-help-with-setting-up-r15-rig-for-modelling.md"
+  },
+  "https://devforum.roblox.com/t/783200": {
+   "id": "vdn-d51bdb3acdf3",
+   "path": "knowledge/animation/d51bdb3acdf3-setting-up-an-r15-block-rig-for-modelling-blender.md"
   }
  },
  "fingerprints": {
@@ -4468,6 +4476,21 @@
   "c43af8e63ab3780a": "vdn-ee3ff01b77fa",
   "95c83cfc581ea6ce": "vdn-eaccd0136a7d",
   "49b29ced52ee587c": "vdn-eaccd0136a7d",
-  "8a3f61836ddb4592": "vdn-eaccd0136a7d"
+  "8a3f61836ddb4592": "vdn-eaccd0136a7d",
+  "43b286b1808ca5e0": "vdn-5f1688bf0fe7",
+  "c68e8981665c6ff5": "vdn-5f1688bf0fe7",
+  "dd1f2cda9e317571": "vdn-d51bdb3acdf3",
+  "72715f49e8a034d9": "vdn-d51bdb3acdf3",
+  "a5fca4e8a51d0e04": "vdn-d51bdb3acdf3",
+  "6eb2384f318523bc": "vdn-d51bdb3acdf3",
+  "b63827714d5fc588": "vdn-d51bdb3acdf3",
+  "4eba200aca97b323": "vdn-d51bdb3acdf3",
+  "05e31a2b8a59ad21": "vdn-d51bdb3acdf3",
+  "ea852faf99960b07": "vdn-d51bdb3acdf3",
+  "5c24678934061e41": "vdn-03e2eaf581e1",
+  "e6059b07622aa082": "vdn-03e2eaf581e1",
+  "a67068f7289e5528": "vdn-eceb6e2a0a25",
+  "51df0c7b4ccaf718": "vdn-eceb6e2a0a25",
+  "bc6c532a095a3354": "vdn-eceb6e2a0a25"
  }
 }

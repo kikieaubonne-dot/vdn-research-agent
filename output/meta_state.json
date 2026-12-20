@@ -1304,13 +1304,13 @@
     },
     "roblox_docs:rendering": {
       "terms": {
-        "n": 14,
+        "n": 15,
         "reward": 0.2152,
-        "returned": 50,
+        "returned": 54,
         "accepted": 1,
         "new": 1,
-        "offtopic": 14,
-        "duplicates": 31,
+        "offtopic": 15,
+        "duplicates": 34,
         "errors": 0,
         "empty": 0,
         "recent": [
@@ -1394,24 +1394,24 @@
         "best_mean": 0.18519999999999998
       },
       "synonyms": {
-        "n": 8,
+        "n": 9,
         "reward": 0.726,
-        "returned": 32,
+        "returned": 36,
         "accepted": 3,
         "new": 3,
-        "offtopic": 10,
-        "duplicates": 15,
+        "offtopic": 11,
+        "duplicates": 18,
         "errors": 0,
         "empty": 0,
         "recent": [
-          0.0,
           0.0,
           0.02,
           0.348,
           0.0,
           0.0,
           0.0,
-          0.358
+          0.358,
+          0.0
         ],
         "best_mean": 0.092
       },
@@ -1440,20 +1440,20 @@
     },
     "github:rendering": {
       "terms": {
-        "n": 11,
+        "n": 12,
         "reward": 1.102,
-        "returned": 16,
+        "returned": 20,
         "accepted": 4,
         "new": 4,
-        "offtopic": 4,
+        "offtopic": 8,
         "duplicates": 0,
         "errors": 0,
         "empty": 7,
         "recent": [
           0.0,
           0.0,
-          0.0,
           0.552,
+          0.0,
           0.0,
           0.0,
           0.0,
@@ -1711,20 +1711,21 @@
     },
     "roblox_docs:rocks": {
       "terms": {
-        "n": 4,
-        "reward": 0.087,
-        "returned": 16,
+        "n": 5,
+        "reward": 0.149,
+        "returned": 20,
         "accepted": 0,
         "new": 0,
-        "offtopic": 3,
-        "duplicates": 9,
+        "offtopic": 4,
+        "duplicates": 12,
         "errors": 0,
         "empty": 0,
         "recent": [
           0.045,
           0.014,
           0.014,
-          0.014
+          0.014,
+          0.062
         ],
         "best_mean": 0.045
       },
@@ -1791,13 +1792,13 @@
         "best_mean": 0.04906666666666667
       },
       "synonyms": {
-        "n": 6,
+        "n": 7,
         "reward": 0.456,
-        "returned": 24,
+        "returned": 28,
         "accepted": 3,
         "new": 3,
-        "offtopic": 9,
-        "duplicates": 8,
+        "offtopic": 11,
+        "duplicates": 10,
         "errors": 0,
         "empty": 0,
         "recent": [
@@ -1805,6 +1806,7 @@
           0.196,
           0.212,
           0.048,
+          0.0,
           0.0,
           0.0
         ],
@@ -1853,18 +1855,19 @@
         "best_mean": 0.189
       },
       "synonyms": {
-        "n": 5,
+        "n": 6,
         "reward": 0.344,
-        "returned": 16,
+        "returned": 20,
         "accepted": 2,
         "new": 2,
-        "offtopic": 13,
+        "offtopic": 17,
         "duplicates": 0,
         "errors": 0,
         "empty": 1,
         "recent": [
           0.0,
           0.344,
+          0.0,
           0.0,
           0.0,
           0.0
@@ -3030,7 +3033,7 @@
     },
     "roblox_docs:spatial_audio": {
       "terms": {
-        "n": 6,
+        "n": 7,
         "reward": 0.2848,
         "returned": 22,
         "accepted": 1,
@@ -3038,11 +3041,12 @@
         "offtopic": 13,
         "duplicates": 8,
         "errors": 0,
-        "empty": 0,
+        "empty": 1,
         "recent": [
           0.0,
           0.0,
           0.2848,
+          0.0,
           0.0,
           0.0,
           0.0
@@ -3091,13 +3095,13 @@
     },
     "devforum:spatial_audio": {
       "terms": {
-        "n": 6,
+        "n": 7,
         "reward": 0.208,
-        "returned": 21,
+        "returned": 22,
         "accepted": 2,
         "new": 2,
         "offtopic": 18,
-        "duplicates": 1,
+        "duplicates": 2,
         "errors": 0,
         "empty": 0,
         "recent": [
@@ -3106,7 +3110,8 @@
           0.028,
           0.0,
           0.0,
-          0.18
+          0.18,
+          0.0
         ],
         "best_mean": 0.034666666666666665
       },
@@ -3192,7 +3197,7 @@
         "best_mean": 0.0
       },
       "facet": {
-        "n": 5,
+        "n": 6,
         "reward": 0.19,
         "returned": 14,
         "accepted": 0,
@@ -3200,11 +3205,12 @@
         "offtopic": 4,
         "duplicates": 0,
         "errors": 0,
-        "empty": 1,
+        "empty": 2,
         "recent": [
           0.0,
           0.0,
           0.19,
+          0.0,
           0.0,
           0.0
         ],
@@ -3254,18 +3260,19 @@
         "best_mean": 0.23
       },
       "facet": {
-        "n": 6,
+        "n": 7,
         "reward": 0.55,
-        "returned": 24,
+        "returned": 28,
         "accepted": 1,
         "new": 1,
         "offtopic": 8,
-        "duplicates": 15,
+        "duplicates": 19,
         "errors": 0,
         "empty": 0,
         "recent": [
           0.0,
           0.55,
+          0.0,
           0.0,
           0.0,
           0.0,
@@ -3276,13 +3283,13 @@
     },
     "devforum:rigging": {
       "terms": {
-        "n": 6,
-        "reward": 1.2548,
-        "returned": 24,
-        "accepted": 6,
-        "new": 6,
-        "offtopic": 4,
-        "duplicates": 14,
+        "n": 7,
+        "reward": 1.686,
+        "returned": 28,
+        "accepted": 8,
+        "new": 8,
+        "offtopic": 5,
+        "duplicates": 15,
         "errors": 0,
         "empty": 0,
         "recent": [
@@ -3291,7 +3298,8 @@
           0.0,
           0.358,
           0.0,
-          0.0
+          0.0,
+          0.4312
         ],
         "best_mean": 0.524
       },
@@ -3339,24 +3347,24 @@
     },
     "github:rigging": {
       "terms": {
-        "n": 12,
-        "reward": 3.0324,
-        "returned": 44,
+        "n": 13,
+        "reward": 3.0463999999999998,
+        "returned": 48,
         "accepted": 9,
         "new": 9,
-        "offtopic": 25,
-        "duplicates": 7,
+        "offtopic": 26,
+        "duplicates": 10,
         "errors": 0,
         "empty": 0,
         "recent": [
-          0.3568,
           0.044,
           0.164,
           0.0528,
           0.0,
           0.0,
           0.35,
-          0.0
+          0.0,
+          0.014
         ],
         "best_mean": 1.0
       },

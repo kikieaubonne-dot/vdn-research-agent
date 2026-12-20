@@ -2,7 +2,7 @@
 
 Classement : statut, puis confiance, puis niveau de la source (1 = doc officielle). Les fiches rejetées sont en bas, gardées pour l'historique.
 
-## Documenté (37)
+## Documenté (38)
 
 - [[animation/c5e3853e32ee-animation-editor|Animation Editor]] — niv. 1 · conf. moyenne — « You can move these joints to [create poses](#create-poses) and then smoothly animate the rig from pose to pose. »
 - [[animation/901178697d43-animation-graph-editor|Animation Graph Editor]] — niv. 1 · conf. moyenne — « - **Animation Graph Editor**: Use this tool to take those clips and organize them into a logic tree to drive sophisticated gameplay behavior… »
@@ -41,8 +41,9 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/e661209abb7c-issue-with-fbx-animation-import|Issue with FBX Animation Import]] — niv. 2 · conf. faible — « I’m trying to import the following FBX animation into Roblox Studio using the animation editor’s “Import from FBX” feature. »
 - [[animation/24b4f1df2039-issues-with-setting-the-transparency-of-the-childr|Issues with setting the transparency of the children in a model]] — niv. 2 · conf. faible — « local npcLocation: Model = game.ReplicatedStorage:WaitForChild("Rig") »
 - [[animation/4c01cb4a85c6-set-first-person-arms-transparency-back-to-transpa|Set first person arms transparency back to transparent]] — niv. 2 · conf. faible — « bodyPart.LocalTransparencyModifier = bodyPart.Transparency »
+- [[animation/d51bdb3acdf3-setting-up-an-r15-block-rig-for-modelling-blender|Setting up an R15 Block Rig for Modelling (Blender 2.8x+)]] — niv. 2 · conf. faible — « In this short guide we will walk through the process of setting up and creating models to fit the R15 Block rig. »
 
-## Candidat (93)
+## Candidat (94)
 
 - [[animation/bc5d173890e9-animation-blending-issue|Animation Blending Issue]] — niv. 1 · conf. faible — « You need to change the animation track’s priority via Enum.AnimationPriority »
 - [[animation/49bb7932b65f-animation-events|Animation events]] — niv. 1 · conf. faible — « You can define animation **event markers** across the timeline span and use `Class.AnimationTrack:GetMarkerReachedSignal()|GetMarkerReachedS… »
@@ -93,6 +94,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/90e57905cb55-fps-tools-using-viewmodels-tutorial-with-working-a|FPS Tools Using ViewModels Tutorial (With Working ADS!)[R6/R15 Compatible]]] — niv. 2 · conf. faible — « Step 2: Coding the ViewModel & Creating Basic Animation »
 - [[animation/8452dd0a0624-free-r15-blender-rig-for-animation|Free R15 Blender Rig for Animation]] — niv. 2 · conf. faible — « Nice job making this rig bro, way easier to use than paint rig »
 - [[animation/5202c19072b5-help-with-animator|Help with Animator]] — niv. 2 · conf. faible — « For that you can use the animation track returned by the load animation like in the code sample and it should work. »
+- [[animation/5f1688bf0fe7-help-with-setting-up-r15-rig-for-modelling|Help with setting up r15 rig for modelling]] — niv. 2 · conf. faible — « I’m trying to make custom accessories for a game so I followed an “old” tutorial on how to set up a rig for modelling but I realized that fo… »
 - [[animation/c8713a79ef8e-how-can-i-change-the-animation-priority-inside-of|How can I change the animation priority inside of Moon Animator?]] — niv. 2 · conf. faible — « How can I change the animation priority inside of Moon Animator? »
 - [[animation/e4e6085d9485-how-can-i-go-about-setting-up-skinned-mesh-viewmod|How can I go about setting up Skinned Mesh Viewmodel]] — niv. 2 · conf. faible — « How can I go about setting up a skinned mesh view model? »
 - [[traversal/5466d1866451bdfac82f-how-do-i-create-a-ledge-climbing-system|How do I create a ledge climbing system?]] — niv. 2 · conf. faible
