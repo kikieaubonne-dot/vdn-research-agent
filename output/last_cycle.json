@@ -1,37 +1,24 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-20T18:25:23+00:00",
-  "finished": "2026-12-20T18:26:09+00:00",
+  "started": "2026-12-20T22:25:40+00:00",
+  "finished": "2026-12-20T22:26:27+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "Model settings step by step implementation tutorial code",
+      "query": "ParticleEmitter settings step by step implementation tutorial code",
       "topic": "traversal",
       "depth": 2,
       "origin": "relance_lacune",
       "status": "done",
-      "created": 1,
-      "rejected": 6,
+      "created": 0,
+      "rejected": 5,
       "duplicates": 5,
-      "fetched": 7,
-      "notes": [
-        {
-          "id": "vdn-db9d054f0e97",
-          "path": "knowledge/animation/db9d054f0e97-molyswu-hand-detection-using-neural-networks-ssd-o.md",
-          "status": "candidat",
-          "topic": "traversal",
-          "query": "Model settings step by step implementation tutorial code",
-          "url": "https://github.com/molyswu/hand_detection",
-          "missing": [
-            "aucune limite Roblox citee",
-            "aucune etape exploitable"
-          ]
-        }
-      ],
+      "fetched": 5,
+      "notes": [],
       "followups": []
     },
     {
-      "query": "rock scatter performance settings step by step implementation tutorial code",
+      "query": "rock scatter performance step by step implementation tutorial code Roblox Studio implementation compatibility",
       "topic": "rocks",
       "depth": 2,
       "origin": "relance_lacune",
@@ -44,48 +31,35 @@
       "followups": []
     },
     {
-      "query": "door interaction physics settings Roblox Studio implementation compatibility",
+      "query": "door interaction physics settings step by step implementation tutorial code",
       "topic": "immersive_gameplay",
       "depth": 2,
       "origin": "relance_lacune",
       "status": "done",
-      "created": 1,
-      "rejected": 7,
-      "duplicates": 3,
+      "created": 0,
+      "rejected": 8,
+      "duplicates": 4,
       "fetched": 8,
-      "notes": [
-        {
-          "id": "vdn-774407c75005",
-          "path": "knowledge/gameplay/774407c75005-realdeuce-thepit-james-r-berry-s-classic-bbs-door.md",
-          "status": "candidat",
-          "topic": "immersive_gameplay",
-          "query": "door interaction physics settings Roblox Studio implementation compatibility",
-          "url": "https://github.com/realdeuce/thepit",
-          "missing": [
-            "aucune limite Roblox citee",
-            "aucune etape exploitable"
-          ]
-        }
-      ],
+      "notes": [],
       "followups": []
     },
     {
-      "query": "reverb SoundService ambient Roblox Studio implementation compatibility step by step implementation tutorial code",
-      "topic": "spatial_audio",
+      "query": "bones weight painting step by step implementation tutorial code Roblox Studio implementation compatibility",
+      "topic": "rigging",
       "depth": 2,
       "origin": "relance_lacune",
       "status": "done",
       "created": 0,
-      "rejected": 6,
-      "duplicates": 5,
-      "fetched": 6,
+      "rejected": 8,
+      "duplicates": 3,
+      "fetched": 8,
       "notes": [],
       "followups": []
     }
   ],
-  "created": 2,
+  "created": 0,
   "fetched": 29,
-  "rejected": 27,
+  "rejected": 29,
   "followups_added": 0,
   "seeded": 0,
   "recovered": 0,
@@ -93,41 +67,34 @@
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 23,
+      "pending": 19,
       "running": 0,
-      "done": 370,
+      "done": 374,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
       "date": "2026-12-20",
-      "items": 16,
-      "fetch": 97
+      "items": 20,
+      "fetch": 126
     },
     "next": [
       {
-        "query": "ParticleEmitter settings step by step implementation tutorial code",
-        "topic": "traversal",
-        "priority": 6.0,
-        "depth": 2,
-        "origin": "relance_lacune"
-      },
-      {
-        "query": "rock scatter performance step by step implementation tutorial code Roblox Studio implementation compatibility",
-        "topic": "rocks",
-        "priority": 6.0,
-        "depth": 2,
-        "origin": "relance_lacune"
-      },
-      {
-        "query": "door interaction physics settings step by step implementation tutorial code",
+        "query": "AngularVelocity limitations",
         "topic": "immersive_gameplay",
         "priority": 6.0,
         "depth": 2,
-        "origin": "relance_lacune"
+        "origin": "relance"
       },
       {
-        "query": "bones weight painting step by step implementation tutorial code Roblox Studio implementation compatibility",
+        "query": "AngularVelocity tutorial",
+        "topic": "traversal",
+        "priority": 6.0,
+        "depth": 2,
+        "origin": "relance"
+      },
+      {
+        "query": "bones weight painting settings Roblox Studio implementation compatibility",
         "topic": "rigging",
         "priority": 6.0,
         "depth": 2,
@@ -139,6 +106,13 @@
         "priority": 6.0,
         "depth": 2,
         "origin": "relance_lacune"
+      },
+      {
+        "query": "skinned mesh facial animation",
+        "topic": "character",
+        "priority": 6.0,
+        "depth": 0,
+        "origin": "seed"
       }
     ]
   }
