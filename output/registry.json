@@ -2115,6 +2115,14 @@
   "https://devforum.roblox.com/t/2969200": {
    "id": "vdn-9cbd83781f3f",
    "path": "knowledge/animation/9cbd83781f3f-issue-on-accessory-textures.md"
+  },
+  "https://github.com/molyswu/hand_detection": {
+   "id": "vdn-db9d054f0e97",
+   "path": "knowledge/animation/db9d054f0e97-molyswu-hand-detection-using-neural-networks-ssd-o.md"
+  },
+  "https://github.com/realdeuce/thepit": {
+   "id": "vdn-774407c75005",
+   "path": "knowledge/gameplay/774407c75005-realdeuce-thepit-james-r-berry-s-classic-bbs-door.md"
   }
  },
  "fingerprints": {
@@ -4552,6 +4560,16 @@
   "538def2a6e4b051c": "vdn-5ee02a965e1f",
   "c2ce3970b034caff": "vdn-5ee02a965e1f",
   "0930e2d99e93eedb": "vdn-5ee02a965e1f",
-  "59a6849d6d731721": "vdn-5ee02a965e1f"
+  "59a6849d6d731721": "vdn-5ee02a965e1f",
+  "9fd8a7080aaa051e": "vdn-db9d054f0e97",
+  "bbaf0d01516054b4": "vdn-db9d054f0e97",
+  "c5fae2fba8513bbe": "vdn-db9d054f0e97",
+  "399bb804c3d34db0": "vdn-db9d054f0e97",
+  "e8806181b5e8bb53": "vdn-db9d054f0e97",
+  "8ead63aed688e6b1": "vdn-db9d054f0e97",
+  "74ebe146b5f67c8c": "vdn-a3b138a3a084",
+  "b4f7aa48c29ec005": "vdn-94e28d39020b",
+  "dc1424b6ae7de544": "vdn-94e28d39020b",
+  "22f18f538324a373": "vdn-774407c75005"
  }
 }

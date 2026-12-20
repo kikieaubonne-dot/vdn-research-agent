@@ -671,9 +671,13 @@
     "Accessory limitations": 1,
     "Model settings tutorial": 1,
     "Model settings Roblox Studio implementation compatibility": 1,
-    "rock scatter performance settings Roblox Studio implementation compatibility": 1
+    "rock scatter performance settings Roblox Studio implementation compatibility": 1,
+    "Model settings step by step implementation tutorial code": 1,
+    "rock scatter performance settings step by step implementation tutorial code": 1,
+    "door interaction physics settings Roblox Studio implementation compatibility": 1,
+    "reverb SoundService ambient Roblox Studio implementation compatibility step by step implementation tutorial code": 1
   },
-  "runs": 375,
+  "runs": 379,
   "errors": [],
   "rotation": 4
 }
