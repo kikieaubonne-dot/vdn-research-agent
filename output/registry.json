@@ -2123,6 +2123,10 @@
   "https://github.com/realdeuce/thepit": {
    "id": "vdn-774407c75005",
    "path": "knowledge/gameplay/774407c75005-realdeuce-thepit-james-r-berry-s-classic-bbs-door.md"
+  },
+  "https://devforum.roblox.com/t/2891850": {
+   "id": "vdn-23983e7ad998",
+   "path": "knowledge/gameplay/23983e7ad998-code-issues-angularvelocity-not-a-valid-member-of.md"
   }
  },
  "fingerprints": {
@@ -4573,6 +4577,9 @@
   "22f18f538324a373": "vdn-774407c75005",
   "94735ee9df854335": "vdn-3f38d84ef59d",
   "2008d6ac7fccf3ee": "vdn-f28578061f65",
-  "ebffa8a360c17f81": "vdn-f28578061f65"
+  "ebffa8a360c17f81": "vdn-f28578061f65",
+  "1ee91f05ced54226": "vdn-23983e7ad998",
+  "e046246e8398d6c3": "vdn-23983e7ad998",
+  "db3b3b47517c9a67": "vdn-e7ba00bb0fa0"
  }
 }

@@ -483,19 +483,20 @@
         "best_mean": 0.039733333333333336
       },
       "synonyms": {
-        "n": 5,
+        "n": 6,
         "reward": 0.0712,
-        "returned": 20,
+        "returned": 24,
         "accepted": 1,
         "new": 1,
-        "offtopic": 9,
-        "duplicates": 10,
+        "offtopic": 12,
+        "duplicates": 11,
         "errors": 0,
         "empty": 0,
         "recent": [
           0.0,
           0.0,
           0.0712,
+          0.0,
           0.0,
           0.0
         ],
@@ -535,12 +536,12 @@
         "returned": 3
       },
       "terms": {
-        "n": 5,
-        "reward": 0.0,
-        "returned": 13,
+        "n": 6,
+        "reward": 0.12,
+        "returned": 14,
         "accepted": 0,
         "new": 0,
-        "offtopic": 11,
+        "offtopic": 12,
         "duplicates": 0,
         "errors": 0,
         "empty": 1,
@@ -549,9 +550,10 @@
           0.0,
           0.0,
           0.0,
-          0.0
+          0.0,
+          0.12
         ],
-        "best_mean": 0.0
+        "best_mean": 0.02
       },
       "synonyms": {
         "n": 5,
@@ -2233,16 +2235,17 @@
         "best_mean": 0.028399999999999998
       },
       "synonyms": {
-        "n": 5,
+        "n": 6,
         "reward": 0.0,
-        "returned": 20,
+        "returned": 24,
         "accepted": 0,
         "new": 0,
-        "offtopic": 8,
-        "duplicates": 12,
+        "offtopic": 9,
+        "duplicates": 15,
         "errors": 0,
         "empty": 0,
         "recent": [
+          0.0,
           0.0,
           0.0,
           0.0,
@@ -2905,17 +2908,18 @@
         "best_mean": 0.284
       },
       "facet": {
-        "n": 6,
+        "n": 7,
         "reward": 0.1,
-        "returned": 24,
+        "returned": 28,
         "accepted": 1,
         "new": 1,
-        "offtopic": 16,
-        "duplicates": 7,
+        "offtopic": 19,
+        "duplicates": 8,
         "errors": 0,
         "empty": 0,
         "recent": [
           0.1,
+          0.0,
           0.0,
           0.0,
           0.0,
@@ -2948,12 +2952,12 @@
         "best_mean": 0.0
       },
       "synonyms": {
-        "n": 6,
-        "reward": 0.0,
-        "returned": 24,
-        "accepted": 0,
-        "new": 0,
-        "offtopic": 15,
+        "n": 7,
+        "reward": 0.032,
+        "returned": 28,
+        "accepted": 1,
+        "new": 1,
+        "offtopic": 18,
         "duplicates": 9,
         "errors": 0,
         "empty": 0,
@@ -2963,9 +2967,10 @@
           0.0,
           0.0,
           0.0,
-          0.0
+          0.0,
+          0.032
         ],
-        "best_mean": 0.0
+        "best_mean": 0.004571428571428572
       },
       "facet": {
         "n": 8,
@@ -2992,12 +2997,12 @@
     },
     "github:immersive_gameplay": {
       "terms": {
-        "n": 7,
+        "n": 8,
         "reward": 0.0712,
-        "returned": 26,
+        "returned": 30,
         "accepted": 1,
         "new": 1,
-        "offtopic": 14,
+        "offtopic": 15,
         "duplicates": 0,
         "errors": 0,
         "empty": 0,
@@ -3008,7 +3013,8 @@
           0.0,
           0.0,
           0.0,
-          0.0712
+          0.0712,
+          0.0
         ],
         "best_mean": 0.01017142857142857
       },
@@ -3078,17 +3084,18 @@
         "best_mean": 0.09493333333333333
       },
       "synonyms": {
-        "n": 5,
+        "n": 6,
         "reward": 0.06,
-        "returned": 16,
+        "returned": 20,
         "accepted": 1,
         "new": 1,
         "offtopic": 8,
-        "duplicates": 7,
+        "duplicates": 11,
         "errors": 0,
         "empty": 1,
         "recent": [
           0.06,
+          0.0,
           0.0,
           0.0,
           0.0,
@@ -3141,18 +3148,19 @@
         "best_mean": 0.034666666666666665
       },
       "synonyms": {
-        "n": 6,
+        "n": 7,
         "reward": 0.082,
-        "returned": 24,
+        "returned": 28,
         "accepted": 1,
         "new": 1,
-        "offtopic": 20,
+        "offtopic": 24,
         "duplicates": 3,
         "errors": 0,
         "empty": 0,
         "recent": [
           0.0,
           0.082,
+          0.0,
           0.0,
           0.0,
           0.0,
@@ -3183,24 +3191,24 @@
     },
     "github:spatial_audio": {
       "terms": {
-        "n": 8,
+        "n": 9,
         "reward": 0.7706,
-        "returned": 26,
+        "returned": 30,
         "accepted": 3,
         "new": 3,
-        "offtopic": 12,
+        "offtopic": 16,
         "duplicates": 3,
         "errors": 0,
         "empty": 1,
         "recent": [
-          0.0,
           0.156,
           0.014,
           0.4933,
           0.0,
           0.0,
           0.014,
-          0.0933
+          0.0933,
+          0.0
         ],
         "best_mean": 0.165825
       },
@@ -3268,13 +3276,13 @@
         "best_mean": 0.55
       },
       "synonyms": {
-        "n": 7,
-        "reward": 1.346,
-        "returned": 28,
+        "n": 8,
+        "reward": 1.4620000000000002,
+        "returned": 32,
         "accepted": 5,
         "new": 5,
-        "offtopic": 5,
-        "duplicates": 18,
+        "offtopic": 7,
+        "duplicates": 20,
         "errors": 0,
         "empty": 0,
         "recent": [
@@ -3284,6 +3292,7 @@
           0.0,
           0.0,
           1.0,
+          0.116,
           0.116
         ],
         "best_mean": 0.23
@@ -3312,24 +3321,24 @@
     },
     "devforum:rigging": {
       "terms": {
-        "n": 8,
+        "n": 9,
         "reward": 1.718,
-        "returned": 32,
+        "returned": 36,
         "accepted": 9,
         "new": 9,
         "offtopic": 8,
-        "duplicates": 15,
+        "duplicates": 19,
         "errors": 0,
         "empty": 0,
         "recent": [
-          0.524,
           0.3728,
           0.0,
           0.358,
           0.0,
           0.0,
           0.4312,
-          0.032
+          0.032,
+          0.0
         ],
         "best_mean": 0.524
       },
@@ -3378,24 +3387,24 @@
     },
     "github:rigging": {
       "terms": {
-        "n": 13,
-        "reward": 3.0463999999999998,
-        "returned": 48,
+        "n": 14,
+        "reward": 3.0991999999999997,
+        "returned": 52,
         "accepted": 9,
         "new": 9,
-        "offtopic": 26,
-        "duplicates": 10,
+        "offtopic": 29,
+        "duplicates": 11,
         "errors": 0,
         "empty": 0,
         "recent": [
-          0.044,
           0.164,
           0.0528,
           0.0,
           0.0,
           0.35,
           0.0,
-          0.014
+          0.014,
+          0.0528
         ],
         "best_mean": 1.0
       },

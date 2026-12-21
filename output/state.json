@@ -679,9 +679,13 @@
     "ParticleEmitter settings step by step implementation tutorial code": 1,
     "rock scatter performance step by step implementation tutorial code Roblox Studio implementation compatibility": 1,
     "door interaction physics settings step by step implementation tutorial code": 1,
-    "bones weight painting step by step implementation tutorial code Roblox Studio implementation compatibility": 1
+    "bones weight painting step by step implementation tutorial code Roblox Studio implementation compatibility": 1,
+    "AngularVelocity limitations": 1,
+    "AngularVelocity tutorial": 1,
+    "bones weight painting settings Roblox Studio implementation compatibility": 1,
+    "reverb SoundService ambient settings step by step implementation tutorial code": 1
   },
-  "runs": 383,
+  "runs": 387,
   "errors": [],
   "rotation": 4
 }

@@ -1,65 +1,78 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-20T22:25:40+00:00",
-  "finished": "2026-12-20T22:26:27+00:00",
+  "started": "2026-12-21T02:08:34+00:00",
+  "finished": "2026-12-21T02:09:17+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "ParticleEmitter settings step by step implementation tutorial code",
+      "query": "AngularVelocity limitations",
+      "topic": "immersive_gameplay",
+      "depth": 2,
+      "origin": "relance",
+      "status": "done",
+      "created": 1,
+      "rejected": 7,
+      "duplicates": 1,
+      "fetched": 8,
+      "notes": [
+        {
+          "id": "vdn-23983e7ad998",
+          "path": "knowledge/gameplay/23983e7ad998-code-issues-angularvelocity-not-a-valid-member-of.md",
+          "status": "documente",
+          "topic": "immersive_gameplay",
+          "query": "AngularVelocity limitations",
+          "url": "https://devforum.roblox.com/t/2891850",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee"
+          ]
+        }
+      ],
+      "followups": []
+    },
+    {
+      "query": "AngularVelocity tutorial",
       "topic": "traversal",
       "depth": 2,
-      "origin": "relance_lacune",
+      "origin": "relance",
       "status": "done",
       "created": 0,
       "rejected": 5,
-      "duplicates": 5,
+      "duplicates": 4,
       "fetched": 5,
       "notes": [],
       "followups": []
     },
     {
-      "query": "rock scatter performance step by step implementation tutorial code Roblox Studio implementation compatibility",
-      "topic": "rocks",
-      "depth": 2,
-      "origin": "relance_lacune",
-      "status": "done",
-      "created": 0,
-      "rejected": 8,
-      "duplicates": 4,
-      "fetched": 8,
-      "notes": [],
-      "followups": []
-    },
-    {
-      "query": "door interaction physics settings step by step implementation tutorial code",
-      "topic": "immersive_gameplay",
-      "depth": 2,
-      "origin": "relance_lacune",
-      "status": "done",
-      "created": 0,
-      "rejected": 8,
-      "duplicates": 4,
-      "fetched": 8,
-      "notes": [],
-      "followups": []
-    },
-    {
-      "query": "bones weight painting step by step implementation tutorial code Roblox Studio implementation compatibility",
+      "query": "bones weight painting settings Roblox Studio implementation compatibility",
       "topic": "rigging",
       "depth": 2,
       "origin": "relance_lacune",
       "status": "done",
       "created": 0,
+      "rejected": 5,
+      "duplicates": 7,
+      "fetched": 5,
+      "notes": [],
+      "followups": []
+    },
+    {
+      "query": "reverb SoundService ambient settings step by step implementation tutorial code",
+      "topic": "spatial_audio",
+      "depth": 2,
+      "origin": "relance_lacune",
+      "status": "done",
+      "created": 0,
       "rejected": 8,
-      "duplicates": 3,
+      "duplicates": 4,
       "fetched": 8,
       "notes": [],
       "followups": []
     }
   ],
-  "created": 0,
-  "fetched": 29,
-  "rejected": 29,
+  "created": 1,
+  "fetched": 26,
+  "rejected": 25,
   "followups_added": 0,
   "seeded": 0,
   "recovered": 0,
@@ -67,50 +80,50 @@
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 19,
+      "pending": 15,
       "running": 0,
-      "done": 374,
+      "done": 378,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
-      "date": "2026-12-20",
-      "items": 20,
-      "fetch": 126
+      "date": "2026-12-21",
+      "items": 4,
+      "fetch": 26
     },
     "next": [
       {
-        "query": "AngularVelocity limitations",
+        "query": "AngularVelocity settings",
         "topic": "immersive_gameplay",
         "priority": 6.0,
         "depth": 2,
         "origin": "relance"
       },
       {
-        "query": "AngularVelocity tutorial",
-        "topic": "traversal",
+        "query": "bones weight painting tutorial",
+        "topic": "rigging",
         "priority": 6.0,
         "depth": 2,
         "origin": "relance"
       },
       {
-        "query": "bones weight painting settings Roblox Studio implementation compatibility",
-        "topic": "rigging",
-        "priority": 6.0,
-        "depth": 2,
-        "origin": "relance_lacune"
-      },
-      {
-        "query": "reverb SoundService ambient settings step by step implementation tutorial code",
-        "topic": "spatial_audio",
-        "priority": 6.0,
-        "depth": 2,
-        "origin": "relance_lacune"
-      },
-      {
         "query": "skinned mesh facial animation",
         "topic": "character",
         "priority": 6.0,
+        "depth": 0,
+        "origin": "seed"
+      },
+      {
+        "query": "trim sheet modular",
+        "topic": "manor",
+        "priority": 5.0,
+        "depth": 0,
+        "origin": "seed"
+      },
+      {
+        "query": "IK foot placement",
+        "topic": "traversal",
+        "priority": 5.0,
         "depth": 0,
         "origin": "seed"
       }
