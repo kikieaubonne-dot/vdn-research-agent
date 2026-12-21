@@ -2127,6 +2127,26 @@
   "https://devforum.roblox.com/t/2891850": {
    "id": "vdn-23983e7ad998",
    "path": "knowledge/gameplay/23983e7ad998-code-issues-angularvelocity-not-a-valid-member-of.md"
+  },
+  "https://github.com/mraible/ng-demo": {
+   "id": "vdn-6707ae91a9e5",
+   "path": "knowledge/animation/6707ae91a9e5-mraible-ng-demo-bare-bones-angular-and-angular-cli.md"
+  },
+  "https://create.roblox.com/docs/art/characters/facial-animation/animate-heads": {
+   "id": "vdn-94fcaf8a96b7",
+   "path": "knowledge/characters/94fcaf8a96b7-animate-heads.md"
+  },
+  "https://create.roblox.com/docs/art/characters/facial-animation/moods": {
+   "id": "vdn-25727ce5d2e4",
+   "path": "knowledge/characters/25727ce5d2e4-moods.md"
+  },
+  "https://devforum.roblox.com/t/836442": {
+   "id": "vdn-cdbe71ae5df7",
+   "path": "knowledge/characters/cdbe71ae5df7-help-with-skinned-mesh.md"
+  },
+  "https://create.roblox.com/docs/tutorials/use-case-tutorials/modeling/assemble-modular-environments": {
+   "id": "vdn-e421e636cea2",
+   "path": "knowledge/architecture/e421e636cea2-assemble-modular-environments.md"
   }
  },
  "fingerprints": {
@@ -4580,6 +4600,51 @@
   "ebffa8a360c17f81": "vdn-f28578061f65",
   "1ee91f05ced54226": "vdn-23983e7ad998",
   "e046246e8398d6c3": "vdn-23983e7ad998",
-  "db3b3b47517c9a67": "vdn-e7ba00bb0fa0"
+  "db3b3b47517c9a67": "vdn-e7ba00bb0fa0",
+  "651fe582421459cb": "vdn-6707ae91a9e5",
+  "e97a68e74c7cf513": "vdn-6707ae91a9e5",
+  "933649451be871c7": "vdn-6707ae91a9e5",
+  "e292fa881030f80b": "vdn-6707ae91a9e5",
+  "eaef1942c0661ea7": "vdn-6707ae91a9e5",
+  "a736d538de23a1d4": "vdn-6707ae91a9e5",
+  "470c418c2c58ea07": "vdn-6707ae91a9e5",
+  "b1a9eca02d65d93c": "vdn-6707ae91a9e5",
+  "98db2ab3f6a6dad8": "vdn-a39f3a09fc26",
+  "3a971a3e0c50f9af": "vdn-a39f3a09fc26",
+  "4f1d5f1edadd6557": "vdn-a39f3a09fc26",
+  "d57693299adaa706": "vdn-a39f3a09fc26",
+  "9b90a7955615faf6": "vdn-a39f3a09fc26",
+  "917ea470c3c24ef1": "vdn-a39f3a09fc26",
+  "07a875af93a400e9": "vdn-a39f3a09fc26",
+  "24e391d03eeda6f4": "vdn-94fcaf8a96b7",
+  "fe5b57e4fa132a78": "vdn-94fcaf8a96b7",
+  "4d9cbb2087ae1466": "vdn-94fcaf8a96b7",
+  "527388ea4b02eef4": "vdn-94fcaf8a96b7",
+  "7f98d38112c6c707": "vdn-94fcaf8a96b7",
+  "e8477e146e702ce1": "vdn-94fcaf8a96b7",
+  "0a631f5edc506b11": "vdn-94fcaf8a96b7",
+  "a2d79e1b141629a3": "vdn-94fcaf8a96b7",
+  "4feaec8c41861e9a": "vdn-25727ce5d2e4",
+  "206e07fe1a1714a4": "vdn-25727ce5d2e4",
+  "5dd48b631a8b77ec": "vdn-25727ce5d2e4",
+  "9aab62b171534f9d": "vdn-25727ce5d2e4",
+  "1d4f0c11d79897ee": "vdn-25727ce5d2e4",
+  "b4ce764353b2a3fd": "vdn-25727ce5d2e4",
+  "1f10da75fa34482b": "vdn-25727ce5d2e4",
+  "262060e1bd760940": "vdn-25727ce5d2e4",
+  "3f27e6ebda5c3f68": "vdn-2e0cabb31782",
+  "f10808de3e9e9e04": "vdn-cdbe71ae5df7",
+  "67b6131f17263ba5": "vdn-b1b6fa152002",
+  "5cd61cb6dfa3d4c0": "vdn-b1b6fa152002",
+  "5c59e7e6f924ba48": "vdn-b1b6fa152002",
+  "a3883e45086000c8": "vdn-b1b6fa152002",
+  "79aa7dc9e15717ff": "vdn-e421e636cea2",
+  "289c5edb4ebe6cba": "vdn-e421e636cea2",
+  "c9346d9c176e53f3": "vdn-e421e636cea2",
+  "65f9c91fe1c61059": "vdn-e421e636cea2",
+  "90862b7fc4149fdc": "vdn-e421e636cea2",
+  "cea8a459413f7b38": "vdn-6c2749839031",
+  "0d14fbb758daf9ca": "vdn-6c2749839031",
+  "f3c2725e27ddaa30": "vdn-b0f755b5cf47"
  }
 }

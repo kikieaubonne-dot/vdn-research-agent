@@ -1,128 +1,227 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-21T02:08:34+00:00",
-  "finished": "2026-12-21T02:09:17+00:00",
+  "started": "2026-12-21T08:57:38+00:00",
+  "finished": "2026-12-21T08:58:20+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "AngularVelocity limitations",
+      "query": "AngularVelocity settings",
       "topic": "immersive_gameplay",
       "depth": 2,
       "origin": "relance",
       "status": "done",
+      "created": 0,
+      "rejected": 6,
+      "duplicates": 3,
+      "fetched": 6,
+      "notes": [],
+      "followups": []
+    },
+    {
+      "query": "bones weight painting tutorial",
+      "topic": "rigging",
+      "depth": 2,
+      "origin": "relance",
+      "status": "done",
       "created": 1,
-      "rejected": 7,
-      "duplicates": 1,
-      "fetched": 8,
+      "rejected": 5,
+      "duplicates": 6,
+      "fetched": 6,
       "notes": [
         {
-          "id": "vdn-23983e7ad998",
-          "path": "knowledge/gameplay/23983e7ad998-code-issues-angularvelocity-not-a-valid-member-of.md",
-          "status": "documente",
-          "topic": "immersive_gameplay",
-          "query": "AngularVelocity limitations",
-          "url": "https://devforum.roblox.com/t/2891850",
+          "id": "vdn-6707ae91a9e5",
+          "path": "knowledge/animation/6707ae91a9e5-mraible-ng-demo-bare-bones-angular-and-angular-cli.md",
+          "status": "candidat",
+          "topic": "rigging",
+          "query": "bones weight painting tutorial",
+          "url": "https://github.com/mraible/ng-demo",
           "missing": [
             "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee"
+            "aucune limite Roblox citee",
+            "aucune etape exploitable"
           ]
         }
       ],
       "followups": []
     },
     {
-      "query": "AngularVelocity tutorial",
-      "topic": "traversal",
-      "depth": 2,
-      "origin": "relance",
+      "query": "skinned mesh facial animation",
+      "topic": "character",
+      "depth": 0,
+      "origin": "seed",
       "status": "done",
-      "created": 0,
+      "created": 3,
       "rejected": 5,
-      "duplicates": 4,
-      "fetched": 5,
-      "notes": [],
-      "followups": []
-    },
-    {
-      "query": "bones weight painting settings Roblox Studio implementation compatibility",
-      "topic": "rigging",
-      "depth": 2,
-      "origin": "relance_lacune",
-      "status": "done",
-      "created": 0,
-      "rejected": 5,
-      "duplicates": 7,
-      "fetched": 5,
-      "notes": [],
-      "followups": []
-    },
-    {
-      "query": "reverb SoundService ambient settings step by step implementation tutorial code",
-      "topic": "spatial_audio",
-      "depth": 2,
-      "origin": "relance_lacune",
-      "status": "done",
-      "created": 0,
-      "rejected": 8,
-      "duplicates": 4,
+      "duplicates": 2,
       "fetched": 8,
-      "notes": [],
-      "followups": []
+      "notes": [
+        {
+          "id": "vdn-94fcaf8a96b7",
+          "path": "knowledge/characters/94fcaf8a96b7-animate-heads.md",
+          "status": "candidat",
+          "topic": "character",
+          "query": "skinned mesh facial animation",
+          "url": "https://create.roblox.com/docs/art/characters/facial-animation/animate-heads",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune etape exploitable"
+          ]
+        },
+        {
+          "id": "vdn-25727ce5d2e4",
+          "path": "knowledge/characters/25727ce5d2e4-moods.md",
+          "status": "documente",
+          "topic": "character",
+          "query": "skinned mesh facial animation",
+          "url": "https://create.roblox.com/docs/art/characters/facial-animation/moods",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee"
+          ]
+        },
+        {
+          "id": "vdn-cdbe71ae5df7",
+          "path": "knowledge/characters/cdbe71ae5df7-help-with-skinned-mesh.md",
+          "status": "candidat",
+          "topic": "character",
+          "query": "skinned mesh facial animation",
+          "url": "https://devforum.roblox.com/t/836442",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee",
+            "aucune etape exploitable"
+          ]
+        }
+      ],
+      "followups": [
+        {
+          "query": "skinned mesh facial settings",
+          "reason": "lacune : aucun parametre chiffre dans la source (vdn-94fcaf8a96b7)",
+          "topic": "character"
+        },
+        {
+          "query": "skinned mesh facial tutorial",
+          "reason": "lacune : aucune etape exploitable (vdn-94fcaf8a96b7)",
+          "topic": "character"
+        },
+        {
+          "query": "Animation settings",
+          "reason": "lacune : aucun parametre chiffre dans la source (vdn-25727ce5d2e4)",
+          "topic": "character"
+        },
+        {
+          "query": "skinned mesh facial animation step by step implementation tutorial code",
+          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+          "topic": "character"
+        },
+        {
+          "query": "skinned mesh facial animation Roblox Studio implementation compatibility",
+          "reason": "compatibilite Roblox non etablie",
+          "topic": "character"
+        }
+      ]
+    },
+    {
+      "query": "trim sheet modular",
+      "topic": "manor",
+      "depth": 0,
+      "origin": "seed",
+      "status": "done",
+      "created": 1,
+      "rejected": 5,
+      "duplicates": 0,
+      "fetched": 6,
+      "notes": [
+        {
+          "id": "vdn-e421e636cea2",
+          "path": "knowledge/architecture/e421e636cea2-assemble-modular-environments.md",
+          "status": "documente",
+          "topic": "manor",
+          "query": "trim sheet modular",
+          "url": "https://create.roblox.com/docs/tutorials/use-case-tutorials/modeling/assemble-modular-environments",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee"
+          ]
+        }
+      ],
+      "followups": [
+        {
+          "query": "SurfaceAppearance settings",
+          "reason": "lacune : aucun parametre chiffre dans la source (vdn-e421e636cea2)",
+          "topic": "spruce"
+        },
+        {
+          "query": "SurfaceAppearance limitations",
+          "reason": "lacune : aucune limite Roblox citee (vdn-e421e636cea2)",
+          "topic": "spruce"
+        },
+        {
+          "query": "trim sheet modular step by step implementation tutorial code",
+          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+          "topic": "manor"
+        },
+        {
+          "query": "trim sheet modular Roblox Studio implementation compatibility",
+          "reason": "compatibilite Roblox non etablie",
+          "topic": "manor"
+        }
+      ]
     }
   ],
-  "created": 1,
+  "created": 5,
   "fetched": 26,
-  "rejected": 25,
-  "followups_added": 0,
+  "rejected": 21,
+  "followups_added": 9,
   "seeded": 0,
   "recovered": 0,
   "errors": [],
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 15,
+      "pending": 20,
       "running": 0,
-      "done": 378,
+      "done": 380,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
       "date": "2026-12-21",
-      "items": 4,
-      "fetch": 26
+      "items": 8,
+      "fetch": 52
     },
     "next": [
       {
-        "query": "AngularVelocity settings",
+        "query": "door interaction physics tutorial Roblox Studio implementation compatibility",
         "topic": "immersive_gameplay",
         "priority": 6.0,
         "depth": 2,
-        "origin": "relance"
+        "origin": "relance_lacune"
       },
       {
-        "query": "bones weight painting tutorial",
+        "query": "custom rig Motor6D settings step by step implementation tutorial code",
         "topic": "rigging",
         "priority": 6.0,
         "depth": 2,
-        "origin": "relance"
+        "origin": "relance_lacune"
       },
       {
-        "query": "skinned mesh facial animation",
+        "query": "realistic skin SurfaceAppearance",
         "topic": "character",
         "priority": 6.0,
         "depth": 0,
         "origin": "seed"
       },
       {
-        "query": "trim sheet modular",
-        "topic": "manor",
-        "priority": 5.0,
-        "depth": 0,
-        "origin": "seed"
+        "query": "Animation settings",
+        "topic": "blender_animation",
+        "priority": 5.5,
+        "depth": 1,
+        "origin": "relance"
       },
       {
-        "query": "IK foot placement",
-        "topic": "traversal",
+        "query": "modular building kit",
+        "topic": "manor",
         "priority": 5.0,
         "depth": 0,
         "origin": "seed"

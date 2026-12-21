@@ -314,3 +314,6 @@
 {"utc": "2026-12-21T02:08:46+00:00", "event": "regression", "arm": "roblox_docs:immersive_gameplay:synonyms", "recent_mean": 0.0632, "best_mean": 0.284, "action": "retour à « terms »"}
 {"utc": "2026-12-21T02:08:46+00:00", "event": "regression", "arm": "devforum:immersive_gameplay:facet", "recent_mean": 0.025, "best_mean": 0.264, "action": "retour à « terms »"}
 {"utc": "2026-12-21T02:09:02+00:00", "event": "regression", "arm": "devforum:rigging:facet", "recent_mean": 0.2364, "best_mean": 0.556, "action": "retour à « terms »"}
+{"utc": "2026-12-21T08:57:47+00:00", "event": "regression", "arm": "roblox_docs:immersive_gameplay:synonyms", "recent_mean": 0.0632, "best_mean": 0.284, "action": "retour à « terms »"}
+{"utc": "2026-12-21T08:57:47+00:00", "event": "regression", "arm": "devforum:immersive_gameplay:facet", "recent_mean": 0.025, "best_mean": 0.264, "action": "retour à « terms »"}
+{"utc": "2026-12-21T08:57:58+00:00", "event": "regression", "arm": "devforum:rigging:facet", "recent_mean": 0.2364, "best_mean": 0.556, "action": "retour à « terms »"}

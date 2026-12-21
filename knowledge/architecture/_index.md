@@ -2,6 +2,10 @@
 
 Classement : statut, puis confiance, puis niveau de la source (1 = doc officielle). Les fiches rejetées sont en bas, gardées pour l'historique.
 
+## Documenté (1)
+
+- [[architecture/e421e636cea2-assemble-modular-environments|Assemble modular environments]] — niv. 1 · conf. moyenne — « Every mesh within the sample modular building kit uses a [custom material](/docs/en-us/parts/materials.md#custom-materials) from the sample … »
+
 ## Candidat (1)
 
 - [[manor/a34902205b6bb5b6afb4-feedback-on-this-horror-house-interior|Feedback on this horror house interior]] — niv. 2 · conf. faible

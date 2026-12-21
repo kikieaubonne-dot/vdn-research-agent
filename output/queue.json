@@ -1373,11 +1373,33 @@
       "depth": 0,
       "parent": null,
       "reason": "requete de base du sujet",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-15T20:12:16+00:00",
-      "updated": "2026-11-15T20:12:16+00:00",
-      "result": null
+      "updated": "2026-12-21T08:58:10+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 3,
+        "rejected": 5,
+        "duplicates": 2,
+        "updated": 0,
+        "notes": [
+          "vdn-94fcaf8a96b7",
+          "vdn-25727ce5d2e4",
+          "vdn-cdbe71ae5df7"
+        ],
+        "followups": [
+          "skinned mesh facial settings",
+          "skinned mesh facial tutorial",
+          "Animation settings",
+          "skinned mesh facial animation step by step implementation tutorial code",
+          "skinned mesh facial animation Roblox Studio implementation compatibility"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1797843478.5236528,
+      "finished_ts": 1797843490.9566514
     },
     "06d28f06ed66c5ea": {
       "key": "06d28f06ed66c5ea",
@@ -1448,11 +1470,30 @@
       "depth": 0,
       "parent": null,
       "reason": "requete de base du sujet",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-15T20:12:16+00:00",
-      "updated": "2026-11-15T20:12:16+00:00",
-      "result": null
+      "updated": "2026-12-21T08:58:19+00:00",
+      "result": {
+        "returned": 6,
+        "fetched": 6,
+        "created": 1,
+        "rejected": 5,
+        "duplicates": 0,
+        "updated": 0,
+        "notes": [
+          "vdn-e421e636cea2"
+        ],
+        "followups": [
+          "SurfaceAppearance settings",
+          "SurfaceAppearance limitations",
+          "trim sheet modular step by step implementation tutorial code",
+          "trim sheet modular Roblox Studio implementation compatibility"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1797843490.9681585,
+      "finished_ts": 1797843499.5778854
     },
     "ffa8072c98b32c05": {
       "key": "ffa8072c98b32c05",
@@ -5931,15 +5972,15 @@
       "key": "7f2513ae5d129706",
       "topic": "blender_animation",
       "query": "Animation settings",
-      "priority": 7.5,
+      "priority": 5.5,
       "origin": "relance",
       "depth": 1,
       "parent": "abcdc6487f350b33",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-8a2ae33e44e7)",
-      "status": "done",
+      "status": "pending",
       "attempts": 0,
       "created": "2026-11-25T09:53:04+00:00",
-      "updated": "2026-12-04T05:58:47+00:00",
+      "updated": "2026-12-21T08:58:10+00:00",
       "result": {
         "returned": 12,
         "fetched": 8,
@@ -6621,15 +6662,15 @@
       "key": "03959f6f58a1af23",
       "topic": "rendering",
       "query": "SurfaceAppearance settings",
-      "priority": 7.5,
+      "priority": 4.5,
       "origin": "relance",
       "depth": 1,
       "parent": "e1149e4177ccdd55",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-0ac56bac073b)",
-      "status": "done",
+      "status": "pending",
       "attempts": 0,
       "created": "2026-11-26T12:38:28+00:00",
-      "updated": "2026-12-01T06:54:48+00:00",
+      "updated": "2026-12-21T08:58:19+00:00",
       "result": {
         "returned": 12,
         "fetched": 7,
@@ -11325,11 +11366,23 @@
       "depth": 2,
       "parent": "d19adc9f55578164",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-e68b1c92a9dc)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-18T12:49:42+00:00",
-      "updated": "2026-12-18T12:49:42+00:00",
-      "result": null
+      "updated": "2026-12-21T08:57:47+00:00",
+      "result": {
+        "returned": 9,
+        "fetched": 6,
+        "created": 0,
+        "rejected": 6,
+        "duplicates": 3,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1797843458.776644,
+      "finished_ts": 1797843467.7012532
     },
     "340eed94b4c43483": {
       "key": "340eed94b4c43483",
@@ -11438,11 +11491,25 @@
       "depth": 2,
       "parent": "883a1e3272d43d5f",
       "reason": "lacune : aucune etape exploitable (vdn-b00708d1fca2)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-18T18:08:42+00:00",
-      "updated": "2026-12-18T18:08:42+00:00",
-      "result": null
+      "updated": "2026-12-21T08:57:58+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 6,
+        "created": 1,
+        "rejected": 5,
+        "duplicates": 6,
+        "updated": 0,
+        "notes": [
+          "vdn-6707ae91a9e5"
+        ],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1797843467.7129152,
+      "finished_ts": 1797843478.5121675
     },
     "37aeee3704e14e67": {
       "key": "37aeee3704e14e67",
@@ -11527,11 +11594,116 @@
       "created": "2026-12-19T18:29:19+00:00",
       "updated": "2026-12-19T18:29:19+00:00",
       "result": null
+    },
+    "c482b593222dff4d": {
+      "key": "c482b593222dff4d",
+      "topic": "character",
+      "query": "skinned mesh facial settings",
+      "priority": 5.5,
+      "origin": "relance",
+      "depth": 1,
+      "parent": "02fc5d6a6303ed65",
+      "reason": "lacune : aucun parametre chiffre dans la source (vdn-94fcaf8a96b7)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-21T08:58:10+00:00",
+      "updated": "2026-12-21T08:58:10+00:00",
+      "result": null
+    },
+    "2a362220ebd6b81c": {
+      "key": "2a362220ebd6b81c",
+      "topic": "character",
+      "query": "skinned mesh facial tutorial",
+      "priority": 5.5,
+      "origin": "relance",
+      "depth": 1,
+      "parent": "02fc5d6a6303ed65",
+      "reason": "lacune : aucune etape exploitable (vdn-94fcaf8a96b7)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-21T08:58:10+00:00",
+      "updated": "2026-12-21T08:58:10+00:00",
+      "result": null
+    },
+    "f5a1a4b57f13ffac": {
+      "key": "f5a1a4b57f13ffac",
+      "topic": "character",
+      "query": "skinned mesh facial animation step by step implementation tutorial code",
+      "priority": 5.5,
+      "origin": "relance_lacune",
+      "depth": 1,
+      "parent": "02fc5d6a6303ed65",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-21T08:58:10+00:00",
+      "updated": "2026-12-21T08:58:10+00:00",
+      "result": null
+    },
+    "3455d64f59821b79": {
+      "key": "3455d64f59821b79",
+      "topic": "character",
+      "query": "skinned mesh facial animation Roblox Studio implementation compatibility",
+      "priority": 5.5,
+      "origin": "relance_lacune",
+      "depth": 1,
+      "parent": "02fc5d6a6303ed65",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-21T08:58:10+00:00",
+      "updated": "2026-12-21T08:58:10+00:00",
+      "result": null
+    },
+    "ac54442b1eb01767": {
+      "key": "ac54442b1eb01767",
+      "topic": "spruce",
+      "query": "SurfaceAppearance limitations",
+      "priority": 4.5,
+      "origin": "relance",
+      "depth": 1,
+      "parent": "6160814d75eb12a0",
+      "reason": "lacune : aucune limite Roblox citee (vdn-e421e636cea2)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-21T08:58:19+00:00",
+      "updated": "2026-12-21T08:58:19+00:00",
+      "result": null
+    },
+    "776e6f176be4f197": {
+      "key": "776e6f176be4f197",
+      "topic": "manor",
+      "query": "trim sheet modular step by step implementation tutorial code",
+      "priority": 4.5,
+      "origin": "relance_lacune",
+      "depth": 1,
+      "parent": "6160814d75eb12a0",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-21T08:58:19+00:00",
+      "updated": "2026-12-21T08:58:19+00:00",
+      "result": null
+    },
+    "42f0a441928e5090": {
+      "key": "42f0a441928e5090",
+      "topic": "manor",
+      "query": "trim sheet modular Roblox Studio implementation compatibility",
+      "priority": 4.5,
+      "origin": "relance_lacune",
+      "depth": 1,
+      "parent": "6160814d75eb12a0",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-21T08:58:19+00:00",
+      "updated": "2026-12-21T08:58:19+00:00",
+      "result": null
     }
   },
   "daily": {
     "date": "2026-12-21",
-    "items": 4,
-    "fetch": 26
+    "items": 8,
+    "fetch": 52
   }
 }

@@ -1,46 +1,45 @@
 {
-  "started_utc": "2026-12-21T02:09:02+00:00",
+  "started_utc": "2026-12-21T08:58:10+00:00",
   "version": "5.0",
   "queries": 1,
   "trials": 3,
-  "returned": 12,
-  "fetched": 8,
-  "accepted": 0,
-  "created": 0,
+  "returned": 6,
+  "fetched": 6,
+  "accepted": 1,
+  "created": 1,
   "updated": 0,
-  "duplicates": 4,
-  "rejected": 8,
+  "duplicates": 0,
+  "rejected": 5,
   "errors": [],
   "rejection_reasons": {
-    "bruit : début du texte : « looking for »": 2,
-    "pas assez de contenu technique": 5,
-    "aucun lien avec Roblox ou la chaîne Blender": 4,
-    "hors sujet": 2
+    "hors sujet": 4,
+    "pas assez de contenu technique": 3,
+    "aucun lien avec Roblox ou la chaîne Blender": 1
   },
   "trials_detail": [
     {
       "provider": "roblox_docs",
-      "topic": "spatial_audio",
-      "origin": "relance_lacune",
+      "topic": "manor",
+      "origin": "seed",
       "strategy": "synonyms",
-      "query": "reverb SoundService lighting settings",
-      "returned": 4,
-      "accepted": 0,
-      "new": 0,
+      "query": "atlas sheet modular",
+      "returned": 1,
+      "accepted": 1,
+      "new": 1,
       "updated": 0,
-      "duplicates": 4,
+      "duplicates": 0,
       "offtopic": 0,
       "error": null,
-      "technical_mean": 0.0,
-      "duration_s": 0.01,
-      "reward": 0.0
+      "technical_mean": 0.88,
+      "duration_s": 1.18,
+      "reward": 0.952
     },
     {
       "provider": "devforum",
-      "topic": "spatial_audio",
-      "origin": "relance_lacune",
+      "topic": "manor",
+      "origin": "seed",
       "strategy": "synonyms",
-      "query": "reverb SoundService lighting settings",
+      "query": "atlas sheet modular",
       "returned": 4,
       "accepted": 0,
       "new": 0,
@@ -48,109 +47,85 @@
       "duplicates": 0,
       "offtopic": 4,
       "error": null,
-      "technical_mean": 0.23,
-      "duration_s": 5.71,
+      "technical_mean": 0.13,
+      "duration_s": 5.35,
       "reward": 0.0
     },
     {
       "provider": "github",
-      "topic": "spatial_audio",
-      "origin": "relance_lacune",
-      "strategy": "terms",
-      "query": "reverb SoundService ambient settings",
-      "returned": 4,
+      "topic": "manor",
+      "origin": "seed",
+      "strategy": "synonyms",
+      "query": "atlas sheet modular",
+      "returned": 1,
       "accepted": 0,
       "new": 0,
       "updated": 0,
       "duplicates": 0,
-      "offtopic": 4,
+      "offtopic": 1,
       "error": null,
-      "technical_mean": 0.04,
-      "duration_s": 8.17,
+      "technical_mean": 0.12,
+      "duration_s": 2.04,
       "reward": 0.0
     }
   ],
-  "created_notes": [],
+  "created_notes": [
+    {
+      "id": "vdn-e421e636cea2",
+      "path": "knowledge/architecture/e421e636cea2-assemble-modular-environments.md",
+      "status": "documente",
+      "topic": "manor",
+      "query": "trim sheet modular",
+      "url": "https://create.roblox.com/docs/tutorials/use-case-tutorials/modeling/assemble-modular-environments"
+    }
+  ],
   "rejected_candidates": [
     {
-      "topical": 0.571,
-      "technical": 0.24,
-      "roblox": true,
-      "noise": [
-        "début du texte : « looking for »"
-      ],
-      "reasons": [
-        "bruit : début du texte : « looking for »"
-      ]
-    },
-    {
-      "topical": 0.571,
-      "technical": 0.52,
-      "roblox": true,
-      "noise": [
-        "début du texte : « looking for »"
-      ],
-      "reasons": [
-        "bruit : début du texte : « looking for »"
-      ]
-    },
-    {
-      "topical": 0.571,
-      "technical": 0.04,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "pas assez de contenu technique (0.04)"
-      ]
-    },
-    {
-      "topical": 0.643,
-      "technical": 0.12,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "pas assez de contenu technique (0.12)"
-      ]
-    },
-    {
-      "topical": 0.786,
+      "topical": 0.167,
       "technical": 0.0,
-      "roblox": false,
+      "roblox": true,
       "noise": [],
       "reasons": [
-        "aucun lien avec Roblox ou la chaîne Blender",
+        "hors sujet (pertinence 0.167 < 0.5)",
         "pas assez de contenu technique (0.0)"
       ]
     },
     {
-      "topical": 0.143,
-      "technical": 0.0,
-      "roblox": false,
+      "topical": 0.167,
+      "technical": 0.28,
+      "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.143 < 0.5)",
-        "aucun lien avec Roblox ou la chaîne Blender",
-        "pas assez de contenu technique (0.0)"
+        "hors sujet (pertinence 0.167 < 0.5)"
       ]
     },
     {
-      "topical": 0.214,
-      "technical": 0.0,
-      "roblox": false,
+      "topical": 0.167,
+      "technical": 0.08,
+      "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.214 < 0.5)",
-        "aucun lien avec Roblox ou la chaîne Blender",
-        "pas assez de contenu technique (0.0)"
+        "hors sujet (pertinence 0.167 < 0.5)",
+        "pas assez de contenu technique (0.08)"
       ]
     },
     {
-      "topical": 0.714,
+      "topical": 0.167,
       "technical": 0.16,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.167 < 0.5)"
+      ]
+    },
+    {
+      "topical": 0.667,
+      "technical": 0.12,
       "roblox": false,
       "noise": [],
       "reasons": [
-        "aucun lien avec Roblox ou la chaîne Blender"
+        "aucun lien avec Roblox ou la chaîne Blender",
+        "pas assez de contenu technique (0.12)"
       ]
     }
   ],
@@ -159,5 +134,5 @@
     "devforum",
     "github"
   ],
-  "finished_utc": "2026-12-21T02:09:16+00:00"
+  "finished_utc": "2026-12-21T08:58:19+00:00"
 }
