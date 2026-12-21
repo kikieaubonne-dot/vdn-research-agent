@@ -1410,11 +1410,25 @@
       "depth": 0,
       "parent": null,
       "reason": "requete de base du sujet",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-15T20:12:16+00:00",
-      "updated": "2026-11-15T20:12:16+00:00",
-      "result": null
+      "updated": "2026-12-21T18:59:58+00:00",
+      "result": {
+        "returned": 6,
+        "fetched": 5,
+        "created": 1,
+        "rejected": 4,
+        "duplicates": 1,
+        "updated": 0,
+        "notes": [
+          "vdn-963760ee1393"
+        ],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1797879591.7730703,
+      "finished_ts": 1797879598.6991777
     },
     "80d63d038f648700": {
       "key": "80d63d038f648700",
@@ -5977,26 +5991,23 @@
       "depth": 1,
       "parent": "abcdc6487f350b33",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-8a2ae33e44e7)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-25T09:53:04+00:00",
-      "updated": "2026-12-21T08:58:10+00:00",
+      "updated": "2026-12-21T19:00:10+00:00",
       "result": {
         "returned": 12,
-        "fetched": 8,
+        "fetched": 6,
         "created": 0,
-        "rejected": 8,
-        "duplicates": 4,
+        "rejected": 6,
+        "duplicates": 6,
         "updated": 0,
         "notes": [],
-        "followups": [
-          "Animation settings step by step implementation tutorial code",
-          "Animation settings Roblox Studio implementation compatibility"
-        ],
+        "followups": [],
         "errors": 0
       },
-      "started_ts": 1796363914.3758314,
-      "finished_ts": 1796363927.211149
+      "started_ts": 1797879598.7113647,
+      "finished_ts": 1797879610.0651093
     },
     "a6b8b600c27ce95d": {
       "key": "a6b8b600c27ce95d",
@@ -11449,11 +11460,23 @@
       "depth": 2,
       "parent": "d19adc9f55578164",
       "reason": "compatibilite Roblox non etablie",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-18T12:49:42+00:00",
-      "updated": "2026-12-18T12:49:42+00:00",
-      "result": null
+      "updated": "2026-12-21T18:59:39+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 0,
+        "rejected": 8,
+        "duplicates": 1,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1797879566.5637097,
+      "finished_ts": 1797879579.0180473
     },
     "b5049f1626d7e1ca": {
       "key": "b5049f1626d7e1ca",
@@ -11574,11 +11597,23 @@
       "depth": 2,
       "parent": "7b66ada3baaae4f7",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-19T01:20:14+00:00",
-      "updated": "2026-12-19T01:20:14+00:00",
-      "result": null
+      "updated": "2026-12-21T18:59:51+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 0,
+        "rejected": 8,
+        "duplicates": 2,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1797879579.0319407,
+      "finished_ts": 1797879591.7604291
     },
     "09589816625d3edd": {
       "key": "09589816625d3edd",
@@ -11703,7 +11738,7 @@
   },
   "daily": {
     "date": "2026-12-21",
-    "items": 8,
-    "fetch": 52
+    "items": 12,
+    "fetch": 79
   }
 }

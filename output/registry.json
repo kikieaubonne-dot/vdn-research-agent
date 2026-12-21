@@ -2147,6 +2147,10 @@
   "https://create.roblox.com/docs/tutorials/use-case-tutorials/modeling/assemble-modular-environments": {
    "id": "vdn-e421e636cea2",
    "path": "knowledge/architecture/e421e636cea2-assemble-modular-environments.md"
+  },
+  "https://create.roblox.com/docs/art/modeling/skin-a-humanoid-model": {
+   "id": "vdn-963760ee1393",
+   "path": "knowledge/characters/963760ee1393-skin-a-humanoid-model.md"
   }
  },
  "fingerprints": {
@@ -4645,6 +4649,10 @@
   "90862b7fc4149fdc": "vdn-e421e636cea2",
   "cea8a459413f7b38": "vdn-6c2749839031",
   "0d14fbb758daf9ca": "vdn-6c2749839031",
-  "f3c2725e27ddaa30": "vdn-b0f755b5cf47"
+  "f3c2725e27ddaa30": "vdn-b0f755b5cf47",
+  "c50b62bab62bbdc5": "vdn-2d23a19783a4",
+  "78eecde58030ec2e": "vdn-2d23a19783a4",
+  "572d9194b1c97ee0": "vdn-2bac2d40c4f0",
+  "8a49853b89ec4865": "vdn-2bac2d40c4f0"
  }
 }

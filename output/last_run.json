@@ -1,45 +1,62 @@
 {
-  "started_utc": "2026-12-21T08:58:10+00:00",
+  "started_utc": "2026-12-21T18:59:58+00:00",
   "version": "5.0",
   "queries": 1,
   "trials": 3,
-  "returned": 6,
+  "returned": 12,
   "fetched": 6,
-  "accepted": 1,
-  "created": 1,
+  "accepted": 0,
+  "created": 0,
   "updated": 0,
-  "duplicates": 0,
-  "rejected": 5,
+  "duplicates": 6,
+  "rejected": 6,
   "errors": [],
   "rejection_reasons": {
-    "hors sujet": 4,
-    "pas assez de contenu technique": 3,
-    "aucun lien avec Roblox ou la chaîne Blender": 1
+    "hors sujet": 1,
+    "pas assez de contenu technique": 4,
+    "aucun lien avec Roblox ou la chaîne Blender": 4
   },
   "trials_detail": [
     {
       "provider": "roblox_docs",
-      "topic": "manor",
-      "origin": "seed",
-      "strategy": "synonyms",
-      "query": "atlas sheet modular",
-      "returned": 1,
-      "accepted": 1,
-      "new": 1,
+      "topic": "blender_animation",
+      "origin": "relance",
+      "strategy": "terms",
+      "query": "Animation settings",
+      "returned": 4,
+      "accepted": 0,
+      "new": 0,
       "updated": 0,
-      "duplicates": 0,
-      "offtopic": 0,
+      "duplicates": 3,
+      "offtopic": 1,
       "error": null,
-      "technical_mean": 0.88,
-      "duration_s": 1.18,
-      "reward": 0.952
+      "technical_mean": 0.12,
+      "duration_s": 1.07,
+      "reward": 0.0
     },
     {
       "provider": "devforum",
-      "topic": "manor",
-      "origin": "seed",
-      "strategy": "synonyms",
-      "query": "atlas sheet modular",
+      "topic": "blender_animation",
+      "origin": "relance",
+      "strategy": "terms",
+      "query": "Animation settings",
+      "returned": 4,
+      "accepted": 0,
+      "new": 0,
+      "updated": 0,
+      "duplicates": 3,
+      "offtopic": 1,
+      "error": null,
+      "technical_mean": 0.04,
+      "duration_s": 1.62,
+      "reward": 0.0
+    },
+    {
+      "provider": "github",
+      "topic": "blender_animation",
+      "origin": "relance",
+      "strategy": "terms",
+      "query": "Animation settings",
       "returned": 4,
       "accepted": 0,
       "new": 0,
@@ -47,85 +64,68 @@
       "duplicates": 0,
       "offtopic": 4,
       "error": null,
-      "technical_mean": 0.13,
-      "duration_s": 5.35,
-      "reward": 0.0
-    },
-    {
-      "provider": "github",
-      "topic": "manor",
-      "origin": "seed",
-      "strategy": "synonyms",
-      "query": "atlas sheet modular",
-      "returned": 1,
-      "accepted": 0,
-      "new": 0,
-      "updated": 0,
-      "duplicates": 0,
-      "offtopic": 1,
-      "error": null,
-      "technical_mean": 0.12,
-      "duration_s": 2.04,
+      "technical_mean": 0.4,
+      "duration_s": 8.64,
       "reward": 0.0
     }
   ],
-  "created_notes": [
-    {
-      "id": "vdn-e421e636cea2",
-      "path": "knowledge/architecture/e421e636cea2-assemble-modular-environments.md",
-      "status": "documente",
-      "topic": "manor",
-      "query": "trim sheet modular",
-      "url": "https://create.roblox.com/docs/tutorials/use-case-tutorials/modeling/assemble-modular-environments"
-    }
-  ],
+  "created_notes": [],
   "rejected_candidates": [
     {
-      "topical": 0.167,
-      "technical": 0.0,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.167 < 0.5)",
-        "pas assez de contenu technique (0.0)"
-      ]
-    },
-    {
-      "topical": 0.167,
-      "technical": 0.28,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.167 < 0.5)"
-      ]
-    },
-    {
-      "topical": 0.167,
-      "technical": 0.08,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.167 < 0.5)",
-        "pas assez de contenu technique (0.08)"
-      ]
-    },
-    {
-      "topical": 0.167,
-      "technical": 0.16,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.167 < 0.5)"
-      ]
-    },
-    {
-      "topical": 0.667,
+      "topical": 0.25,
       "technical": 0.12,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.25 < 0.5)",
+        "pas assez de contenu technique (0.12)"
+      ]
+    },
+    {
+      "topical": 0.75,
+      "technical": 0.04,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "pas assez de contenu technique (0.04)"
+      ]
+    },
+    {
+      "topical": 0.75,
+      "technical": 0.52,
+      "roblox": false,
+      "noise": [],
+      "reasons": [
+        "aucun lien avec Roblox ou la chaîne Blender"
+      ]
+    },
+    {
+      "topical": 1.0,
+      "technical": 1.0,
+      "roblox": false,
+      "noise": [],
+      "reasons": [
+        "aucun lien avec Roblox ou la chaîne Blender"
+      ]
+    },
+    {
+      "topical": 0.5,
+      "technical": 0.04,
       "roblox": false,
       "noise": [],
       "reasons": [
         "aucun lien avec Roblox ou la chaîne Blender",
-        "pas assez de contenu technique (0.12)"
+        "pas assez de contenu technique (0.04)"
+      ]
+    },
+    {
+      "topical": 0.75,
+      "technical": 0.04,
+      "roblox": false,
+      "noise": [],
+      "reasons": [
+        "aucun lien avec Roblox ou la chaîne Blender",
+        "pas assez de contenu technique (0.04)"
       ]
     }
   ],
@@ -134,5 +134,5 @@
     "devforum",
     "github"
   ],
-  "finished_utc": "2026-12-21T08:58:19+00:00"
+  "finished_utc": "2026-12-21T19:00:10+00:00"
 }

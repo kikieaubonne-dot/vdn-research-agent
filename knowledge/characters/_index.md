@@ -2,9 +2,10 @@
 
 Classement : statut, puis confiance, puis niveau de la source (1 = doc officielle). Les fiches rejetées sont en bas, gardées pour l'historique.
 
-## Documenté (3)
+## Documenté (4)
 
 - [[characters/25727ce5d2e4-moods|Moods]] — niv. 1 · conf. moyenne — « If you have a character model with an animatable head, you can create any mood animation you can think of using the [Face Animation Editor](… »
+- [[characters/963760ee1393-skin-a-humanoid-model|Skin a humanoid model]] — niv. 1 · conf. moyenne — « - [Set up Blender](#set-up-blender) with a rigged model to optimize the weight painting process with bone visualization settings and Auto No… »
 - [[character/184af5877c67f7ef9f5c-apexgen-terminator|Apexgen Terminator]] — niv. 2 · conf. faible
 - [[character/6e77cfbf4f0e59f1e1a1-custom-rig-importing-issues-rootpart-offset-b|Custom Rig Importing Issues (RootPart Offset & Bone Visual Glitches)]] — niv. 2 · conf. faible
 

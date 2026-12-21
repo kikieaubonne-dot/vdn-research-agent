@@ -172,16 +172,17 @@
         "returned": 0
       },
       "terms": {
-        "n": 1,
+        "n": 2,
         "reward": 0.0,
-        "returned": 4,
+        "returned": 8,
         "accepted": 0,
         "new": 0,
-        "offtopic": 0,
+        "offtopic": 4,
         "duplicates": 0,
         "errors": 0,
         "empty": 0,
         "recent": [
+          0.0,
           0.0
         ],
         "best_mean": 0.0
@@ -250,7 +251,7 @@
         "best_mean": 0.022
       },
       "synonyms": {
-        "n": 1,
+        "n": 2,
         "reward": 0.0,
         "returned": 4,
         "accepted": 0,
@@ -258,8 +259,9 @@
         "offtopic": 4,
         "duplicates": 0,
         "errors": 0,
-        "empty": 0,
+        "empty": 1,
         "recent": [
+          0.0,
           0.0
         ],
         "best_mean": 0.0
@@ -1916,20 +1918,21 @@
     },
     "roblox_docs:character": {
       "terms": {
-        "n": 2,
-        "reward": 0.7,
-        "returned": 8,
-        "accepted": 2,
-        "new": 2,
+        "n": 3,
+        "reward": 1.4,
+        "returned": 10,
+        "accepted": 3,
+        "new": 3,
         "offtopic": 0,
-        "duplicates": 2,
+        "duplicates": 3,
         "errors": 0,
         "empty": 0,
         "recent": [
           0.0,
+          0.7,
           0.7
         ],
-        "best_mean": 0.35
+        "best_mean": 0.4666666666666666
       },
       "synonyms": {
         "n": 1,
@@ -2324,13 +2327,13 @@
     },
     "roblox_docs:blender_animation": {
       "terms": {
-        "n": 24,
+        "n": 25,
         "reward": 4.0548,
-        "returned": 96,
+        "returned": 100,
         "accepted": 16,
         "new": 16,
-        "offtopic": 14,
-        "duplicates": 66,
+        "offtopic": 15,
+        "duplicates": 69,
         "errors": 0,
         "empty": 0,
         "recent": [
@@ -2391,13 +2394,13 @@
     },
     "devforum:blender_animation": {
       "terms": {
-        "n": 21,
+        "n": 22,
         "reward": 3.7348,
-        "returned": 84,
+        "returned": 88,
         "accepted": 19,
         "new": 19,
-        "offtopic": 25,
-        "duplicates": 40,
+        "offtopic": 26,
+        "duplicates": 43,
         "errors": 0,
         "empty": 0,
         "recent": [
@@ -2405,9 +2408,9 @@
           0.0,
           0.0,
           0.0,
-          0.0,
           0.156,
           0.736,
+          0.0,
           0.0
         ],
         "best_mean": 0.892
@@ -2459,12 +2462,12 @@
     },
     "github:blender_animation": {
       "terms": {
-        "n": 18,
+        "n": 19,
         "reward": 0.5279,
-        "returned": 42,
+        "returned": 46,
         "accepted": 3,
         "new": 3,
-        "offtopic": 30,
+        "offtopic": 34,
         "duplicates": 3,
         "errors": 0,
         "empty": 7,
@@ -2473,8 +2476,8 @@
           0.0,
           0.0,
           0.0,
-          0.0,
           0.036,
+          0.0,
           0.0,
           0.0
         ],
@@ -2957,17 +2960,18 @@
         "best_mean": 0.284
       },
       "facet": {
-        "n": 7,
+        "n": 8,
         "reward": 0.1,
-        "returned": 28,
+        "returned": 32,
         "accepted": 1,
         "new": 1,
-        "offtopic": 19,
+        "offtopic": 23,
         "duplicates": 8,
         "errors": 0,
         "empty": 0,
         "recent": [
           0.1,
+          0.0,
           0.0,
           0.0,
           0.0,
@@ -2980,16 +2984,17 @@
     },
     "devforum:immersive_gameplay": {
       "terms": {
-        "n": 7,
+        "n": 8,
         "reward": 0.0,
-        "returned": 28,
+        "returned": 32,
         "accepted": 0,
         "new": 0,
-        "offtopic": 17,
-        "duplicates": 11,
+        "offtopic": 20,
+        "duplicates": 12,
         "errors": 0,
         "empty": 0,
         "recent": [
+          0.0,
           0.0,
           0.0,
           0.0,
@@ -3069,16 +3074,17 @@
         "best_mean": 0.01017142857142857
       },
       "synonyms": {
-        "n": 7,
+        "n": 8,
         "reward": 0.0,
-        "returned": 28,
+        "returned": 32,
         "accepted": 0,
         "new": 0,
-        "offtopic": 16,
+        "offtopic": 17,
         "duplicates": 1,
         "errors": 0,
         "empty": 0,
         "recent": [
+          0.0,
           0.0,
           0.0,
           0.0,
@@ -3327,24 +3333,24 @@
         "best_mean": 0.55
       },
       "synonyms": {
-        "n": 9,
+        "n": 10,
         "reward": 1.5780000000000003,
-        "returned": 36,
+        "returned": 40,
         "accepted": 5,
         "new": 5,
-        "offtopic": 9,
-        "duplicates": 22,
+        "offtopic": 12,
+        "duplicates": 23,
         "errors": 0,
         "empty": 0,
         "recent": [
           0.0,
           0.0,
           0.0,
-          0.0,
           1.0,
           0.116,
           0.116,
-          0.116
+          0.116,
+          0.0
         ],
         "best_mean": 0.23
       },
@@ -3394,13 +3400,13 @@
         "best_mean": 0.524
       },
       "synonyms": {
-        "n": 6,
+        "n": 7,
         "reward": 0.724,
-        "returned": 24,
+        "returned": 28,
         "accepted": 4,
         "new": 4,
-        "offtopic": 14,
-        "duplicates": 6,
+        "offtopic": 17,
+        "duplicates": 7,
         "errors": 0,
         "empty": 0,
         "recent": [
@@ -3408,6 +3414,7 @@
           0.576,
           0.0,
           0.148,
+          0.0,
           0.0,
           0.0
         ],
@@ -3438,24 +3445,24 @@
     },
     "github:rigging": {
       "terms": {
-        "n": 15,
+        "n": 16,
         "reward": 3.3032,
-        "returned": 56,
+        "returned": 60,
         "accepted": 10,
         "new": 10,
-        "offtopic": 32,
+        "offtopic": 34,
         "duplicates": 11,
         "errors": 0,
         "empty": 0,
         "recent": [
-          0.0528,
           0.0,
           0.0,
           0.35,
           0.0,
           0.014,
           0.0528,
-          0.204
+          0.204,
+          0.0
         ],
         "best_mean": 1.0
       },
