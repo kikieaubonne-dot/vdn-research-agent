@@ -548,7 +548,7 @@
     "Blender export Roblox tutorial": 1,
     "KeyframeSequence settings step by step implementation tutorial code": 1,
     "draw calls instancing tutorial": 1,
-    "MeshPart settings": 1,
+    "MeshPart settings": 2,
     "Workspace StreamingEnabled step by step implementation tutorial code": 1,
     "draw calls instancing settings Roblox Studio implementation compatibility": 1,
     "Animation Editor import settings step by step implementation tutorial code": 1,
@@ -695,9 +695,12 @@
     "IK foot placement": 1,
     "dynamic heads FACS": 1,
     "ledge shimmy system": 1,
-    "interior horror lighting": 1
+    "interior horror lighting": 1,
+    "skinned mesh facial tutorial": 1,
+    "MeshPart Material": 1,
+    "parkour climbing animation": 1
   },
-  "runs": 403,
+  "runs": 407,
   "errors": [],
   "rotation": 4
 }

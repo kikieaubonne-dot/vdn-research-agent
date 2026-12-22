@@ -2215,6 +2215,18 @@
   "https://devforum.roblox.com/t/928331": {
    "id": "vdn-2bac2d40c4f0",
    "path": "knowledge/rendering/2bac2d40c4f0-surfaceappearance-on-parts.md"
+  },
+  "https://devforum.roblox.com/t/26451": {
+   "id": "vdn-e763f1e7fb2a",
+   "path": "knowledge/snow/e763f1e7fb2a-suggestion-materials-in-meshparts.md"
+  },
+  "https://devforum.roblox.com/t/29650": {
+   "id": "vdn-dd1d47fc3a1f",
+   "path": "knowledge/snow/dd1d47fc3a1f-custom-material-mapping-on-meshparts.md"
+  },
+  "https://github.com/binok123456hi/antilag": {
+   "id": "vdn-0df3dbb111ca",
+   "path": "knowledge/snow/0df3dbb111ca-binok123456hi-antilag-for-v-in-pairs-workspace-get.md"
   }
  },
  "fingerprints": {
@@ -4777,6 +4789,31 @@
   "de5df7dac03028b7": "vdn-c6d7b1217222",
   "9d7e111318ce9508": "vdn-c6d7b1217222",
   "ccf00a4ab19b24cf": "vdn-c6d7b1217222",
-  "13735a67cae37171": "vdn-c6d7b1217222"
+  "13735a67cae37171": "vdn-c6d7b1217222",
+  "7a07d1b40cf56aff": "vdn-01aec2fa4117",
+  "568b91eaaa5cfb88": "vdn-01aec2fa4117",
+  "1bafcf97b3200010": "vdn-01aec2fa4117",
+  "9d2f9305c53f659b": "vdn-01aec2fa4117",
+  "9e6b7c1dd31afdaa": "vdn-01aec2fa4117",
+  "720c0953b9fe2444": "vdn-01aec2fa4117",
+  "0cbe47bb17207c80": "vdn-01aec2fa4117",
+  "804b8cee091d65c0": "vdn-f7a551561c0d",
+  "9630051ea9a7c47f": "vdn-f7a551561c0d",
+  "f259e4558fbe8867": "vdn-f7a551561c0d",
+  "bc8249ebd0b05106": "vdn-f7a551561c0d",
+  "3ca13e96c57da1de": "vdn-f7a551561c0d",
+  "6a9f1577bd30e4f0": "vdn-f7a551561c0d",
+  "0080280b71737425": "vdn-38a7ea3e438f",
+  "5656f29b0b8afee0": "vdn-38a7ea3e438f",
+  "6467b581d637a6b4": "vdn-38a7ea3e438f",
+  "4a29b9afcc3d4fd2": "vdn-38a7ea3e438f",
+  "2acc669973748277": "vdn-e763f1e7fb2a",
+  "8980ab9398c48c62": "vdn-dd1d47fc3a1f",
+  "8f8cc11a79e941fb": "vdn-dd1d47fc3a1f",
+  "6fb2823a8990e476": "vdn-0df3dbb111ca",
+  "14c3fbbe802a9901": "vdn-ef7feb740308",
+  "6d27dba6f71cbdea": "vdn-0bd6adb0c1b0",
+  "a471119cc66d04e6": "vdn-0bd6adb0c1b0",
+  "ff736228115bd1b8": "vdn-0bd6adb0c1b0"
  }
 }

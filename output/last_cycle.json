@@ -1,101 +1,84 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-22T08:56:43+00:00",
-  "finished": "2026-12-22T08:57:24+00:00",
+  "started": "2026-12-22T16:48:43+00:00",
+  "finished": "2026-12-22T16:49:26+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "dynamic heads FACS",
-      "topic": "character",
-      "depth": 0,
-      "origin": "seed",
+      "query": "MeshPart settings",
+      "topic": "rendering",
+      "depth": 2,
+      "origin": "relance",
       "status": "done",
-      "created": 7,
-      "rejected": 1,
-      "duplicates": 0,
+      "created": 0,
+      "rejected": 3,
+      "duplicates": 5,
+      "fetched": 3,
+      "notes": [],
+      "followups": []
+    },
+    {
+      "query": "skinned mesh facial tutorial",
+      "topic": "character",
+      "depth": 1,
+      "origin": "relance",
+      "status": "done",
+      "created": 0,
+      "rejected": 8,
+      "duplicates": 4,
+      "fetched": 8,
+      "notes": [],
+      "followups": [
+        {
+          "query": "skinned mesh facial tutorial step by step implementation tutorial code",
+          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+          "topic": "character"
+        }
+      ]
+    },
+    {
+      "query": "MeshPart Material",
+      "topic": "snow",
+      "depth": 1,
+      "origin": "relance",
+      "status": "done",
+      "created": 3,
+      "rejected": 5,
+      "duplicates": 4,
       "fetched": 8,
       "notes": [
         {
-          "id": "vdn-fabec9bbe763",
-          "path": "knowledge/characters/fabec9bbe763-facs-poses-reference.md",
-          "status": "documente",
-          "topic": "character",
-          "query": "dynamic heads FACS",
-          "url": "https://create.roblox.com/docs/avatar/dynamic-heads/facs-poses-reference",
-          "missing": [
-            "aucun parametre chiffre dans la source"
-          ]
-        },
-        {
-          "id": "vdn-1d765e67c223",
-          "path": "knowledge/characters/1d765e67c223-dynamic-heads.md",
-          "status": "documente",
-          "topic": "character",
-          "query": "dynamic heads FACS",
-          "url": "https://create.roblox.com/docs/avatar/dynamic-heads",
+          "id": "vdn-e763f1e7fb2a",
+          "path": "knowledge/snow/e763f1e7fb2a-suggestion-materials-in-meshparts.md",
+          "status": "candidat",
+          "topic": "snow",
+          "query": "MeshPart Material",
+          "url": "https://devforum.roblox.com/t/26451",
           "missing": [
             "aucun parametre chiffre dans la source",
             "aucune limite Roblox citee"
           ]
         },
         {
-          "id": "vdn-e4fdbf2fc811",
-          "path": "knowledge/characters/e4fdbf2fc811-dynamic-head-specifications.md",
+          "id": "vdn-dd1d47fc3a1f",
+          "path": "knowledge/snow/dd1d47fc3a1f-custom-material-mapping-on-meshparts.md",
           "status": "documente",
-          "topic": "character",
-          "query": "dynamic heads FACS",
-          "url": "https://create.roblox.com/docs/avatar/dynamic-heads/specifications",
+          "topic": "snow",
+          "query": "MeshPart Material",
+          "url": "https://devforum.roblox.com/t/29650",
           "missing": [
             "aucun parametre chiffre dans la source",
             "aucune limite Roblox citee"
           ]
         },
         {
-          "id": "vdn-086731c24b61",
-          "path": "knowledge/characters/086731c24b61-dynamic-head-validation.md",
+          "id": "vdn-0df3dbb111ca",
+          "path": "knowledge/snow/0df3dbb111ca-binok123456hi-antilag-for-v-in-pairs-workspace-get.md",
           "status": "candidat",
-          "topic": "character",
-          "query": "dynamic heads FACS",
-          "url": "https://create.roblox.com/docs/avatar/dynamic-heads/validate",
+          "topic": "snow",
+          "query": "MeshPart Material",
+          "url": "https://github.com/binok123456hi/antilag",
           "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee",
-            "aucune etape exploitable"
-          ]
-        },
-        {
-          "id": "vdn-4624138ecb9a",
-          "path": "knowledge/characters/4624138ecb9a-dynamic-head-with-fully-implemented-facs-poses-inc.md",
-          "status": "candidat",
-          "topic": "character",
-          "query": "dynamic heads FACS",
-          "url": "https://devforum.roblox.com/t/4308973",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee"
-          ]
-        },
-        {
-          "id": "vdn-43191e9cf3ab",
-          "path": "knowledge/characters/43191e9cf3ab-fac-pose-not-aligning-with-facecontrol-value-on-dy.md",
-          "status": "candidat",
-          "topic": "character",
-          "query": "dynamic heads FACS",
-          "url": "https://devforum.roblox.com/t/2619389",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune etape exploitable"
-          ]
-        },
-        {
-          "id": "vdn-d7e76817c7f6",
-          "path": "knowledge/characters/d7e76817c7f6-dynamic-head-facs-poses-importing-wrong-missing-in.md",
-          "status": "candidat",
-          "topic": "character",
-          "query": "dynamic heads FACS",
-          "url": "https://devforum.roblox.com/t/4529012",
-          "missing": [
-            "aucun parametre chiffre dans la source",
             "aucune limite Roblox citee",
             "aucune etape exploitable"
           ]
@@ -103,241 +86,94 @@
       ],
       "followups": [
         {
-          "query": "FaceControls settings",
-          "reason": "lacune : aucun parametre chiffre dans la source (vdn-fabec9bbe763)",
-          "topic": "character"
-        },
-        {
-          "query": "FaceControls ChinRaiser",
-          "reason": "API citee par la source : FaceControls.ChinRaiser (vdn-fabec9bbe763)",
-          "topic": "character"
-        },
-        {
-          "query": "Attachment settings",
-          "reason": "lacune : aucun parametre chiffre dans la source (vdn-1d765e67c223)",
-          "topic": "character"
-        },
-        {
-          "query": "Attachment limitations",
-          "reason": "lacune : aucune limite Roblox citee (vdn-1d765e67c223)",
-          "topic": "character"
-        },
-        {
-          "query": "MeshPart settings",
-          "reason": "lacune : aucun parametre chiffre dans la source (vdn-e4fdbf2fc811)",
-          "topic": "rendering"
-        },
-        {
-          "query": "MeshPart Material",
-          "reason": "API citee par la source : MeshPart.Material (vdn-e4fdbf2fc811)",
+          "query": "MeshPart Material settings",
+          "reason": "lacune : aucun parametre chiffre dans la source (vdn-e763f1e7fb2a)",
           "topic": "snow"
         },
         {
-          "query": "dynamic heads FACS settings",
-          "reason": "lacune : aucun parametre chiffre dans la source (vdn-086731c24b61)",
-          "topic": "character"
+          "query": "MeshPart Material tutorial",
+          "reason": "lacune : aucune etape exploitable (vdn-0df3dbb111ca)",
+          "topic": "snow"
         },
         {
-          "query": "dynamic heads FACS tutorial",
-          "reason": "lacune : aucune etape exploitable (vdn-086731c24b61)",
-          "topic": "character"
-        },
-        {
-          "query": "dynamic heads FACS step by step implementation tutorial code",
+          "query": "MeshPart Material step by step implementation tutorial code",
           "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-          "topic": "character"
+          "topic": "snow"
+        },
+        {
+          "query": "MeshPart Material Roblox Studio implementation compatibility",
+          "reason": "compatibilite Roblox non etablie",
+          "topic": "rendering"
         }
       ]
     },
     {
-      "query": "ledge shimmy system",
+      "query": "parkour climbing animation",
       "topic": "traversal",
       "depth": 0,
       "origin": "seed",
       "status": "done",
-      "created": 1,
-      "rejected": 7,
-      "duplicates": 2,
+      "created": 0,
+      "rejected": 8,
+      "duplicates": 4,
       "fetched": 8,
-      "notes": [
-        {
-          "id": "vdn-4117e5435b01",
-          "path": "knowledge/animation/4117e5435b01-ledge-grab-system.md",
-          "status": "candidat",
-          "topic": "traversal",
-          "query": "ledge shimmy system",
-          "url": "https://devforum.roblox.com/t/2156422",
-          "missing": [
-            "aucune limite Roblox citee",
-            "aucune etape exploitable"
-          ]
-        }
-      ],
+      "notes": [],
       "followups": [
         {
-          "query": "ledge shimmy system tutorial",
-          "reason": "lacune : aucune etape exploitable (vdn-4117e5435b01)",
-          "topic": "traversal"
-        },
-        {
-          "query": "ledge shimmy system step by step implementation tutorial code",
+          "query": "parkour climbing animation step by step implementation tutorial code",
           "reason": "sources pertinentes mais sans etapes techniques suffisantes",
           "topic": "traversal"
         },
         {
-          "query": "ledge shimmy system Roblox Studio implementation compatibility",
+          "query": "parkour climbing animation Roblox Studio implementation compatibility",
           "reason": "compatibilite Roblox non etablie",
           "topic": "traversal"
         }
       ]
-    },
-    {
-      "query": "interior horror lighting",
-      "topic": "manor",
-      "depth": 0,
-      "origin": "seed",
-      "status": "done",
-      "created": 3,
-      "rejected": 5,
-      "duplicates": 1,
-      "fetched": 8,
-      "notes": [
-        {
-          "id": "vdn-5ba6f83b1443",
-          "path": "knowledge/architecture/5ba6f83b1443-help-on-interior-lighting.md",
-          "status": "candidat",
-          "topic": "manor",
-          "query": "interior horror lighting",
-          "url": "https://devforum.roblox.com/t/2977720",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune etape exploitable"
-          ]
-        },
-        {
-          "id": "vdn-472351e3fa2d",
-          "path": "knowledge/architecture/472351e3fa2d-horror-lighting-help.md",
-          "status": "candidat",
-          "topic": "manor",
-          "query": "interior horror lighting",
-          "url": "https://devforum.roblox.com/t/2168646",
-          "missing": [
-            "aucune limite Roblox citee",
-            "aucune etape exploitable"
-          ]
-        },
-        {
-          "id": "vdn-c6d7b1217222",
-          "path": "knowledge/architecture/c6d7b1217222-nalbam-spaceship-procedural-first-person-spaceship.md",
-          "status": "candidat",
-          "topic": "manor",
-          "query": "interior horror lighting",
-          "url": "https://github.com/nalbam/spaceship",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune etape exploitable"
-          ]
-        }
-      ],
-      "followups": [
-        {
-          "query": "interior horror lighting settings",
-          "reason": "lacune : aucun parametre chiffre dans la source (vdn-5ba6f83b1443)",
-          "topic": "manor"
-        },
-        {
-          "query": "interior horror lighting tutorial",
-          "reason": "lacune : aucune etape exploitable (vdn-5ba6f83b1443)",
-          "topic": "manor"
-        },
-        {
-          "query": "interior horror lighting step by step implementation tutorial code",
-          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-          "topic": "manor"
-        }
-      ]
-    },
-    {
-      "query": "SurfaceAppearance settings",
-      "topic": "rendering",
-      "depth": 1,
-      "origin": "relance",
-      "status": "done",
-      "created": 1,
-      "rejected": 3,
-      "duplicates": 4,
-      "fetched": 4,
-      "notes": [
-        {
-          "id": "vdn-2bac2d40c4f0",
-          "path": "knowledge/rendering/2bac2d40c4f0-surfaceappearance-on-parts.md",
-          "status": "documente",
-          "topic": "rendering",
-          "query": "SurfaceAppearance settings",
-          "url": "https://devforum.roblox.com/t/928331",
-          "missing": [
-            "aucun parametre chiffre dans la source"
-          ]
-        }
-      ],
-      "followups": [
-        {
-          "query": "SurfaceAppearance settings step by step implementation tutorial code",
-          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-          "topic": "rendering"
-        }
-      ]
     }
   ],
-  "created": 12,
-  "fetched": 28,
-  "rejected": 16,
-  "followups_added": 16,
+  "created": 3,
+  "fetched": 27,
+  "rejected": 24,
+  "followups_added": 7,
   "seeded": 0,
   "recovered": 0,
   "errors": [],
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 31,
+      "pending": 34,
       "running": 0,
-      "done": 391,
+      "done": 395,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
       "date": "2026-12-22",
-      "items": 8,
-      "fetch": 59
+      "items": 12,
+      "fetch": 86
     },
     "next": [
       {
-        "query": "MeshPart settings",
-        "topic": "rendering",
-        "priority": 5.5,
-        "depth": 2,
-        "origin": "relance"
-      },
-      {
-        "query": "skinned mesh facial tutorial",
+        "query": "skinned mesh facial animation Roblox Studio implementation compatibility",
         "topic": "character",
         "priority": 5.5,
         "depth": 1,
-        "origin": "relance"
+        "origin": "relance_lacune"
       },
       {
-        "query": "MeshPart Material",
+        "query": "MeshPart Material step by step implementation tutorial code",
         "topic": "snow",
-        "priority": 5.5,
-        "depth": 1,
-        "origin": "relance"
+        "priority": 5.0,
+        "depth": 2,
+        "origin": "relance_lacune"
       },
       {
-        "query": "parkour climbing animation",
-        "topic": "traversal",
+        "query": "MeshPart Material Roblox Studio implementation compatibility",
+        "topic": "rendering",
         "priority": 5.0,
-        "depth": 0,
-        "origin": "seed"
+        "depth": 2,
+        "origin": "relance_lacune"
       },
       {
         "query": "trim sheet modular Roblox Studio implementation compatibility",
@@ -345,6 +181,13 @@
         "priority": 4.5,
         "depth": 1,
         "origin": "relance_lacune"
+      },
+      {
+        "query": "SurfaceAppearance limitations",
+        "topic": "spruce",
+        "priority": 4.5,
+        "depth": 1,
+        "origin": "relance"
       }
     ]
   }

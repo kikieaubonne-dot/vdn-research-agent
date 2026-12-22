@@ -1646,11 +1646,26 @@
       "depth": 0,
       "parent": null,
       "reason": "requete de base du sujet",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-15T20:12:16+00:00",
-      "updated": "2026-11-15T20:12:16+00:00",
-      "result": null
+      "updated": "2026-12-22T16:49:25+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 0,
+        "rejected": 8,
+        "duplicates": 4,
+        "updated": 0,
+        "notes": [],
+        "followups": [
+          "parkour climbing animation step by step implementation tutorial code",
+          "parkour climbing animation Roblox Studio implementation compatibility"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1797958152.7378383,
+      "finished_ts": 1797958165.5511649
     },
     "d58395f22c394508": {
       "key": "d58395f22c394508",
@@ -8273,26 +8288,23 @@
       "depth": 2,
       "parent": "263412e85c3d11a3",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-596ab6df0adc)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-01T06:54:35+00:00",
-      "updated": "2026-12-22T08:56:54+00:00",
+      "updated": "2026-12-22T16:48:47+00:00",
       "result": {
         "returned": 8,
-        "fetched": 5,
-        "created": 2,
+        "fetched": 3,
+        "created": 0,
         "rejected": 3,
-        "duplicates": 3,
+        "duplicates": 5,
         "updated": 0,
-        "notes": [
-          "vdn-a3308ff65eba",
-          "vdn-5ce79df09099"
-        ],
+        "notes": [],
         "followups": [],
         "errors": 0
       },
-      "started_ts": 1796706230.5606227,
-      "finished_ts": 1796706237.328197
+      "started_ts": 1797958123.4774578,
+      "finished_ts": 1797958127.9237287
     },
     "ac7f8f592c7452ba": {
       "key": "ac7f8f592c7452ba",
@@ -11786,11 +11798,25 @@
       "depth": 1,
       "parent": "02fc5d6a6303ed65",
       "reason": "lacune : aucune etape exploitable (vdn-94fcaf8a96b7)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-21T08:58:10+00:00",
-      "updated": "2026-12-21T08:58:10+00:00",
-      "result": null
+      "updated": "2026-12-22T16:49:01+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 0,
+        "rejected": 8,
+        "duplicates": 4,
+        "updated": 0,
+        "notes": [],
+        "followups": [
+          "skinned mesh facial tutorial step by step implementation tutorial code"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1797958127.9410365,
+      "finished_ts": 1797958141.138543
     },
     "f5a1a4b57f13ffac": {
       "key": "f5a1a4b57f13ffac",
@@ -12041,11 +12067,32 @@
       "depth": 1,
       "parent": "e3f890fd94ede93e",
       "reason": "API citee par la source : MeshPart.Material (vdn-e4fdbf2fc811)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-22T08:56:54+00:00",
-      "updated": "2026-12-22T08:56:54+00:00",
-      "result": null
+      "updated": "2026-12-22T16:49:12+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 3,
+        "rejected": 5,
+        "duplicates": 4,
+        "updated": 0,
+        "notes": [
+          "vdn-e763f1e7fb2a",
+          "vdn-dd1d47fc3a1f",
+          "vdn-0df3dbb111ca"
+        ],
+        "followups": [
+          "MeshPart Material settings",
+          "MeshPart Material tutorial",
+          "MeshPart Material step by step implementation tutorial code",
+          "MeshPart Material Roblox Studio implementation compatibility"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1797958141.156679,
+      "finished_ts": 1797958152.7170875
     },
     "114ccdbf87a68fd7": {
       "key": "114ccdbf87a68fd7",
@@ -12196,11 +12243,116 @@
       "created": "2026-12-22T08:57:24+00:00",
       "updated": "2026-12-22T08:57:24+00:00",
       "result": null
+    },
+    "077f2ea8f856a1a6": {
+      "key": "077f2ea8f856a1a6",
+      "topic": "character",
+      "query": "skinned mesh facial tutorial step by step implementation tutorial code",
+      "priority": 5.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "2a362220ebd6b81c",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-22T16:49:01+00:00",
+      "updated": "2026-12-22T16:49:01+00:00",
+      "result": null
+    },
+    "cb047985bacf9afa": {
+      "key": "cb047985bacf9afa",
+      "topic": "snow",
+      "query": "MeshPart Material settings",
+      "priority": 5.0,
+      "origin": "relance",
+      "depth": 2,
+      "parent": "d78db907dee93022",
+      "reason": "lacune : aucun parametre chiffre dans la source (vdn-e763f1e7fb2a)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-22T16:49:12+00:00",
+      "updated": "2026-12-22T16:49:12+00:00",
+      "result": null
+    },
+    "b9127dea448c8532": {
+      "key": "b9127dea448c8532",
+      "topic": "snow",
+      "query": "MeshPart Material tutorial",
+      "priority": 5.0,
+      "origin": "relance",
+      "depth": 2,
+      "parent": "d78db907dee93022",
+      "reason": "lacune : aucune etape exploitable (vdn-0df3dbb111ca)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-22T16:49:12+00:00",
+      "updated": "2026-12-22T16:49:12+00:00",
+      "result": null
+    },
+    "3a33a8658f540359": {
+      "key": "3a33a8658f540359",
+      "topic": "snow",
+      "query": "MeshPart Material step by step implementation tutorial code",
+      "priority": 5.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "d78db907dee93022",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-22T16:49:12+00:00",
+      "updated": "2026-12-22T16:49:12+00:00",
+      "result": null
+    },
+    "b4d3e38a5298f85f": {
+      "key": "b4d3e38a5298f85f",
+      "topic": "rendering",
+      "query": "MeshPart Material Roblox Studio implementation compatibility",
+      "priority": 5.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "d78db907dee93022",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-22T16:49:12+00:00",
+      "updated": "2026-12-22T16:49:12+00:00",
+      "result": null
+    },
+    "8f6c902354dc3afd": {
+      "key": "8f6c902354dc3afd",
+      "topic": "traversal",
+      "query": "parkour climbing animation step by step implementation tutorial code",
+      "priority": 4.5,
+      "origin": "relance_lacune",
+      "depth": 1,
+      "parent": "f2520511d21bddb4",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-22T16:49:25+00:00",
+      "updated": "2026-12-22T16:49:25+00:00",
+      "result": null
+    },
+    "ed334a71d6dd5eda": {
+      "key": "ed334a71d6dd5eda",
+      "topic": "traversal",
+      "query": "parkour climbing animation Roblox Studio implementation compatibility",
+      "priority": 4.5,
+      "origin": "relance_lacune",
+      "depth": 1,
+      "parent": "f2520511d21bddb4",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-22T16:49:25+00:00",
+      "updated": "2026-12-22T16:49:25+00:00",
+      "result": null
     }
   },
   "daily": {
     "date": "2026-12-22",
-    "items": 8,
-    "fetch": 59
+    "items": 12,
+    "fetch": 86
   }
 }

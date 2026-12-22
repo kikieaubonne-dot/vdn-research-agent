@@ -1,109 +1,155 @@
 {
-  "started_utc": "2026-12-22T08:57:18+00:00",
+  "started_utc": "2026-12-22T16:49:12+00:00",
   "version": "5.0",
   "queries": 1,
   "trials": 3,
-  "returned": 8,
-  "fetched": 4,
-  "accepted": 1,
-  "created": 1,
+  "returned": 12,
+  "fetched": 8,
+  "accepted": 0,
+  "created": 0,
   "updated": 0,
   "duplicates": 4,
-  "rejected": 3,
+  "rejected": 8,
   "errors": [],
   "rejection_reasons": {
+    "pas assez de contenu technique": 6,
+    "bruit : début du texte : « looking for »": 1,
     "hors sujet": 1,
-    "pas assez de contenu technique": 3
+    "aucun lien avec Roblox ou la chaîne Blender": 3,
+    "bruit : titre : « simulator »": 1
   },
   "trials_detail": [
     {
       "provider": "roblox_docs",
-      "topic": "rendering",
-      "origin": "relance",
-      "strategy": "terms",
-      "query": "SurfaceAppearance settings",
+      "topic": "traversal",
+      "origin": "seed",
+      "strategy": "synonyms",
+      "query": "ledge climbing animation",
       "returned": 4,
       "accepted": 0,
       "new": 0,
       "updated": 0,
-      "duplicates": 3,
-      "offtopic": 1,
+      "duplicates": 4,
+      "offtopic": 0,
       "error": null,
-      "technical_mean": 0.12,
-      "duration_s": 1.08,
+      "technical_mean": 0.0,
+      "duration_s": 0.01,
       "reward": 0.0
     },
     {
       "provider": "devforum",
-      "topic": "rendering",
-      "origin": "relance",
-      "strategy": "terms",
-      "query": "SurfaceAppearance settings",
-      "returned": 4,
-      "accepted": 1,
-      "new": 1,
-      "updated": 0,
-      "duplicates": 1,
-      "offtopic": 2,
-      "error": null,
-      "technical_mean": 0.16,
-      "duration_s": 4.18,
-      "reward": 0.114
-    },
-    {
-      "provider": "github",
-      "topic": "rendering",
-      "origin": "relance",
+      "topic": "traversal",
+      "origin": "seed",
       "strategy": "facet",
-      "query": "SurfaceAppearance settings performance",
-      "returned": 0,
+      "query": "parkour climbing animation limit",
+      "returned": 4,
       "accepted": 0,
       "new": 0,
       "updated": 0,
       "duplicates": 0,
-      "offtopic": 0,
+      "offtopic": 4,
       "error": null,
-      "technical_mean": 0.0,
-      "duration_s": 0.68,
+      "technical_mean": 0.08,
+      "duration_s": 5.41,
+      "reward": 0.0
+    },
+    {
+      "provider": "github",
+      "topic": "traversal",
+      "origin": "seed",
+      "strategy": "terms",
+      "query": "parkour climbing animation",
+      "returned": 4,
+      "accepted": 0,
+      "new": 0,
+      "updated": 0,
+      "duplicates": 0,
+      "offtopic": 4,
+      "error": null,
+      "technical_mean": 0.17,
+      "duration_s": 7.34,
       "reward": 0.0
     }
   ],
-  "created_notes": [
-    {
-      "id": "vdn-2bac2d40c4f0",
-      "path": "knowledge/rendering/2bac2d40c4f0-surfaceappearance-on-parts.md",
-      "status": "documente",
-      "topic": "rendering",
-      "query": "SurfaceAppearance settings",
-      "url": "https://devforum.roblox.com/t/928331"
-    }
-  ],
+  "created_notes": [],
   "rejected_candidates": [
     {
-      "topical": 0.25,
-      "technical": 0.12,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.25 < 0.5)",
-        "pas assez de contenu technique (0.12)"
-      ]
-    },
-    {
-      "topical": 0.55,
-      "technical": 0.08,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "pas assez de contenu technique (0.08)"
-      ]
-    },
-    {
-      "topical": 0.55,
+      "topical": 0.833,
       "technical": 0.04,
       "roblox": true,
       "noise": [],
       "reasons": [
+        "pas assez de contenu technique (0.04)"
+      ]
+    },
+    {
+      "topical": 0.833,
+      "technical": 0.08,
+      "roblox": true,
+      "noise": [
+        "début du texte : « looking for »"
+      ],
+      "reasons": [
+        "bruit : début du texte : « looking for »",
+        "pas assez de contenu technique (0.08)"
+      ]
+    },
+    {
+      "topical": 0.833,
+      "technical": 0.04,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "pas assez de contenu technique (0.04)"
+      ]
+    },
+    {
+      "topical": 0.417,
+      "technical": 0.16,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.417 < 0.5)"
+      ]
+    },
+    {
+      "topical": 1.0,
+      "technical": 0.44,
+      "roblox": false,
+      "noise": [],
+      "reasons": [
+        "aucun lien avec Roblox ou la chaîne Blender"
+      ]
+    },
+    {
+      "topical": 1.0,
+      "technical": 0.08,
+      "roblox": false,
+      "noise": [],
+      "reasons": [
+        "aucun lien avec Roblox ou la chaîne Blender",
+        "pas assez de contenu technique (0.08)"
+      ]
+    },
+    {
+      "topical": 1.0,
+      "technical": 0.12,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "pas assez de contenu technique (0.12)"
+      ]
+    },
+    {
+      "topical": 1.0,
+      "technical": 0.04,
+      "roblox": false,
+      "noise": [
+        "titre : « simulator »"
+      ],
+      "reasons": [
+        "aucun lien avec Roblox ou la chaîne Blender",
+        "bruit : titre : « simulator »",
         "pas assez de contenu technique (0.04)"
       ]
     }
@@ -113,5 +159,5 @@
     "devforum",
     "github"
   ],
-  "finished_utc": "2026-12-22T08:57:24+00:00"
+  "finished_utc": "2026-12-22T16:49:25+00:00"
 }
