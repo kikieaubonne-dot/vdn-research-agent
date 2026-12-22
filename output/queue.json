@@ -1466,11 +1466,41 @@
       "depth": 0,
       "parent": null,
       "reason": "requete de base du sujet",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-15T20:12:16+00:00",
-      "updated": "2026-11-15T20:12:16+00:00",
-      "result": null
+      "updated": "2026-12-22T08:56:54+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 7,
+        "rejected": 1,
+        "duplicates": 0,
+        "updated": 0,
+        "notes": [
+          "vdn-fabec9bbe763",
+          "vdn-1d765e67c223",
+          "vdn-e4fdbf2fc811",
+          "vdn-086731c24b61",
+          "vdn-4624138ecb9a",
+          "vdn-43191e9cf3ab",
+          "vdn-d7e76817c7f6"
+        ],
+        "followups": [
+          "FaceControls settings",
+          "FaceControls ChinRaiser",
+          "Attachment settings",
+          "Attachment limitations",
+          "MeshPart settings",
+          "MeshPart Material",
+          "dynamic heads FACS settings",
+          "dynamic heads FACS tutorial",
+          "dynamic heads FACS step by step implementation tutorial code"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1797929803.342751,
+      "finished_ts": 1797929814.227713
     },
     "bc67a52713cb4f3f": {
       "key": "bc67a52713cb4f3f",
@@ -1548,11 +1578,31 @@
       "depth": 0,
       "parent": null,
       "reason": "requete de base du sujet",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-15T20:12:16+00:00",
-      "updated": "2026-11-15T20:12:16+00:00",
-      "result": null
+      "updated": "2026-12-22T08:57:18+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 3,
+        "rejected": 5,
+        "duplicates": 1,
+        "updated": 0,
+        "notes": [
+          "vdn-5ba6f83b1443",
+          "vdn-472351e3fa2d",
+          "vdn-c6d7b1217222"
+        ],
+        "followups": [
+          "interior horror lighting settings",
+          "interior horror lighting tutorial",
+          "interior horror lighting step by step implementation tutorial code"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1797929826.407539,
+      "finished_ts": 1797929838.137428
     },
     "ec38bd72d51387fb": {
       "key": "ec38bd72d51387fb",
@@ -1563,11 +1613,29 @@
       "depth": 0,
       "parent": null,
       "reason": "requete de base du sujet",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-15T20:12:16+00:00",
-      "updated": "2026-11-15T20:12:16+00:00",
-      "result": null
+      "updated": "2026-12-22T08:57:06+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 1,
+        "rejected": 7,
+        "duplicates": 2,
+        "updated": 0,
+        "notes": [
+          "vdn-4117e5435b01"
+        ],
+        "followups": [
+          "ledge shimmy system tutorial",
+          "ledge shimmy system step by step implementation tutorial code",
+          "ledge shimmy system Roblox Studio implementation compatibility"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1797929814.2449243,
+      "finished_ts": 1797929826.3900714
     },
     "f2520511d21bddb4": {
       "key": "f2520511d21bddb4",
@@ -6728,27 +6796,27 @@
       "depth": 1,
       "parent": "e1149e4177ccdd55",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-0ac56bac073b)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-26T12:38:28+00:00",
-      "updated": "2026-12-21T08:58:19+00:00",
+      "updated": "2026-12-22T08:57:24+00:00",
       "result": {
-        "returned": 12,
-        "fetched": 7,
+        "returned": 8,
+        "fetched": 4,
         "created": 1,
-        "rejected": 6,
-        "duplicates": 5,
+        "rejected": 3,
+        "duplicates": 4,
         "updated": 0,
         "notes": [
-          "vdn-ff27e74c6764"
+          "vdn-2bac2d40c4f0"
         ],
         "followups": [
-          "SurfaceAppearance settings Roblox Studio implementation compatibility"
+          "SurfaceAppearance settings step by step implementation tutorial code"
         ],
         "errors": 0
       },
-      "started_ts": 1796108075.5852911,
-      "finished_ts": 1796108088.5620914
+      "started_ts": 1797929838.1549118,
+      "finished_ts": 1797929844.134607
     },
     "03bd14433a5c11ed": {
       "key": "03bd14433a5c11ed",
@@ -8200,15 +8268,15 @@
       "key": "27f2f06a4662534d",
       "topic": "rendering",
       "query": "MeshPart settings",
-      "priority": 7.0,
+      "priority": 5.5,
       "origin": "relance",
       "depth": 2,
       "parent": "263412e85c3d11a3",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-596ab6df0adc)",
-      "status": "done",
+      "status": "pending",
       "attempts": 0,
       "created": "2026-12-01T06:54:35+00:00",
-      "updated": "2026-12-08T05:03:57+00:00",
+      "updated": "2026-12-22T08:56:54+00:00",
       "result": {
         "returned": 8,
         "fetched": 5,
@@ -11903,11 +11971,236 @@
       "created": "2026-12-22T01:28:22+00:00",
       "updated": "2026-12-22T01:28:22+00:00",
       "result": null
+    },
+    "6c81c7d57241b371": {
+      "key": "6c81c7d57241b371",
+      "topic": "character",
+      "query": "FaceControls settings",
+      "priority": 5.5,
+      "origin": "relance",
+      "depth": 1,
+      "parent": "e3f890fd94ede93e",
+      "reason": "lacune : aucun parametre chiffre dans la source (vdn-fabec9bbe763)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-22T08:56:54+00:00",
+      "updated": "2026-12-22T08:56:54+00:00",
+      "result": null
+    },
+    "25a1423fd5a029ca": {
+      "key": "25a1423fd5a029ca",
+      "topic": "character",
+      "query": "FaceControls ChinRaiser",
+      "priority": 5.5,
+      "origin": "relance",
+      "depth": 1,
+      "parent": "e3f890fd94ede93e",
+      "reason": "API citee par la source : FaceControls.ChinRaiser (vdn-fabec9bbe763)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-22T08:56:54+00:00",
+      "updated": "2026-12-22T08:56:54+00:00",
+      "result": null
+    },
+    "d33e8f294597233a": {
+      "key": "d33e8f294597233a",
+      "topic": "character",
+      "query": "Attachment settings",
+      "priority": 5.5,
+      "origin": "relance",
+      "depth": 1,
+      "parent": "e3f890fd94ede93e",
+      "reason": "lacune : aucun parametre chiffre dans la source (vdn-1d765e67c223)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-22T08:56:54+00:00",
+      "updated": "2026-12-22T08:56:54+00:00",
+      "result": null
+    },
+    "1625e5edf7e71784": {
+      "key": "1625e5edf7e71784",
+      "topic": "character",
+      "query": "Attachment limitations",
+      "priority": 5.5,
+      "origin": "relance",
+      "depth": 1,
+      "parent": "e3f890fd94ede93e",
+      "reason": "lacune : aucune limite Roblox citee (vdn-1d765e67c223)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-22T08:56:54+00:00",
+      "updated": "2026-12-22T08:56:54+00:00",
+      "result": null
+    },
+    "d78db907dee93022": {
+      "key": "d78db907dee93022",
+      "topic": "snow",
+      "query": "MeshPart Material",
+      "priority": 5.5,
+      "origin": "relance",
+      "depth": 1,
+      "parent": "e3f890fd94ede93e",
+      "reason": "API citee par la source : MeshPart.Material (vdn-e4fdbf2fc811)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-22T08:56:54+00:00",
+      "updated": "2026-12-22T08:56:54+00:00",
+      "result": null
+    },
+    "114ccdbf87a68fd7": {
+      "key": "114ccdbf87a68fd7",
+      "topic": "character",
+      "query": "dynamic heads FACS settings",
+      "priority": 5.5,
+      "origin": "relance",
+      "depth": 1,
+      "parent": "e3f890fd94ede93e",
+      "reason": "lacune : aucun parametre chiffre dans la source (vdn-086731c24b61)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-22T08:56:54+00:00",
+      "updated": "2026-12-22T08:56:54+00:00",
+      "result": null
+    },
+    "1c9a41214028cca3": {
+      "key": "1c9a41214028cca3",
+      "topic": "character",
+      "query": "dynamic heads FACS tutorial",
+      "priority": 5.5,
+      "origin": "relance",
+      "depth": 1,
+      "parent": "e3f890fd94ede93e",
+      "reason": "lacune : aucune etape exploitable (vdn-086731c24b61)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-22T08:56:54+00:00",
+      "updated": "2026-12-22T08:56:54+00:00",
+      "result": null
+    },
+    "85f839ff227b02ee": {
+      "key": "85f839ff227b02ee",
+      "topic": "character",
+      "query": "dynamic heads FACS step by step implementation tutorial code",
+      "priority": 5.5,
+      "origin": "relance_lacune",
+      "depth": 1,
+      "parent": "e3f890fd94ede93e",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-22T08:56:54+00:00",
+      "updated": "2026-12-22T08:56:54+00:00",
+      "result": null
+    },
+    "c8dc42ec5c77c85f": {
+      "key": "c8dc42ec5c77c85f",
+      "topic": "traversal",
+      "query": "ledge shimmy system tutorial",
+      "priority": 4.5,
+      "origin": "relance",
+      "depth": 1,
+      "parent": "ec38bd72d51387fb",
+      "reason": "lacune : aucune etape exploitable (vdn-4117e5435b01)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-22T08:57:06+00:00",
+      "updated": "2026-12-22T08:57:06+00:00",
+      "result": null
+    },
+    "81b1c38c4c3fedca": {
+      "key": "81b1c38c4c3fedca",
+      "topic": "traversal",
+      "query": "ledge shimmy system step by step implementation tutorial code",
+      "priority": 4.5,
+      "origin": "relance_lacune",
+      "depth": 1,
+      "parent": "ec38bd72d51387fb",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-22T08:57:06+00:00",
+      "updated": "2026-12-22T08:57:06+00:00",
+      "result": null
+    },
+    "d0cb301a35c5742e": {
+      "key": "d0cb301a35c5742e",
+      "topic": "traversal",
+      "query": "ledge shimmy system Roblox Studio implementation compatibility",
+      "priority": 4.5,
+      "origin": "relance_lacune",
+      "depth": 1,
+      "parent": "ec38bd72d51387fb",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-22T08:57:06+00:00",
+      "updated": "2026-12-22T08:57:06+00:00",
+      "result": null
+    },
+    "b8bf9c31ace21b74": {
+      "key": "b8bf9c31ace21b74",
+      "topic": "manor",
+      "query": "interior horror lighting settings",
+      "priority": 4.5,
+      "origin": "relance",
+      "depth": 1,
+      "parent": "ffa8072c98b32c05",
+      "reason": "lacune : aucun parametre chiffre dans la source (vdn-5ba6f83b1443)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-22T08:57:18+00:00",
+      "updated": "2026-12-22T08:57:18+00:00",
+      "result": null
+    },
+    "106b877beb916b47": {
+      "key": "106b877beb916b47",
+      "topic": "manor",
+      "query": "interior horror lighting tutorial",
+      "priority": 4.5,
+      "origin": "relance",
+      "depth": 1,
+      "parent": "ffa8072c98b32c05",
+      "reason": "lacune : aucune etape exploitable (vdn-5ba6f83b1443)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-22T08:57:18+00:00",
+      "updated": "2026-12-22T08:57:18+00:00",
+      "result": null
+    },
+    "8b2b31767abe3c2e": {
+      "key": "8b2b31767abe3c2e",
+      "topic": "manor",
+      "query": "interior horror lighting step by step implementation tutorial code",
+      "priority": 4.5,
+      "origin": "relance_lacune",
+      "depth": 1,
+      "parent": "ffa8072c98b32c05",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-22T08:57:18+00:00",
+      "updated": "2026-12-22T08:57:18+00:00",
+      "result": null
+    },
+    "be40fea0b7e68aeb": {
+      "key": "be40fea0b7e68aeb",
+      "topic": "rendering",
+      "query": "SurfaceAppearance settings step by step implementation tutorial code",
+      "priority": 4.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "03959f6f58a1af23",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-22T08:57:24+00:00",
+      "updated": "2026-12-22T08:57:24+00:00",
+      "result": null
     }
   },
   "daily": {
     "date": "2026-12-22",
-    "items": 4,
-    "fetch": 31
+    "items": 8,
+    "fetch": 59
   }
 }

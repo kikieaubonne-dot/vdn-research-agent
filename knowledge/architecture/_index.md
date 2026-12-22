@@ -7,9 +7,12 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[architecture/e421e636cea2-assemble-modular-environments|Assemble modular environments]] — niv. 1 · conf. moyenne — « Every mesh within the sample modular building kit uses a [custom material](/docs/en-us/parts/materials.md#custom-materials) from the sample … »
 - [[architecture/912b2624f88d-how-can-i-improve-my-buildings-performance|How can I improve my Buildings Performance?]] — niv. 2 · conf. faible — « Setting Union/Mesh collision fidelity to, “Box” usually helps out a lot. »
 
-## Candidat (1)
+## Candidat (4)
 
+- [[architecture/472351e3fa2d-horror-lighting-help|Horror Lighting Help]] — niv. 1 · conf. faible — « I don’t have enough knowledge on what every single property under Lighting does. »
 - [[manor/a34902205b6bb5b6afb4-feedback-on-this-horror-house-interior|Feedback on this horror house interior]] — niv. 2 · conf. faible
+- [[architecture/5ba6f83b1443-help-on-interior-lighting|Help On Interior Lighting]] — niv. 2 · conf. faible — « Hi uhh, I have a question- You see I’m making some sort of job simulator game(An Office to be exact) And I ran Into a problem, I have tried … »
+- [[architecture/c6d7b1217222-nalbam-spaceship-procedural-first-person-spaceship|nalbam/spaceship — Procedural first-person spaceship interior with interactive rooms, lighting, and audio, built with Three.js.]] — niv. 3 · conf. faible — « | Graphics quality | `high` (default) | original look: N8AO (Medium) + full-resolution bloom, pixel ratio min(devicePixelRatio, 1.75); N8AO … »
 
 ## Rejetées / obsolètes (9)
 

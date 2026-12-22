@@ -49,7 +49,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/4c01cb4a85c6-set-first-person-arms-transparency-back-to-transpa|Set first person arms transparency back to transparent]] — niv. 2 · conf. faible — « bodyPart.LocalTransparencyModifier = bodyPart.Transparency »
 - [[animation/d51bdb3acdf3-setting-up-an-r15-block-rig-for-modelling-blender|Setting up an R15 Block Rig for Modelling (Blender 2.8x+)]] — niv. 2 · conf. faible — « In this short guide we will walk through the process of setting up and creating models to fit the R15 Block rig. »
 
-## Candidat (98)
+## Candidat (99)
 
 - [[animation/bc5d173890e9-animation-blending-issue|Animation Blending Issue]] — niv. 1 · conf. faible — « You need to change the animation track’s priority via Enum.AnimationPriority »
 - [[animation/49bb7932b65f-animation-events|Animation events]] — niv. 1 · conf. faible — « You can define animation **event markers** across the timeline span and use `Class.AnimationTrack:GetMarkerReachedSignal()|GetMarkerReachedS… »
@@ -113,6 +113,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/228567d633d9-import-fbx-animation-issue|Import fbx animation issue]] — niv. 2 · conf. faible
 - [[animation/6e258226bbf7-import-from-roblox-in-animation-editor-clears-clip|Import from Roblox in Animation Editor clears Clipboard]] — niv. 2 · conf. faible — « Copy an animation id to your clipboard (or anything really), insert a rig, open the Animation Editor and import an animation from Roblox. »
 - [[animation/8d7fe56a4e24-import-option-for-marketplace-animations-in-animat|Import option for Marketplace animations in Animation Editor]] — niv. 2 · conf. faible — « Please add a quick asset “Import” feature under the “Export” button. »
+- [[animation/4117e5435b01-ledge-grab-system|Ledge Grab System]] — niv. 2 · conf. faible — « local RaycastResult = workspace:Raycast(Vector3.new(Character.PrimaryPart.Position.X,(Character.PrimaryPart.Position.Y-(Character.PrimaryPar… »
 - [[animation/6099c3899f79-model-animation-tutorial-blender-and-studio|Model Animation Tutorial ( Blender and Studio )]] — niv. 2 · conf. faible — « Joints are the bones, basically what you will use to animate your characters. »
 - [[animation/fada23152c09-place-model-distance-limit-part-touch|Place model distance limit / part touch?]] — niv. 2 · conf. faible — « clonedBrick.Close.Cooler.Transparency = .5 »
 - [[animation/56c111b389f7-problem-with-animation-for-right-hand-only|Problem with animation for right hand only]] — niv. 2 · conf. faible — « When I create my Idle animation for my Pistol, this issue is occurring: »

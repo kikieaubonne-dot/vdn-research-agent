@@ -2,7 +2,7 @@
 
 Classement : statut, puis confiance, puis niveau de la source (1 = doc officielle). Les fiches rejetées sont en bas, gardées pour l'historique.
 
-## Documenté (31)
+## Documenté (32)
 
 - [[rendering/edbf244790f4-class-meshpart|Class: MeshPart]] — niv. 1 · conf. moyenne — « This property determines whether to render both faces of polygons in the »
 - [[rendering/bfab5ee638aa-export|Export]] — niv. 1 · conf. moyenne — « description: "Use Blender's FBX export with specific settings when exporting a clothing asset." »
@@ -35,6 +35,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[rendering/471ecbc0aaef-renderfidelity-not-functioning|RenderFidelity not functioning]] — niv. 2 · conf. faible — « Ever since beginning of june i had an issue where Render Fidelity has not worked at all despite meshes being set to Performance or Automatic… »
 - [[rendering/b67efd4fc571-renderfidelity-update-for-meshparts-broke-obj-expo|RenderFidelity update for Meshparts broke .obj export]] — niv. 2 · conf. faible — « How do you export an obj file, by right-click on meshPart and choosing “Export Selection…”? »
 - [[rendering/b448eeefc60c-substance-painter-to-studio-tutorial-surfaceappear|Substance Painter to Studio Tutorial | SurfaceAppearance PBR]] — niv. 2 · conf. faible — « We’ll cover exporting from Substance Painter to Blender, applying textures to your mesh there and then exporting the mesh as an .FBX for use… »
+- [[rendering/2bac2d40c4f0-surfaceappearance-on-parts|SurfaceAppearance on Parts]] — niv. 2 · conf. faible — « To make a simple rectangle with SurfaceAppearance, you have to go into Blender, export a cube mesh, upload it to Roblox, and apply the Surfa… »
 
 ## Candidat (25)
 

@@ -492,7 +492,7 @@
     "custom character controller tutorial": 1,
     "KeyframeSequence tutorial": 1,
     "Workspace StreamingEnabled": 1,
-    "SurfaceAppearance settings": 1,
+    "SurfaceAppearance settings": 2,
     "terrain decoration grass settings": 1,
     "KeyframeSequence import settings": 1,
     "instance streaming level tutorial": 1,
@@ -692,9 +692,12 @@
     "realistic skin SurfaceAppearance": 1,
     "custom rig Motor6D tutorial Roblox Studio implementation compatibility": 1,
     "hair cards alpha": 1,
-    "IK foot placement": 1
+    "IK foot placement": 1,
+    "dynamic heads FACS": 1,
+    "ledge shimmy system": 1,
+    "interior horror lighting": 1
   },
-  "runs": 399,
+  "runs": 403,
   "errors": [],
   "rotation": 4
 }

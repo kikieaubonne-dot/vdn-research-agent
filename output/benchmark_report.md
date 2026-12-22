@@ -1,13 +1,13 @@
 # Benchmark VDN
 
-_2026-12-22T01:28:23+00:00 · jeux de test 5af458231264_
+_2026-12-22T08:57:25+00:00 · jeux de test 5af458231264_
 
 | Indicateur | Valeur |
 |---|---:|
 | relevance_f1 | 0.762 |
 | relevance_precision | 0.667 |
 | rag_hit_at_3 | 0.9 |
-| rag_mrr | 0.85 |
+| rag_mrr | 0.8 |
 | negatives_clean | 1.0 |
 | planner_ok | 1.0 |
 
@@ -19,13 +19,13 @@ Filtre de pertinence sur 54 cas réels étiquetés à la main : VP 8, FP 4, FN 1
 - faux positif : Feedback on this horror house interior (limite : retours d'apparence, peu technique)
 - faux positif : nightcycle/quick-part 
 
-RAG : 10 questions (FR/EN), réussite@1 0.8, réussite@3 0.9, MRR 0.85, tokens moyens 1064 (max 1412), questions négatives propres 1.0.
+RAG : 10 questions (FR/EN), réussite@1 0.7, réussite@3 0.9, MRR 0.8, tokens moyens 1069 (max 1412), questions négatives propres 1.0.
 
 - manqué : « importer un squelette personnalisé, os qui buguent » (rang None)
 
 ## ⚠ Régressions
 
 - rag_hit_at_3 : 0.9 (meilleur 1.0)
-- rag_mrr : 0.85 (meilleur 0.933)
+- rag_mrr : 0.8 (meilleur 0.933)
 
 Limites : étiquettes posées par une seule personne (Claude) ; petit échantillon ; mesure le tri et la récupération, PAS la justesse des techniques ni leur rendu dans Roblox.

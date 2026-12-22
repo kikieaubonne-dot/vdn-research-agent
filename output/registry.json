@@ -2167,6 +2167,54 @@
   "https://devforum.roblox.com/t/3419249": {
    "id": "vdn-d02775056743",
    "path": "knowledge/animation/d02775056743-cant-make-characters-pelvis-move-up-and-down-on-ik.md"
+  },
+  "https://create.roblox.com/docs/avatar/dynamic-heads/facs-poses-reference": {
+   "id": "vdn-fabec9bbe763",
+   "path": "knowledge/characters/fabec9bbe763-facs-poses-reference.md"
+  },
+  "https://create.roblox.com/docs/avatar/dynamic-heads": {
+   "id": "vdn-1d765e67c223",
+   "path": "knowledge/characters/1d765e67c223-dynamic-heads.md"
+  },
+  "https://create.roblox.com/docs/avatar/dynamic-heads/specifications": {
+   "id": "vdn-e4fdbf2fc811",
+   "path": "knowledge/characters/e4fdbf2fc811-dynamic-head-specifications.md"
+  },
+  "https://create.roblox.com/docs/avatar/dynamic-heads/validate": {
+   "id": "vdn-086731c24b61",
+   "path": "knowledge/characters/086731c24b61-dynamic-head-validation.md"
+  },
+  "https://devforum.roblox.com/t/4308973": {
+   "id": "vdn-4624138ecb9a",
+   "path": "knowledge/characters/4624138ecb9a-dynamic-head-with-fully-implemented-facs-poses-inc.md"
+  },
+  "https://devforum.roblox.com/t/2619389": {
+   "id": "vdn-43191e9cf3ab",
+   "path": "knowledge/characters/43191e9cf3ab-fac-pose-not-aligning-with-facecontrol-value-on-dy.md"
+  },
+  "https://devforum.roblox.com/t/4529012": {
+   "id": "vdn-d7e76817c7f6",
+   "path": "knowledge/characters/d7e76817c7f6-dynamic-head-facs-poses-importing-wrong-missing-in.md"
+  },
+  "https://devforum.roblox.com/t/2156422": {
+   "id": "vdn-4117e5435b01",
+   "path": "knowledge/animation/4117e5435b01-ledge-grab-system.md"
+  },
+  "https://devforum.roblox.com/t/2977720": {
+   "id": "vdn-5ba6f83b1443",
+   "path": "knowledge/architecture/5ba6f83b1443-help-on-interior-lighting.md"
+  },
+  "https://devforum.roblox.com/t/2168646": {
+   "id": "vdn-472351e3fa2d",
+   "path": "knowledge/architecture/472351e3fa2d-horror-lighting-help.md"
+  },
+  "https://github.com/nalbam/spaceship": {
+   "id": "vdn-c6d7b1217222",
+   "path": "knowledge/architecture/c6d7b1217222-nalbam-spaceship-procedural-first-person-spaceship.md"
+  },
+  "https://devforum.roblox.com/t/928331": {
+   "id": "vdn-2bac2d40c4f0",
+   "path": "knowledge/rendering/2bac2d40c4f0-surfaceappearance-on-parts.md"
   }
  },
  "fingerprints": {
@@ -4685,6 +4733,50 @@
   "da42ae18df3b08ea": "vdn-d02775056743",
   "ff4933e925c212f0": "vdn-d02775056743",
   "7a1a68d5c73cc829": "vdn-d02775056743",
-  "6bd63220e9b14fc4": "vdn-96868c61c46e"
+  "6bd63220e9b14fc4": "vdn-96868c61c46e",
+  "5632e52e92c1aea3": "vdn-fabec9bbe763",
+  "4ba1a7ae6d4fc91b": "vdn-fabec9bbe763",
+  "00dea20f97c0fdc9": "vdn-fabec9bbe763",
+  "5a9132695850437f": "vdn-fabec9bbe763",
+  "f9f64adc0f344d70": "vdn-fabec9bbe763",
+  "135f7051a0c32a17": "vdn-fabec9bbe763",
+  "93ffc45d282f5fc5": "vdn-1d765e67c223",
+  "6e69238fcd1252da": "vdn-1d765e67c223",
+  "d67d2130311b74d3": "vdn-1d765e67c223",
+  "ec12cc579e78d4fe": "vdn-1d765e67c223",
+  "d6352a5358a3aba6": "vdn-1d765e67c223",
+  "f88dd864d8667fc4": "vdn-1d765e67c223",
+  "e801117df7129aec": "vdn-1d765e67c223",
+  "062db6242256e80b": "vdn-e4fdbf2fc811",
+  "47a9765ee9751686": "vdn-e4fdbf2fc811",
+  "999e21a7806138ca": "vdn-e4fdbf2fc811",
+  "e565853f0721cf61": "vdn-e4fdbf2fc811",
+  "b33d14cde6e782ef": "vdn-e4fdbf2fc811",
+  "7d4626d3fa53f863": "vdn-e4fdbf2fc811",
+  "68e8ecacca057c3e": "vdn-086731c24b61",
+  "a6ffc894a3f5177d": "vdn-086731c24b61",
+  "803366691c28ba5c": "vdn-086731c24b61",
+  "400c5b34b0faf8cd": "vdn-086731c24b61",
+  "7ba80cc2b62701b2": "vdn-086731c24b61",
+  "7fdacd0c742c43e0": "vdn-086731c24b61",
+  "95986d3be33fb190": "vdn-4624138ecb9a",
+  "c665f79492f5da71": "vdn-43191e9cf3ab",
+  "531b709b19081268": "vdn-d7e76817c7f6",
+  "fd415ca91661f839": "vdn-d7e76817c7f6",
+  "cb5607b3c4c11cd3": "vdn-4117e5435b01",
+  "b6f92681cdb56c2f": "vdn-9335c8df43a8",
+  "1c52ae66749ca70c": "vdn-9335c8df43a8",
+  "391101fc748bfd4c": "vdn-9335c8df43a8",
+  "2b5334922a5e040f": "vdn-9335c8df43a8",
+  "abeb7a23341405ca": "vdn-9335c8df43a8",
+  "78a3bcfa3aad31d5": "vdn-9335c8df43a8",
+  "22ba3fa8975a38f7": "vdn-9335c8df43a8",
+  "64ee2ee8b7c6da1a": "vdn-9335c8df43a8",
+  "06870ca859b2153a": "vdn-e8819845ad2d",
+  "5d0bd5b02c57f998": "vdn-5ba6f83b1443",
+  "de5df7dac03028b7": "vdn-c6d7b1217222",
+  "9d7e111318ce9508": "vdn-c6d7b1217222",
+  "ccf00a4ab19b24cf": "vdn-c6d7b1217222",
+  "13735a67cae37171": "vdn-c6d7b1217222"
  }
 }

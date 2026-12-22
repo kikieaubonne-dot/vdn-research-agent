@@ -2,17 +2,24 @@
 
 Classement : statut, puis confiance, puis niveau de la source (1 = doc officielle). Les fiches rejetées sont en bas, gardées pour l'historique.
 
-## Documenté (4)
+## Documenté (7)
 
+- [[characters/e4fdbf2fc811-dynamic-head-specifications|Dynamic head specifications]] — niv. 1 · conf. moyenne — « Character body models with dynamic heads require a specific set of components and configuration standards so that the entire model works as … »
+- [[characters/1d765e67c223-dynamic-heads|Dynamic heads]] — niv. 1 · conf. moyenne — « Follow the [basic dynamic head creation tutorial](/docs/en-us/art/characters/facial-animation/create-basic-heads.md) that covers how to add … »
+- [[characters/fabec9bbe763-facs-poses-reference|FACS poses reference]] — niv. 1 · conf. moyenne — « You can [configure](/docs/en-us/art/characters/facial-animation/create-basic-heads.md#pose-the-joints) and store these muscle movements, or … »
 - [[characters/25727ce5d2e4-moods|Moods]] — niv. 1 · conf. moyenne — « If you have a character model with an animatable head, you can create any mood animation you can think of using the [Face Animation Editor](… »
 - [[characters/963760ee1393-skin-a-humanoid-model|Skin a humanoid model]] — niv. 1 · conf. moyenne — « - [Set up Blender](#set-up-blender) with a rigged model to optimize the weight painting process with bone visualization settings and Auto No… »
 - [[character/184af5877c67f7ef9f5c-apexgen-terminator|Apexgen Terminator]] — niv. 2 · conf. faible
 - [[character/6e77cfbf4f0e59f1e1a1-custom-rig-importing-issues-rootpart-offset-b|Custom Rig Importing Issues (RootPart Offset & Bone Visual Glitches)]] — niv. 2 · conf. faible
 
-## Candidat (4)
+## Candidat (8)
 
 - [[characters/94fcaf8a96b7-animate-heads|Animate heads]] — niv. 1 · conf. faible — « description: "You can create facial animations for a character with live heads using the Animation Editor." »
+- [[characters/086731c24b61-dynamic-head-validation|Dynamic head validation]] — niv. 1 · conf. faible — « Validation for dynamic heads happens in three steps: [facial feature detection](#step-1-facial-feature-detection), [landmark projection](#st… »
+- [[characters/43191e9cf3ab-fac-pose-not-aligning-with-facecontrol-value-on-dy|FAC pose not aligning with FaceControl value on Dynamic Head]] — niv. 1 · conf. faible — « I have tried using only rotation for the jaw bones, as well as only translation, however the output is more or less the same. »
 - [[character/e89c3407eecec9e33b00-colosseum-build|Colosseum build]] — niv. 2 · conf. faible
+- [[characters/d7e76817c7f6-dynamic-head-facs-poses-importing-wrong-missing-in|Dynamic Head FACS poses importing wrong (missing, incorrect poses)]] — niv. 2 · conf. faible — « The screenshots below are a comparison of how the poses look in Blender, to how they behave after Import into Studio: »
+- [[characters/4624138ecb9a-dynamic-head-with-fully-implemented-facs-poses-inc|Dynamic Head with fully implemented FACS poses incorrectly fails validation with the new FACS error]] — niv. 2 · conf. faible — « We use those cage landmark vertices to find the closes point on the head surface and monitor the aspect ratio changes of those points betwee… »
 - [[characters/cdbe71ae5df7-help-with-skinned-mesh|Help with Skinned Mesh]] — niv. 2 · conf. faible — « I want to import a viewmodel from Half-Life 2. »
 - [[characters/f2d71358fea2-skinned-mesh-rig-breaks-in-roblox|Skinned Mesh Rig Breaks in Roblox]] — niv. 2 · conf. faible
 
