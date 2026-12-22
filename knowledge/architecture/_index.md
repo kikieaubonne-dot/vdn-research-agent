@@ -2,10 +2,11 @@
 
 Classement : statut, puis confiance, puis niveau de la source (1 = doc officielle). Les fiches rejetées sont en bas, gardées pour l'historique.
 
-## Documenté (2)
+## Documenté (3)
 
 - [[architecture/e421e636cea2-assemble-modular-environments|Assemble modular environments]] — niv. 1 · conf. moyenne — « Every mesh within the sample modular building kit uses a [custom material](/docs/en-us/parts/materials.md#custom-materials) from the sample … »
 - [[architecture/912b2624f88d-how-can-i-improve-my-buildings-performance|How can I improve my Buildings Performance?]] — niv. 2 · conf. faible — « Setting Union/Mesh collision fidelity to, “Box” usually helps out a lot. »
+- [[architecture/7cfca40ab941-trim-textures-3d-modeling-and-unwrapping-trim-shee|Trim Textures - 3D Modeling and Unwrapping Trim Sheets]] — niv. 2 · conf. faible — « This article covers the topic of modeling and unwrapping meshes for use with trim textures (or trim sheets). »
 
 ## Candidat (4)
 

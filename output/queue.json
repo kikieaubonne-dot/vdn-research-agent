@@ -11842,11 +11842,25 @@
       "depth": 1,
       "parent": "02fc5d6a6303ed65",
       "reason": "compatibilite Roblox non etablie",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-21T08:58:10+00:00",
-      "updated": "2026-12-21T08:58:10+00:00",
-      "result": null
+      "updated": "2026-12-22T21:59:23+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 7,
+        "created": 0,
+        "rejected": 7,
+        "duplicates": 5,
+        "updated": 0,
+        "notes": [],
+        "followups": [
+          "skinned mesh facial animation Roblox Studio implementation compatibility step by step implementation tutorial code"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1797976750.553259,
+      "finished_ts": 1797976763.062599
     },
     "ac54442b1eb01767": {
       "key": "ac54442b1eb01767",
@@ -11887,11 +11901,27 @@
       "depth": 1,
       "parent": "6160814d75eb12a0",
       "reason": "compatibilite Roblox non etablie",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-21T08:58:19+00:00",
-      "updated": "2026-12-21T08:58:19+00:00",
-      "result": null
+      "updated": "2026-12-22T21:59:51+00:00",
+      "result": {
+        "returned": 10,
+        "fetched": 8,
+        "created": 1,
+        "rejected": 7,
+        "duplicates": 1,
+        "updated": 0,
+        "notes": [
+          "vdn-7cfca40ab941"
+        ],
+        "followups": [
+          "trim sheet modular settings"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1797976779.3312573,
+      "finished_ts": 1797976791.8120391
     },
     "d7040da1fd1323f4": {
       "key": "d7040da1fd1323f4",
@@ -12298,11 +12328,23 @@
       "depth": 2,
       "parent": "d78db907dee93022",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-22T16:49:12+00:00",
-      "updated": "2026-12-22T16:49:12+00:00",
-      "result": null
+      "updated": "2026-12-22T21:59:30+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 5,
+        "created": 0,
+        "rejected": 5,
+        "duplicates": 7,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1797976763.0734901,
+      "finished_ts": 1797976770.6590095
     },
     "b4d3e38a5298f85f": {
       "key": "b4d3e38a5298f85f",
@@ -12313,11 +12355,23 @@
       "depth": 2,
       "parent": "d78db907dee93022",
       "reason": "compatibilite Roblox non etablie",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-22T16:49:12+00:00",
-      "updated": "2026-12-22T16:49:12+00:00",
-      "result": null
+      "updated": "2026-12-22T21:59:39+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 6,
+        "created": 0,
+        "rejected": 6,
+        "duplicates": 6,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1797976770.6687033,
+      "finished_ts": 1797976779.3211396
     },
     "8f6c902354dc3afd": {
       "key": "8f6c902354dc3afd",
@@ -12348,11 +12402,41 @@
       "created": "2026-12-22T16:49:25+00:00",
       "updated": "2026-12-22T16:49:25+00:00",
       "result": null
+    },
+    "8f851ba4b84d7bb8": {
+      "key": "8f851ba4b84d7bb8",
+      "topic": "character",
+      "query": "skinned mesh facial animation Roblox Studio implementation compatibility step by step implementation tutorial code",
+      "priority": 5.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "3455d64f59821b79",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-22T21:59:23+00:00",
+      "updated": "2026-12-22T21:59:23+00:00",
+      "result": null
+    },
+    "1a87a895106e16b8": {
+      "key": "1a87a895106e16b8",
+      "topic": "manor",
+      "query": "trim sheet modular settings",
+      "priority": 4.0,
+      "origin": "relance",
+      "depth": 2,
+      "parent": "42f0a441928e5090",
+      "reason": "lacune : aucun parametre chiffre dans la source (vdn-7cfca40ab941)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-22T21:59:51+00:00",
+      "updated": "2026-12-22T21:59:51+00:00",
+      "result": null
     }
   },
   "daily": {
     "date": "2026-12-22",
-    "items": 12,
-    "fetch": 86
+    "items": 16,
+    "fetch": 112
   }
 }
