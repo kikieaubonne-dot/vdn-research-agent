@@ -1439,11 +1439,23 @@
       "depth": 0,
       "parent": null,
       "reason": "requete de base du sujet",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-15T20:12:16+00:00",
-      "updated": "2026-11-15T20:12:16+00:00",
-      "result": null
+      "updated": "2026-12-22T01:28:01+00:00",
+      "result": {
+        "returned": 9,
+        "fetched": 8,
+        "created": 0,
+        "rejected": 8,
+        "duplicates": 0,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1797902868.1970484,
+      "finished_ts": 1797902881.037698
     },
     "e3f890fd94ede93e": {
       "key": "e3f890fd94ede93e",
@@ -1469,11 +1481,29 @@
       "depth": 0,
       "parent": null,
       "reason": "requete de base du sujet",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-15T20:12:16+00:00",
-      "updated": "2026-11-15T20:12:16+00:00",
-      "result": null
+      "updated": "2026-12-22T01:28:12+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 1,
+        "rejected": 7,
+        "duplicates": 2,
+        "updated": 0,
+        "notes": [
+          "vdn-912b2624f88d"
+        ],
+        "followups": [
+          "modular building kit settings",
+          "modular building kit step by step implementation tutorial code",
+          "modular building kit Roblox Studio implementation compatibility"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1797902881.0496225,
+      "finished_ts": 1797902892.265256
     },
     "6160814d75eb12a0": {
       "key": "6160814d75eb12a0",
@@ -1563,11 +1593,31 @@
       "depth": 0,
       "parent": null,
       "reason": "requete de base du sujet",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-15T20:12:16+00:00",
-      "updated": "2026-11-15T20:12:16+00:00",
-      "result": null
+      "updated": "2026-12-22T01:28:22+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 2,
+        "rejected": 6,
+        "duplicates": 1,
+        "updated": 0,
+        "notes": [
+          "vdn-97acb46bb406",
+          "vdn-d02775056743"
+        ],
+        "followups": [
+          "IK foot placement settings",
+          "IK foot placement tutorial",
+          "IK foot placement step by step implementation tutorial code",
+          "IK foot placement Roblox Studio implementation compatibility"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1797902892.2769005,
+      "finished_ts": 1797902902.7047784
     },
     "b8df3720537dcf96": {
       "key": "b8df3720537dcf96",
@@ -11624,11 +11674,25 @@
       "depth": 2,
       "parent": "c716d6a1e93a10bf",
       "reason": "compatibilite Roblox non etablie",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-19T18:29:19+00:00",
-      "updated": "2026-12-19T18:29:19+00:00",
-      "result": null
+      "updated": "2026-12-22T01:27:48+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 7,
+        "created": 1,
+        "rejected": 6,
+        "duplicates": 5,
+        "updated": 0,
+        "notes": [
+          "vdn-8253c0dc656c"
+        ],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1797902857.3598468,
+      "finished_ts": 1797902868.1852534
     },
     "c482b593222dff4d": {
       "key": "c482b593222dff4d",
@@ -11734,11 +11798,116 @@
       "created": "2026-12-21T08:58:19+00:00",
       "updated": "2026-12-21T08:58:19+00:00",
       "result": null
+    },
+    "d7040da1fd1323f4": {
+      "key": "d7040da1fd1323f4",
+      "topic": "manor",
+      "query": "modular building kit settings",
+      "priority": 4.5,
+      "origin": "relance",
+      "depth": 1,
+      "parent": "bc67a52713cb4f3f",
+      "reason": "lacune : aucun parametre chiffre dans la source (vdn-912b2624f88d)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-22T01:28:12+00:00",
+      "updated": "2026-12-22T01:28:12+00:00",
+      "result": null
+    },
+    "dc3aabb9c6da55bb": {
+      "key": "dc3aabb9c6da55bb",
+      "topic": "manor",
+      "query": "modular building kit step by step implementation tutorial code",
+      "priority": 4.5,
+      "origin": "relance_lacune",
+      "depth": 1,
+      "parent": "bc67a52713cb4f3f",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-22T01:28:12+00:00",
+      "updated": "2026-12-22T01:28:12+00:00",
+      "result": null
+    },
+    "0ef6d7c7c43cf8a3": {
+      "key": "0ef6d7c7c43cf8a3",
+      "topic": "manor",
+      "query": "modular building kit Roblox Studio implementation compatibility",
+      "priority": 4.5,
+      "origin": "relance_lacune",
+      "depth": 1,
+      "parent": "bc67a52713cb4f3f",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-22T01:28:12+00:00",
+      "updated": "2026-12-22T01:28:12+00:00",
+      "result": null
+    },
+    "b129a339e2f2e52f": {
+      "key": "b129a339e2f2e52f",
+      "topic": "traversal",
+      "query": "IK foot placement settings",
+      "priority": 4.5,
+      "origin": "relance",
+      "depth": 1,
+      "parent": "d58395f22c394508",
+      "reason": "lacune : aucun parametre chiffre dans la source (vdn-97acb46bb406)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-22T01:28:22+00:00",
+      "updated": "2026-12-22T01:28:22+00:00",
+      "result": null
+    },
+    "d093c145bb8d68d3": {
+      "key": "d093c145bb8d68d3",
+      "topic": "traversal",
+      "query": "IK foot placement tutorial",
+      "priority": 4.5,
+      "origin": "relance",
+      "depth": 1,
+      "parent": "d58395f22c394508",
+      "reason": "lacune : aucune etape exploitable (vdn-d02775056743)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-22T01:28:22+00:00",
+      "updated": "2026-12-22T01:28:22+00:00",
+      "result": null
+    },
+    "660c7fe9d4cb4b73": {
+      "key": "660c7fe9d4cb4b73",
+      "topic": "traversal",
+      "query": "IK foot placement step by step implementation tutorial code",
+      "priority": 4.5,
+      "origin": "relance_lacune",
+      "depth": 1,
+      "parent": "d58395f22c394508",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-22T01:28:22+00:00",
+      "updated": "2026-12-22T01:28:22+00:00",
+      "result": null
+    },
+    "dc8895f241649f28": {
+      "key": "dc8895f241649f28",
+      "topic": "traversal",
+      "query": "IK foot placement Roblox Studio implementation compatibility",
+      "priority": 4.5,
+      "origin": "relance_lacune",
+      "depth": 1,
+      "parent": "d58395f22c394508",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-22T01:28:22+00:00",
+      "updated": "2026-12-22T01:28:22+00:00",
+      "result": null
     }
   },
   "daily": {
-    "date": "2026-12-21",
-    "items": 12,
-    "fetch": 79
+    "date": "2026-12-22",
+    "items": 4,
+    "fetch": 31
   }
 }

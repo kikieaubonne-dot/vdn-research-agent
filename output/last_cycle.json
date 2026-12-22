@@ -1,118 +1,188 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-21T18:59:26+00:00",
-  "finished": "2026-12-21T19:00:10+00:00",
+  "started": "2026-12-22T01:27:37+00:00",
+  "finished": "2026-12-22T01:28:23+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "door interaction physics tutorial Roblox Studio implementation compatibility",
-      "topic": "immersive_gameplay",
-      "depth": 2,
-      "origin": "relance_lacune",
-      "status": "done",
-      "created": 0,
-      "rejected": 8,
-      "duplicates": 1,
-      "fetched": 8,
-      "notes": [],
-      "followups": []
-    },
-    {
-      "query": "custom rig Motor6D settings step by step implementation tutorial code",
+      "query": "custom rig Motor6D tutorial Roblox Studio implementation compatibility",
       "topic": "rigging",
       "depth": 2,
       "origin": "relance_lacune",
       "status": "done",
-      "created": 0,
-      "rejected": 8,
-      "duplicates": 2,
-      "fetched": 8,
-      "notes": [],
-      "followups": []
-    },
-    {
-      "query": "realistic skin SurfaceAppearance",
-      "topic": "character",
-      "depth": 0,
-      "origin": "seed",
-      "status": "done",
       "created": 1,
-      "rejected": 4,
-      "duplicates": 1,
-      "fetched": 5,
+      "rejected": 6,
+      "duplicates": 5,
+      "fetched": 7,
       "notes": [
         {
-          "id": "vdn-963760ee1393",
-          "path": "knowledge/characters/963760ee1393-skin-a-humanoid-model.md",
+          "id": "vdn-8253c0dc656c",
+          "path": "knowledge/animation/8253c0dc656c-custom-particle-effects.md",
           "status": "documente",
-          "topic": "character",
-          "query": "realistic skin SurfaceAppearance",
-          "url": "https://create.roblox.com/docs/art/modeling/skin-a-humanoid-model",
-          "missing": []
+          "topic": "rigging",
+          "query": "custom rig Motor6D tutorial Roblox Studio implementation compatibility",
+          "url": "https://create.roblox.com/docs/tutorials/use-case-tutorials/vfx/custom-particle-effects",
+          "missing": [
+            "aucun parametre chiffre dans la source"
+          ]
         }
       ],
       "followups": []
     },
     {
-      "query": "Animation settings",
-      "topic": "blender_animation",
-      "depth": 1,
-      "origin": "relance",
+      "query": "hair cards alpha",
+      "topic": "character",
+      "depth": 0,
+      "origin": "seed",
       "status": "done",
       "created": 0,
-      "rejected": 6,
-      "duplicates": 6,
-      "fetched": 6,
+      "rejected": 8,
+      "duplicates": 0,
+      "fetched": 8,
       "notes": [],
       "followups": []
+    },
+    {
+      "query": "modular building kit",
+      "topic": "manor",
+      "depth": 0,
+      "origin": "seed",
+      "status": "done",
+      "created": 1,
+      "rejected": 7,
+      "duplicates": 2,
+      "fetched": 8,
+      "notes": [
+        {
+          "id": "vdn-912b2624f88d",
+          "path": "knowledge/architecture/912b2624f88d-how-can-i-improve-my-buildings-performance.md",
+          "status": "documente",
+          "topic": "manor",
+          "query": "modular building kit",
+          "url": "https://devforum.roblox.com/t/1160043",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee"
+          ]
+        }
+      ],
+      "followups": [
+        {
+          "query": "modular building kit settings",
+          "reason": "lacune : aucun parametre chiffre dans la source (vdn-912b2624f88d)",
+          "topic": "manor"
+        },
+        {
+          "query": "modular building kit step by step implementation tutorial code",
+          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+          "topic": "manor"
+        },
+        {
+          "query": "modular building kit Roblox Studio implementation compatibility",
+          "reason": "compatibilite Roblox non etablie",
+          "topic": "manor"
+        }
+      ]
+    },
+    {
+      "query": "IK foot placement",
+      "topic": "traversal",
+      "depth": 0,
+      "origin": "seed",
+      "status": "done",
+      "created": 2,
+      "rejected": 6,
+      "duplicates": 1,
+      "fetched": 8,
+      "notes": [
+        {
+          "id": "vdn-97acb46bb406",
+          "path": "knowledge/animation/97acb46bb406-r15-ik-foot-placement.md",
+          "status": "documente",
+          "topic": "traversal",
+          "query": "IK foot placement",
+          "url": "https://devforum.roblox.com/t/68675",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee"
+          ]
+        },
+        {
+          "id": "vdn-d02775056743",
+          "path": "knowledge/animation/d02775056743-cant-make-characters-pelvis-move-up-and-down-on-ik.md",
+          "status": "candidat",
+          "topic": "traversal",
+          "query": "IK foot placement",
+          "url": "https://devforum.roblox.com/t/3419249",
+          "missing": [
+            "aucune limite Roblox citee",
+            "aucune etape exploitable"
+          ]
+        }
+      ],
+      "followups": [
+        {
+          "query": "IK foot placement settings",
+          "reason": "lacune : aucun parametre chiffre dans la source (vdn-97acb46bb406)",
+          "topic": "traversal"
+        },
+        {
+          "query": "IK foot placement tutorial",
+          "reason": "lacune : aucune etape exploitable (vdn-d02775056743)",
+          "topic": "traversal"
+        },
+        {
+          "query": "IK foot placement step by step implementation tutorial code",
+          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+          "topic": "traversal"
+        },
+        {
+          "query": "IK foot placement Roblox Studio implementation compatibility",
+          "reason": "compatibilite Roblox non etablie",
+          "topic": "traversal"
+        }
+      ]
     }
   ],
-  "created": 1,
-  "fetched": 27,
-  "rejected": 26,
-  "followups_added": 0,
+  "created": 4,
+  "fetched": 31,
+  "rejected": 27,
+  "followups_added": 7,
   "seeded": 0,
   "recovered": 0,
   "errors": [],
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 16,
+      "pending": 19,
       "running": 0,
-      "done": 384,
+      "done": 388,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
-      "date": "2026-12-21",
-      "items": 12,
-      "fetch": 79
+      "date": "2026-12-22",
+      "items": 4,
+      "fetch": 31
     },
     "next": [
       {
-        "query": "custom rig Motor6D tutorial Roblox Studio implementation compatibility",
-        "topic": "rigging",
-        "priority": 6.0,
-        "depth": 2,
-        "origin": "relance_lacune"
-      },
-      {
-        "query": "hair cards alpha",
+        "query": "dynamic heads FACS",
         "topic": "character",
         "priority": 6.0,
         "depth": 0,
         "origin": "seed"
       },
       {
-        "query": "modular building kit",
-        "topic": "manor",
+        "query": "ledge shimmy system",
+        "topic": "traversal",
         "priority": 5.0,
         "depth": 0,
         "origin": "seed"
       },
       {
-        "query": "IK foot placement",
-        "topic": "traversal",
+        "query": "interior horror lighting",
+        "topic": "manor",
         "priority": 5.0,
         "depth": 0,
         "origin": "seed"
@@ -120,6 +190,13 @@
       {
         "query": "SurfaceAppearance settings",
         "topic": "rendering",
+        "priority": 4.5,
+        "depth": 1,
+        "origin": "relance"
+      },
+      {
+        "query": "SurfaceAppearance limitations",
+        "topic": "spruce",
         "priority": 4.5,
         "depth": 1,
         "origin": "relance"

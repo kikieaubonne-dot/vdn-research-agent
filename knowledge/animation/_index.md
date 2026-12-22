@@ -2,12 +2,13 @@
 
 Classement : statut, puis confiance, puis niveau de la source (1 = doc officielle). Les fiches rejetées sont en bas, gardées pour l'historique.
 
-## Documenté (42)
+## Documenté (44)
 
 - [[animation/c5e3853e32ee-animation-editor|Animation Editor]] — niv. 1 · conf. moyenne — « You can move these joints to [create poses](#create-poses) and then smoothly animate the rig from pose to pose. »
 - [[animation/901178697d43-animation-graph-editor|Animation Graph Editor]] — niv. 1 · conf. moyenne — « - **Animation Graph Editor**: Use this tool to take those clips and organize them into a logic tree to drive sophisticated gameplay behavior… »
 - [[animation/47a5aeae2fef-blender-and-maya-texture-settings|Blender and Maya texture settings]] — niv. 1 · conf. moyenne — « description: "Learn to assign basic or PBR textures in Blender or Maya to natively import into Studio." »
 - [[animation/5a8a37647cbd-create-character-animations|Create character animations]] — niv. 1 · conf. moyenne — « url: /docs/en-us/tutorials/use-case-tutorials/animation/create-an-animation »
+- [[animation/8253c0dc656c-custom-particle-effects|Custom particle effects]] — niv. 1 · conf. moyenne — « A `Class.ParticleEmitter` has a property called **Texture** that determines the image that will be repeated in the effect. »
 - [[animation/77a67eafabb0-export-avatar-animations-from-maya|Export avatar animations from Maya]] — niv. 1 · conf. moyenne — « title: "Export avatar animations from Maya" »
 - [[animation/22303de0252d-export-rigid-accessories|Export rigid accessories]] — niv. 1 · conf. moyenne — « url: /docs/en-us/avatar/rigid-accessories/export »
 - [[animation/240a9f115b98-export-settings|Export settings]] — niv. 1 · conf. moyenne — « url: /docs/en-us/art/modeling/export-requirements »
@@ -44,13 +45,15 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/86134768c90b-import-multiple-fbx-animations|Import Multiple FBX Animations]] — niv. 2 · conf. faible — « I want to import all of the animations from an FBX file into the animation editor in studio. »
 - [[animation/e661209abb7c-issue-with-fbx-animation-import|Issue with FBX Animation Import]] — niv. 2 · conf. faible — « I’m trying to import the following FBX animation into Roblox Studio using the animation editor’s “Import from FBX” feature. »
 - [[animation/24b4f1df2039-issues-with-setting-the-transparency-of-the-childr|Issues with setting the transparency of the children in a model]] — niv. 2 · conf. faible — « local npcLocation: Model = game.ReplicatedStorage:WaitForChild("Rig") »
+- [[animation/97acb46bb406-r15-ik-foot-placement|R15 IK Foot Placement]] — niv. 2 · conf. faible — « c is a “flat” plane that we’ll use to solve our triangle on. »
 - [[animation/4c01cb4a85c6-set-first-person-arms-transparency-back-to-transpa|Set first person arms transparency back to transparent]] — niv. 2 · conf. faible — « bodyPart.LocalTransparencyModifier = bodyPart.Transparency »
 - [[animation/d51bdb3acdf3-setting-up-an-r15-block-rig-for-modelling-blender|Setting up an R15 Block Rig for Modelling (Blender 2.8x+)]] — niv. 2 · conf. faible — « In this short guide we will walk through the process of setting up and creating models to fit the R15 Block rig. »
 
-## Candidat (97)
+## Candidat (98)
 
 - [[animation/bc5d173890e9-animation-blending-issue|Animation Blending Issue]] — niv. 1 · conf. faible — « You need to change the animation track’s priority via Enum.AnimationPriority »
 - [[animation/49bb7932b65f-animation-events|Animation events]] — niv. 1 · conf. faible — « You can define animation **event markers** across the timeline span and use `Class.AnimationTrack:GetMarkerReachedSignal()|GetMarkerReachedS… »
+- [[animation/d02775056743-cant-make-characters-pelvis-move-up-and-down-on-ik|Cant make characters pelvis move up and down on ik foot placement]] — niv. 1 · conf. faible — « local Footstep_left_ik_raycast = workspace:Raycast(script.Parent.Ragdoll.Activator.LeftFoot.Position + Vector3.new(0,2,0),Vector3.new(0,-2.3… »
 - [[animation/96da2f2efb24-class-animator|Class: Animator]] — niv. 1 · conf. faible — « See [Animation in Roblox](/docs/en-us/animation.md) to learn how to create and add »
 - [[animation/31039f3b0285-class-keyframe|Class: Keyframe]] — niv. 1 · conf. faible — « [Keyframe](/docs/reference/engine/classes/Keyframe.md) names can be set in the Roblox Animation Editor when »
 - [[animation/30313273c7d0-class-keyframesequence|Class: KeyframeSequence]] — niv. 1 · conf. faible — « - **Property `Loop`** (`boolean`): Determines whether the animation stored in this AnimationClip is »

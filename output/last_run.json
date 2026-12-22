@@ -1,131 +1,148 @@
 {
-  "started_utc": "2026-12-21T18:59:58+00:00",
+  "started_utc": "2026-12-22T01:28:12+00:00",
   "version": "5.0",
   "queries": 1,
   "trials": 3,
   "returned": 12,
-  "fetched": 6,
-  "accepted": 0,
-  "created": 0,
+  "fetched": 8,
+  "accepted": 2,
+  "created": 2,
   "updated": 0,
-  "duplicates": 6,
+  "duplicates": 1,
   "rejected": 6,
   "errors": [],
   "rejection_reasons": {
-    "hors sujet": 1,
-    "pas assez de contenu technique": 4,
-    "aucun lien avec Roblox ou la chaîne Blender": 4
+    "hors sujet": 3,
+    "pas assez de contenu technique": 5,
+    "aucun lien avec Roblox ou la chaîne Blender": 1
   },
   "trials_detail": [
     {
       "provider": "roblox_docs",
-      "topic": "blender_animation",
-      "origin": "relance",
-      "strategy": "terms",
-      "query": "Animation settings",
+      "topic": "traversal",
+      "origin": "seed",
+      "strategy": "facet",
+      "query": "IK foot placement limit",
       "returned": 4,
       "accepted": 0,
       "new": 0,
       "updated": 0,
-      "duplicates": 3,
-      "offtopic": 1,
+      "duplicates": 1,
+      "offtopic": 3,
       "error": null,
-      "technical_mean": 0.12,
-      "duration_s": 1.07,
+      "technical_mean": 0.0,
+      "duration_s": 3.1,
       "reward": 0.0
     },
     {
       "provider": "devforum",
-      "topic": "blender_animation",
-      "origin": "relance",
-      "strategy": "terms",
-      "query": "Animation settings",
+      "topic": "traversal",
+      "origin": "seed",
+      "strategy": "facet",
+      "query": "IK foot placement limit",
       "returned": 4,
-      "accepted": 0,
-      "new": 0,
+      "accepted": 2,
+      "new": 2,
       "updated": 0,
-      "duplicates": 3,
-      "offtopic": 1,
+      "duplicates": 0,
+      "offtopic": 2,
       "error": null,
-      "technical_mean": 0.04,
-      "duration_s": 1.62,
-      "reward": 0.0
+      "technical_mean": 0.37,
+      "duration_s": 5.22,
+      "reward": 0.348
     },
     {
       "provider": "github",
-      "topic": "blender_animation",
-      "origin": "relance",
-      "strategy": "terms",
-      "query": "Animation settings",
+      "topic": "traversal",
+      "origin": "seed",
+      "strategy": "synonyms",
+      "query": "animation foot placement",
       "returned": 4,
       "accepted": 0,
       "new": 0,
       "updated": 0,
       "duplicates": 0,
-      "offtopic": 4,
+      "offtopic": 1,
       "error": null,
-      "technical_mean": 0.4,
-      "duration_s": 8.64,
-      "reward": 0.0
+      "technical_mean": 0.2,
+      "duration_s": 2.05,
+      "reward": 0.03
     }
   ],
-  "created_notes": [],
+  "created_notes": [
+    {
+      "id": "vdn-97acb46bb406",
+      "path": "knowledge/animation/97acb46bb406-r15-ik-foot-placement.md",
+      "status": "documente",
+      "topic": "traversal",
+      "query": "IK foot placement",
+      "url": "https://devforum.roblox.com/t/68675"
+    },
+    {
+      "id": "vdn-d02775056743",
+      "path": "knowledge/animation/d02775056743-cant-make-characters-pelvis-move-up-and-down-on-ik.md",
+      "status": "candidat",
+      "topic": "traversal",
+      "query": "IK foot placement",
+      "url": "https://devforum.roblox.com/t/3419249"
+    }
+  ],
   "rejected_candidates": [
     {
-      "topical": 0.25,
-      "technical": 0.12,
+      "topical": 0.0,
+      "technical": 0.0,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.25 < 0.5)",
-        "pas assez de contenu technique (0.12)"
+        "hors sujet (pertinence 0.0 < 0.5)",
+        "pas assez de contenu technique (0.0)"
+      ]
+    },
+    {
+      "topical": 0.0,
+      "technical": 0.0,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.0 < 0.5)",
+        "pas assez de contenu technique (0.0)"
+      ]
+    },
+    {
+      "topical": 0.167,
+      "technical": 0.0,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.167 < 0.5)",
+        "pas assez de contenu technique (0.0)"
       ]
     },
     {
       "topical": 0.75,
-      "technical": 0.04,
+      "technical": 0.08,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "pas assez de contenu technique (0.04)"
+        "pas assez de contenu technique (0.08)"
+      ]
+    },
+    {
+      "topical": 0.583,
+      "technical": 0.08,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "pas assez de contenu technique (0.08)"
       ]
     },
     {
       "topical": 0.75,
-      "technical": 0.52,
+      "technical": 0.2,
       "roblox": false,
       "noise": [],
       "reasons": [
         "aucun lien avec Roblox ou la chaîne Blender"
-      ]
-    },
-    {
-      "topical": 1.0,
-      "technical": 1.0,
-      "roblox": false,
-      "noise": [],
-      "reasons": [
-        "aucun lien avec Roblox ou la chaîne Blender"
-      ]
-    },
-    {
-      "topical": 0.5,
-      "technical": 0.04,
-      "roblox": false,
-      "noise": [],
-      "reasons": [
-        "aucun lien avec Roblox ou la chaîne Blender",
-        "pas assez de contenu technique (0.04)"
-      ]
-    },
-    {
-      "topical": 0.75,
-      "technical": 0.04,
-      "roblox": false,
-      "noise": [],
-      "reasons": [
-        "aucun lien avec Roblox ou la chaîne Blender",
-        "pas assez de contenu technique (0.04)"
       ]
     }
   ],
@@ -134,5 +151,5 @@
     "devforum",
     "github"
   ],
-  "finished_utc": "2026-12-21T19:00:10+00:00"
+  "finished_utc": "2026-12-22T01:28:22+00:00"
 }

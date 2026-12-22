@@ -2151,6 +2151,22 @@
   "https://create.roblox.com/docs/art/modeling/skin-a-humanoid-model": {
    "id": "vdn-963760ee1393",
    "path": "knowledge/characters/963760ee1393-skin-a-humanoid-model.md"
+  },
+  "https://create.roblox.com/docs/tutorials/use-case-tutorials/vfx/custom-particle-effects": {
+   "id": "vdn-8253c0dc656c",
+   "path": "knowledge/animation/8253c0dc656c-custom-particle-effects.md"
+  },
+  "https://devforum.roblox.com/t/1160043": {
+   "id": "vdn-912b2624f88d",
+   "path": "knowledge/architecture/912b2624f88d-how-can-i-improve-my-buildings-performance.md"
+  },
+  "https://devforum.roblox.com/t/68675": {
+   "id": "vdn-97acb46bb406",
+   "path": "knowledge/animation/97acb46bb406-r15-ik-foot-placement.md"
+  },
+  "https://devforum.roblox.com/t/3419249": {
+   "id": "vdn-d02775056743",
+   "path": "knowledge/animation/d02775056743-cant-make-characters-pelvis-move-up-and-down-on-ik.md"
   }
  },
  "fingerprints": {
@@ -4653,6 +4669,22 @@
   "c50b62bab62bbdc5": "vdn-2d23a19783a4",
   "78eecde58030ec2e": "vdn-2d23a19783a4",
   "572d9194b1c97ee0": "vdn-2bac2d40c4f0",
-  "8a49853b89ec4865": "vdn-2bac2d40c4f0"
+  "8a49853b89ec4865": "vdn-2bac2d40c4f0",
+  "fb586294582fffeb": "vdn-9565ab1aac18",
+  "dae1f748fdbfbcc3": "vdn-9565ab1aac18",
+  "478df5821214b11d": "vdn-399d72dd8e04",
+  "a60b56aa2f3f7b62": "vdn-6d7c90d1df1f",
+  "72470545b1d72325": "vdn-6d7c90d1df1f",
+  "80d5eac9eeaa2b94": "vdn-97acb46bb406",
+  "2dc02e424b40ed5f": "vdn-97acb46bb406",
+  "1db1dd46af7f15c4": "vdn-d02775056743",
+  "e8fdf42b556df952": "vdn-d02775056743",
+  "e7ba42b71e07a0e1": "vdn-d02775056743",
+  "bc5e68703fbf93a4": "vdn-d02775056743",
+  "5c59a70c0a1862d3": "vdn-d02775056743",
+  "da42ae18df3b08ea": "vdn-d02775056743",
+  "ff4933e925c212f0": "vdn-d02775056743",
+  "7a1a68d5c73cc829": "vdn-d02775056743",
+  "6bd63220e9b14fc4": "vdn-96868c61c46e"
  }
 }

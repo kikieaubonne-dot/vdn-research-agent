@@ -332,7 +332,7 @@
     "MicroProfiler rendering": 2,
     "photogrammetry rock import": 2,
     "skinned mesh facial animation": 2,
-    "modular building kit": 1,
+    "modular building kit": 2,
     "tree wind bones": 1,
     "forest streaming trees": 1,
     "foliage alpha distance": 1,
@@ -689,9 +689,12 @@
     "trim sheet modular": 1,
     "door interaction physics tutorial Roblox Studio implementation compatibility": 1,
     "custom rig Motor6D settings step by step implementation tutorial code": 1,
-    "realistic skin SurfaceAppearance": 1
+    "realistic skin SurfaceAppearance": 1,
+    "custom rig Motor6D tutorial Roblox Studio implementation compatibility": 1,
+    "hair cards alpha": 1,
+    "IK foot placement": 1
   },
-  "runs": 395,
+  "runs": 399,
   "errors": [],
   "rotation": 4
 }
