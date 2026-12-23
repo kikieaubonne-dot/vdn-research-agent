@@ -191,16 +191,17 @@
         "best_mean": 0.06266666666666666
       },
       "synonyms": {
-        "n": 2,
+        "n": 3,
         "reward": 0.0,
-        "returned": 8,
+        "returned": 12,
         "accepted": 0,
         "new": 0,
-        "offtopic": 7,
+        "offtopic": 11,
         "duplicates": 1,
         "errors": 0,
         "empty": 0,
         "recent": [
+          0.0,
           0.0,
           0.0
         ],
@@ -260,21 +261,22 @@
         "best_mean": 0.022
       },
       "synonyms": {
-        "n": 3,
-        "reward": 0.0,
-        "returned": 8,
-        "accepted": 0,
-        "new": 0,
-        "offtopic": 8,
+        "n": 4,
+        "reward": 0.196,
+        "returned": 12,
+        "accepted": 1,
+        "new": 1,
+        "offtopic": 11,
         "duplicates": 0,
         "errors": 0,
         "empty": 1,
         "recent": [
           0.0,
           0.0,
-          0.0
+          0.0,
+          0.196
         ],
-        "best_mean": 0.0
+        "best_mean": 0.049
       },
       "facet": {
         "n": 3,
@@ -479,19 +481,20 @@
         "returned": 0
       },
       "terms": {
-        "n": 6,
+        "n": 7,
         "reward": 0.1192,
-        "returned": 24,
+        "returned": 28,
         "accepted": 1,
         "new": 1,
-        "offtopic": 13,
-        "duplicates": 10,
+        "offtopic": 15,
+        "duplicates": 12,
         "errors": 0,
         "empty": 0,
         "recent": [
           0.0,
           0.0,
           0.1192,
+          0.0,
           0.0,
           0.0,
           0.0
@@ -576,11 +579,11 @@
         "best_mean": 0.02
       },
       "synonyms": {
-        "n": 6,
-        "reward": 0.03,
-        "returned": 24,
-        "accepted": 0,
-        "new": 0,
+        "n": 7,
+        "reward": 0.7100000000000001,
+        "returned": 25,
+        "accepted": 1,
+        "new": 1,
         "offtopic": 18,
         "duplicates": 0,
         "errors": 0,
@@ -591,9 +594,10 @@
           0.0,
           0.0,
           0.0,
-          0.03
+          0.03,
+          0.68
         ],
-        "best_mean": 0.005
+        "best_mean": 0.10142857142857144
       },
       "facet": {
         "n": 7,
@@ -744,13 +748,13 @@
     },
     "roblox_docs:snow": {
       "terms": {
-        "n": 19,
-        "reward": 3.6500000000000004,
-        "returned": 70,
+        "n": 20,
+        "reward": 3.66,
+        "returned": 74,
         "accepted": 9,
         "new": 9,
-        "offtopic": 21,
-        "duplicates": 40,
+        "offtopic": 24,
+        "duplicates": 41,
         "errors": 0,
         "empty": 0,
         "recent": [
@@ -758,10 +762,10 @@
           0.0,
           0.0,
           0.0,
-          0.0,
           0.404,
           0.01,
-          0.0
+          0.0,
+          0.01
         ],
         "best_mean": 0.994
       },
@@ -810,24 +814,24 @@
     },
     "devforum:snow": {
       "terms": {
-        "n": 17,
+        "n": 18,
         "reward": 3.5260000000000007,
-        "returned": 65,
+        "returned": 69,
         "accepted": 14,
         "new": 14,
-        "offtopic": 36,
-        "duplicates": 15,
+        "offtopic": 37,
+        "duplicates": 18,
         "errors": 0,
         "empty": 0,
         "recent": [
-          0.3,
           0.1,
           0.284,
           0.108,
           0.524,
           0.33,
           0.1,
-          0.534
+          0.534,
+          0.0
         ],
         "best_mean": 0.2074117647058824
       },
@@ -878,23 +882,23 @@
     },
     "github:snow": {
       "terms": {
-        "n": 16,
-        "reward": 1.5659999999999998,
-        "returned": 51,
+        "n": 17,
+        "reward": 1.6119999999999999,
+        "returned": 55,
         "accepted": 7,
         "new": 7,
-        "offtopic": 29,
-        "duplicates": 5,
+        "offtopic": 30,
+        "duplicates": 8,
         "errors": 0,
         "empty": 3,
         "recent": [
-          0.0,
           0.0,
           0.258,
           0.0,
           0.0,
           0.0,
           0.196,
+          0.046,
           0.046
         ],
         "best_mean": 0.15228571428571427
@@ -1938,13 +1942,13 @@
     },
     "roblox_docs:character": {
       "terms": {
-        "n": 6,
+        "n": 7,
         "reward": 2.3779999999999997,
-        "returned": 19,
+        "returned": 23,
         "accepted": 7,
         "new": 7,
         "offtopic": 2,
-        "duplicates": 6,
+        "duplicates": 10,
         "errors": 0,
         "empty": 0,
         "recent": [
@@ -1953,7 +1957,8 @@
           0.7,
           0.0,
           0.964,
-          0.014
+          0.014,
+          0.0
         ],
         "best_mean": 0.4728
       },
@@ -2025,16 +2030,17 @@
         "best_mean": 0.952
       },
       "facet": {
-        "n": 1,
-        "reward": 0.028,
-        "returned": 4,
+        "n": 2,
+        "reward": 0.056,
+        "returned": 8,
         "accepted": 0,
         "new": 0,
-        "offtopic": 2,
-        "duplicates": 2,
+        "offtopic": 4,
+        "duplicates": 4,
         "errors": 0,
         "empty": 0,
         "recent": [
+          0.028,
           0.028
         ],
         "best_mean": 0.028
@@ -2058,16 +2064,17 @@
         "best_mean": 0.0
       },
       "synonyms": {
-        "n": 1,
+        "n": 2,
         "reward": 0.0,
-        "returned": 4,
+        "returned": 8,
         "accepted": 0,
         "new": 0,
-        "offtopic": 4,
-        "duplicates": 0,
+        "offtopic": 6,
+        "duplicates": 2,
         "errors": 0,
         "empty": 0,
         "recent": [
+          0.0,
           0.0
         ],
         "best_mean": 0.0
@@ -2109,18 +2116,19 @@
         "best_mean": 0.267
       },
       "synonyms": {
-        "n": 2,
+        "n": 3,
         "reward": 0.424,
-        "returned": 5,
+        "returned": 9,
         "accepted": 2,
         "new": 2,
-        "offtopic": 3,
+        "offtopic": 7,
         "duplicates": 0,
         "errors": 0,
         "empty": 0,
         "recent": [
           0.0,
-          0.424
+          0.424,
+          0.0
         ],
         "best_mean": 0.212
       },
@@ -2387,16 +2395,17 @@
         "best_mean": 0.0
       },
       "facet": {
-        "n": 6,
+        "n": 7,
         "reward": 0.0,
-        "returned": 24,
+        "returned": 28,
         "accepted": 0,
         "new": 0,
-        "offtopic": 15,
-        "duplicates": 9,
+        "offtopic": 18,
+        "duplicates": 10,
         "errors": 0,
         "empty": 0,
         "recent": [
+          0.0,
           0.0,
           0.0,
           0.0,

@@ -1,143 +1,84 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-23T02:23:35+00:00",
-  "finished": "2026-12-23T02:24:17+00:00",
+  "started": "2026-12-23T10:04:56+00:00",
+  "finished": "2026-12-23T10:05:40+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "skinned mesh facial settings",
+      "query": "skinned mesh facial animation step by step implementation tutorial code",
       "topic": "character",
       "depth": 1,
-      "origin": "relance",
+      "origin": "relance_lacune",
       "status": "done",
       "created": 1,
-      "rejected": 6,
-      "duplicates": 5,
-      "fetched": 7,
+      "rejected": 7,
+      "duplicates": 4,
+      "fetched": 8,
       "notes": [
         {
-          "id": "vdn-e6192acdb9f9",
-          "path": "knowledge/characters/e6192acdb9f9-skinned-mesh-help.md",
+          "id": "vdn-0b0ecbe88881",
+          "path": "knowledge/characters/0b0ecbe88881-hongfaqiu-cesium-wind-layer-a-cesium-plugin-for-gp.md",
           "status": "candidat",
           "topic": "character",
-          "query": "skinned mesh facial settings",
-          "url": "https://devforum.roblox.com/t/1225801",
+          "query": "skinned mesh facial animation step by step implementation tutorial code",
+          "url": "https://github.com/hongfaqiu/cesium-wind-layer",
           "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee",
-            "aucune etape exploitable"
-          ]
-        }
-      ],
-      "followups": [
-        {
-          "query": "skinned mesh facial settings step by step implementation tutorial code",
-          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-          "topic": "character"
-        }
-      ]
-    },
-    {
-      "query": "MeshPart Material tutorial",
-      "topic": "snow",
-      "depth": 2,
-      "origin": "relance",
-      "status": "done",
-      "created": 1,
-      "rejected": 4,
-      "duplicates": 7,
-      "fetched": 5,
-      "notes": [
-        {
-          "id": "vdn-e1e1ab1917bd",
-          "path": "knowledge/snow/e1e1ab1917bd-tutorial-on-lighting-and-materials.md",
-          "status": "documente",
-          "topic": "snow",
-          "query": "MeshPart Material tutorial",
-          "url": "https://devforum.roblox.com/t/235510",
-          "missing": [
-            "aucune limite Roblox citee"
+            "aucun parametre chiffre dans la source"
           ]
         }
       ],
       "followups": []
     },
     {
-      "query": "trim sheet modular step by step implementation tutorial code",
+      "query": "MeshPart Material settings",
+      "topic": "snow",
+      "depth": 2,
+      "origin": "relance",
+      "status": "done",
+      "created": 0,
+      "rejected": 5,
+      "duplicates": 7,
+      "fetched": 5,
+      "notes": [],
+      "followups": []
+    },
+    {
+      "query": "modular building kit Roblox Studio implementation compatibility",
       "topic": "manor",
       "depth": 1,
       "origin": "relance_lacune",
       "status": "done",
-      "created": 2,
-      "rejected": 5,
-      "duplicates": 5,
-      "fetched": 7,
-      "notes": [
-        {
-          "id": "vdn-e8d012f77979",
-          "path": "knowledge/architecture/e8d012f77979-s-dafarra-variable-height-double-pendulum-code-for.md",
-          "status": "candidat",
-          "topic": "manor",
-          "query": "trim sheet modular step by step implementation tutorial code",
-          "url": "https://github.com/s-dafarra/variable-height-double-pendulum",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee",
-            "aucune etape exploitable"
-          ]
-        },
-        {
-          "id": "vdn-5566c9345d7a",
-          "path": "knowledge/architecture/5566c9345d7a-imbeka06-atlas-atlas-is-an-ai-system-architect-tha.md",
-          "status": "candidat",
-          "topic": "manor",
-          "query": "trim sheet modular step by step implementation tutorial code",
-          "url": "https://github.com/imbeka06/atlas",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee",
-            "aucune etape exploitable"
-          ]
-        }
-      ],
+      "created": 0,
+      "rejected": 8,
+      "duplicates": 4,
+      "fetched": 8,
+      "notes": [],
       "followups": [
         {
-          "query": "trim sheet modular step by step implementation tutorial code Roblox Studio implementation compatibility",
-          "reason": "compatibilite Roblox non etablie",
+          "query": "modular building kit Roblox Studio implementation compatibility step by step implementation tutorial code",
+          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
           "topic": "manor"
         }
       ]
     },
     {
-      "query": "SurfaceAppearance limitations",
-      "topic": "spruce",
+      "query": "IK foot placement step by step implementation tutorial code",
+      "topic": "traversal",
       "depth": 1,
-      "origin": "relance",
+      "origin": "relance_lacune",
       "status": "done",
-      "created": 2,
-      "rejected": 3,
-      "duplicates": 1,
-      "fetched": 5,
+      "created": 1,
+      "rejected": 5,
+      "duplicates": 3,
+      "fetched": 6,
       "notes": [
         {
-          "id": "vdn-5c771da97244",
-          "path": "knowledge/vegetation/5c771da97244-blocktruthdao-blender-export-pipelines-3d-blender.md",
+          "id": "vdn-a5e9b284caed",
+          "path": "knowledge/animation/a5e9b284caed-abyssalababeel-realstep-dynamic-foot-placement-aut.md",
           "status": "candidat",
-          "topic": "spruce",
-          "query": "SurfaceAppearance limitations",
-          "url": "https://github.com/blocktruthdao/blender-export-pipelines",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee"
-          ]
-        },
-        {
-          "id": "vdn-460694c15f88",
-          "path": "knowledge/vegetation/460694c15f88-lugasrmdhn-blender-export-pipelines-3d-blender-exp.md",
-          "status": "candidat",
-          "topic": "spruce",
-          "query": "SurfaceAppearance limitations",
-          "url": "https://github.com/lugasrmdhn/blender-export-pipelines",
+          "topic": "traversal",
+          "query": "IK foot placement step by step implementation tutorial code",
+          "url": "https://github.com/abyssalababeel/realstep-dynamic-foot-placement",
           "missing": [
             "aucun parametre chiffre dans la source",
             "aucune limite Roblox citee",
@@ -145,73 +86,62 @@
           ]
         }
       ],
-      "followups": [
-        {
-          "query": "SurfaceAppearance limitations tutorial",
-          "reason": "lacune : aucune etape exploitable (vdn-460694c15f88)",
-          "topic": "spruce"
-        },
-        {
-          "query": "SurfaceAppearance limitations step by step implementation tutorial code",
-          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-          "topic": "spruce"
-        }
-      ]
+      "followups": []
     }
   ],
-  "created": 6,
-  "fetched": 24,
-  "rejected": 18,
-  "followups_added": 4,
+  "created": 2,
+  "fetched": 27,
+  "rejected": 25,
+  "followups_added": 1,
   "seeded": 0,
   "recovered": 0,
   "errors": [],
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 32,
+      "pending": 29,
       "running": 0,
-      "done": 403,
+      "done": 407,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
       "date": "2026-12-23",
-      "items": 4,
-      "fetch": 24
+      "items": 8,
+      "fetch": 51
     },
     "next": [
       {
-        "query": "skinned mesh facial animation step by step implementation tutorial code",
+        "query": "dynamic heads FACS settings",
         "topic": "character",
         "priority": 5.5,
         "depth": 1,
-        "origin": "relance_lacune"
-      },
-      {
-        "query": "MeshPart Material settings",
-        "topic": "snow",
-        "priority": 5.0,
-        "depth": 2,
         "origin": "relance"
       },
       {
-        "query": "modular building kit Roblox Studio implementation compatibility",
+        "query": "modular building kit settings",
         "topic": "manor",
         "priority": 4.5,
         "depth": 1,
-        "origin": "relance_lacune"
+        "origin": "relance"
       },
       {
-        "query": "IK foot placement step by step implementation tutorial code",
+        "query": "IK foot placement settings",
         "topic": "traversal",
         "priority": 4.5,
         "depth": 1,
-        "origin": "relance_lacune"
+        "origin": "relance"
       },
       {
         "query": "SurfaceAppearance settings step by step implementation tutorial code",
         "topic": "rendering",
+        "priority": 4.0,
+        "depth": 2,
+        "origin": "relance_lacune"
+      },
+      {
+        "query": "SurfaceAppearance limitations step by step implementation tutorial code",
+        "topic": "spruce",
         "priority": 4.0,
         "depth": 2,
         "origin": "relance_lacune"

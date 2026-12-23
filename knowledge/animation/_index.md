@@ -49,7 +49,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/4c01cb4a85c6-set-first-person-arms-transparency-back-to-transpa|Set first person arms transparency back to transparent]] — niv. 2 · conf. faible — « bodyPart.LocalTransparencyModifier = bodyPart.Transparency »
 - [[animation/d51bdb3acdf3-setting-up-an-r15-block-rig-for-modelling-blender|Setting up an R15 Block Rig for Modelling (Blender 2.8x+)]] — niv. 2 · conf. faible — « In this short guide we will walk through the process of setting up and creating models to fit the R15 Block rig. »
 
-## Candidat (99)
+## Candidat (100)
 
 - [[animation/bc5d173890e9-animation-blending-issue|Animation Blending Issue]] — niv. 1 · conf. faible — « You need to change the animation track’s priority via Enum.AnimationPriority »
 - [[animation/49bb7932b65f-animation-events|Animation events]] — niv. 1 · conf. faible — « You can define animation **event markers** across the timeline span and use `Class.AnimationTrack:GetMarkerReachedSignal()|GetMarkerReachedS… »
@@ -128,6 +128,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/f026370cfc52-viewmodel-animations-how-do-i-do-it|Viewmodel Animations; How do I do it?]] — niv. 2 · conf. faible — « To fix this I just copy and pasted the in game viewmodel and animated the rig from there. »
 - [[animation/817b9d973016-what-do-you-use-for-animators|What Do You Use (For Animators)]] — niv. 2 · conf. faible — « I normally use Roblox animation editor because i’m very lazy to install other. »
 - [[animation/25c3adc09550-you-can-no-longer-import-by-animation-id-in-the-ed|You can no longer import by Animation ID in the editor.]] — niv. 2 · conf. faible — « You can no longer import by Animation ID in the editor. »
+- [[animation/a5e9b284caed-abyssalababeel-realstep-dynamic-foot-placement-aut|AbyssalAbabeel/RealStep-Dynamic-Foot-Placement — Auto Foot IK is a lightweight and fully customizable foot placement system designed for Unity humanoid characte]] — niv. 3 · conf. faible — « It automatically positions each foot on uneven terrain using raycasting and IK adjustment, delivering realistic step alignment during moveme… »
 - [[animation/982ad02ea496-asieh-daneshi-fixanimationsautomatically-unity-edi|Asieh-Daneshi/FixAnimationsAutomatically — Unity editor scripts (C#) that fix FBX import settings and set up animator conditions and humanoid rigs automatically]] — niv. 3 · conf. faible — « Unity editor scripts (C#) that fix FBX import settings and set up animator conditions and humanoid rigs automatically. »
 - [[animation/b0d1741d06ce-cgartpython-blender-plus-python-a-tutorial-series|CGArtPython/blender_plus_python — A tutorial series about creating art with Blender Python scripts]] — niv. 3 · conf. faible — « # Python for Blender: How to import images into Blender’s video sequence editor »
 - [[animation/0c93fca2be8e-godlander-objmc-a-tool-to-bypass-minecraft-java-ed|Godlander/objmc — A tool to bypass Minecraft Java Edition model limits by baking vertex data into texture.]] — niv. 3 · conf. faible — « these must have same number of vertices if used in same animation. »

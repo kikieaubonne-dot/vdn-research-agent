@@ -1,43 +1,27 @@
 {
-  "started_utc": "2026-12-23T02:24:09+00:00",
+  "started_utc": "2026-12-23T10:05:31+00:00",
   "version": "5.0",
   "queries": 1,
   "trials": 3,
-  "returned": 6,
-  "fetched": 5,
-  "accepted": 2,
-  "created": 2,
+  "returned": 9,
+  "fetched": 6,
+  "accepted": 1,
+  "created": 1,
   "updated": 0,
-  "duplicates": 1,
-  "rejected": 3,
+  "duplicates": 3,
+  "rejected": 5,
   "errors": [],
   "rejection_reasons": {
-    "pas assez de contenu technique": 3
+    "hors sujet": 3,
+    "pas assez de contenu technique": 5
   },
   "trials_detail": [
     {
       "provider": "roblox_docs",
-      "topic": "spruce",
-      "origin": "relance",
-      "strategy": "terms",
-      "query": "SurfaceAppearance",
-      "returned": 0,
-      "accepted": 0,
-      "new": 0,
-      "updated": 0,
-      "duplicates": 0,
-      "offtopic": 0,
-      "error": null,
-      "technical_mean": 0.0,
-      "duration_s": 0.01,
-      "reward": 0.0
-    },
-    {
-      "provider": "devforum",
-      "topic": "spruce",
-      "origin": "relance",
+      "topic": "traversal",
+      "origin": "relance_lacune",
       "strategy": "facet",
-      "query": "SurfaceAppearance limit",
+      "query": "IK foot placement limit",
       "returned": 4,
       "accepted": 0,
       "new": 0,
@@ -45,49 +29,88 @@
       "duplicates": 1,
       "offtopic": 3,
       "error": null,
+      "technical_mean": 0.0,
+      "duration_s": 3.26,
+      "reward": 0.0
+    },
+    {
+      "provider": "devforum",
+      "topic": "traversal",
+      "origin": "relance_lacune",
+      "strategy": "terms",
+      "query": "IK foot placement step",
+      "returned": 4,
+      "accepted": 0,
+      "new": 0,
+      "updated": 0,
+      "duplicates": 2,
+      "offtopic": 2,
+      "error": null,
       "technical_mean": 0.08,
-      "duration_s": 4.23,
+      "duration_s": 3.0,
       "reward": 0.0
     },
     {
       "provider": "github",
-      "topic": "spruce",
-      "origin": "relance",
-      "strategy": "terms",
-      "query": "SurfaceAppearance",
-      "returned": 2,
-      "accepted": 2,
-      "new": 2,
+      "topic": "traversal",
+      "origin": "relance_lacune",
+      "strategy": "synonyms",
+      "query": "animation foot placement step",
+      "returned": 1,
+      "accepted": 1,
+      "new": 1,
       "updated": 0,
       "duplicates": 0,
       "offtopic": 0,
       "error": null,
-      "technical_mean": 0.3,
-      "duration_s": 3.74,
-      "reward": 0.72
+      "technical_mean": 0.2,
+      "duration_s": 2.19,
+      "reward": 0.68
     }
   ],
   "created_notes": [
     {
-      "id": "vdn-5c771da97244",
-      "path": "knowledge/vegetation/5c771da97244-blocktruthdao-blender-export-pipelines-3d-blender.md",
+      "id": "vdn-a5e9b284caed",
+      "path": "knowledge/animation/a5e9b284caed-abyssalababeel-realstep-dynamic-foot-placement-aut.md",
       "status": "candidat",
-      "topic": "spruce",
-      "query": "SurfaceAppearance limitations",
-      "url": "https://github.com/blocktruthdao/blender-export-pipelines"
-    },
-    {
-      "id": "vdn-460694c15f88",
-      "path": "knowledge/vegetation/460694c15f88-lugasrmdhn-blender-export-pipelines-3d-blender-exp.md",
-      "status": "candidat",
-      "topic": "spruce",
-      "query": "SurfaceAppearance limitations",
-      "url": "https://github.com/lugasrmdhn/blender-export-pipelines"
+      "topic": "traversal",
+      "query": "IK foot placement step by step implementation tutorial code",
+      "url": "https://github.com/abyssalababeel/realstep-dynamic-foot-placement"
     }
   ],
   "rejected_candidates": [
     {
-      "topical": 0.6,
+      "topical": 0.083,
+      "technical": 0.0,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.083 < 0.5)",
+        "pas assez de contenu technique (0.0)"
+      ]
+    },
+    {
+      "topical": 0.167,
+      "technical": 0.0,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.167 < 0.5)",
+        "pas assez de contenu technique (0.0)"
+      ]
+    },
+    {
+      "topical": 0.083,
+      "technical": 0.0,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.083 < 0.5)",
+        "pas assez de contenu technique (0.0)"
+      ]
+    },
+    {
+      "topical": 0.5,
       "technical": 0.08,
       "roblox": true,
       "noise": [],
@@ -96,21 +119,12 @@
       ]
     },
     {
-      "topical": 0.6,
-      "technical": 0.04,
+      "topical": 0.5,
+      "technical": 0.08,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "pas assez de contenu technique (0.04)"
-      ]
-    },
-    {
-      "topical": 0.6,
-      "technical": 0.12,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "pas assez de contenu technique (0.12)"
+        "pas assez de contenu technique (0.08)"
       ]
     }
   ],
@@ -119,5 +133,5 @@
     "devforum",
     "github"
   ],
-  "finished_utc": "2026-12-23T02:24:17+00:00"
+  "finished_utc": "2026-12-23T10:05:39+00:00"
 }

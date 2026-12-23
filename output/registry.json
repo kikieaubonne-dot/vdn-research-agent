@@ -2255,6 +2255,14 @@
   "https://github.com/lugasrmdhn/blender-export-pipelines": {
    "id": "vdn-460694c15f88",
    "path": "knowledge/vegetation/460694c15f88-lugasrmdhn-blender-export-pipelines-3d-blender-exp.md"
+  },
+  "https://github.com/hongfaqiu/cesium-wind-layer": {
+   "id": "vdn-0b0ecbe88881",
+   "path": "knowledge/characters/0b0ecbe88881-hongfaqiu-cesium-wind-layer-a-cesium-plugin-for-gp.md"
+  },
+  "https://github.com/abyssalababeel/realstep-dynamic-foot-placement": {
+   "id": "vdn-a5e9b284caed",
+   "path": "knowledge/animation/a5e9b284caed-abyssalababeel-realstep-dynamic-foot-placement-aut.md"
   }
  },
  "fingerprints": {
@@ -4876,6 +4884,27 @@
   "285cd078f45b9b48": "vdn-5566c9345d7a",
   "083176865dc44d97": "vdn-5566c9345d7a",
   "b6d8a5348983d50f": "vdn-5c771da97244",
-  "137777f08ccaedac": "vdn-5c771da97244"
+  "137777f08ccaedac": "vdn-5c771da97244",
+  "cfec2a638ff467e7": "vdn-0b0ecbe88881",
+  "cfc4e1d1c8df1a19": "vdn-0b0ecbe88881",
+  "d978bcfd507438e9": "vdn-0b0ecbe88881",
+  "70d43460d982e974": "vdn-0b0ecbe88881",
+  "a59df08fa6d8bbd3": "vdn-0b0ecbe88881",
+  "9d5edd8f034324b0": "vdn-0b0ecbe88881",
+  "f0bb6b93efa9b6c5": "vdn-0b0ecbe88881",
+  "c4df129976b8d74e": "vdn-e125673c8980",
+  "c50edcaa98cd37a0": "vdn-e125673c8980",
+  "3f028a275d724186": "vdn-e125673c8980",
+  "3947fa593d5a258f": "vdn-e125673c8980",
+  "96d9550013a5be4f": "vdn-e125673c8980",
+  "70d5e34a58585f8a": "vdn-e125673c8980",
+  "0ea5b77bc3f20535": "vdn-13ca58925463",
+  "37d9055dcc0e282b": "vdn-13ca58925463",
+  "8b890b63ebfcb289": "vdn-13ca58925463",
+  "f2374d037c0c64f8": "vdn-13ca58925463",
+  "0b7ae6ea0ef2d910": "vdn-6056ba7b5205",
+  "057ee76819a78e48": "vdn-6056ba7b5205",
+  "d907bd491edf28e1": "vdn-a311cd4e3989",
+  "68e41511bc583fbe": "vdn-a5e9b284caed"
  }
 }

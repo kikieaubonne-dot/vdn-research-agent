@@ -11843,11 +11843,25 @@
       "depth": 1,
       "parent": "02fc5d6a6303ed65",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-21T08:58:10+00:00",
-      "updated": "2026-12-21T08:58:10+00:00",
-      "result": null
+      "updated": "2026-12-23T10:05:09+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 1,
+        "rejected": 7,
+        "duplicates": 4,
+        "updated": 0,
+        "notes": [
+          "vdn-0b0ecbe88881"
+        ],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1798020296.0275335,
+      "finished_ts": 1798020309.755563
     },
     "3455d64f59821b79": {
       "key": "3455d64f59821b79",
@@ -12013,11 +12027,25 @@
       "depth": 1,
       "parent": "bc67a52713cb4f3f",
       "reason": "compatibilite Roblox non etablie",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-22T01:28:12+00:00",
-      "updated": "2026-12-22T01:28:12+00:00",
-      "result": null
+      "updated": "2026-12-23T10:05:31+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 0,
+        "rejected": 8,
+        "duplicates": 4,
+        "updated": 0,
+        "notes": [],
+        "followups": [
+          "modular building kit Roblox Studio implementation compatibility step by step implementation tutorial code"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1798020318.122506,
+      "finished_ts": 1798020331.3956304
     },
     "b129a339e2f2e52f": {
       "key": "b129a339e2f2e52f",
@@ -12058,11 +12086,25 @@
       "depth": 1,
       "parent": "d58395f22c394508",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-22T01:28:22+00:00",
-      "updated": "2026-12-22T01:28:22+00:00",
-      "result": null
+      "updated": "2026-12-23T10:05:39+00:00",
+      "result": {
+        "returned": 9,
+        "fetched": 6,
+        "created": 1,
+        "rejected": 5,
+        "duplicates": 3,
+        "updated": 0,
+        "notes": [
+          "vdn-a5e9b284caed"
+        ],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1798020331.4100316,
+      "finished_ts": 1798020339.8763068
     },
     "dc8895f241649f28": {
       "key": "dc8895f241649f28",
@@ -12349,11 +12391,23 @@
       "depth": 2,
       "parent": "d78db907dee93022",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-e763f1e7fb2a)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-22T16:49:12+00:00",
-      "updated": "2026-12-22T16:49:12+00:00",
-      "result": null
+      "updated": "2026-12-23T10:05:18+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 5,
+        "created": 0,
+        "rejected": 5,
+        "duplicates": 7,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1798020309.769647,
+      "finished_ts": 1798020318.108347
     },
     "b9127dea448c8532": {
       "key": "b9127dea448c8532",
@@ -12557,11 +12611,26 @@
       "created": "2026-12-23T02:24:17+00:00",
       "updated": "2026-12-23T02:24:17+00:00",
       "result": null
+    },
+    "e83c43dfcc9194e2": {
+      "key": "e83c43dfcc9194e2",
+      "topic": "manor",
+      "query": "modular building kit Roblox Studio implementation compatibility step by step implementation tutorial code",
+      "priority": 4.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "0ef6d7c7c43cf8a3",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-23T10:05:31+00:00",
+      "updated": "2026-12-23T10:05:31+00:00",
+      "result": null
     }
   },
   "daily": {
     "date": "2026-12-23",
-    "items": 4,
-    "fetch": 24
+    "items": 8,
+    "fetch": 51
   }
 }
