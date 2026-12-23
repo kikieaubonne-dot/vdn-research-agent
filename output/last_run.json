@@ -1,44 +1,27 @@
 {
-  "started_utc": "2026-12-23T10:05:31+00:00",
+  "started_utc": "2026-12-23T17:21:30+00:00",
   "version": "5.0",
   "queries": 1,
   "trials": 3,
-  "returned": 9,
-  "fetched": 6,
-  "accepted": 1,
-  "created": 1,
+  "returned": 8,
+  "fetched": 3,
+  "accepted": 0,
+  "created": 0,
   "updated": 0,
-  "duplicates": 3,
-  "rejected": 5,
+  "duplicates": 5,
+  "rejected": 3,
   "errors": [],
   "rejection_reasons": {
     "hors sujet": 3,
-    "pas assez de contenu technique": 5
+    "pas assez de contenu technique": 2
   },
   "trials_detail": [
     {
       "provider": "roblox_docs",
-      "topic": "traversal",
-      "origin": "relance_lacune",
-      "strategy": "facet",
-      "query": "IK foot placement limit",
-      "returned": 4,
-      "accepted": 0,
-      "new": 0,
-      "updated": 0,
-      "duplicates": 1,
-      "offtopic": 3,
-      "error": null,
-      "technical_mean": 0.0,
-      "duration_s": 3.26,
-      "reward": 0.0
-    },
-    {
-      "provider": "devforum",
-      "topic": "traversal",
+      "topic": "rendering",
       "origin": "relance_lacune",
       "strategy": "terms",
-      "query": "IK foot placement step",
+      "query": "SurfaceAppearance settings step tutorial",
       "returned": 4,
       "accepted": 0,
       "new": 0,
@@ -47,84 +30,73 @@
       "offtopic": 2,
       "error": null,
       "technical_mean": 0.08,
-      "duration_s": 3.0,
+      "duration_s": 2.23,
+      "reward": 0.0
+    },
+    {
+      "provider": "devforum",
+      "topic": "rendering",
+      "origin": "relance_lacune",
+      "strategy": "terms",
+      "query": "SurfaceAppearance settings step tutorial",
+      "returned": 4,
+      "accepted": 0,
+      "new": 0,
+      "updated": 0,
+      "duplicates": 3,
+      "offtopic": 1,
+      "error": null,
+      "technical_mean": 0.04,
+      "duration_s": 1.62,
       "reward": 0.0
     },
     {
       "provider": "github",
-      "topic": "traversal",
+      "topic": "rendering",
       "origin": "relance_lacune",
-      "strategy": "synonyms",
-      "query": "animation foot placement step",
-      "returned": 1,
-      "accepted": 1,
-      "new": 1,
+      "strategy": "terms",
+      "query": "SurfaceAppearance settings step tutorial",
+      "returned": 0,
+      "accepted": 0,
+      "new": 0,
       "updated": 0,
       "duplicates": 0,
       "offtopic": 0,
       "error": null,
-      "technical_mean": 0.2,
-      "duration_s": 2.19,
-      "reward": 0.68
+      "technical_mean": 0.0,
+      "duration_s": 0.75,
+      "reward": 0.0
     }
   ],
-  "created_notes": [
-    {
-      "id": "vdn-a5e9b284caed",
-      "path": "knowledge/animation/a5e9b284caed-abyssalababeel-realstep-dynamic-foot-placement-aut.md",
-      "status": "candidat",
-      "topic": "traversal",
-      "query": "IK foot placement step by step implementation tutorial code",
-      "url": "https://github.com/abyssalababeel/realstep-dynamic-foot-placement"
-    }
-  ],
+  "created_notes": [],
   "rejected_candidates": [
     {
-      "topical": 0.083,
+      "topical": 0.3,
       "technical": 0.0,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.083 < 0.5)",
+        "hors sujet (pertinence 0.3 < 0.5)",
         "pas assez de contenu technique (0.0)"
       ]
     },
     {
-      "topical": 0.167,
-      "technical": 0.0,
+      "topical": 0.3,
+      "technical": 0.16,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.167 < 0.5)",
-        "pas assez de contenu technique (0.0)"
+        "hors sujet (pertinence 0.3 < 0.5)"
       ]
     },
     {
-      "topical": 0.083,
-      "technical": 0.0,
+      "topical": 0.1,
+      "technical": 0.04,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.083 < 0.5)",
-        "pas assez de contenu technique (0.0)"
-      ]
-    },
-    {
-      "topical": 0.5,
-      "technical": 0.08,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "pas assez de contenu technique (0.08)"
-      ]
-    },
-    {
-      "topical": 0.5,
-      "technical": 0.08,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "pas assez de contenu technique (0.08)"
+        "hors sujet (pertinence 0.1 < 0.5)",
+        "pas assez de contenu technique (0.04)"
       ]
     }
   ],
@@ -133,5 +105,5 @@
     "devforum",
     "github"
   ],
-  "finished_utc": "2026-12-23T10:05:39+00:00"
+  "finished_utc": "2026-12-23T17:21:35+00:00"
 }

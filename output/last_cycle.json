@@ -1,14 +1,52 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-23T10:04:56+00:00",
-  "finished": "2026-12-23T10:05:40+00:00",
+  "started": "2026-12-23T17:20:54+00:00",
+  "finished": "2026-12-23T17:21:36+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "skinned mesh facial animation step by step implementation tutorial code",
+      "query": "dynamic heads FACS settings",
       "topic": "character",
       "depth": 1,
-      "origin": "relance_lacune",
+      "origin": "relance",
+      "status": "done",
+      "created": 0,
+      "rejected": 6,
+      "duplicates": 6,
+      "fetched": 6,
+      "notes": [],
+      "followups": [
+        {
+          "query": "dynamic heads FACS settings step by step implementation tutorial code",
+          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+          "topic": "character"
+        }
+      ]
+    },
+    {
+      "query": "modular building kit settings",
+      "topic": "manor",
+      "depth": 1,
+      "origin": "relance",
+      "status": "done",
+      "created": 0,
+      "rejected": 8,
+      "duplicates": 2,
+      "fetched": 8,
+      "notes": [],
+      "followups": [
+        {
+          "query": "modular building kit settings step by step implementation tutorial code",
+          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+          "topic": "manor"
+        }
+      ]
+    },
+    {
+      "query": "IK foot placement settings",
+      "topic": "traversal",
+      "depth": 1,
+      "origin": "relance",
       "status": "done",
       "created": 1,
       "rejected": 7,
@@ -16,83 +54,49 @@
       "fetched": 8,
       "notes": [
         {
-          "id": "vdn-0b0ecbe88881",
-          "path": "knowledge/characters/0b0ecbe88881-hongfaqiu-cesium-wind-layer-a-cesium-plugin-for-gp.md",
-          "status": "candidat",
-          "topic": "character",
-          "query": "skinned mesh facial animation step by step implementation tutorial code",
-          "url": "https://github.com/hongfaqiu/cesium-wind-layer",
-          "missing": [
-            "aucun parametre chiffre dans la source"
-          ]
-        }
-      ],
-      "followups": []
-    },
-    {
-      "query": "MeshPart Material settings",
-      "topic": "snow",
-      "depth": 2,
-      "origin": "relance",
-      "status": "done",
-      "created": 0,
-      "rejected": 5,
-      "duplicates": 7,
-      "fetched": 5,
-      "notes": [],
-      "followups": []
-    },
-    {
-      "query": "modular building kit Roblox Studio implementation compatibility",
-      "topic": "manor",
-      "depth": 1,
-      "origin": "relance_lacune",
-      "status": "done",
-      "created": 0,
-      "rejected": 8,
-      "duplicates": 4,
-      "fetched": 8,
-      "notes": [],
-      "followups": [
-        {
-          "query": "modular building kit Roblox Studio implementation compatibility step by step implementation tutorial code",
-          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-          "topic": "manor"
-        }
-      ]
-    },
-    {
-      "query": "IK foot placement step by step implementation tutorial code",
-      "topic": "traversal",
-      "depth": 1,
-      "origin": "relance_lacune",
-      "status": "done",
-      "created": 1,
-      "rejected": 5,
-      "duplicates": 3,
-      "fetched": 6,
-      "notes": [
-        {
-          "id": "vdn-a5e9b284caed",
-          "path": "knowledge/animation/a5e9b284caed-abyssalababeel-realstep-dynamic-foot-placement-aut.md",
+          "id": "vdn-95c43ea40f6b",
+          "path": "knowledge/animation/95c43ea40f6b-ik-foot-planting-without-using-animations.md",
           "status": "candidat",
           "topic": "traversal",
-          "query": "IK foot placement step by step implementation tutorial code",
-          "url": "https://github.com/abyssalababeel/realstep-dynamic-foot-placement",
+          "query": "IK foot placement settings",
+          "url": "https://devforum.roblox.com/t/3550516",
           "missing": [
-            "aucun parametre chiffre dans la source",
             "aucune limite Roblox citee",
             "aucune etape exploitable"
           ]
         }
       ],
+      "followups": [
+        {
+          "query": "IK foot placement settings step by step implementation tutorial code",
+          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+          "topic": "traversal"
+        },
+        {
+          "query": "IK foot placement settings Roblox Studio implementation compatibility",
+          "reason": "compatibilite Roblox non etablie",
+          "topic": "traversal"
+        }
+      ]
+    },
+    {
+      "query": "SurfaceAppearance settings step by step implementation tutorial code",
+      "topic": "rendering",
+      "depth": 2,
+      "origin": "relance_lacune",
+      "status": "done",
+      "created": 0,
+      "rejected": 3,
+      "duplicates": 5,
+      "fetched": 3,
+      "notes": [],
       "followups": []
     }
   ],
-  "created": 2,
-  "fetched": 27,
-  "rejected": 25,
-  "followups_added": 1,
+  "created": 1,
+  "fetched": 25,
+  "rejected": 24,
+  "followups_added": 4,
   "seeded": 0,
   "recovered": 0,
   "errors": [],
@@ -101,43 +105,36 @@
     "counts": {
       "pending": 29,
       "running": 0,
-      "done": 407,
+      "done": 411,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
       "date": "2026-12-23",
-      "items": 8,
-      "fetch": 51
+      "items": 12,
+      "fetch": 76
     },
     "next": [
       {
-        "query": "dynamic heads FACS settings",
+        "query": "Attachment limitations",
         "topic": "character",
         "priority": 5.5,
         "depth": 1,
         "origin": "relance"
       },
       {
-        "query": "modular building kit settings",
+        "query": "modular building kit step by step implementation tutorial code",
         "topic": "manor",
         "priority": 4.5,
         "depth": 1,
-        "origin": "relance"
+        "origin": "relance_lacune"
       },
       {
-        "query": "IK foot placement settings",
+        "query": "IK foot placement tutorial",
         "topic": "traversal",
         "priority": 4.5,
         "depth": 1,
         "origin": "relance"
-      },
-      {
-        "query": "SurfaceAppearance settings step by step implementation tutorial code",
-        "topic": "rendering",
-        "priority": 4.0,
-        "depth": 2,
-        "origin": "relance_lacune"
       },
       {
         "query": "SurfaceAppearance limitations step by step implementation tutorial code",
@@ -145,6 +142,13 @@
         "priority": 4.0,
         "depth": 2,
         "origin": "relance_lacune"
+      },
+      {
+        "query": "dynamic heads FACS tutorial",
+        "topic": "character",
+        "priority": 5.5,
+        "depth": 1,
+        "origin": "relance"
       }
     ]
   }

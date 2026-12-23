@@ -11997,11 +11997,25 @@
       "depth": 1,
       "parent": "bc67a52713cb4f3f",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-912b2624f88d)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-22T01:28:12+00:00",
-      "updated": "2026-12-22T01:28:12+00:00",
-      "result": null
+      "updated": "2026-12-23T17:21:17+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 0,
+        "rejected": 8,
+        "duplicates": 2,
+        "updated": 0,
+        "notes": [],
+        "followups": [
+          "modular building kit settings step by step implementation tutorial code"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1798046465.1688082,
+      "finished_ts": 1798046477.7515671
     },
     "dc3aabb9c6da55bb": {
       "key": "dc3aabb9c6da55bb",
@@ -12056,11 +12070,28 @@
       "depth": 1,
       "parent": "d58395f22c394508",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-97acb46bb406)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-22T01:28:22+00:00",
-      "updated": "2026-12-22T01:28:22+00:00",
-      "result": null
+      "updated": "2026-12-23T17:21:30+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 1,
+        "rejected": 7,
+        "duplicates": 4,
+        "updated": 0,
+        "notes": [
+          "vdn-95c43ea40f6b"
+        ],
+        "followups": [
+          "IK foot placement settings step by step implementation tutorial code",
+          "IK foot placement settings Roblox Studio implementation compatibility"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1798046477.7643588,
+      "finished_ts": 1798046490.794401
     },
     "d093c145bb8d68d3": {
       "key": "d093c145bb8d68d3",
@@ -12226,11 +12257,25 @@
       "depth": 1,
       "parent": "e3f890fd94ede93e",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-086731c24b61)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-22T08:56:54+00:00",
-      "updated": "2026-12-22T08:56:54+00:00",
-      "result": null
+      "updated": "2026-12-23T17:21:05+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 6,
+        "created": 0,
+        "rejected": 6,
+        "duplicates": 6,
+        "updated": 0,
+        "notes": [],
+        "followups": [
+          "dynamic heads FACS settings step by step implementation tutorial code"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1798046454.132774,
+      "finished_ts": 1798046465.1556928
     },
     "1c9a41214028cca3": {
       "key": "1c9a41214028cca3",
@@ -12361,11 +12406,23 @@
       "depth": 2,
       "parent": "03959f6f58a1af23",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-22T08:57:24+00:00",
-      "updated": "2026-12-22T08:57:24+00:00",
-      "result": null
+      "updated": "2026-12-23T17:21:35+00:00",
+      "result": {
+        "returned": 8,
+        "fetched": 3,
+        "created": 0,
+        "rejected": 3,
+        "duplicates": 5,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1798046490.8069255,
+      "finished_ts": 1798046495.4645758
     },
     "077f2ea8f856a1a6": {
       "key": "077f2ea8f856a1a6",
@@ -12626,11 +12683,71 @@
       "created": "2026-12-23T10:05:31+00:00",
       "updated": "2026-12-23T10:05:31+00:00",
       "result": null
+    },
+    "282b55b61848b4a4": {
+      "key": "282b55b61848b4a4",
+      "topic": "character",
+      "query": "dynamic heads FACS settings step by step implementation tutorial code",
+      "priority": 5.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "114ccdbf87a68fd7",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-23T17:21:05+00:00",
+      "updated": "2026-12-23T17:21:05+00:00",
+      "result": null
+    },
+    "779556a10d68facc": {
+      "key": "779556a10d68facc",
+      "topic": "manor",
+      "query": "modular building kit settings step by step implementation tutorial code",
+      "priority": 4.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "d7040da1fd1323f4",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-23T17:21:17+00:00",
+      "updated": "2026-12-23T17:21:17+00:00",
+      "result": null
+    },
+    "bedbb457f699af8a": {
+      "key": "bedbb457f699af8a",
+      "topic": "traversal",
+      "query": "IK foot placement settings step by step implementation tutorial code",
+      "priority": 4.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "b129a339e2f2e52f",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-23T17:21:30+00:00",
+      "updated": "2026-12-23T17:21:30+00:00",
+      "result": null
+    },
+    "c0d926b190b70aae": {
+      "key": "c0d926b190b70aae",
+      "topic": "traversal",
+      "query": "IK foot placement settings Roblox Studio implementation compatibility",
+      "priority": 4.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "b129a339e2f2e52f",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-23T17:21:30+00:00",
+      "updated": "2026-12-23T17:21:30+00:00",
+      "result": null
     }
   },
   "daily": {
     "date": "2026-12-23",
-    "items": 8,
-    "fetch": 51
+    "items": 12,
+    "fetch": 76
   }
 }

@@ -2263,6 +2263,10 @@
   "https://github.com/abyssalababeel/realstep-dynamic-foot-placement": {
    "id": "vdn-a5e9b284caed",
    "path": "knowledge/animation/a5e9b284caed-abyssalababeel-realstep-dynamic-foot-placement-aut.md"
+  },
+  "https://devforum.roblox.com/t/3550516": {
+   "id": "vdn-95c43ea40f6b",
+   "path": "knowledge/animation/95c43ea40f6b-ik-foot-planting-without-using-animations.md"
   }
  },
  "fingerprints": {
@@ -4905,6 +4909,16 @@
   "0b7ae6ea0ef2d910": "vdn-6056ba7b5205",
   "057ee76819a78e48": "vdn-6056ba7b5205",
   "d907bd491edf28e1": "vdn-a311cd4e3989",
-  "68e41511bc583fbe": "vdn-a5e9b284caed"
+  "68e41511bc583fbe": "vdn-a5e9b284caed",
+  "0f02330904c920f3": "vdn-65934fac3cb0",
+  "14695e09a0115c83": "vdn-65934fac3cb0",
+  "94d3535c14b9fe82": "vdn-65934fac3cb0",
+  "e6423be99be8d9bc": "vdn-65934fac3cb0",
+  "971decb03df87ece": "vdn-5eba8fc04a88",
+  "bc008020b2f4015c": "vdn-95c43ea40f6b",
+  "98e8478d500860f9": "vdn-95c43ea40f6b",
+  "74bc41b7384af873": "vdn-95c43ea40f6b",
+  "5e28365061b20647": "vdn-95c43ea40f6b",
+  "683af113c0ef1c7d": "vdn-1437590a4b14"
  }
 }
