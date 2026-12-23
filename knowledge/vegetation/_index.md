@@ -18,7 +18,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[spruce/c20177c2856493a2bece-surfaceappearance-alphamode-transparency-rend|SurfaceAppearance AlphaMode.Transparency renders in bands on opaque MeshParts]] — niv. 2 · conf. faible
 - [[spruce/7de7a1a415ccdf51b0fe-texture-atlases-creating-foliage-texture-and-|Texture Atlases - Creating Foliage Texture and Meshes]] — niv. 2 · conf. faible
 
-## Candidat (21)
+## Candidat (23)
 
 - [[vegetation/6d81bcadd882-is-setting-a-bones-transform-faster-then-setting-i|Is setting a bones Transform faster then setting it's WorldPosition?]] — niv. 1 · conf. faible — « table.insert(bones, {bone = b, originalPos = b.WorldPosition}) »
 - [[vegetation/d5dda0d02f6d-manage-level-of-detail-settings-on-roblox|Manage level of detail settings on Roblox]] — niv. 1 · conf. faible — « ## Manage level of detail settings on Roblox: Introduction to LOD ([0:00](https://www.youtube.com/watch?v=Wwj8EkMWFhI&t=0s)) »
@@ -37,9 +37,11 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[vegetation/b886b667ef6e-starknightt-sedona-sunset-a-first-person-walk-up-a|StarKnightt/sedona-sunset — A first-person walk up a dry wash between red rock buttes in Sedona at golden hour. Every mesh, texture and sound generated procedur]] — niv. 3 · conf. faible — « | 2253×1267, fewer atmosphere samples | 81 fps | **74 fps** | »
 - [[vegetation/a96745dd31f7-toys0125-dynamicbonesstudio-a-useful-tool-for-quic|Toys0125/DynamicBonesStudio — A useful tool for quickly setting up and manipulating dynamic bones with VRChat Avatars]] — niv. 3 · conf. faible — « A useful tool for quickly setting up and manipulating dynamic bones with VRChat Avatars »
 - [[vegetation/486240bbfe78-vietducng-metashape-photogrammetry-metashape-step|VietDucNg/Metashape-photogrammetry — Metashape step-by-step tutorial for creating point clouds, orthomosaic, DEM and meshed model from aerial images]] — niv. 3 · conf. faible — « _[Metashape](https://www.agisoft.com/)_ step-by-step tutorial using GUI and Python console for photogrammetry (point clouds, DEM, mesh, text… »
+- [[vegetation/5c771da97244-blocktruthdao-blender-export-pipelines-3d-blender|blocktruthdao/blender-export-pipelines — [3d-blender] Export from Blender 5.3 with verified presets - Roblox (FBX/glTF, cages, R15, SurfaceAppearance), Unity (F]] — niv. 3 · conf. faible — « [3d-blender] Export from Blender 5.3 with verified presets - Roblox (FBX/glTF, cages, R15, SurfaceAppearance), Unity (FBX, Humanoid), Unreal… »
 - [[vegetation/f7672435c747-elderlansouza-c4d-colmap-tracking-importer-cinema|elderlansouza/c4d-colmap-tracking-importer — Cinema 4D Python importer for COLMAP/GLOMAP camera tracking. Builds Redshift-compatible animated cameras, imports s]] — niv. 3 · conf. faible — « ⚠️ **Note**: To visualise the point cloud in the Cinema 4D viewport, you must manually set the **Matrix object Distribution to Vertex**. »
 - [[vegetation/464308eb3b68-florentpoux-3d-data-materials-runnable-python-behi|florentPoux/3d-data-materials — Runnable Python behind my 3D data science tutorials. Point clouds, LiDAR, Gaussian splatting, meshing and spatial AI.]] — niv. 3 · conf. faible — « Filter, densify and Poisson-mesh a trained 3D Gaussian splat, then bake a real texture. »
 - [[vegetation/f0a590dbe049-iamtechartist-stained-glass-game-vfx-real-time-gam|iamtechartist/stained-glass-game-vfx — Real-time game VFX in three.js (WebGPU + TSL): a stained-glass shield that shatters and re-forms into a sword, rock spike]] — niv. 3 · conf. faible
+- [[vegetation/460694c15f88-lugasrmdhn-blender-export-pipelines-3d-blender-exp|lugasrmdhn/blender-export-pipelines — [3d-blender] Export from Blender 5.3 with verified presets - Roblox (FBX/glTF, cages, R15, SurfaceAppearance), Unity (FBX,]] — niv. 3 · conf. faible
 - [[spruce/4b3e4c63ddab358ee1df-nightcycle-quick-part|nightcycle/quick-part]] — niv. 3 · conf. faible
 
 ## Rejetées / obsolètes (4)

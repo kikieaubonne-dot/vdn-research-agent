@@ -702,9 +702,13 @@
     "skinned mesh facial animation Roblox Studio implementation compatibility": 1,
     "MeshPart Material step by step implementation tutorial code": 1,
     "MeshPart Material Roblox Studio implementation compatibility": 1,
-    "trim sheet modular Roblox Studio implementation compatibility": 1
+    "trim sheet modular Roblox Studio implementation compatibility": 1,
+    "skinned mesh facial settings": 1,
+    "MeshPart Material tutorial": 1,
+    "trim sheet modular step by step implementation tutorial code": 1,
+    "SurfaceAppearance limitations": 1
   },
-  "runs": 411,
+  "runs": 415,
   "errors": [],
   "rotation": 4
 }

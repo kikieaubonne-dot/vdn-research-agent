@@ -8,11 +8,13 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[architecture/912b2624f88d-how-can-i-improve-my-buildings-performance|How can I improve my Buildings Performance?]] — niv. 2 · conf. faible — « Setting Union/Mesh collision fidelity to, “Box” usually helps out a lot. »
 - [[architecture/7cfca40ab941-trim-textures-3d-modeling-and-unwrapping-trim-shee|Trim Textures - 3D Modeling and Unwrapping Trim Sheets]] — niv. 2 · conf. faible — « This article covers the topic of modeling and unwrapping meshes for use with trim textures (or trim sheets). »
 
-## Candidat (4)
+## Candidat (6)
 
 - [[architecture/472351e3fa2d-horror-lighting-help|Horror Lighting Help]] — niv. 1 · conf. faible — « I don’t have enough knowledge on what every single property under Lighting does. »
 - [[manor/a34902205b6bb5b6afb4-feedback-on-this-horror-house-interior|Feedback on this horror house interior]] — niv. 2 · conf. faible
 - [[architecture/5ba6f83b1443-help-on-interior-lighting|Help On Interior Lighting]] — niv. 2 · conf. faible — « Hi uhh, I have a question- You see I’m making some sort of job simulator game(An Office to be exact) And I ran Into a problem, I have tried … »
+- [[architecture/e8d012f77979-s-dafarra-variable-height-double-pendulum-code-for|S-Dafarra/variable-height-double-pendulum — Code for the paper "Non-Linear Trajectory Optimization for Large Step-Ups: Application to the Humanoid Robot Atlas"]] — niv. 3 · conf. faible — « Code for the paper "Non-Linear Trajectory Optimization for Large Step-Ups: Application to the Humanoid Robot Atlas" »
+- [[architecture/5566c9345d7a-imbeka06-atlas-atlas-is-an-ai-system-architect-tha|imbeka06/ATLAS — ATLAS is an AI system architect that turns vague ideas into clear, structured, and buildable software systems. It reasons about design, generat]] — niv. 3 · conf. faible — « On [Render](https://render.com): **New → Web Service** → connect repo → set **Root Directory** to `backend` »
 - [[architecture/c6d7b1217222-nalbam-spaceship-procedural-first-person-spaceship|nalbam/spaceship — Procedural first-person spaceship interior with interactive rooms, lighting, and audio, built with Three.js.]] — niv. 3 · conf. faible — « | Graphics quality | `high` (default) | original look: N8AO (Medium) + full-resolution bloom, pixel ratio min(devicePixelRatio, 1.75); N8AO … »
 
 ## Rejetées / obsolètes (9)

@@ -1,6 +1,6 @@
 # Benchmark VDN
 
-_2026-12-22T21:59:52+00:00 · jeux de test 5af458231264_
+_2026-12-23T02:24:17+00:00 · jeux de test 5af458231264_
 
 | Indicateur | Valeur |
 |---|---:|
@@ -19,7 +19,7 @@ Filtre de pertinence sur 54 cas réels étiquetés à la main : VP 8, FP 4, FN 1
 - faux positif : Feedback on this horror house interior (limite : retours d'apparence, peu technique)
 - faux positif : nightcycle/quick-part 
 
-RAG : 10 questions (FR/EN), réussite@1 0.7, réussite@3 0.9, MRR 0.8, tokens moyens 1113 (max 1412), questions négatives propres 1.0.
+RAG : 10 questions (FR/EN), réussite@1 0.7, réussite@3 0.9, MRR 0.8, tokens moyens 1118 (max 1412), questions négatives propres 1.0.
 
 - manqué : « importer un squelette personnalisé, os qui buguent » (rang None)
 

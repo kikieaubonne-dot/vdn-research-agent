@@ -11783,11 +11783,27 @@
       "depth": 1,
       "parent": "02fc5d6a6303ed65",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-94fcaf8a96b7)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-21T08:58:10+00:00",
-      "updated": "2026-12-21T08:58:10+00:00",
-      "result": null
+      "updated": "2026-12-23T02:23:48+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 7,
+        "created": 1,
+        "rejected": 6,
+        "duplicates": 5,
+        "updated": 0,
+        "notes": [
+          "vdn-e6192acdb9f9"
+        ],
+        "followups": [
+          "skinned mesh facial settings step by step implementation tutorial code"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1797992615.4951367,
+      "finished_ts": 1797992628.2959828
     },
     "2a362220ebd6b81c": {
       "key": "2a362220ebd6b81c",
@@ -11871,11 +11887,29 @@
       "depth": 1,
       "parent": "6160814d75eb12a0",
       "reason": "lacune : aucune limite Roblox citee (vdn-e421e636cea2)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-21T08:58:19+00:00",
-      "updated": "2026-12-21T08:58:19+00:00",
-      "result": null
+      "updated": "2026-12-23T02:24:17+00:00",
+      "result": {
+        "returned": 6,
+        "fetched": 5,
+        "created": 2,
+        "rejected": 3,
+        "duplicates": 1,
+        "updated": 0,
+        "notes": [
+          "vdn-5c771da97244",
+          "vdn-460694c15f88"
+        ],
+        "followups": [
+          "SurfaceAppearance limitations tutorial",
+          "SurfaceAppearance limitations step by step implementation tutorial code"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1797992649.133769,
+      "finished_ts": 1797992657.1250086
     },
     "776e6f176be4f197": {
       "key": "776e6f176be4f197",
@@ -11886,11 +11920,28 @@
       "depth": 1,
       "parent": "6160814d75eb12a0",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-21T08:58:19+00:00",
-      "updated": "2026-12-21T08:58:19+00:00",
-      "result": null
+      "updated": "2026-12-23T02:24:09+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 7,
+        "created": 2,
+        "rejected": 5,
+        "duplicates": 5,
+        "updated": 0,
+        "notes": [
+          "vdn-e8d012f77979",
+          "vdn-5566c9345d7a"
+        ],
+        "followups": [
+          "trim sheet modular step by step implementation tutorial code Roblox Studio implementation compatibility"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1797992636.4364345,
+      "finished_ts": 1797992649.1229038
     },
     "42f0a441928e5090": {
       "key": "42f0a441928e5090",
@@ -12313,11 +12364,25 @@
       "depth": 2,
       "parent": "d78db907dee93022",
       "reason": "lacune : aucune etape exploitable (vdn-0df3dbb111ca)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-22T16:49:12+00:00",
-      "updated": "2026-12-22T16:49:12+00:00",
-      "result": null
+      "updated": "2026-12-23T02:23:56+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 5,
+        "created": 1,
+        "rejected": 4,
+        "duplicates": 7,
+        "updated": 0,
+        "notes": [
+          "vdn-e1e1ab1917bd"
+        ],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1797992628.3061688,
+      "finished_ts": 1797992636.4258127
     },
     "3a33a8658f540359": {
       "key": "3a33a8658f540359",
@@ -12432,11 +12497,71 @@
       "created": "2026-12-22T21:59:51+00:00",
       "updated": "2026-12-22T21:59:51+00:00",
       "result": null
+    },
+    "7eedaad162df86a6": {
+      "key": "7eedaad162df86a6",
+      "topic": "character",
+      "query": "skinned mesh facial settings step by step implementation tutorial code",
+      "priority": 5.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "c482b593222dff4d",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-23T02:23:48+00:00",
+      "updated": "2026-12-23T02:23:48+00:00",
+      "result": null
+    },
+    "bccd64eb4f5801b3": {
+      "key": "bccd64eb4f5801b3",
+      "topic": "manor",
+      "query": "trim sheet modular step by step implementation tutorial code Roblox Studio implementation compatibility",
+      "priority": 4.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "776e6f176be4f197",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-23T02:24:09+00:00",
+      "updated": "2026-12-23T02:24:09+00:00",
+      "result": null
+    },
+    "a5bba4b294b207e6": {
+      "key": "a5bba4b294b207e6",
+      "topic": "spruce",
+      "query": "SurfaceAppearance limitations tutorial",
+      "priority": 4.0,
+      "origin": "relance",
+      "depth": 2,
+      "parent": "ac54442b1eb01767",
+      "reason": "lacune : aucune etape exploitable (vdn-460694c15f88)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-23T02:24:17+00:00",
+      "updated": "2026-12-23T02:24:17+00:00",
+      "result": null
+    },
+    "638b149b872d8d10": {
+      "key": "638b149b872d8d10",
+      "topic": "spruce",
+      "query": "SurfaceAppearance limitations step by step implementation tutorial code",
+      "priority": 4.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "ac54442b1eb01767",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-23T02:24:17+00:00",
+      "updated": "2026-12-23T02:24:17+00:00",
+      "result": null
     }
   },
   "daily": {
-    "date": "2026-12-22",
-    "items": 16,
-    "fetch": 112
+    "date": "2026-12-23",
+    "items": 4,
+    "fetch": 24
   }
 }

@@ -2231,6 +2231,30 @@
   "https://devforum.roblox.com/t/3171223": {
    "id": "vdn-7cfca40ab941",
    "path": "knowledge/architecture/7cfca40ab941-trim-textures-3d-modeling-and-unwrapping-trim-shee.md"
+  },
+  "https://devforum.roblox.com/t/1225801": {
+   "id": "vdn-e6192acdb9f9",
+   "path": "knowledge/characters/e6192acdb9f9-skinned-mesh-help.md"
+  },
+  "https://devforum.roblox.com/t/235510": {
+   "id": "vdn-e1e1ab1917bd",
+   "path": "knowledge/snow/e1e1ab1917bd-tutorial-on-lighting-and-materials.md"
+  },
+  "https://github.com/s-dafarra/variable-height-double-pendulum": {
+   "id": "vdn-e8d012f77979",
+   "path": "knowledge/architecture/e8d012f77979-s-dafarra-variable-height-double-pendulum-code-for.md"
+  },
+  "https://github.com/imbeka06/atlas": {
+   "id": "vdn-5566c9345d7a",
+   "path": "knowledge/architecture/5566c9345d7a-imbeka06-atlas-atlas-is-an-ai-system-architect-tha.md"
+  },
+  "https://github.com/blocktruthdao/blender-export-pipelines": {
+   "id": "vdn-5c771da97244",
+   "path": "knowledge/vegetation/5c771da97244-blocktruthdao-blender-export-pipelines-3d-blender.md"
+  },
+  "https://github.com/lugasrmdhn/blender-export-pipelines": {
+   "id": "vdn-460694c15f88",
+   "path": "knowledge/vegetation/460694c15f88-lugasrmdhn-blender-export-pipelines-3d-blender-exp.md"
   }
  },
  "fingerprints": {
@@ -4832,6 +4856,26 @@
   "f3da850f343e955d": "vdn-7cfca40ab941",
   "4aee53d15a6bd4ba": "vdn-7cfca40ab941",
   "fa228da16bfaa58e": "vdn-7cfca40ab941",
-  "657038ddd62b91c1": "vdn-ae08f4dd7a08"
+  "657038ddd62b91c1": "vdn-ae08f4dd7a08",
+  "cfcd2f6b9c386443": "vdn-e6192acdb9f9",
+  "4bfd52b4d1fa09e7": "vdn-ccf15afb057c",
+  "792201260572692a": "vdn-7398f6c648ab",
+  "3e717428bef684d0": "vdn-7398f6c648ab",
+  "cf89cc4253dd72a2": "vdn-7398f6c648ab",
+  "e0f8d7f679903e52": "vdn-7398f6c648ab",
+  "67ab258767306016": "vdn-7398f6c648ab",
+  "a702e3c70fdd6cd7": "vdn-7398f6c648ab",
+  "128dbb4dbd18fdc6": "vdn-7398f6c648ab",
+  "84d70293e1b6200b": "vdn-7398f6c648ab",
+  "74f7d01c17e9fad5": "vdn-a942370fbd32",
+  "abb8007a5d8608ae": "vdn-e8d012f77979",
+  "1908f15afdb812a8": "vdn-e8d012f77979",
+  "7b1a808eb7df9460": "vdn-e8d012f77979",
+  "78dae08b59eba25c": "vdn-e8d012f77979",
+  "2e9a209ad00e9ef3": "vdn-e8d012f77979",
+  "285cd078f45b9b48": "vdn-5566c9345d7a",
+  "083176865dc44d97": "vdn-5566c9345d7a",
+  "b6d8a5348983d50f": "vdn-5c771da97244",
+  "137777f08ccaedac": "vdn-5c771da97244"
  }
 }

@@ -1,154 +1,116 @@
 {
-  "started_utc": "2026-12-22T21:59:39+00:00",
+  "started_utc": "2026-12-23T02:24:09+00:00",
   "version": "5.0",
   "queries": 1,
   "trials": 3,
-  "returned": 10,
-  "fetched": 8,
-  "accepted": 1,
-  "created": 1,
+  "returned": 6,
+  "fetched": 5,
+  "accepted": 2,
+  "created": 2,
   "updated": 0,
   "duplicates": 1,
-  "rejected": 7,
+  "rejected": 3,
   "errors": [],
   "rejection_reasons": {
-    "hors sujet": 6,
-    "pas assez de contenu technique": 6,
-    "aucun lien avec Roblox ou la chaîne Blender": 3
+    "pas assez de contenu technique": 3
   },
   "trials_detail": [
     {
       "provider": "roblox_docs",
-      "topic": "manor",
-      "origin": "relance_lacune",
-      "strategy": "synonyms",
-      "query": "atlas sheet modular compatibility",
-      "returned": 2,
+      "topic": "spruce",
+      "origin": "relance",
+      "strategy": "terms",
+      "query": "SurfaceAppearance",
+      "returned": 0,
       "accepted": 0,
       "new": 0,
       "updated": 0,
-      "duplicates": 1,
-      "offtopic": 1,
+      "duplicates": 0,
+      "offtopic": 0,
       "error": null,
-      "technical_mean": 0.04,
-      "duration_s": 1.04,
+      "technical_mean": 0.0,
+      "duration_s": 0.01,
       "reward": 0.0
     },
     {
       "provider": "devforum",
-      "topic": "manor",
-      "origin": "relance_lacune",
+      "topic": "spruce",
+      "origin": "relance",
       "strategy": "facet",
-      "query": "trim sheet modular bug",
-      "returned": 4,
-      "accepted": 1,
-      "new": 1,
-      "updated": 0,
-      "duplicates": 0,
-      "offtopic": 3,
-      "error": null,
-      "technical_mean": 0.25,
-      "duration_s": 5.42,
-      "reward": 0.1
-    },
-    {
-      "provider": "github",
-      "topic": "manor",
-      "origin": "relance_lacune",
-      "strategy": "terms",
-      "query": "trim sheet modular compatibility",
+      "query": "SurfaceAppearance limit",
       "returned": 4,
       "accepted": 0,
       "new": 0,
       "updated": 0,
-      "duplicates": 0,
+      "duplicates": 1,
       "offtopic": 3,
       "error": null,
-      "technical_mean": 0.053,
-      "duration_s": 5.99,
+      "technical_mean": 0.08,
+      "duration_s": 4.23,
       "reward": 0.0
+    },
+    {
+      "provider": "github",
+      "topic": "spruce",
+      "origin": "relance",
+      "strategy": "terms",
+      "query": "SurfaceAppearance",
+      "returned": 2,
+      "accepted": 2,
+      "new": 2,
+      "updated": 0,
+      "duplicates": 0,
+      "offtopic": 0,
+      "error": null,
+      "technical_mean": 0.3,
+      "duration_s": 3.74,
+      "reward": 0.72
     }
   ],
   "created_notes": [
     {
-      "id": "vdn-7cfca40ab941",
-      "path": "knowledge/architecture/7cfca40ab941-trim-textures-3d-modeling-and-unwrapping-trim-shee.md",
-      "status": "documente",
-      "topic": "manor",
-      "query": "trim sheet modular Roblox Studio implementation compatibility",
-      "url": "https://devforum.roblox.com/t/3171223"
+      "id": "vdn-5c771da97244",
+      "path": "knowledge/vegetation/5c771da97244-blocktruthdao-blender-export-pipelines-3d-blender.md",
+      "status": "candidat",
+      "topic": "spruce",
+      "query": "SurfaceAppearance limitations",
+      "url": "https://github.com/blocktruthdao/blender-export-pipelines"
+    },
+    {
+      "id": "vdn-460694c15f88",
+      "path": "knowledge/vegetation/460694c15f88-lugasrmdhn-blender-export-pipelines-3d-blender-exp.md",
+      "status": "candidat",
+      "topic": "spruce",
+      "query": "SurfaceAppearance limitations",
+      "url": "https://github.com/lugasrmdhn/blender-export-pipelines"
     }
   ],
   "rejected_candidates": [
     {
-      "topical": 0.267,
+      "topical": 0.6,
+      "technical": 0.08,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "pas assez de contenu technique (0.08)"
+      ]
+    },
+    {
+      "topical": 0.6,
       "technical": 0.04,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.267 < 0.5)",
         "pas assez de contenu technique (0.04)"
       ]
     },
     {
-      "topical": 0.367,
-      "technical": 0.0,
+      "topical": 0.6,
+      "technical": 0.12,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.367 < 0.5)",
-        "pas assez de contenu technique (0.0)"
-      ]
-    },
-    {
-      "topical": 0.267,
-      "technical": 0.0,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.267 < 0.5)",
-        "pas assez de contenu technique (0.0)"
-      ]
-    },
-    {
-      "topical": 0.267,
-      "technical": 0.0,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.267 < 0.5)",
-        "pas assez de contenu technique (0.0)"
-      ]
-    },
-    {
-      "topical": 0.367,
-      "technical": 0.0,
-      "roblox": false,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.367 < 0.5)",
-        "aucun lien avec Roblox ou la chaîne Blender",
-        "pas assez de contenu technique (0.0)"
-      ]
-    },
-    {
-      "topical": 0.367,
-      "technical": 0.0,
-      "roblox": false,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.367 < 0.5)",
-        "aucun lien avec Roblox ou la chaîne Blender",
-        "pas assez de contenu technique (0.0)"
-      ]
-    },
-    {
-      "topical": 0.7,
-      "technical": 0.16,
-      "roblox": false,
-      "noise": [],
-      "reasons": [
-        "aucun lien avec Roblox ou la chaîne Blender"
+        "pas assez de contenu technique (0.12)"
       ]
     }
   ],
@@ -157,5 +119,5 @@
     "devforum",
     "github"
   ],
-  "finished_utc": "2026-12-22T21:59:51+00:00"
+  "finished_utc": "2026-12-23T02:24:17+00:00"
 }

@@ -2,7 +2,7 @@
 
 Classement : statut, puis confiance, puis niveau de la source (1 = doc officielle). Les fiches rejetées sont en bas, gardées pour l'historique.
 
-## Documenté (19)
+## Documenté (20)
 
 - [[snow/14f415164625-class-decal|Class: Decal]] — niv. 1 · conf. moyenne — « [Face](/docs/reference/engine/classes/Decal.md) property, and the size of the decal is dependent on »
 - [[snow/35696693c238-class-materialvariant|Class: MaterialVariant]] — niv. 1 · conf. moyenne — « built-in material, or set in the [BasePart.MaterialVariant](/docs/reference/engine/classes/BasePart.md) property to »
@@ -14,6 +14,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[snow/9758995985bd-material|Material]] — niv. 1 · conf. moyenne — « | `Wood` | 512 | Applies to [BasePart](/docs/reference/engine/classes/BasePart.md) only. »
 - [[snow/8fceb3f4c379-materials|Materials]] — niv. 1 · conf. moyenne — « When you set the material of a part or terrain, Roblox simulates its physical material properties to make this behavior just work. »
 - [[snow/0c6ae3fae482-textures-and-decals|Textures and decals]] — niv. 1 · conf. moyenne — « - Change the texture or decal `Class.Decal.Color3|Color3` property to set a color tint using RGB color codes. »
+- [[snow/e1e1ab1917bd-tutorial-on-lighting-and-materials|Tutorial on Lighting and Materials]] — niv. 1 · conf. moyenne — « This is a basic tutorial describing the uses of Lighting, it’s properties, Materials and their use in building. »
 - [[snow/56797d0952ca-full-launch-publish-games-with-custom-terrain-mate|[Full Launch] Publish Games with Custom Terrain Materials and Performance Improvements]] — niv. 1 · conf. moyenne — « As of today (10/27), the performance improvements are only available in Studio. »
 - [[snow/dd1d47fc3a1f-custom-material-mapping-on-meshparts|Custom material mapping on MeshParts]] — niv. 2 · conf. faible — « Even if I make sure that all faces have the same UV layout, so when applying an actual texture the texture would rotate as intended, materia… »
 - [[snow/3f6876f2e6c4-decal-overlapping-bug|Decal Overlapping Bug]] — niv. 2 · conf. faible — « If what you’re implying is that the grey cube on the right is actually supposed to be behind the cube on the left, then the only reason this… »
