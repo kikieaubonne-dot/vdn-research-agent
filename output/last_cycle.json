@@ -1,87 +1,62 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-23T17:20:54+00:00",
-  "finished": "2026-12-23T17:21:36+00:00",
+  "started": "2026-12-23T22:58:32+00:00",
+  "finished": "2026-12-23T22:59:13+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "dynamic heads FACS settings",
+      "query": "Attachment limitations",
       "topic": "character",
       "depth": 1,
       "origin": "relance",
       "status": "done",
       "created": 0,
-      "rejected": 6,
-      "duplicates": 6,
-      "fetched": 6,
+      "rejected": 8,
+      "duplicates": 0,
+      "fetched": 8,
       "notes": [],
       "followups": [
         {
-          "query": "dynamic heads FACS settings step by step implementation tutorial code",
+          "query": "Attachment limitations step by step implementation tutorial code",
           "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+          "topic": "traversal"
+        },
+        {
+          "query": "Attachment limitations Roblox Studio implementation compatibility",
+          "reason": "compatibilite Roblox non etablie",
           "topic": "character"
         }
       ]
     },
     {
-      "query": "modular building kit settings",
+      "query": "modular building kit step by step implementation tutorial code",
       "topic": "manor",
       "depth": 1,
-      "origin": "relance",
+      "origin": "relance_lacune",
       "status": "done",
       "created": 0,
       "rejected": 8,
       "duplicates": 2,
       "fetched": 8,
       "notes": [],
-      "followups": [
-        {
-          "query": "modular building kit settings step by step implementation tutorial code",
-          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-          "topic": "manor"
-        }
-      ]
+      "followups": []
     },
     {
-      "query": "IK foot placement settings",
+      "query": "IK foot placement tutorial",
       "topic": "traversal",
       "depth": 1,
       "origin": "relance",
       "status": "done",
-      "created": 1,
-      "rejected": 7,
-      "duplicates": 4,
-      "fetched": 8,
-      "notes": [
-        {
-          "id": "vdn-95c43ea40f6b",
-          "path": "knowledge/animation/95c43ea40f6b-ik-foot-planting-without-using-animations.md",
-          "status": "candidat",
-          "topic": "traversal",
-          "query": "IK foot placement settings",
-          "url": "https://devforum.roblox.com/t/3550516",
-          "missing": [
-            "aucune limite Roblox citee",
-            "aucune etape exploitable"
-          ]
-        }
-      ],
-      "followups": [
-        {
-          "query": "IK foot placement settings step by step implementation tutorial code",
-          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-          "topic": "traversal"
-        },
-        {
-          "query": "IK foot placement settings Roblox Studio implementation compatibility",
-          "reason": "compatibilite Roblox non etablie",
-          "topic": "traversal"
-        }
-      ]
+      "created": 0,
+      "rejected": 5,
+      "duplicates": 7,
+      "fetched": 5,
+      "notes": [],
+      "followups": []
     },
     {
-      "query": "SurfaceAppearance settings step by step implementation tutorial code",
-      "topic": "rendering",
+      "query": "SurfaceAppearance limitations step by step implementation tutorial code",
+      "topic": "spruce",
       "depth": 2,
       "origin": "relance_lacune",
       "status": "done",
@@ -93,58 +68,58 @@
       "followups": []
     }
   ],
-  "created": 1,
-  "fetched": 25,
+  "created": 0,
+  "fetched": 24,
   "rejected": 24,
-  "followups_added": 4,
+  "followups_added": 2,
   "seeded": 0,
   "recovered": 0,
   "errors": [],
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 29,
+      "pending": 27,
       "running": 0,
-      "done": 411,
+      "done": 415,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
       "date": "2026-12-23",
-      "items": 12,
-      "fetch": 76
+      "items": 16,
+      "fetch": 100
     },
     "next": [
       {
-        "query": "Attachment limitations",
+        "query": "dynamic heads FACS tutorial",
         "topic": "character",
         "priority": 5.5,
         "depth": 1,
         "origin": "relance"
       },
       {
-        "query": "modular building kit step by step implementation tutorial code",
-        "topic": "manor",
-        "priority": 4.5,
-        "depth": 1,
+        "query": "Attachment limitations step by step implementation tutorial code",
+        "topic": "traversal",
+        "priority": 5.0,
+        "depth": 2,
         "origin": "relance_lacune"
       },
       {
-        "query": "IK foot placement tutorial",
-        "topic": "traversal",
+        "query": "interior horror lighting tutorial",
+        "topic": "manor",
         "priority": 4.5,
         "depth": 1,
         "origin": "relance"
       },
       {
-        "query": "SurfaceAppearance limitations step by step implementation tutorial code",
+        "query": "SurfaceAppearance limitations tutorial",
         "topic": "spruce",
         "priority": 4.0,
         "depth": 2,
-        "origin": "relance_lacune"
+        "origin": "relance"
       },
       {
-        "query": "dynamic heads FACS tutorial",
+        "query": "FaceControls ChinRaiser",
         "topic": "character",
         "priority": 5.5,
         "depth": 1,

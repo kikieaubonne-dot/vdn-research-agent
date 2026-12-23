@@ -1,5 +1,5 @@
 {
-  "started_utc": "2026-12-23T17:21:30+00:00",
+  "started_utc": "2026-12-23T22:59:07+00:00",
   "version": "5.0",
   "queries": 1,
   "trials": 3,
@@ -18,10 +18,10 @@
   "trials_detail": [
     {
       "provider": "roblox_docs",
-      "topic": "rendering",
+      "topic": "spruce",
       "origin": "relance_lacune",
-      "strategy": "terms",
-      "query": "SurfaceAppearance settings step tutorial",
+      "strategy": "synonyms",
+      "query": "pbr step tutorial code",
       "returned": 4,
       "accepted": 0,
       "new": 0,
@@ -30,15 +30,15 @@
       "offtopic": 2,
       "error": null,
       "technical_mean": 0.08,
-      "duration_s": 2.23,
+      "duration_s": 2.15,
       "reward": 0.0
     },
     {
       "provider": "devforum",
-      "topic": "rendering",
+      "topic": "spruce",
       "origin": "relance_lacune",
-      "strategy": "terms",
-      "query": "SurfaceAppearance settings step tutorial",
+      "strategy": "facet",
+      "query": "SurfaceAppearance step tutorial settings",
       "returned": 4,
       "accepted": 0,
       "new": 0,
@@ -47,15 +47,15 @@
       "offtopic": 1,
       "error": null,
       "technical_mean": 0.04,
-      "duration_s": 1.62,
+      "duration_s": 1.53,
       "reward": 0.0
     },
     {
       "provider": "github",
-      "topic": "rendering",
+      "topic": "spruce",
       "origin": "relance_lacune",
       "strategy": "terms",
-      "query": "SurfaceAppearance settings step tutorial",
+      "query": "SurfaceAppearance step tutorial code",
       "returned": 0,
       "accepted": 0,
       "new": 0,
@@ -64,38 +64,38 @@
       "offtopic": 0,
       "error": null,
       "technical_mean": 0.0,
-      "duration_s": 0.75,
+      "duration_s": 0.84,
       "reward": 0.0
     }
   ],
   "created_notes": [],
   "rejected_candidates": [
     {
-      "topical": 0.3,
+      "topical": 0.375,
       "technical": 0.0,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.3 < 0.5)",
+        "hors sujet (pertinence 0.375 < 0.5)",
         "pas assez de contenu technique (0.0)"
       ]
     },
     {
-      "topical": 0.3,
+      "topical": 0.35,
       "technical": 0.16,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.3 < 0.5)"
+        "hors sujet (pertinence 0.35 < 0.5)"
       ]
     },
     {
-      "topical": 0.1,
+      "topical": 0.175,
       "technical": 0.04,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.1 < 0.5)",
+        "hors sujet (pertinence 0.175 < 0.5)",
         "pas assez de contenu technique (0.04)"
       ]
     }
@@ -105,5 +105,5 @@
     "devforum",
     "github"
   ],
-  "finished_utc": "2026-12-23T17:21:35+00:00"
+  "finished_utc": "2026-12-23T22:59:12+00:00"
 }

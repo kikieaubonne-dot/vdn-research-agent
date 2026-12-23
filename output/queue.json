@@ -12026,11 +12026,23 @@
       "depth": 1,
       "parent": "bc67a52713cb4f3f",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-22T01:28:12+00:00",
-      "updated": "2026-12-22T01:28:12+00:00",
-      "result": null
+      "updated": "2026-12-23T22:58:58+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 0,
+        "rejected": 8,
+        "duplicates": 2,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1798066725.828194,
+      "finished_ts": 1798066738.1683898
     },
     "0ef6d7c7c43cf8a3": {
       "key": "0ef6d7c7c43cf8a3",
@@ -12102,11 +12114,23 @@
       "depth": 1,
       "parent": "d58395f22c394508",
       "reason": "lacune : aucune etape exploitable (vdn-d02775056743)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-22T01:28:22+00:00",
-      "updated": "2026-12-22T01:28:22+00:00",
-      "result": null
+      "updated": "2026-12-23T22:59:07+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 5,
+        "created": 0,
+        "rejected": 5,
+        "duplicates": 7,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1798066738.1808693,
+      "finished_ts": 1798066747.956255
     },
     "660c7fe9d4cb4b73": {
       "key": "660c7fe9d4cb4b73",
@@ -12206,11 +12230,26 @@
       "depth": 1,
       "parent": "e3f890fd94ede93e",
       "reason": "lacune : aucune limite Roblox citee (vdn-1d765e67c223)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-22T08:56:54+00:00",
-      "updated": "2026-12-22T08:56:54+00:00",
-      "result": null
+      "updated": "2026-12-23T22:58:45+00:00",
+      "result": {
+        "returned": 9,
+        "fetched": 8,
+        "created": 0,
+        "rejected": 8,
+        "duplicates": 0,
+        "updated": 0,
+        "notes": [],
+        "followups": [
+          "Attachment limitations step by step implementation tutorial code",
+          "Attachment limitations Roblox Studio implementation compatibility"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1798066712.9175544,
+      "finished_ts": 1798066725.8157547
     },
     "d78db907dee93022": {
       "key": "d78db907dee93022",
@@ -12663,11 +12702,23 @@
       "depth": 2,
       "parent": "ac54442b1eb01767",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-23T02:24:17+00:00",
-      "updated": "2026-12-23T02:24:17+00:00",
-      "result": null
+      "updated": "2026-12-23T22:59:12+00:00",
+      "result": {
+        "returned": 8,
+        "fetched": 3,
+        "created": 0,
+        "rejected": 3,
+        "duplicates": 5,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1798066747.9686086,
+      "finished_ts": 1798066752.5445015
     },
     "e83c43dfcc9194e2": {
       "key": "e83c43dfcc9194e2",
@@ -12743,11 +12794,41 @@
       "created": "2026-12-23T17:21:30+00:00",
       "updated": "2026-12-23T17:21:30+00:00",
       "result": null
+    },
+    "049339a59ec4dfbb": {
+      "key": "049339a59ec4dfbb",
+      "topic": "traversal",
+      "query": "Attachment limitations step by step implementation tutorial code",
+      "priority": 5.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "1625e5edf7e71784",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-23T22:58:45+00:00",
+      "updated": "2026-12-23T22:58:45+00:00",
+      "result": null
+    },
+    "712958279814d736": {
+      "key": "712958279814d736",
+      "topic": "character",
+      "query": "Attachment limitations Roblox Studio implementation compatibility",
+      "priority": 5.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "1625e5edf7e71784",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-23T22:58:45+00:00",
+      "updated": "2026-12-23T22:58:45+00:00",
+      "result": null
     }
   },
   "daily": {
     "date": "2026-12-23",
-    "items": 12,
-    "fetch": 76
+    "items": 16,
+    "fetch": 100
   }
 }
