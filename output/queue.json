@@ -12325,11 +12325,25 @@
       "depth": 1,
       "parent": "e3f890fd94ede93e",
       "reason": "lacune : aucune etape exploitable (vdn-086731c24b61)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-22T08:56:54+00:00",
-      "updated": "2026-12-22T08:56:54+00:00",
-      "result": null
+      "updated": "2026-12-24T03:17:37+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 6,
+        "created": 1,
+        "rejected": 5,
+        "duplicates": 6,
+        "updated": 0,
+        "notes": [
+          "vdn-df8c539b8721"
+        ],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1798082246.4745026,
+      "finished_ts": 1798082257.2893152
     },
     "85f839ff227b02ee": {
       "key": "85f839ff227b02ee",
@@ -12415,11 +12429,25 @@
       "depth": 1,
       "parent": "ffa8072c98b32c05",
       "reason": "lacune : aucune etape exploitable (vdn-5ba6f83b1443)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-22T08:57:18+00:00",
-      "updated": "2026-12-22T08:57:18+00:00",
-      "result": null
+      "updated": "2026-12-24T03:18:01+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 0,
+        "rejected": 8,
+        "duplicates": 4,
+        "updated": 0,
+        "notes": [],
+        "followups": [
+          "interior horror lighting tutorial Roblox Studio implementation compatibility"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1798082268.435465,
+      "finished_ts": 1798082281.5356774
     },
     "8b2b31767abe3c2e": {
       "key": "8b2b31767abe3c2e",
@@ -12687,11 +12715,23 @@
       "depth": 2,
       "parent": "ac54442b1eb01767",
       "reason": "lacune : aucune etape exploitable (vdn-460694c15f88)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-23T02:24:17+00:00",
-      "updated": "2026-12-23T02:24:17+00:00",
-      "result": null
+      "updated": "2026-12-24T03:18:05+00:00",
+      "result": {
+        "returned": 8,
+        "fetched": 3,
+        "created": 0,
+        "rejected": 3,
+        "duplicates": 5,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1798082281.5562396,
+      "finished_ts": 1798082285.966089
     },
     "638b149b872d8d10": {
       "key": "638b149b872d8d10",
@@ -12804,11 +12844,23 @@
       "depth": 2,
       "parent": "1625e5edf7e71784",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-23T22:58:45+00:00",
-      "updated": "2026-12-23T22:58:45+00:00",
-      "result": null
+      "updated": "2026-12-24T03:17:48+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 7,
+        "created": 0,
+        "rejected": 7,
+        "duplicates": 5,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1798082257.307036,
+      "finished_ts": 1798082268.4178755
     },
     "712958279814d736": {
       "key": "712958279814d736",
@@ -12824,11 +12876,26 @@
       "created": "2026-12-23T22:58:45+00:00",
       "updated": "2026-12-23T22:58:45+00:00",
       "result": null
+    },
+    "05a80224e12ecb42": {
+      "key": "05a80224e12ecb42",
+      "topic": "manor",
+      "query": "interior horror lighting tutorial Roblox Studio implementation compatibility",
+      "priority": 4.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "106b877beb916b47",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-24T03:18:01+00:00",
+      "updated": "2026-12-24T03:18:01+00:00",
+      "result": null
     }
   },
   "daily": {
-    "date": "2026-12-23",
-    "items": 16,
-    "fetch": 100
+    "date": "2026-12-24",
+    "items": 4,
+    "fetch": 24
   }
 }

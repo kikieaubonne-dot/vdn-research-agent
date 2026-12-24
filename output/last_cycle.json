@@ -1,64 +1,73 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-23T22:58:32+00:00",
-  "finished": "2026-12-23T22:59:13+00:00",
+  "started": "2026-12-24T03:17:26+00:00",
+  "finished": "2026-12-24T03:18:06+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "Attachment limitations",
+      "query": "dynamic heads FACS tutorial",
       "topic": "character",
       "depth": 1,
       "origin": "relance",
       "status": "done",
-      "created": 0,
-      "rejected": 8,
-      "duplicates": 0,
-      "fetched": 8,
-      "notes": [],
-      "followups": [
+      "created": 1,
+      "rejected": 5,
+      "duplicates": 6,
+      "fetched": 6,
+      "notes": [
         {
-          "query": "Attachment limitations step by step implementation tutorial code",
-          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-          "topic": "traversal"
-        },
-        {
-          "query": "Attachment limitations Roblox Studio implementation compatibility",
-          "reason": "compatibilite Roblox non etablie",
-          "topic": "character"
+          "id": "vdn-df8c539b8721",
+          "path": "knowledge/characters/df8c539b8721-rajeshpillai-react-dynamic-form-react-dynamic-form.md",
+          "status": "candidat",
+          "topic": "character",
+          "query": "dynamic heads FACS tutorial",
+          "url": "https://github.com/rajeshpillai/react-dynamic-form",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee",
+            "aucune etape exploitable"
+          ]
         }
-      ]
+      ],
+      "followups": []
     },
     {
-      "query": "modular building kit step by step implementation tutorial code",
-      "topic": "manor",
-      "depth": 1,
+      "query": "Attachment limitations step by step implementation tutorial code",
+      "topic": "traversal",
+      "depth": 2,
       "origin": "relance_lacune",
       "status": "done",
       "created": 0,
-      "rejected": 8,
-      "duplicates": 2,
-      "fetched": 8,
+      "rejected": 7,
+      "duplicates": 5,
+      "fetched": 7,
       "notes": [],
       "followups": []
     },
     {
-      "query": "IK foot placement tutorial",
-      "topic": "traversal",
+      "query": "interior horror lighting tutorial",
+      "topic": "manor",
       "depth": 1,
       "origin": "relance",
       "status": "done",
       "created": 0,
-      "rejected": 5,
-      "duplicates": 7,
-      "fetched": 5,
+      "rejected": 8,
+      "duplicates": 4,
+      "fetched": 8,
       "notes": [],
-      "followups": []
+      "followups": [
+        {
+          "query": "interior horror lighting tutorial Roblox Studio implementation compatibility",
+          "reason": "compatibilite Roblox non etablie",
+          "topic": "manor"
+        }
+      ]
     },
     {
-      "query": "SurfaceAppearance limitations step by step implementation tutorial code",
+      "query": "SurfaceAppearance limitations tutorial",
       "topic": "spruce",
       "depth": 2,
-      "origin": "relance_lacune",
+      "origin": "relance",
       "status": "done",
       "created": 0,
       "rejected": 3,
@@ -68,62 +77,62 @@
       "followups": []
     }
   ],
-  "created": 0,
+  "created": 1,
   "fetched": 24,
-  "rejected": 24,
-  "followups_added": 2,
+  "rejected": 23,
+  "followups_added": 1,
   "seeded": 0,
   "recovered": 0,
   "errors": [],
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 27,
+      "pending": 24,
       "running": 0,
-      "done": 415,
+      "done": 419,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
-      "date": "2026-12-23",
-      "items": 16,
-      "fetch": 100
+      "date": "2026-12-24",
+      "items": 4,
+      "fetch": 24
     },
     "next": [
-      {
-        "query": "dynamic heads FACS tutorial",
-        "topic": "character",
-        "priority": 5.5,
-        "depth": 1,
-        "origin": "relance"
-      },
-      {
-        "query": "Attachment limitations step by step implementation tutorial code",
-        "topic": "traversal",
-        "priority": 5.0,
-        "depth": 2,
-        "origin": "relance_lacune"
-      },
-      {
-        "query": "interior horror lighting tutorial",
-        "topic": "manor",
-        "priority": 4.5,
-        "depth": 1,
-        "origin": "relance"
-      },
-      {
-        "query": "SurfaceAppearance limitations tutorial",
-        "topic": "spruce",
-        "priority": 4.0,
-        "depth": 2,
-        "origin": "relance"
-      },
       {
         "query": "FaceControls ChinRaiser",
         "topic": "character",
         "priority": 5.5,
         "depth": 1,
         "origin": "relance"
+      },
+      {
+        "query": "IK foot placement Roblox Studio implementation compatibility",
+        "topic": "traversal",
+        "priority": 4.5,
+        "depth": 1,
+        "origin": "relance_lacune"
+      },
+      {
+        "query": "interior horror lighting step by step implementation tutorial code",
+        "topic": "manor",
+        "priority": 4.5,
+        "depth": 1,
+        "origin": "relance_lacune"
+      },
+      {
+        "query": "FaceControls settings",
+        "topic": "character",
+        "priority": 5.5,
+        "depth": 1,
+        "origin": "relance"
+      },
+      {
+        "query": "dynamic heads FACS step by step implementation tutorial code",
+        "topic": "character",
+        "priority": 5.5,
+        "depth": 1,
+        "origin": "relance_lacune"
       }
     ]
   }

@@ -12,7 +12,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[character/184af5877c67f7ef9f5c-apexgen-terminator|Apexgen Terminator]] — niv. 2 · conf. faible
 - [[character/6e77cfbf4f0e59f1e1a1-custom-rig-importing-issues-rootpart-offset-b|Custom Rig Importing Issues (RootPart Offset & Bone Visual Glitches)]] — niv. 2 · conf. faible
 
-## Candidat (10)
+## Candidat (11)
 
 - [[characters/94fcaf8a96b7-animate-heads|Animate heads]] — niv. 1 · conf. faible — « description: "You can create facial animations for a character with live heads using the Animation Editor." »
 - [[characters/086731c24b61-dynamic-head-validation|Dynamic head validation]] — niv. 1 · conf. faible — « Validation for dynamic heads happens in three steps: [facial feature detection](#step-1-facial-feature-detection), [landmark projection](#st… »
@@ -24,6 +24,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[characters/e6192acdb9f9-skinned-mesh-help|Skinned Mesh Help]] — niv. 2 · conf. faible — « You could also change your export settings so your rig is smaller on import »
 - [[characters/f2d71358fea2-skinned-mesh-rig-breaks-in-roblox|Skinned Mesh Rig Breaks in Roblox]] — niv. 2 · conf. faible
 - [[characters/0b0ecbe88881-hongfaqiu-cesium-wind-layer-a-cesium-plugin-for-gp|hongfaqiu/cesium-wind-layer — A Cesium plugin for GPU-accelerated visualization of wind field data with particle animation.]] — niv. 3 · conf. faible — « - 🏔️ Terrain occlusion support, particles are blocked by terrain »
+- [[characters/df8c539b8721-rajeshpillai-react-dynamic-form-react-dynamic-form|rajeshpillai/react-dynamic-form — React dynamic form tutorial]] — niv. 3 · conf. faible — « * [Dynamic import()](https://github.com/tc39/proposal-dynamic-import) (stage 3 proposal) »
 
 ## Rejetées / obsolètes (9)
 
