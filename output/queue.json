@@ -12258,11 +12258,26 @@
       "depth": 1,
       "parent": "e3f890fd94ede93e",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-1d765e67c223)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-22T08:56:54+00:00",
-      "updated": "2026-12-22T08:56:54+00:00",
-      "result": null
+      "updated": "2026-12-24T18:46:13+00:00",
+      "result": {
+        "returned": 9,
+        "fetched": 6,
+        "created": 0,
+        "rejected": 6,
+        "duplicates": 3,
+        "updated": 0,
+        "notes": [],
+        "followups": [
+          "Attachment settings step by step implementation tutorial code",
+          "Attachment settings Roblox Studio implementation compatibility"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1798137964.8863988,
+      "finished_ts": 1798137973.8340094
     },
     "1625e5edf7e71784": {
       "key": "1625e5edf7e71784",
@@ -12397,11 +12412,23 @@
       "depth": 1,
       "parent": "e3f890fd94ede93e",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-22T08:56:54+00:00",
-      "updated": "2026-12-22T08:56:54+00:00",
-      "result": null
+      "updated": "2026-12-24T18:45:45+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 6,
+        "created": 0,
+        "rejected": 6,
+        "duplicates": 6,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1798137934.473188,
+      "finished_ts": 1798137945.3966782
     },
     "c8dc42ec5c77c85f": {
       "key": "c8dc42ec5c77c85f",
@@ -12457,11 +12484,25 @@
       "depth": 1,
       "parent": "ffa8072c98b32c05",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-5ba6f83b1443)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-22T08:57:18+00:00",
-      "updated": "2026-12-22T08:57:18+00:00",
-      "result": null
+      "updated": "2026-12-24T18:46:04+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 7,
+        "created": 0,
+        "rejected": 7,
+        "duplicates": 5,
+        "updated": 0,
+        "notes": [],
+        "followups": [
+          "interior horror lighting settings step by step implementation tutorial code"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1798137952.1663399,
+      "finished_ts": 1798137964.8679197
     },
     "106b877beb916b47": {
       "key": "106b877beb916b47",
@@ -12974,11 +13015,23 @@
       "depth": 2,
       "parent": "6c81c7d57241b371",
       "reason": "lacune : aucune etape exploitable (vdn-3b0c260439d0)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-24T11:30:35+00:00",
-      "updated": "2026-12-24T11:30:35+00:00",
-      "result": null
+      "updated": "2026-12-24T18:45:52+00:00",
+      "result": {
+        "returned": 8,
+        "fetched": 4,
+        "created": 0,
+        "rejected": 4,
+        "duplicates": 4,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1798137945.4155347,
+      "finished_ts": 1798137952.1472752
     },
     "d2f36f5b78ff886d": {
       "key": "d2f36f5b78ff886d",
@@ -12994,11 +13047,56 @@
       "created": "2026-12-24T11:30:35+00:00",
       "updated": "2026-12-24T11:30:35+00:00",
       "result": null
+    },
+    "4340965690d0b918": {
+      "key": "4340965690d0b918",
+      "topic": "manor",
+      "query": "interior horror lighting settings step by step implementation tutorial code",
+      "priority": 4.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "b8bf9c31ace21b74",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-24T18:46:04+00:00",
+      "updated": "2026-12-24T18:46:04+00:00",
+      "result": null
+    },
+    "2a9b8fa7bb903f77": {
+      "key": "2a9b8fa7bb903f77",
+      "topic": "traversal",
+      "query": "Attachment settings step by step implementation tutorial code",
+      "priority": 5.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "d33e8f294597233a",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-24T18:46:13+00:00",
+      "updated": "2026-12-24T18:46:13+00:00",
+      "result": null
+    },
+    "17bbc89499e8f3eb": {
+      "key": "17bbc89499e8f3eb",
+      "topic": "character",
+      "query": "Attachment settings Roblox Studio implementation compatibility",
+      "priority": 5.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "d33e8f294597233a",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-24T18:46:13+00:00",
+      "updated": "2026-12-24T18:46:13+00:00",
+      "result": null
     }
   },
   "daily": {
     "date": "2026-12-24",
-    "items": 8,
-    "fetch": 47
+    "items": 12,
+    "fetch": 70
   }
 }

@@ -1,36 +1,37 @@
 {
-  "started_utc": "2026-12-24T11:30:28+00:00",
+  "started_utc": "2026-12-24T18:46:04+00:00",
   "version": "5.0",
   "queries": 1,
   "trials": 3,
-  "returned": 8,
-  "fetched": 5,
-  "accepted": 1,
-  "created": 1,
+  "returned": 9,
+  "fetched": 6,
+  "accepted": 0,
+  "created": 0,
   "updated": 0,
   "duplicates": 3,
-  "rejected": 4,
+  "rejected": 6,
   "errors": [],
   "rejection_reasons": {
+    "pas assez de contenu technique": 5,
     "hors sujet": 3,
-    "pas assez de contenu technique": 2
+    "aucun lien avec Roblox ou la chaîne Blender": 1
   },
   "trials_detail": [
     {
       "provider": "roblox_docs",
       "topic": "character",
       "origin": "relance",
-      "strategy": "terms",
-      "query": "FaceControls settings",
+      "strategy": "facet",
+      "query": "Attachment settings performance",
       "returned": 4,
       "accepted": 0,
       "new": 0,
       "updated": 0,
-      "duplicates": 3,
-      "offtopic": 1,
+      "duplicates": 2,
+      "offtopic": 2,
       "error": null,
-      "technical_mean": 0.12,
-      "duration_s": 1.15,
+      "technical_mean": 0.06,
+      "duration_s": 2.19,
       "reward": 0.0
     },
     {
@@ -38,47 +39,47 @@
       "topic": "character",
       "origin": "relance",
       "strategy": "facet",
-      "query": "FaceControls settings settings",
+      "query": "Attachment settings performance",
       "returned": 4,
-      "accepted": 1,
-      "new": 1,
+      "accepted": 0,
+      "new": 0,
       "updated": 0,
-      "duplicates": 0,
+      "duplicates": 1,
       "offtopic": 3,
       "error": null,
-      "technical_mean": 0.14,
-      "duration_s": 5.57,
-      "reward": 0.056
+      "technical_mean": 0.013,
+      "duration_s": 4.45,
+      "reward": 0.0
     },
     {
       "provider": "github",
       "topic": "character",
       "origin": "relance",
-      "strategy": "synonyms",
-      "query": "FaceControls settings",
-      "returned": 0,
+      "strategy": "facet",
+      "query": "Attachment settings performance",
+      "returned": 1,
       "accepted": 0,
       "new": 0,
       "updated": 0,
       "duplicates": 0,
-      "offtopic": 0,
+      "offtopic": 1,
       "error": null,
-      "technical_mean": 0.0,
-      "duration_s": 0.41,
+      "technical_mean": 0.32,
+      "duration_s": 2.23,
       "reward": 0.0
     }
   ],
-  "created_notes": [
-    {
-      "id": "vdn-3b0c260439d0",
-      "path": "knowledge/characters/3b0c260439d0-certain-facecontrols-poses-break-in-ugc-head.md",
-      "status": "candidat",
-      "topic": "character",
-      "query": "FaceControls settings",
-      "url": "https://devforum.roblox.com/t/4081523"
-    }
-  ],
+  "created_notes": [],
   "rejected_candidates": [
+    {
+      "topical": 0.583,
+      "technical": 0.0,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "pas assez de contenu technique (0.0)"
+      ]
+    },
     {
       "topical": 0.25,
       "technical": 0.12,
@@ -90,7 +91,17 @@
       ]
     },
     {
-      "topical": 0.667,
+      "topical": 0.25,
+      "technical": 0.0,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.25 < 0.5)",
+        "pas assez de contenu technique (0.0)"
+      ]
+    },
+    {
+      "topical": 0.583,
       "technical": 0.0,
       "roblox": true,
       "noise": [],
@@ -99,21 +110,22 @@
       ]
     },
     {
-      "topical": 0.417,
-      "technical": 0.16,
+      "topical": 0.25,
+      "technical": 0.04,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.417 < 0.5)"
+        "hors sujet (pertinence 0.25 < 0.5)",
+        "pas assez de contenu technique (0.04)"
       ]
     },
     {
-      "topical": 0.417,
-      "technical": 0.24,
-      "roblox": true,
+      "topical": 0.833,
+      "technical": 0.32,
+      "roblox": false,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.417 < 0.5)"
+        "aucun lien avec Roblox ou la chaîne Blender"
       ]
     }
   ],
@@ -122,5 +134,5 @@
     "devforum",
     "github"
   ],
-  "finished_utc": "2026-12-24T11:30:35+00:00"
+  "finished_utc": "2026-12-24T18:46:13+00:00"
 }

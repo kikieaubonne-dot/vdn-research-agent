@@ -1,123 +1,82 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-24T11:29:55+00:00",
-  "finished": "2026-12-24T11:30:35+00:00",
+  "started": "2026-12-24T18:45:34+00:00",
+  "finished": "2026-12-24T18:46:14+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "FaceControls ChinRaiser",
+      "query": "dynamic heads FACS step by step implementation tutorial code",
       "topic": "character",
-      "depth": 1,
-      "origin": "relance",
-      "status": "done",
-      "created": 0,
-      "rejected": 3,
-      "duplicates": 1,
-      "fetched": 3,
-      "notes": [],
-      "followups": []
-    },
-    {
-      "query": "IK foot placement Roblox Studio implementation compatibility",
-      "topic": "traversal",
       "depth": 1,
       "origin": "relance_lacune",
       "status": "done",
       "created": 0,
-      "rejected": 8,
-      "duplicates": 2,
-      "fetched": 8,
+      "rejected": 6,
+      "duplicates": 6,
+      "fetched": 6,
+      "notes": [],
+      "followups": []
+    },
+    {
+      "query": "FaceControls settings tutorial",
+      "topic": "traversal",
+      "depth": 2,
+      "origin": "relance",
+      "status": "done",
+      "created": 0,
+      "rejected": 4,
+      "duplicates": 4,
+      "fetched": 4,
+      "notes": [],
+      "followups": []
+    },
+    {
+      "query": "interior horror lighting settings",
+      "topic": "manor",
+      "depth": 1,
+      "origin": "relance",
+      "status": "done",
+      "created": 0,
+      "rejected": 7,
+      "duplicates": 5,
+      "fetched": 7,
       "notes": [],
       "followups": [
         {
-          "query": "IK foot placement Roblox Studio implementation compatibility step by step implementation tutorial code",
+          "query": "interior horror lighting settings step by step implementation tutorial code",
           "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-          "topic": "traversal"
+          "topic": "manor"
         }
       ]
     },
     {
-      "query": "interior horror lighting step by step implementation tutorial code",
-      "topic": "manor",
-      "depth": 1,
-      "origin": "relance_lacune",
-      "status": "done",
-      "created": 2,
-      "rejected": 5,
-      "duplicates": 5,
-      "fetched": 7,
-      "notes": [
-        {
-          "id": "vdn-743c28b9ae4c",
-          "path": "knowledge/architecture/743c28b9ae4c-giaf-hpipm-high-performance-interior-point-method.md",
-          "status": "candidat",
-          "topic": "manor",
-          "query": "interior horror lighting step by step implementation tutorial code",
-          "url": "https://github.com/giaf/hpipm",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee",
-            "aucune etape exploitable"
-          ]
-        },
-        {
-          "id": "vdn-d2153fc8c215",
-          "path": "knowledge/architecture/d2153fc8c215-weaverse-aspen-a-sophisticated-shopify-hydrogen-th.md",
-          "status": "candidat",
-          "topic": "manor",
-          "query": "interior horror lighting step by step implementation tutorial code",
-          "url": "https://github.com/weaverse/aspen",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee",
-            "aucune etape exploitable"
-          ]
-        }
-      ],
-      "followups": []
-    },
-    {
-      "query": "FaceControls settings",
+      "query": "Attachment settings",
       "topic": "character",
       "depth": 1,
       "origin": "relance",
       "status": "done",
-      "created": 1,
-      "rejected": 4,
+      "created": 0,
+      "rejected": 6,
       "duplicates": 3,
-      "fetched": 5,
-      "notes": [
-        {
-          "id": "vdn-3b0c260439d0",
-          "path": "knowledge/characters/3b0c260439d0-certain-facecontrols-poses-break-in-ugc-head.md",
-          "status": "candidat",
-          "topic": "character",
-          "query": "FaceControls settings",
-          "url": "https://devforum.roblox.com/t/4081523",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee",
-            "aucune etape exploitable"
-          ]
-        }
-      ],
+      "fetched": 6,
+      "notes": [],
       "followups": [
         {
-          "query": "FaceControls settings tutorial",
-          "reason": "lacune : aucune etape exploitable (vdn-3b0c260439d0)",
+          "query": "Attachment settings step by step implementation tutorial code",
+          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
           "topic": "traversal"
         },
         {
-          "query": "FaceControls settings step by step implementation tutorial code",
-          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-          "topic": "traversal"
+          "query": "Attachment settings Roblox Studio implementation compatibility",
+          "reason": "compatibilite Roblox non etablie",
+          "topic": "character"
         }
       ]
     }
   ],
-  "created": 3,
+  "created": 0,
   "fetched": 23,
-  "rejected": 20,
+  "rejected": 23,
   "followups_added": 3,
   "seeded": 0,
   "recovered": 0,
@@ -125,48 +84,48 @@
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 23,
+      "pending": 22,
       "running": 0,
-      "done": 423,
+      "done": 427,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
       "date": "2026-12-24",
-      "items": 8,
-      "fetch": 47
+      "items": 12,
+      "fetch": 70
     },
     "next": [
       {
-        "query": "dynamic heads FACS step by step implementation tutorial code",
+        "query": "skinned mesh facial tutorial step by step implementation tutorial code",
         "topic": "character",
-        "priority": 5.5,
-        "depth": 1,
+        "priority": 5.0,
+        "depth": 2,
         "origin": "relance_lacune"
       },
       {
-        "query": "FaceControls settings tutorial",
+        "query": "FaceControls settings step by step implementation tutorial code",
         "topic": "traversal",
         "priority": 5.0,
+        "depth": 2,
+        "origin": "relance_lacune"
+      },
+      {
+        "query": "trim sheet modular settings",
+        "topic": "manor",
+        "priority": 4.0,
         "depth": 2,
         "origin": "relance"
       },
       {
-        "query": "interior horror lighting settings",
-        "topic": "manor",
-        "priority": 4.5,
-        "depth": 1,
-        "origin": "relance"
-      },
-      {
-        "query": "Attachment settings",
+        "query": "skinned mesh facial animation Roblox Studio implementation compatibility step by step implementation tutorial code",
         "topic": "character",
-        "priority": 5.5,
-        "depth": 1,
-        "origin": "relance"
+        "priority": 5.0,
+        "depth": 2,
+        "origin": "relance_lacune"
       },
       {
-        "query": "skinned mesh facial tutorial step by step implementation tutorial code",
+        "query": "skinned mesh facial settings step by step implementation tutorial code",
         "topic": "character",
         "priority": 5.0,
         "depth": 2,
