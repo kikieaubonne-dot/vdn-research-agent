@@ -1,27 +1,72 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-24T03:17:26+00:00",
-  "finished": "2026-12-24T03:18:06+00:00",
+  "started": "2026-12-24T11:29:55+00:00",
+  "finished": "2026-12-24T11:30:35+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "dynamic heads FACS tutorial",
+      "query": "FaceControls ChinRaiser",
       "topic": "character",
       "depth": 1,
       "origin": "relance",
       "status": "done",
-      "created": 1,
+      "created": 0,
+      "rejected": 3,
+      "duplicates": 1,
+      "fetched": 3,
+      "notes": [],
+      "followups": []
+    },
+    {
+      "query": "IK foot placement Roblox Studio implementation compatibility",
+      "topic": "traversal",
+      "depth": 1,
+      "origin": "relance_lacune",
+      "status": "done",
+      "created": 0,
+      "rejected": 8,
+      "duplicates": 2,
+      "fetched": 8,
+      "notes": [],
+      "followups": [
+        {
+          "query": "IK foot placement Roblox Studio implementation compatibility step by step implementation tutorial code",
+          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+          "topic": "traversal"
+        }
+      ]
+    },
+    {
+      "query": "interior horror lighting step by step implementation tutorial code",
+      "topic": "manor",
+      "depth": 1,
+      "origin": "relance_lacune",
+      "status": "done",
+      "created": 2,
       "rejected": 5,
-      "duplicates": 6,
-      "fetched": 6,
+      "duplicates": 5,
+      "fetched": 7,
       "notes": [
         {
-          "id": "vdn-df8c539b8721",
-          "path": "knowledge/characters/df8c539b8721-rajeshpillai-react-dynamic-form-react-dynamic-form.md",
+          "id": "vdn-743c28b9ae4c",
+          "path": "knowledge/architecture/743c28b9ae4c-giaf-hpipm-high-performance-interior-point-method.md",
           "status": "candidat",
-          "topic": "character",
-          "query": "dynamic heads FACS tutorial",
-          "url": "https://github.com/rajeshpillai/react-dynamic-form",
+          "topic": "manor",
+          "query": "interior horror lighting step by step implementation tutorial code",
+          "url": "https://github.com/giaf/hpipm",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee",
+            "aucune etape exploitable"
+          ]
+        },
+        {
+          "id": "vdn-d2153fc8c215",
+          "path": "knowledge/architecture/d2153fc8c215-weaverse-aspen-a-sophisticated-shopify-hydrogen-th.md",
+          "status": "candidat",
+          "topic": "manor",
+          "query": "interior horror lighting step by step implementation tutorial code",
+          "url": "https://github.com/weaverse/aspen",
           "missing": [
             "aucun parametre chiffre dans la source",
             "aucune limite Roblox citee",
@@ -32,106 +77,99 @@
       "followups": []
     },
     {
-      "query": "Attachment limitations step by step implementation tutorial code",
-      "topic": "traversal",
-      "depth": 2,
-      "origin": "relance_lacune",
-      "status": "done",
-      "created": 0,
-      "rejected": 7,
-      "duplicates": 5,
-      "fetched": 7,
-      "notes": [],
-      "followups": []
-    },
-    {
-      "query": "interior horror lighting tutorial",
-      "topic": "manor",
+      "query": "FaceControls settings",
+      "topic": "character",
       "depth": 1,
       "origin": "relance",
       "status": "done",
-      "created": 0,
-      "rejected": 8,
-      "duplicates": 4,
-      "fetched": 8,
-      "notes": [],
+      "created": 1,
+      "rejected": 4,
+      "duplicates": 3,
+      "fetched": 5,
+      "notes": [
+        {
+          "id": "vdn-3b0c260439d0",
+          "path": "knowledge/characters/3b0c260439d0-certain-facecontrols-poses-break-in-ugc-head.md",
+          "status": "candidat",
+          "topic": "character",
+          "query": "FaceControls settings",
+          "url": "https://devforum.roblox.com/t/4081523",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee",
+            "aucune etape exploitable"
+          ]
+        }
+      ],
       "followups": [
         {
-          "query": "interior horror lighting tutorial Roblox Studio implementation compatibility",
-          "reason": "compatibilite Roblox non etablie",
-          "topic": "manor"
+          "query": "FaceControls settings tutorial",
+          "reason": "lacune : aucune etape exploitable (vdn-3b0c260439d0)",
+          "topic": "traversal"
+        },
+        {
+          "query": "FaceControls settings step by step implementation tutorial code",
+          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+          "topic": "traversal"
         }
       ]
-    },
-    {
-      "query": "SurfaceAppearance limitations tutorial",
-      "topic": "spruce",
-      "depth": 2,
-      "origin": "relance",
-      "status": "done",
-      "created": 0,
-      "rejected": 3,
-      "duplicates": 5,
-      "fetched": 3,
-      "notes": [],
-      "followups": []
     }
   ],
-  "created": 1,
-  "fetched": 24,
-  "rejected": 23,
-  "followups_added": 1,
+  "created": 3,
+  "fetched": 23,
+  "rejected": 20,
+  "followups_added": 3,
   "seeded": 0,
   "recovered": 0,
   "errors": [],
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 24,
+      "pending": 23,
       "running": 0,
-      "done": 419,
+      "done": 423,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
       "date": "2026-12-24",
-      "items": 4,
-      "fetch": 24
+      "items": 8,
+      "fetch": 47
     },
     "next": [
-      {
-        "query": "FaceControls ChinRaiser",
-        "topic": "character",
-        "priority": 5.5,
-        "depth": 1,
-        "origin": "relance"
-      },
-      {
-        "query": "IK foot placement Roblox Studio implementation compatibility",
-        "topic": "traversal",
-        "priority": 4.5,
-        "depth": 1,
-        "origin": "relance_lacune"
-      },
-      {
-        "query": "interior horror lighting step by step implementation tutorial code",
-        "topic": "manor",
-        "priority": 4.5,
-        "depth": 1,
-        "origin": "relance_lacune"
-      },
-      {
-        "query": "FaceControls settings",
-        "topic": "character",
-        "priority": 5.5,
-        "depth": 1,
-        "origin": "relance"
-      },
       {
         "query": "dynamic heads FACS step by step implementation tutorial code",
         "topic": "character",
         "priority": 5.5,
         "depth": 1,
+        "origin": "relance_lacune"
+      },
+      {
+        "query": "FaceControls settings tutorial",
+        "topic": "traversal",
+        "priority": 5.0,
+        "depth": 2,
+        "origin": "relance"
+      },
+      {
+        "query": "interior horror lighting settings",
+        "topic": "manor",
+        "priority": 4.5,
+        "depth": 1,
+        "origin": "relance"
+      },
+      {
+        "query": "Attachment settings",
+        "topic": "character",
+        "priority": 5.5,
+        "depth": 1,
+        "origin": "relance"
+      },
+      {
+        "query": "skinned mesh facial tutorial step by step implementation tutorial code",
+        "topic": "character",
+        "priority": 5.0,
+        "depth": 2,
         "origin": "relance_lacune"
       }
     ]

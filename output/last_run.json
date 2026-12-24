@@ -1,15 +1,15 @@
 {
-  "started_utc": "2026-12-24T03:18:01+00:00",
+  "started_utc": "2026-12-24T11:30:28+00:00",
   "version": "5.0",
   "queries": 1,
   "trials": 3,
   "returned": 8,
-  "fetched": 3,
-  "accepted": 0,
-  "created": 0,
+  "fetched": 5,
+  "accepted": 1,
+  "created": 1,
   "updated": 0,
-  "duplicates": 5,
-  "rejected": 3,
+  "duplicates": 3,
+  "rejected": 4,
   "errors": [],
   "rejection_reasons": {
     "hors sujet": 3,
@@ -18,10 +18,10 @@
   "trials_detail": [
     {
       "provider": "roblox_docs",
-      "topic": "spruce",
+      "topic": "character",
       "origin": "relance",
       "strategy": "terms",
-      "query": "SurfaceAppearance tutorial",
+      "query": "FaceControls settings",
       "returned": 4,
       "accepted": 0,
       "new": 0,
@@ -29,33 +29,33 @@
       "duplicates": 3,
       "offtopic": 1,
       "error": null,
-      "technical_mean": 0.48,
-      "duration_s": 1.06,
-      "reward": 0.142
-    },
-    {
-      "provider": "devforum",
-      "topic": "spruce",
-      "origin": "relance",
-      "strategy": "facet",
-      "query": "SurfaceAppearance tutorial limit",
-      "returned": 4,
-      "accepted": 0,
-      "new": 0,
-      "updated": 0,
-      "duplicates": 2,
-      "offtopic": 2,
-      "error": null,
-      "technical_mean": 0.0,
-      "duration_s": 3.04,
+      "technical_mean": 0.12,
+      "duration_s": 1.15,
       "reward": 0.0
     },
     {
-      "provider": "github",
-      "topic": "spruce",
+      "provider": "devforum",
+      "topic": "character",
       "origin": "relance",
-      "strategy": "terms",
-      "query": "SurfaceAppearance tutorial",
+      "strategy": "facet",
+      "query": "FaceControls settings settings",
+      "returned": 4,
+      "accepted": 1,
+      "new": 1,
+      "updated": 0,
+      "duplicates": 0,
+      "offtopic": 3,
+      "error": null,
+      "technical_mean": 0.14,
+      "duration_s": 5.57,
+      "reward": 0.056
+    },
+    {
+      "provider": "github",
+      "topic": "character",
+      "origin": "relance",
+      "strategy": "synonyms",
+      "query": "FaceControls settings",
       "returned": 0,
       "accepted": 0,
       "new": 0,
@@ -64,39 +64,56 @@
       "offtopic": 0,
       "error": null,
       "technical_mean": 0.0,
-      "duration_s": 0.25,
+      "duration_s": 0.41,
       "reward": 0.0
     }
   ],
-  "created_notes": [],
+  "created_notes": [
+    {
+      "id": "vdn-3b0c260439d0",
+      "path": "knowledge/characters/3b0c260439d0-certain-facecontrols-poses-break-in-ugc-head.md",
+      "status": "candidat",
+      "topic": "character",
+      "query": "FaceControls settings",
+      "url": "https://devforum.roblox.com/t/4081523"
+    }
+  ],
   "rejected_candidates": [
     {
-      "topical": 0.35,
-      "technical": 0.48,
+      "topical": 0.25,
+      "technical": 0.12,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.35 < 0.5)"
+        "hors sujet (pertinence 0.25 < 0.5)",
+        "pas assez de contenu technique (0.12)"
       ]
     },
     {
-      "topical": 0.3,
+      "topical": 0.667,
       "technical": 0.0,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.3 < 0.5)",
         "pas assez de contenu technique (0.0)"
       ]
     },
     {
-      "topical": 0.3,
-      "technical": 0.0,
+      "topical": 0.417,
+      "technical": 0.16,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.3 < 0.5)",
-        "pas assez de contenu technique (0.0)"
+        "hors sujet (pertinence 0.417 < 0.5)"
+      ]
+    },
+    {
+      "topical": 0.417,
+      "technical": 0.24,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.417 < 0.5)"
       ]
     }
   ],
@@ -105,5 +122,5 @@
     "devforum",
     "github"
   ],
-  "finished_utc": "2026-12-24T03:18:05+00:00"
+  "finished_utc": "2026-12-24T11:30:35+00:00"
 }

@@ -12170,11 +12170,25 @@
       "depth": 1,
       "parent": "d58395f22c394508",
       "reason": "compatibilite Roblox non etablie",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-22T01:28:22+00:00",
-      "updated": "2026-12-22T01:28:22+00:00",
-      "result": null
+      "updated": "2026-12-24T11:30:14+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 0,
+        "rejected": 8,
+        "duplicates": 2,
+        "updated": 0,
+        "notes": [],
+        "followups": [
+          "IK foot placement Roblox Studio implementation compatibility step by step implementation tutorial code"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1798111800.865906,
+      "finished_ts": 1798111814.0667734
     },
     "6c81c7d57241b371": {
       "key": "6c81c7d57241b371",
@@ -12185,11 +12199,28 @@
       "depth": 1,
       "parent": "e3f890fd94ede93e",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-fabec9bbe763)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-22T08:56:54+00:00",
-      "updated": "2026-12-22T08:56:54+00:00",
-      "result": null
+      "updated": "2026-12-24T11:30:35+00:00",
+      "result": {
+        "returned": 8,
+        "fetched": 5,
+        "created": 1,
+        "rejected": 4,
+        "duplicates": 3,
+        "updated": 0,
+        "notes": [
+          "vdn-3b0c260439d0"
+        ],
+        "followups": [
+          "FaceControls settings tutorial",
+          "FaceControls settings step by step implementation tutorial code"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1798111828.04579,
+      "finished_ts": 1798111835.2104218
     },
     "25a1423fd5a029ca": {
       "key": "25a1423fd5a029ca",
@@ -12200,11 +12231,23 @@
       "depth": 1,
       "parent": "e3f890fd94ede93e",
       "reason": "API citee par la source : FaceControls.ChinRaiser (vdn-fabec9bbe763)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-22T08:56:54+00:00",
-      "updated": "2026-12-22T08:56:54+00:00",
-      "result": null
+      "updated": "2026-12-24T11:30:00+00:00",
+      "result": {
+        "returned": 4,
+        "fetched": 3,
+        "created": 0,
+        "rejected": 3,
+        "duplicates": 1,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1798111795.3065548,
+      "finished_ts": 1798111800.8546674
     },
     "d33e8f294597233a": {
       "key": "d33e8f294597233a",
@@ -12458,11 +12501,26 @@
       "depth": 1,
       "parent": "ffa8072c98b32c05",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-22T08:57:18+00:00",
-      "updated": "2026-12-22T08:57:18+00:00",
-      "result": null
+      "updated": "2026-12-24T11:30:28+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 7,
+        "created": 2,
+        "rejected": 5,
+        "duplicates": 5,
+        "updated": 0,
+        "notes": [
+          "vdn-743c28b9ae4c",
+          "vdn-d2153fc8c215"
+        ],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1798111814.078209,
+      "finished_ts": 1798111828.0337355
     },
     "be40fea0b7e68aeb": {
       "key": "be40fea0b7e68aeb",
@@ -12891,11 +12949,56 @@
       "created": "2026-12-24T03:18:01+00:00",
       "updated": "2026-12-24T03:18:01+00:00",
       "result": null
+    },
+    "1a200fe0afac25ba": {
+      "key": "1a200fe0afac25ba",
+      "topic": "traversal",
+      "query": "IK foot placement Roblox Studio implementation compatibility step by step implementation tutorial code",
+      "priority": 4.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "dc8895f241649f28",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-24T11:30:14+00:00",
+      "updated": "2026-12-24T11:30:14+00:00",
+      "result": null
+    },
+    "ab73ebd0e9555166": {
+      "key": "ab73ebd0e9555166",
+      "topic": "traversal",
+      "query": "FaceControls settings tutorial",
+      "priority": 5.0,
+      "origin": "relance",
+      "depth": 2,
+      "parent": "6c81c7d57241b371",
+      "reason": "lacune : aucune etape exploitable (vdn-3b0c260439d0)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-24T11:30:35+00:00",
+      "updated": "2026-12-24T11:30:35+00:00",
+      "result": null
+    },
+    "d2f36f5b78ff886d": {
+      "key": "d2f36f5b78ff886d",
+      "topic": "traversal",
+      "query": "FaceControls settings step by step implementation tutorial code",
+      "priority": 5.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "6c81c7d57241b371",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-24T11:30:35+00:00",
+      "updated": "2026-12-24T11:30:35+00:00",
+      "result": null
     }
   },
   "daily": {
     "date": "2026-12-24",
-    "items": 4,
-    "fetch": 24
+    "items": 8,
+    "fetch": 47
   }
 }

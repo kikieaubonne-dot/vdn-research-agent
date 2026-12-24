@@ -12,11 +12,12 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[character/184af5877c67f7ef9f5c-apexgen-terminator|Apexgen Terminator]] — niv. 2 · conf. faible
 - [[character/6e77cfbf4f0e59f1e1a1-custom-rig-importing-issues-rootpart-offset-b|Custom Rig Importing Issues (RootPart Offset & Bone Visual Glitches)]] — niv. 2 · conf. faible
 
-## Candidat (11)
+## Candidat (12)
 
 - [[characters/94fcaf8a96b7-animate-heads|Animate heads]] — niv. 1 · conf. faible — « description: "You can create facial animations for a character with live heads using the Animation Editor." »
 - [[characters/086731c24b61-dynamic-head-validation|Dynamic head validation]] — niv. 1 · conf. faible — « Validation for dynamic heads happens in three steps: [facial feature detection](#step-1-facial-feature-detection), [landmark projection](#st… »
 - [[characters/43191e9cf3ab-fac-pose-not-aligning-with-facecontrol-value-on-dy|FAC pose not aligning with FaceControl value on Dynamic Head]] — niv. 1 · conf. faible — « I have tried using only rotation for the jaw bones, as well as only translation, however the output is more or less the same. »
+- [[characters/3b0c260439d0-certain-facecontrols-poses-break-in-ugc-head|Certain FaceControls Poses Break in UGC Head]] — niv. 2 · conf. faible — « For additional reference, here are my export settings, just in case I’ve missed something there. »
 - [[character/e89c3407eecec9e33b00-colosseum-build|Colosseum build]] — niv. 2 · conf. faible
 - [[characters/d7e76817c7f6-dynamic-head-facs-poses-importing-wrong-missing-in|Dynamic Head FACS poses importing wrong (missing, incorrect poses)]] — niv. 2 · conf. faible — « The screenshots below are a comparison of how the poses look in Blender, to how they behave after Import into Studio: »
 - [[characters/4624138ecb9a-dynamic-head-with-fully-implemented-facs-poses-inc|Dynamic Head with fully implemented FACS poses incorrectly fails validation with the new FACS error]] — niv. 2 · conf. faible — « We use those cage landmark vertices to find the closes point on the head surface and monitor the aspect ratio changes of those points betwee… »

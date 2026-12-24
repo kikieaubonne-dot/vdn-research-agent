@@ -2271,6 +2271,18 @@
   "https://github.com/rajeshpillai/react-dynamic-form": {
    "id": "vdn-df8c539b8721",
    "path": "knowledge/characters/df8c539b8721-rajeshpillai-react-dynamic-form-react-dynamic-form.md"
+  },
+  "https://github.com/giaf/hpipm": {
+   "id": "vdn-743c28b9ae4c",
+   "path": "knowledge/architecture/743c28b9ae4c-giaf-hpipm-high-performance-interior-point-method.md"
+  },
+  "https://github.com/weaverse/aspen": {
+   "id": "vdn-d2153fc8c215",
+   "path": "knowledge/architecture/d2153fc8c215-weaverse-aspen-a-sophisticated-shopify-hydrogen-th.md"
+  },
+  "https://devforum.roblox.com/t/4081523": {
+   "id": "vdn-3b0c260439d0",
+   "path": "knowledge/characters/3b0c260439d0-certain-facecontrols-poses-break-in-ugc-head.md"
   }
  },
  "fingerprints": {
@@ -4937,6 +4949,28 @@
   "3b02ec1c366f2092": "vdn-995486401e44",
   "d4a6baeb44c4ab8d": "vdn-995486401e44",
   "ac1241d492b9c03a": "vdn-2b3abaa1581b",
-  "c252908b7ae7620f": "vdn-434ff74c7c71"
+  "c252908b7ae7620f": "vdn-434ff74c7c71",
+  "d70f576c57cd65ca": "vdn-53920b970fd1",
+  "1cbf923c64827088": "vdn-b4eaa7433cff",
+  "2543561e76adb74e": "vdn-3b0c260439d0",
+  "a759325737175225": "vdn-6268a986071d",
+  "e66f155bdcca212b": "vdn-6268a986071d",
+  "f8108ecd86ce6ebe": "vdn-6268a986071d",
+  "dfaafb2b46df6e95": "vdn-6268a986071d",
+  "132aec60bc8c9257": "vdn-6268a986071d",
+  "722a617e1757bb83": "vdn-6268a986071d",
+  "30c345ab07afc364": "vdn-6268a986071d",
+  "355456d310043872": "vdn-6268a986071d",
+  "9ddf1b06f10f78de": "vdn-743c28b9ae4c",
+  "f434e072a1af1cd8": "vdn-1f2ff036e6d9",
+  "4c9c5ce0ccacc3be": "vdn-1f2ff036e6d9",
+  "14a9cf2c69ba12af": "vdn-d2153fc8c215",
+  "27714a4ba7429f63": "vdn-d2153fc8c215",
+  "3a355a561963bd7c": "vdn-d2153fc8c215",
+  "b81d360735427fac": "vdn-d2153fc8c215",
+  "5131441d049464a2": "vdn-d2153fc8c215",
+  "6f19ef377bf8db2a": "vdn-d2153fc8c215",
+  "f67f6060a24bc435": "vdn-d2153fc8c215",
+  "efe18ed5b96631c3": "vdn-d2153fc8c215"
  }
 }
