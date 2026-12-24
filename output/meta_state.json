@@ -175,19 +175,21 @@
         "returned": 0
       },
       "terms": {
-        "n": 5,
+        "n": 7,
         "reward": 0.188,
-        "returned": 20,
+        "returned": 28,
         "accepted": 1,
         "new": 1,
-        "offtopic": 10,
-        "duplicates": 5,
+        "offtopic": 16,
+        "duplicates": 7,
         "errors": 0,
         "empty": 0,
         "recent": [
           0.0,
           0.0,
           0.188,
+          0.0,
+          0.0,
           0.0,
           0.0
         ],
@@ -251,12 +253,12 @@
         "returned": 3
       },
       "terms": {
-        "n": 6,
+        "n": 7,
         "reward": 0.14400000000000002,
-        "returned": 20,
+        "returned": 24,
         "accepted": 1,
         "new": 1,
-        "offtopic": 13,
+        "offtopic": 17,
         "duplicates": 0,
         "errors": 0,
         "empty": 1,
@@ -266,17 +268,18 @@
           0.0,
           0.0,
           0.1,
+          0.0,
           0.0
         ],
         "best_mean": 0.028800000000000003
       },
       "synonyms": {
-        "n": 6,
+        "n": 7,
         "reward": 0.196,
-        "returned": 16,
+        "returned": 20,
         "accepted": 1,
         "new": 1,
-        "offtopic": 14,
+        "offtopic": 18,
         "duplicates": 0,
         "errors": 0,
         "empty": 2,
@@ -285,6 +288,7 @@
           0.0,
           0.0,
           0.196,
+          0.0,
           0.0,
           0.0
         ],
@@ -540,22 +544,22 @@
         "best_mean": 0.042742857142857145
       },
       "facet": {
-        "n": 9,
+        "n": 10,
         "reward": 0.42479999999999996,
-        "returned": 36,
+        "returned": 40,
         "accepted": 3,
         "new": 3,
-        "offtopic": 18,
-        "duplicates": 15,
+        "offtopic": 21,
+        "duplicates": 16,
         "errors": 0,
         "empty": 0,
         "recent": [
           0.0,
           0.0,
           0.0,
-          0.0,
           0.348,
           0.0768,
+          0.0,
           0.0,
           0.0
         ],
@@ -598,7 +602,7 @@
         "best_mean": 0.02
       },
       "synonyms": {
-        "n": 10,
+        "n": 11,
         "reward": 0.7100000000000001,
         "returned": 37,
         "accepted": 1,
@@ -606,13 +610,13 @@
         "offtopic": 30,
         "duplicates": 0,
         "errors": 0,
-        "empty": 0,
+        "empty": 1,
         "recent": [
-          0.0,
           0.0,
           0.0,
           0.03,
           0.68,
+          0.0,
           0.0,
           0.0,
           0.0
@@ -1964,19 +1968,19 @@
     },
     "roblox_docs:character": {
       "terms": {
-        "n": 11,
+        "n": 12,
         "reward": 2.3779999999999997,
-        "returned": 36,
+        "returned": 40,
         "accepted": 7,
         "new": 7,
         "offtopic": 4,
-        "duplicates": 21,
+        "duplicates": 25,
         "errors": 0,
         "empty": 0,
         "recent": [
-          0.0,
           0.964,
           0.014,
+          0.0,
           0.0,
           0.0,
           0.0,
@@ -1986,21 +1990,22 @@
         "best_mean": 0.4728
       },
       "synonyms": {
-        "n": 3,
-        "reward": 0.0,
-        "returned": 8,
+        "n": 4,
+        "reward": 0.014,
+        "returned": 12,
         "accepted": 0,
         "new": 0,
-        "offtopic": 1,
-        "duplicates": 7,
+        "offtopic": 2,
+        "duplicates": 10,
         "errors": 0,
         "empty": 1,
         "recent": [
           0.0,
           0.0,
-          0.0
+          0.0,
+          0.014
         ],
-        "best_mean": 0.0
+        "best_mean": 0.0035
       },
       "facet": {
         "n": 4,
@@ -2023,18 +2028,19 @@
     },
     "roblox_docs:manor": {
       "terms": {
-        "n": 2,
+        "n": 3,
         "reward": 0.028,
-        "returned": 8,
+        "returned": 12,
         "accepted": 0,
         "new": 0,
-        "offtopic": 2,
-        "duplicates": 2,
+        "offtopic": 4,
+        "duplicates": 4,
         "errors": 0,
         "empty": 0,
         "recent": [
           0.0,
-          0.028
+          0.028,
+          0.0
         ],
         "best_mean": 0.014
       },
@@ -2079,16 +2085,17 @@
     },
     "devforum:manor": {
       "terms": {
-        "n": 3,
+        "n": 4,
         "reward": 0.0,
-        "returned": 12,
+        "returned": 16,
         "accepted": 0,
         "new": 0,
-        "offtopic": 5,
-        "duplicates": 3,
+        "offtopic": 8,
+        "duplicates": 4,
         "errors": 0,
         "empty": 0,
         "recent": [
+          0.0,
           0.0,
           0.0,
           0.0
@@ -2135,18 +2142,19 @@
     },
     "github:manor": {
       "terms": {
-        "n": 4,
+        "n": 5,
         "reward": 0.534,
-        "returned": 12,
+        "returned": 16,
         "accepted": 1,
         "new": 1,
-        "offtopic": 5,
+        "offtopic": 8,
         "duplicates": 0,
         "errors": 0,
         "empty": 1,
         "recent": [
           0.0,
           0.534,
+          0.0,
           0.0,
           0.0
         ],
@@ -2438,13 +2446,13 @@
         "best_mean": 0.0
       },
       "facet": {
-        "n": 8,
+        "n": 9,
         "reward": 0.0,
-        "returned": 32,
+        "returned": 36,
         "accepted": 0,
         "new": 0,
-        "offtopic": 20,
-        "duplicates": 12,
+        "offtopic": 22,
+        "duplicates": 14,
         "errors": 0,
         "empty": 0,
         "recent": [

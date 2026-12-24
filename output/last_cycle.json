@@ -1,131 +1,114 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-24T18:45:34+00:00",
-  "finished": "2026-12-24T18:46:14+00:00",
+  "started": "2026-12-24T23:27:57+00:00",
+  "finished": "2026-12-24T23:28:44+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "dynamic heads FACS step by step implementation tutorial code",
+      "query": "skinned mesh facial tutorial step by step implementation tutorial code",
       "topic": "character",
-      "depth": 1,
-      "origin": "relance_lacune",
-      "status": "done",
-      "created": 0,
-      "rejected": 6,
-      "duplicates": 6,
-      "fetched": 6,
-      "notes": [],
-      "followups": []
-    },
-    {
-      "query": "FaceControls settings tutorial",
-      "topic": "traversal",
       "depth": 2,
-      "origin": "relance",
-      "status": "done",
-      "created": 0,
-      "rejected": 4,
-      "duplicates": 4,
-      "fetched": 4,
-      "notes": [],
-      "followups": []
-    },
-    {
-      "query": "interior horror lighting settings",
-      "topic": "manor",
-      "depth": 1,
-      "origin": "relance",
+      "origin": "relance_lacune",
       "status": "done",
       "created": 0,
       "rejected": 7,
       "duplicates": 5,
       "fetched": 7,
       "notes": [],
-      "followups": [
-        {
-          "query": "interior horror lighting settings step by step implementation tutorial code",
-          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-          "topic": "manor"
-        }
-      ]
+      "followups": []
     },
     {
-      "query": "Attachment settings",
-      "topic": "character",
-      "depth": 1,
+      "query": "FaceControls settings step by step implementation tutorial code",
+      "topic": "traversal",
+      "depth": 2,
+      "origin": "relance_lacune",
+      "status": "done",
+      "created": 0,
+      "rejected": 5,
+      "duplicates": 3,
+      "fetched": 5,
+      "notes": [],
+      "followups": []
+    },
+    {
+      "query": "trim sheet modular settings",
+      "topic": "manor",
+      "depth": 2,
       "origin": "relance",
       "status": "done",
       "created": 0,
-      "rejected": 6,
+      "rejected": 8,
       "duplicates": 3,
-      "fetched": 6,
+      "fetched": 8,
       "notes": [],
-      "followups": [
-        {
-          "query": "Attachment settings step by step implementation tutorial code",
-          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-          "topic": "traversal"
-        },
-        {
-          "query": "Attachment settings Roblox Studio implementation compatibility",
-          "reason": "compatibilite Roblox non etablie",
-          "topic": "character"
-        }
-      ]
+      "followups": []
+    },
+    {
+      "query": "skinned mesh facial animation Roblox Studio implementation compatibility step by step implementation tutorial code",
+      "topic": "character",
+      "depth": 2,
+      "origin": "relance_lacune",
+      "status": "done",
+      "created": 0,
+      "rejected": 8,
+      "duplicates": 4,
+      "fetched": 8,
+      "notes": [],
+      "followups": []
     }
   ],
   "created": 0,
-  "fetched": 23,
-  "rejected": 23,
-  "followups_added": 3,
+  "fetched": 28,
+  "rejected": 28,
+  "followups_added": 0,
   "seeded": 0,
   "recovered": 0,
   "errors": [],
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 22,
+      "pending": 18,
       "running": 0,
-      "done": 427,
+      "done": 431,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
       "date": "2026-12-24",
-      "items": 12,
-      "fetch": 70
+      "items": 16,
+      "fetch": 98
     },
     "next": [
       {
-        "query": "skinned mesh facial tutorial step by step implementation tutorial code",
+        "query": "skinned mesh facial settings step by step implementation tutorial code",
         "topic": "character",
         "priority": 5.0,
         "depth": 2,
         "origin": "relance_lacune"
       },
       {
-        "query": "FaceControls settings step by step implementation tutorial code",
+        "query": "Attachment settings step by step implementation tutorial code",
         "topic": "traversal",
         "priority": 5.0,
         "depth": 2,
         "origin": "relance_lacune"
       },
       {
-        "query": "trim sheet modular settings",
+        "query": "trim sheet modular step by step implementation tutorial code Roblox Studio implementation compatibility",
         "topic": "manor",
         "priority": 4.0,
         "depth": 2,
-        "origin": "relance"
+        "origin": "relance_lacune"
       },
       {
-        "query": "skinned mesh facial animation Roblox Studio implementation compatibility step by step implementation tutorial code",
+        "query": "dynamic heads FACS settings step by step implementation tutorial code",
         "topic": "character",
         "priority": 5.0,
         "depth": 2,
         "origin": "relance_lacune"
       },
       {
-        "query": "skinned mesh facial settings step by step implementation tutorial code",
+        "query": "Attachment limitations Roblox Studio implementation compatibility",
         "topic": "character",
         "priority": 5.0,
         "depth": 2,
