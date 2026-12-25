@@ -2283,6 +2283,10 @@
   "https://devforum.roblox.com/t/4081523": {
    "id": "vdn-3b0c260439d0",
    "path": "knowledge/characters/3b0c260439d0-certain-facecontrols-poses-break-in-ugc-head.md"
+  },
+  "https://create.roblox.com/docs/education/educator-onboarding/5-next-steps": {
+   "id": "vdn-db1980173410",
+   "path": "knowledge/animation/db1980173410-next-steps.md"
   }
  },
  "fingerprints": {
@@ -5003,6 +5007,7 @@
   "80479bda81d7d783": "vdn-973d483b2b51",
   "fb41267b22f73f11": "vdn-973d483b2b51",
   "f8f41ddbdd474ea9": "vdn-973d483b2b51",
-  "7bd6cd285e7d6cc4": "vdn-973d483b2b51"
+  "7bd6cd285e7d6cc4": "vdn-973d483b2b51",
+  "97363858c4d55061": "vdn-1d46c596fc0f"
  }
 }

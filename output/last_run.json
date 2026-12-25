@@ -1,62 +1,63 @@
 {
-  "started_utc": "2026-12-25T13:50:57+00:00",
+  "started_utc": "2026-12-25T19:52:05+00:00",
   "version": "5.0",
   "queries": 1,
   "trials": 3,
   "returned": 12,
   "fetched": 8,
-  "accepted": 0,
-  "created": 0,
+  "accepted": 1,
+  "created": 1,
   "updated": 0,
   "duplicates": 4,
-  "rejected": 8,
+  "rejected": 7,
   "errors": [],
   "rejection_reasons": {
-    "hors sujet": 7,
-    "pas assez de contenu technique": 8,
-    "aucun lien avec Roblox ou la chaîne Blender": 4
+    "hors sujet": 6,
+    "pas assez de contenu technique": 6,
+    "aucun lien avec Roblox ou la chaîne Blender": 4,
+    "bruit : titre : « obby »": 1
   },
   "trials_detail": [
     {
       "provider": "roblox_docs",
-      "topic": "character",
+      "topic": "traversal",
       "origin": "relance_lacune",
-      "strategy": "terms",
-      "query": "Attachment settings compatibility",
+      "strategy": "synonyms",
+      "query": "ledge climbing animation step",
       "returned": 4,
-      "accepted": 0,
-      "new": 0,
+      "accepted": 1,
+      "new": 1,
       "updated": 0,
-      "duplicates": 1,
-      "offtopic": 3,
+      "duplicates": 2,
+      "offtopic": 1,
       "error": null,
-      "technical_mean": 0.053,
-      "duration_s": 3.18,
-      "reward": 0.0
+      "technical_mean": 0.08,
+      "duration_s": 2.24,
+      "reward": 0.132
     },
     {
       "provider": "devforum",
-      "topic": "character",
+      "topic": "traversal",
       "origin": "relance_lacune",
       "strategy": "terms",
-      "query": "Attachment settings compatibility",
+      "query": "parkour climbing animation step",
       "returned": 4,
       "accepted": 0,
       "new": 0,
       "updated": 0,
-      "duplicates": 3,
-      "offtopic": 1,
+      "duplicates": 2,
+      "offtopic": 2,
       "error": null,
-      "technical_mean": 0.12,
-      "duration_s": 1.96,
+      "technical_mean": 0.04,
+      "duration_s": 2.86,
       "reward": 0.0
     },
     {
       "provider": "github",
-      "topic": "character",
+      "topic": "traversal",
       "origin": "relance_lacune",
-      "strategy": "synonyms",
-      "query": "Attachment settings compatibility",
+      "strategy": "terms",
+      "query": "parkour climbing animation step",
       "returned": 4,
       "accepted": 0,
       "new": 0,
@@ -64,93 +65,94 @@
       "duplicates": 0,
       "offtopic": 4,
       "error": null,
-      "technical_mean": 0.0,
-      "duration_s": 7.0,
+      "technical_mean": 0.04,
+      "duration_s": 9.36,
       "reward": 0.0
     }
   ],
-  "created_notes": [],
+  "created_notes": [
+    {
+      "id": "vdn-db1980173410",
+      "path": "knowledge/animation/db1980173410-next-steps.md",
+      "status": "candidat",
+      "topic": "traversal",
+      "query": "parkour climbing animation step by step implementation tutorial code",
+      "url": "https://create.roblox.com/docs/education/educator-onboarding/5-next-steps"
+    }
+  ],
   "rejected_candidates": [
     {
-      "topical": 0.125,
+      "topical": 0.25,
+      "technical": 0.0,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.25 < 0.5)",
+        "pas assez de contenu technique (0.0)"
+      ]
+    },
+    {
+      "topical": 0.417,
       "technical": 0.04,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.125 < 0.5)",
+        "hors sujet (pertinence 0.417 < 0.5)",
         "pas assez de contenu technique (0.04)"
       ]
     },
     {
-      "topical": 0.583,
-      "technical": 0.0,
+      "topical": 0.667,
+      "technical": 0.04,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "pas assez de contenu technique (0.0)"
+        "pas assez de contenu technique (0.04)"
       ]
     },
     {
-      "topical": 0.125,
-      "technical": 0.12,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.125 < 0.5)",
-        "pas assez de contenu technique (0.12)"
-      ]
-    },
-    {
-      "topical": 0.125,
-      "technical": 0.12,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.125 < 0.5)",
-        "pas assez de contenu technique (0.12)"
-      ]
-    },
-    {
-      "topical": 0.25,
+      "topical": 0.417,
       "technical": 0.0,
       "roblox": false,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.25 < 0.5)",
+        "hors sujet (pertinence 0.417 < 0.5)",
         "aucun lien avec Roblox ou la chaîne Blender",
         "pas assez de contenu technique (0.0)"
       ]
     },
     {
-      "topical": 0.25,
+      "topical": 0.417,
+      "technical": 0.16,
+      "roblox": false,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.417 < 0.5)",
+        "aucun lien avec Roblox ou la chaîne Blender"
+      ]
+    },
+    {
+      "topical": 0.417,
       "technical": 0.0,
       "roblox": false,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.25 < 0.5)",
+        "hors sujet (pertinence 0.417 < 0.5)",
         "aucun lien avec Roblox ou la chaîne Blender",
         "pas assez de contenu technique (0.0)"
       ]
     },
     {
-      "topical": 0.25,
+      "topical": 0.417,
       "technical": 0.0,
       "roblox": false,
-      "noise": [],
+      "noise": [
+        "titre : « obby »"
+      ],
       "reasons": [
-        "hors sujet (pertinence 0.25 < 0.5)",
+        "hors sujet (pertinence 0.417 < 0.5)",
         "aucun lien avec Roblox ou la chaîne Blender",
-        "pas assez de contenu technique (0.0)"
-      ]
-    },
-    {
-      "topical": 0.25,
-      "technical": 0.0,
-      "roblox": false,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.25 < 0.5)",
-        "aucun lien avec Roblox ou la chaîne Blender",
+        "bruit : titre : « obby »",
         "pas assez de contenu technique (0.0)"
       ]
     }
@@ -160,5 +162,5 @@
     "devforum",
     "github"
   ],
-  "finished_utc": "2026-12-25T13:51:10+00:00"
+  "finished_utc": "2026-12-25T19:52:20+00:00"
 }

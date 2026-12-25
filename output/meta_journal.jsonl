@@ -367,3 +367,8 @@
 {"utc": "2026-12-25T06:04:04+00:00", "event": "regression", "arm": "devforum:character:facet", "recent_mean": 0.0112, "best_mean": 0.2133, "action": "retour à « terms »"}
 {"utc": "2026-12-25T13:50:39+00:00", "event": "regression", "arm": "devforum:character:facet", "recent_mean": 0.0112, "best_mean": 0.2133, "action": "retour à « terms »"}
 {"utc": "2026-12-25T13:51:10+00:00", "event": "regression", "arm": "devforum:character:facet", "recent_mean": 0.0112, "best_mean": 0.2133, "action": "retour à « terms »"}
+{"utc": "2026-12-25T19:51:38+00:00", "event": "regression", "arm": "github:traversal:synonyms", "recent_mean": 0.0, "best_mean": 0.1014, "action": "retour à « terms »"}
+{"utc": "2026-12-25T19:52:05+00:00", "event": "regression", "arm": "devforum:traversal:facet", "recent_mean": 0.0154, "best_mean": 0.0607, "action": "retour à « terms »"}
+{"utc": "2026-12-25T19:52:05+00:00", "event": "regression", "arm": "github:traversal:synonyms", "recent_mean": 0.0, "best_mean": 0.1014, "action": "retour à « terms »"}
+{"utc": "2026-12-25T19:52:20+00:00", "event": "regression", "arm": "devforum:traversal:facet", "recent_mean": 0.0154, "best_mean": 0.0607, "action": "retour à « terms »"}
+{"utc": "2026-12-25T19:52:20+00:00", "event": "regression", "arm": "github:traversal:synonyms", "recent_mean": 0.0, "best_mean": 0.1014, "action": "retour à « terms »"}
