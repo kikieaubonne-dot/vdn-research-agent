@@ -1,12 +1,25 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-24T23:27:57+00:00",
-  "finished": "2026-12-24T23:28:44+00:00",
+  "started": "2026-12-25T06:03:16+00:00",
+  "finished": "2026-12-25T06:04:05+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "skinned mesh facial tutorial step by step implementation tutorial code",
+      "query": "skinned mesh facial settings step by step implementation tutorial code",
       "topic": "character",
+      "depth": 2,
+      "origin": "relance_lacune",
+      "status": "done",
+      "created": 0,
+      "rejected": 8,
+      "duplicates": 3,
+      "fetched": 8,
+      "notes": [],
+      "followups": []
+    },
+    {
+      "query": "Attachment settings step by step implementation tutorial code",
+      "topic": "traversal",
       "depth": 2,
       "origin": "relance_lacune",
       "status": "done",
@@ -18,34 +31,8 @@
       "followups": []
     },
     {
-      "query": "FaceControls settings step by step implementation tutorial code",
-      "topic": "traversal",
-      "depth": 2,
-      "origin": "relance_lacune",
-      "status": "done",
-      "created": 0,
-      "rejected": 5,
-      "duplicates": 3,
-      "fetched": 5,
-      "notes": [],
-      "followups": []
-    },
-    {
-      "query": "trim sheet modular settings",
+      "query": "trim sheet modular step by step implementation tutorial code Roblox Studio implementation compatibility",
       "topic": "manor",
-      "depth": 2,
-      "origin": "relance",
-      "status": "done",
-      "created": 0,
-      "rejected": 8,
-      "duplicates": 3,
-      "fetched": 8,
-      "notes": [],
-      "followups": []
-    },
-    {
-      "query": "skinned mesh facial animation Roblox Studio implementation compatibility step by step implementation tutorial code",
-      "topic": "character",
       "depth": 2,
       "origin": "relance_lacune",
       "status": "done",
@@ -55,11 +42,24 @@
       "fetched": 8,
       "notes": [],
       "followups": []
+    },
+    {
+      "query": "dynamic heads FACS settings step by step implementation tutorial code",
+      "topic": "character",
+      "depth": 2,
+      "origin": "relance_lacune",
+      "status": "done",
+      "created": 0,
+      "rejected": 6,
+      "duplicates": 6,
+      "fetched": 6,
+      "notes": [],
+      "followups": []
     }
   ],
   "created": 0,
-  "fetched": 28,
-  "rejected": 28,
+  "fetched": 29,
+  "rejected": 29,
   "followups_added": 0,
   "seeded": 0,
   "recovered": 0,
@@ -67,52 +67,52 @@
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 18,
+      "pending": 14,
       "running": 0,
-      "done": 431,
+      "done": 435,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
-      "date": "2026-12-24",
-      "items": 16,
-      "fetch": 98
+      "date": "2026-12-25",
+      "items": 4,
+      "fetch": 29
     },
     "next": [
-      {
-        "query": "skinned mesh facial settings step by step implementation tutorial code",
-        "topic": "character",
-        "priority": 5.0,
-        "depth": 2,
-        "origin": "relance_lacune"
-      },
-      {
-        "query": "Attachment settings step by step implementation tutorial code",
-        "topic": "traversal",
-        "priority": 5.0,
-        "depth": 2,
-        "origin": "relance_lacune"
-      },
-      {
-        "query": "trim sheet modular step by step implementation tutorial code Roblox Studio implementation compatibility",
-        "topic": "manor",
-        "priority": 4.0,
-        "depth": 2,
-        "origin": "relance_lacune"
-      },
-      {
-        "query": "dynamic heads FACS settings step by step implementation tutorial code",
-        "topic": "character",
-        "priority": 5.0,
-        "depth": 2,
-        "origin": "relance_lacune"
-      },
       {
         "query": "Attachment limitations Roblox Studio implementation compatibility",
         "topic": "character",
         "priority": 5.0,
         "depth": 2,
         "origin": "relance_lacune"
+      },
+      {
+        "query": "ledge shimmy system step by step implementation tutorial code",
+        "topic": "traversal",
+        "priority": 4.5,
+        "depth": 1,
+        "origin": "relance_lacune"
+      },
+      {
+        "query": "modular building kit Roblox Studio implementation compatibility step by step implementation tutorial code",
+        "topic": "manor",
+        "priority": 4.0,
+        "depth": 2,
+        "origin": "relance_lacune"
+      },
+      {
+        "query": "Attachment settings Roblox Studio implementation compatibility",
+        "topic": "character",
+        "priority": 5.0,
+        "depth": 2,
+        "origin": "relance_lacune"
+      },
+      {
+        "query": "ledge shimmy system tutorial",
+        "topic": "traversal",
+        "priority": 4.5,
+        "depth": 1,
+        "origin": "relance"
       }
     ]
   }

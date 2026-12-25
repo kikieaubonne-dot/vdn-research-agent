@@ -17,4 +17,4 @@ Une fiche = une source/technique. Statuts : candidat → documenté → reprodui
 | [[terrain/_index|terrain]] | 0 | 0 | 15 | 34 | 0 |
 | [[vegetation/_index|vegetation]] | 0 | 0 | 13 | 23 | 4 |
 
-Total : 571 fiches. Mis à jour le 2026-12-24.
+Total : 571 fiches. Mis à jour le 2026-12-25.
