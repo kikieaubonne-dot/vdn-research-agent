@@ -1,37 +1,37 @@
 {
-  "started_utc": "2026-12-25T06:03:53+00:00",
+  "started_utc": "2026-12-25T13:50:57+00:00",
   "version": "5.0",
   "queries": 1,
   "trials": 3,
   "returned": 12,
-  "fetched": 6,
+  "fetched": 8,
   "accepted": 0,
   "created": 0,
   "updated": 0,
-  "duplicates": 6,
-  "rejected": 6,
+  "duplicates": 4,
+  "rejected": 8,
   "errors": [],
   "rejection_reasons": {
-    "pas assez de contenu technique": 6,
-    "hors sujet": 5,
-    "aucun lien avec Roblox ou la chaîne Blender": 3
+    "hors sujet": 7,
+    "pas assez de contenu technique": 8,
+    "aucun lien avec Roblox ou la chaîne Blender": 4
   },
   "trials_detail": [
     {
       "provider": "roblox_docs",
       "topic": "character",
       "origin": "relance_lacune",
-      "strategy": "synonyms",
-      "query": "skin heads FACS settings",
+      "strategy": "terms",
+      "query": "Attachment settings compatibility",
       "returned": 4,
       "accepted": 0,
       "new": 0,
       "updated": 0,
-      "duplicates": 4,
-      "offtopic": 0,
+      "duplicates": 1,
+      "offtopic": 3,
       "error": null,
-      "technical_mean": 0.0,
-      "duration_s": 0.01,
+      "technical_mean": 0.053,
+      "duration_s": 3.18,
       "reward": 0.0
     },
     {
@@ -39,24 +39,24 @@
       "topic": "character",
       "origin": "relance_lacune",
       "strategy": "terms",
-      "query": "dynamic heads FACS settings",
+      "query": "Attachment settings compatibility",
       "returned": 4,
       "accepted": 0,
       "new": 0,
       "updated": 0,
-      "duplicates": 2,
-      "offtopic": 2,
+      "duplicates": 3,
+      "offtopic": 1,
       "error": null,
-      "technical_mean": 0.04,
-      "duration_s": 2.86,
+      "technical_mean": 0.12,
+      "duration_s": 1.96,
       "reward": 0.0
     },
     {
       "provider": "github",
       "topic": "character",
       "origin": "relance_lacune",
-      "strategy": "facet",
-      "query": "dynamic heads FACS settings",
+      "strategy": "synonyms",
+      "query": "Attachment settings compatibility",
       "returned": 4,
       "accepted": 0,
       "new": 0,
@@ -64,73 +64,94 @@
       "duplicates": 0,
       "offtopic": 4,
       "error": null,
-      "technical_mean": 0.02,
-      "duration_s": 8.31,
+      "technical_mean": 0.0,
+      "duration_s": 7.0,
       "reward": 0.0
     }
   ],
   "created_notes": [],
   "rejected_candidates": [
     {
-      "topical": 0.548,
-      "technical": 0.08,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "pas assez de contenu technique (0.08)"
-      ]
-    },
-    {
-      "topical": 0.381,
-      "technical": 0.0,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.381 < 0.5)",
-        "pas assez de contenu technique (0.0)"
-      ]
-    },
-    {
-      "topical": 0.31,
-      "technical": 0.0,
-      "roblox": false,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.31 < 0.5)",
-        "aucun lien avec Roblox ou la chaîne Blender",
-        "pas assez de contenu technique (0.0)"
-      ]
-    },
-    {
-      "topical": 0.381,
-      "technical": 0.0,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.381 < 0.5)",
-        "pas assez de contenu technique (0.0)"
-      ]
-    },
-    {
-      "topical": 0.31,
+      "topical": 0.125,
       "technical": 0.04,
-      "roblox": false,
+      "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.31 < 0.5)",
-        "aucun lien avec Roblox ou la chaîne Blender",
+        "hors sujet (pertinence 0.125 < 0.5)",
         "pas assez de contenu technique (0.04)"
       ]
     },
     {
-      "topical": 0.31,
-      "technical": 0.04,
+      "topical": 0.583,
+      "technical": 0.0,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "pas assez de contenu technique (0.0)"
+      ]
+    },
+    {
+      "topical": 0.125,
+      "technical": 0.12,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.125 < 0.5)",
+        "pas assez de contenu technique (0.12)"
+      ]
+    },
+    {
+      "topical": 0.125,
+      "technical": 0.12,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.125 < 0.5)",
+        "pas assez de contenu technique (0.12)"
+      ]
+    },
+    {
+      "topical": 0.25,
+      "technical": 0.0,
       "roblox": false,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.31 < 0.5)",
+        "hors sujet (pertinence 0.25 < 0.5)",
         "aucun lien avec Roblox ou la chaîne Blender",
-        "pas assez de contenu technique (0.04)"
+        "pas assez de contenu technique (0.0)"
+      ]
+    },
+    {
+      "topical": 0.25,
+      "technical": 0.0,
+      "roblox": false,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.25 < 0.5)",
+        "aucun lien avec Roblox ou la chaîne Blender",
+        "pas assez de contenu technique (0.0)"
+      ]
+    },
+    {
+      "topical": 0.25,
+      "technical": 0.0,
+      "roblox": false,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.25 < 0.5)",
+        "aucun lien avec Roblox ou la chaîne Blender",
+        "pas assez de contenu technique (0.0)"
+      ]
+    },
+    {
+      "topical": 0.25,
+      "technical": 0.0,
+      "roblox": false,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.25 < 0.5)",
+        "aucun lien avec Roblox ou la chaîne Blender",
+        "pas assez de contenu technique (0.0)"
       ]
     }
   ],
@@ -139,5 +160,5 @@
     "devforum",
     "github"
   ],
-  "finished_utc": "2026-12-25T06:04:04+00:00"
+  "finished_utc": "2026-12-25T13:51:10+00:00"
 }

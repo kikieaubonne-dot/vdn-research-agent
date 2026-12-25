@@ -1,38 +1,57 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-25T06:03:16+00:00",
-  "finished": "2026-12-25T06:04:05+00:00",
+  "started": "2026-12-25T13:50:27+00:00",
+  "finished": "2026-12-25T13:51:10+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "skinned mesh facial settings step by step implementation tutorial code",
+      "query": "Attachment limitations Roblox Studio implementation compatibility",
       "topic": "character",
       "depth": 2,
       "origin": "relance_lacune",
       "status": "done",
       "created": 0,
-      "rejected": 8,
-      "duplicates": 3,
-      "fetched": 8,
-      "notes": [],
-      "followups": []
-    },
-    {
-      "query": "Attachment settings step by step implementation tutorial code",
-      "topic": "traversal",
-      "depth": 2,
-      "origin": "relance_lacune",
-      "status": "done",
-      "created": 0,
       "rejected": 7,
-      "duplicates": 5,
+      "duplicates": 3,
       "fetched": 7,
       "notes": [],
       "followups": []
     },
     {
-      "query": "trim sheet modular step by step implementation tutorial code Roblox Studio implementation compatibility",
+      "query": "ledge shimmy system step by step implementation tutorial code",
+      "topic": "traversal",
+      "depth": 1,
+      "origin": "relance_lacune",
+      "status": "done",
+      "created": 0,
+      "rejected": 5,
+      "duplicates": 4,
+      "fetched": 5,
+      "notes": [],
+      "followups": [
+        {
+          "query": "ledge shimmy system step by step implementation tutorial code Roblox Studio implementation compatibility",
+          "reason": "compatibilite Roblox non etablie",
+          "topic": "traversal"
+        }
+      ]
+    },
+    {
+      "query": "modular building kit Roblox Studio implementation compatibility step by step implementation tutorial code",
       "topic": "manor",
+      "depth": 2,
+      "origin": "relance_lacune",
+      "status": "done",
+      "created": 0,
+      "rejected": 8,
+      "duplicates": 1,
+      "fetched": 8,
+      "notes": [],
+      "followups": []
+    },
+    {
+      "query": "Attachment settings Roblox Studio implementation compatibility",
+      "topic": "character",
       "depth": 2,
       "origin": "relance_lacune",
       "status": "done",
@@ -42,77 +61,64 @@
       "fetched": 8,
       "notes": [],
       "followups": []
-    },
-    {
-      "query": "dynamic heads FACS settings step by step implementation tutorial code",
-      "topic": "character",
-      "depth": 2,
-      "origin": "relance_lacune",
-      "status": "done",
-      "created": 0,
-      "rejected": 6,
-      "duplicates": 6,
-      "fetched": 6,
-      "notes": [],
-      "followups": []
     }
   ],
   "created": 0,
-  "fetched": 29,
-  "rejected": 29,
-  "followups_added": 0,
+  "fetched": 28,
+  "rejected": 28,
+  "followups_added": 1,
   "seeded": 0,
   "recovered": 0,
   "errors": [],
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 14,
+      "pending": 11,
       "running": 0,
-      "done": 435,
+      "done": 439,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
       "date": "2026-12-25",
-      "items": 4,
-      "fetch": 29
+      "items": 8,
+      "fetch": 57
     },
     "next": [
-      {
-        "query": "Attachment limitations Roblox Studio implementation compatibility",
-        "topic": "character",
-        "priority": 5.0,
-        "depth": 2,
-        "origin": "relance_lacune"
-      },
-      {
-        "query": "ledge shimmy system step by step implementation tutorial code",
-        "topic": "traversal",
-        "priority": 4.5,
-        "depth": 1,
-        "origin": "relance_lacune"
-      },
-      {
-        "query": "modular building kit Roblox Studio implementation compatibility step by step implementation tutorial code",
-        "topic": "manor",
-        "priority": 4.0,
-        "depth": 2,
-        "origin": "relance_lacune"
-      },
-      {
-        "query": "Attachment settings Roblox Studio implementation compatibility",
-        "topic": "character",
-        "priority": 5.0,
-        "depth": 2,
-        "origin": "relance_lacune"
-      },
       {
         "query": "ledge shimmy system tutorial",
         "topic": "traversal",
         "priority": 4.5,
         "depth": 1,
         "origin": "relance"
+      },
+      {
+        "query": "modular building kit settings step by step implementation tutorial code",
+        "topic": "manor",
+        "priority": 4.0,
+        "depth": 2,
+        "origin": "relance_lacune"
+      },
+      {
+        "query": "ledge shimmy system Roblox Studio implementation compatibility",
+        "topic": "traversal",
+        "priority": 4.5,
+        "depth": 1,
+        "origin": "relance_lacune"
+      },
+      {
+        "query": "parkour climbing animation step by step implementation tutorial code",
+        "topic": "traversal",
+        "priority": 4.5,
+        "depth": 1,
+        "origin": "relance_lacune"
+      },
+      {
+        "query": "parkour climbing animation Roblox Studio implementation compatibility",
+        "topic": "traversal",
+        "priority": 4.5,
+        "depth": 1,
+        "origin": "relance_lacune"
       }
     ]
   }

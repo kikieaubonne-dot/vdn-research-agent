@@ -12454,11 +12454,25 @@
       "depth": 1,
       "parent": "ec38bd72d51387fb",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-22T08:57:06+00:00",
-      "updated": "2026-12-22T08:57:06+00:00",
-      "result": null
+      "updated": "2026-12-25T13:50:46+00:00",
+      "result": {
+        "returned": 9,
+        "fetched": 5,
+        "created": 0,
+        "rejected": 5,
+        "duplicates": 4,
+        "updated": 0,
+        "notes": [],
+        "followups": [
+          "ledge shimmy system step by step implementation tutorial code Roblox Studio implementation compatibility"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1798206639.3010263,
+      "finished_ts": 1798206646.7565653
     },
     "d0cb301a35c5742e": {
       "key": "d0cb301a35c5742e",
@@ -12928,11 +12942,23 @@
       "depth": 2,
       "parent": "0ef6d7c7c43cf8a3",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-23T10:05:31+00:00",
-      "updated": "2026-12-23T10:05:31+00:00",
-      "result": null
+      "updated": "2026-12-25T13:50:57+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 0,
+        "rejected": 8,
+        "duplicates": 1,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1798206646.7715933,
+      "finished_ts": 1798206657.9439769
     },
     "282b55b61848b4a4": {
       "key": "282b55b61848b4a4",
@@ -13042,11 +13068,23 @@
       "depth": 2,
       "parent": "1625e5edf7e71784",
       "reason": "compatibilite Roblox non etablie",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-23T22:58:45+00:00",
-      "updated": "2026-12-23T22:58:45+00:00",
-      "result": null
+      "updated": "2026-12-25T13:50:39+00:00",
+      "result": {
+        "returned": 10,
+        "fetched": 7,
+        "created": 0,
+        "rejected": 7,
+        "duplicates": 3,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1798206627.9305136,
+      "finished_ts": 1798206639.2865813
     },
     "05a80224e12ecb42": {
       "key": "05a80224e12ecb42",
@@ -13183,16 +13221,43 @@
       "depth": 2,
       "parent": "d33e8f294597233a",
       "reason": "compatibilite Roblox non etablie",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-24T18:46:13+00:00",
-      "updated": "2026-12-24T18:46:13+00:00",
+      "updated": "2026-12-25T13:51:10+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 0,
+        "rejected": 8,
+        "duplicates": 4,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1798206657.9591665,
+      "finished_ts": 1798206670.1419916
+    },
+    "dd16b722bcfec86a": {
+      "key": "dd16b722bcfec86a",
+      "topic": "traversal",
+      "query": "ledge shimmy system step by step implementation tutorial code Roblox Studio implementation compatibility",
+      "priority": 4.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "81b1c38c4c3fedca",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-25T13:50:46+00:00",
+      "updated": "2026-12-25T13:50:46+00:00",
       "result": null
     }
   },
   "daily": {
     "date": "2026-12-25",
-    "items": 4,
-    "fetch": 29
+    "items": 8,
+    "fetch": 57
   }
 }
