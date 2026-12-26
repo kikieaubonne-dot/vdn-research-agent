@@ -304,9 +304,9 @@
     "traversal Roblox animation implementation limitations troubleshooting": 1,
     "traversal Roblox collision implementation limitations troubleshooting": 1,
     "character Roblox texture implementation limitations troubleshooting": 1,
-    "foliage SurfaceAppearance transparency": 2,
+    "foliage SurfaceAppearance transparency": 3,
     "tree foliage cards": 2,
-    "night forest lighting": 2,
+    "night forest lighting": 3,
     "forest atmosphere fog": 2,
     "snow terrain material": 3,
     "snow footprints decal": 2,
@@ -315,7 +315,7 @@
     "large forest performance": 2,
     "flashlight shadows forest": 2,
     "snowfall particles": 2,
-    "snow MaterialVariant": 2,
+    "snow MaterialVariant": 3,
     "Atmosphere density haze": 2,
     "ColorCorrection horror": 2,
     "terrain MaterialVariant custom": 2,
@@ -336,7 +336,7 @@
     "tree wind bones": 1,
     "forest streaming trees": 1,
     "foliage alpha distance": 1,
-    "camera bobbing CFrame": 1,
+    "camera bobbing CFrame": 2,
     "tree leaves texture": 1,
     "dense forest optimization": 1,
     "Atmosphere Density": 1,
@@ -758,7 +758,7 @@
     "parkour climbing animation settings": 1,
     "parkour climbing animation Roblox Studio implementation compatibility step by step implementation tutorial code": 1
   },
-  "runs": 465,
+  "runs": 469,
   "errors": [],
   "rotation": 4
 }

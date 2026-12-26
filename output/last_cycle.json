@@ -1,57 +1,244 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-26T13:07:37+00:00",
-  "finished": "2026-12-26T13:07:54+00:00",
+  "started": "2026-12-26T18:06:07+00:00",
+  "finished": "2026-12-26T18:07:02+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "parkour climbing animation settings",
-      "topic": "traversal",
-      "depth": 2,
-      "origin": "relance",
+      "query": "night forest lighting",
+      "topic": "forest",
+      "depth": 0,
+      "origin": "seed",
+      "status": "done",
+      "created": 5,
+      "rejected": 3,
+      "duplicates": 3,
+      "fetched": 8,
+      "notes": [
+        {
+          "id": "vdn-f20516d22ede",
+          "path": "knowledge/forest/f20516d22ede-creator-spotlight-the-story-behind-99-nights-in-th.md",
+          "status": "candidat",
+          "topic": "forest",
+          "query": "night forest lighting",
+          "url": "https://devforum.roblox.com/t/4036940",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee",
+            "aucune etape exploitable"
+          ]
+        },
+        {
+          "id": "vdn-e38780c0f255",
+          "path": "knowledge/forest/e38780c0f255-lighting-for-low-poly-forest.md",
+          "status": "candidat",
+          "topic": "forest",
+          "query": "night forest lighting",
+          "url": "https://devforum.roblox.com/t/516317",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee",
+            "aucune etape exploitable"
+          ]
+        },
+        {
+          "id": "vdn-9d9c44e331e5",
+          "path": "knowledge/forest/9d9c44e331e5-mahibnasif-treasure-forest-game-2d-java-adventure.md",
+          "status": "candidat",
+          "topic": "forest",
+          "query": "night forest lighting",
+          "url": "https://github.com/mahibnasif/treasure-forest-game",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee",
+            "aucune etape exploitable"
+          ]
+        },
+        {
+          "id": "vdn-b64bdefac13d",
+          "path": "knowledge/forest/b64bdefac13d-ada20204-four-seasons-forest-shop-interactive-thre.md",
+          "status": "candidat",
+          "topic": "forest",
+          "query": "night forest lighting",
+          "url": "https://github.com/ada20204/four-seasons-forest-shop",
+          "missing": [
+            "aucune limite Roblox citee",
+            "aucune etape exploitable"
+          ]
+        },
+        {
+          "id": "vdn-b54e9367fc97",
+          "path": "knowledge/forest/b54e9367fc97-maxim-francesco-cpp-opengl-forest-simulation-a-c-o.md",
+          "status": "candidat",
+          "topic": "forest",
+          "query": "night forest lighting",
+          "url": "https://github.com/maxim-francesco/cpp-opengl-forest-simulation",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee",
+            "aucune etape exploitable"
+          ]
+        }
+      ],
+      "followups": [
+        {
+          "query": "night forest lighting settings",
+          "reason": "lacune : aucun parametre chiffre dans la source (vdn-f20516d22ede)",
+          "topic": "forest"
+        },
+        {
+          "query": "night forest lighting tutorial",
+          "reason": "lacune : aucune etape exploitable (vdn-f20516d22ede)",
+          "topic": "forest"
+        }
+      ]
+    },
+    {
+      "query": "foliage SurfaceAppearance transparency",
+      "topic": "spruce",
+      "depth": 0,
+      "origin": "seed",
+      "status": "done",
+      "created": 1,
+      "rejected": 7,
+      "duplicates": 3,
+      "fetched": 8,
+      "notes": [
+        {
+          "id": "vdn-31e1e3c38db3",
+          "path": "knowledge/vegetation/31e1e3c38db3-surfaceappearance-fades-in-transparency-alphamode.md",
+          "status": "candidat",
+          "topic": "spruce",
+          "query": "foliage SurfaceAppearance transparency",
+          "url": "https://devforum.roblox.com/t/1064837",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee"
+          ]
+        }
+      ],
+      "followups": [
+        {
+          "query": "foliage SurfaceAppearance transparency settings",
+          "reason": "lacune : aucun parametre chiffre dans la source (vdn-31e1e3c38db3)",
+          "topic": "spruce"
+        },
+        {
+          "query": "foliage SurfaceAppearance transparency step by step implementation tutorial code",
+          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+          "topic": "spruce"
+        }
+      ]
+    },
+    {
+      "query": "snow MaterialVariant",
+      "topic": "snow",
+      "depth": 0,
+      "origin": "seed",
+      "status": "done",
+      "created": 1,
+      "rejected": 6,
+      "duplicates": 1,
+      "fetched": 7,
+      "notes": [
+        {
+          "id": "vdn-68d9e054d975",
+          "path": "knowledge/snow/68d9e054d975-realistic-snow.md",
+          "status": "documente",
+          "topic": "snow",
+          "query": "snow MaterialVariant",
+          "url": "https://devforum.roblox.com/t/3308017",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee"
+          ]
+        }
+      ],
+      "followups": [
+        {
+          "query": "snow MaterialVariant settings",
+          "reason": "lacune : aucun parametre chiffre dans la source (vdn-68d9e054d975)",
+          "topic": "snow"
+        }
+      ]
+    },
+    {
+      "query": "camera bobbing CFrame",
+      "topic": "fps_camera",
+      "depth": 0,
+      "origin": "seed",
       "status": "done",
       "created": 0,
       "rejected": 8,
-      "duplicates": 3,
+      "duplicates": 1,
       "fetched": 8,
       "notes": [],
-      "followups": []
-    },
-    {
-      "query": "parkour climbing animation Roblox Studio implementation compatibility step by step implementation tutorial code",
-      "topic": "traversal",
-      "depth": 2,
-      "origin": "relance_lacune",
-      "status": "done",
-      "created": 0,
-      "rejected": 2,
-      "duplicates": 7,
-      "fetched": 2,
-      "notes": [],
-      "followups": []
+      "followups": [
+        {
+          "query": "camera bobbing CFrame step by step implementation tutorial code",
+          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+          "topic": "fps_camera"
+        }
+      ]
     }
   ],
-  "created": 0,
-  "fetched": 10,
-  "rejected": 10,
-  "followups_added": 0,
-  "seeded": 0,
+  "created": 7,
+  "fetched": 31,
+  "rejected": 24,
+  "followups_added": 6,
+  "seeded": 55,
   "recovered": 0,
   "errors": [],
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 0,
+      "pending": 57,
       "running": 0,
-      "done": 453,
+      "done": 401,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
       "date": "2026-12-26",
-      "items": 10,
-      "fetch": 71
+      "items": 14,
+      "fetch": 102
     },
-    "next": []
+    "next": [
+      {
+        "query": "tree foliage cards",
+        "topic": "spruce",
+        "priority": 10.0,
+        "depth": 0,
+        "origin": "seed"
+      },
+      {
+        "query": "flashlight shadows forest",
+        "topic": "forest",
+        "priority": 10.0,
+        "depth": 0,
+        "origin": "seed"
+      },
+      {
+        "query": "snow accumulation mesh",
+        "topic": "snow",
+        "priority": 9.0,
+        "depth": 0,
+        "origin": "seed"
+      },
+      {
+        "query": "ambient exposure night",
+        "topic": "lighting",
+        "priority": 9.0,
+        "depth": 0,
+        "origin": "seed"
+      },
+      {
+        "query": "viewmodel arms camera",
+        "topic": "fps_camera",
+        "priority": 9.0,
+        "depth": 0,
+        "origin": "seed"
+      }
+    ]
   }
 }

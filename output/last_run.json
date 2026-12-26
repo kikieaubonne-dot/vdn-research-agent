@@ -1,77 +1,97 @@
 {
-  "started_utc": "2026-12-26T13:07:49+00:00",
+  "started_utc": "2026-12-26T18:06:48+00:00",
   "version": "5.0",
   "queries": 1,
   "trials": 3,
-  "returned": 9,
-  "fetched": 2,
+  "returned": 12,
+  "fetched": 8,
   "accepted": 0,
   "created": 0,
   "updated": 0,
-  "duplicates": 7,
-  "rejected": 2,
+  "duplicates": 1,
+  "rejected": 8,
   "errors": [],
   "rejection_reasons": {
-    "pas assez de contenu technique": 1,
-    "hors sujet": 1
+    "hors sujet": 3,
+    "pas assez de contenu technique": 7,
+    "aucun lien avec Roblox ou la chaîne Blender": 1
   },
   "trials_detail": [
     {
       "provider": "roblox_docs",
-      "topic": "traversal",
-      "origin": "relance_lacune",
-      "strategy": "facet",
-      "query": "parkour climbing animation bug",
+      "topic": "fps_camera",
+      "origin": "seed",
+      "strategy": "synonyms",
+      "query": "camera bobbing CFrame",
       "returned": 4,
       "accepted": 0,
       "new": 0,
       "updated": 0,
-      "duplicates": 4,
-      "offtopic": 0,
+      "duplicates": 1,
+      "offtopic": 3,
       "error": null,
-      "technical_mean": 0.0,
-      "duration_s": 0.01,
+      "technical_mean": 0.08,
+      "duration_s": 3.44,
       "reward": 0.0
     },
     {
       "provider": "devforum",
-      "topic": "traversal",
-      "origin": "relance_lacune",
+      "topic": "fps_camera",
+      "origin": "seed",
       "strategy": "terms",
-      "query": "parkour climbing animation compatibility",
+      "query": "camera bobbing CFrame",
       "returned": 4,
       "accepted": 0,
       "new": 0,
       "updated": 0,
-      "duplicates": 3,
-      "offtopic": 1,
+      "duplicates": 0,
+      "offtopic": 4,
       "error": null,
-      "technical_mean": 0.04,
-      "duration_s": 1.54,
+      "technical_mean": 0.0,
+      "duration_s": 5.82,
       "reward": 0.0
     },
     {
       "provider": "github",
-      "topic": "traversal",
-      "origin": "relance_lacune",
-      "strategy": "terms",
-      "query": "parkour climbing animation compatibility",
-      "returned": 1,
+      "topic": "fps_camera",
+      "origin": "seed",
+      "strategy": "facet",
+      "query": "camera bobbing CFrame performance",
+      "returned": 4,
       "accepted": 0,
       "new": 0,
       "updated": 0,
       "duplicates": 0,
       "offtopic": 1,
       "error": null,
-      "technical_mean": 0.32,
-      "duration_s": 2.34,
+      "technical_mean": 0.04,
+      "duration_s": 3.09,
       "reward": 0.0
     }
   ],
   "created_notes": [],
   "rejected_candidates": [
     {
-      "topical": 0.625,
+      "topical": 0.417,
+      "technical": 0.0,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.417 < 0.5)",
+        "pas assez de contenu technique (0.0)"
+      ]
+    },
+    {
+      "topical": 0.167,
+      "technical": 0.2,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.167 < 0.5)"
+      ]
+    },
+    {
+      "topical": 0.583,
       "technical": 0.04,
       "roblox": true,
       "noise": [],
@@ -80,12 +100,50 @@
       ]
     },
     {
-      "topical": 0.125,
-      "technical": 0.32,
+      "topical": 0.75,
+      "technical": 0.0,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.125 < 0.5)"
+        "pas assez de contenu technique (0.0)"
+      ]
+    },
+    {
+      "topical": 0.75,
+      "technical": 0.0,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "pas assez de contenu technique (0.0)"
+      ]
+    },
+    {
+      "topical": 0.5,
+      "technical": 0.0,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "pas assez de contenu technique (0.0)"
+      ]
+    },
+    {
+      "topical": 0.583,
+      "technical": 0.0,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "pas assez de contenu technique (0.0)"
+      ]
+    },
+    {
+      "topical": 0.417,
+      "technical": 0.04,
+      "roblox": false,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.417 < 0.5)",
+        "aucun lien avec Roblox ou la chaîne Blender",
+        "pas assez de contenu technique (0.04)"
       ]
     }
   ],
@@ -94,5 +152,5 @@
     "devforum",
     "github"
   ],
-  "finished_utc": "2026-12-26T13:07:53+00:00"
+  "finished_utc": "2026-12-26T18:07:01+00:00"
 }

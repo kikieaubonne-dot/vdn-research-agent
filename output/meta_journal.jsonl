@@ -398,3 +398,12 @@
 {"utc": "2026-12-26T13:07:53+00:00", "event": "regression", "arm": "devforum:traversal:facet", "recent_mean": 0.0154, "best_mean": 0.0607, "action": "retour à « terms »"}
 {"utc": "2026-12-26T13:07:53+00:00", "event": "regression", "arm": "github:traversal:synonyms", "recent_mean": 0.0, "best_mean": 0.1014, "action": "retour à « terms »"}
 {"utc": "2026-12-26T13:07:53+00:00", "event": "regression", "arm": "github:traversal:facet", "recent_mean": 0.0, "best_mean": 0.032, "action": "retour à « terms »"}
+{"utc": "2026-12-26T18:06:21+00:00", "event": "regression", "arm": "roblox_docs:forest:facet", "recent_mean": 0.172, "best_mean": 0.4515, "action": "retour à « terms »"}
+{"utc": "2026-12-26T18:06:21+00:00", "event": "regression", "arm": "github:forest:synonyms", "recent_mean": 0.0088, "best_mean": 0.0523, "action": "retour à « terms »"}
+{"utc": "2026-12-26T18:06:48+00:00", "event": "regression", "arm": "roblox_docs:snow:synonyms", "recent_mean": 0.002, "best_mean": 0.3333, "action": "retour à « terms »"}
+{"utc": "2026-12-26T18:06:48+00:00", "event": "regression", "arm": "devforum:snow:synonyms", "recent_mean": 0.0424, "best_mean": 0.104, "action": "retour à « terms »"}
+{"utc": "2026-12-26T18:06:48+00:00", "event": "regression", "arm": "devforum:snow:facet", "recent_mean": 0.045, "best_mean": 0.1173, "action": "retour à « terms »"}
+{"utc": "2026-12-26T18:06:48+00:00", "event": "regression", "arm": "github:snow:synonyms", "recent_mean": 0.026, "best_mean": 0.0627, "action": "retour à « terms »"}
+{"utc": "2026-12-26T18:07:01+00:00", "event": "regression", "arm": "roblox_docs:fps_camera:facet", "recent_mean": 0.006, "best_mean": 0.22, "action": "retour à « terms »"}
+{"utc": "2026-12-26T18:07:01+00:00", "event": "regression", "arm": "devforum:fps_camera:facet", "recent_mean": 0.0, "best_mean": 0.268, "action": "retour à « terms »"}
+{"utc": "2026-12-26T18:07:01+00:00", "event": "regression", "arm": "github:fps_camera:synonyms", "recent_mean": 0.1035, "best_mean": 0.431, "action": "retour à « terms »"}
