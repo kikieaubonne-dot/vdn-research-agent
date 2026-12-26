@@ -1,53 +1,14 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-26T05:55:55+00:00",
-  "finished": "2026-12-26T05:56:45+00:00",
+  "started": "2026-12-26T13:07:37+00:00",
+  "finished": "2026-12-26T13:07:54+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "IK foot placement Roblox Studio implementation compatibility step by step implementation tutorial code",
+      "query": "parkour climbing animation settings",
       "topic": "traversal",
       "depth": 2,
-      "origin": "relance_lacune",
-      "status": "done",
-      "created": 0,
-      "rejected": 8,
-      "duplicates": 2,
-      "fetched": 8,
-      "notes": [],
-      "followups": []
-    },
-    {
-      "query": "interior horror lighting settings step by step implementation tutorial code",
-      "topic": "manor",
-      "depth": 2,
-      "origin": "relance_lacune",
-      "status": "done",
-      "created": 0,
-      "rejected": 6,
-      "duplicates": 6,
-      "fetched": 6,
-      "notes": [],
-      "followups": []
-    },
-    {
-      "query": "ledge shimmy system step by step implementation tutorial code Roblox Studio implementation compatibility",
-      "topic": "traversal",
-      "depth": 2,
-      "origin": "relance_lacune",
-      "status": "done",
-      "created": 0,
-      "rejected": 7,
-      "duplicates": 5,
-      "fetched": 7,
-      "notes": [],
-      "followups": []
-    },
-    {
-      "query": "ledge shimmy system tutorial Roblox Studio implementation compatibility",
-      "topic": "traversal",
-      "depth": 2,
-      "origin": "relance_lacune",
+      "origin": "relance",
       "status": "done",
       "created": 0,
       "rejected": 8,
@@ -55,11 +16,24 @@
       "fetched": 8,
       "notes": [],
       "followups": []
+    },
+    {
+      "query": "parkour climbing animation Roblox Studio implementation compatibility step by step implementation tutorial code",
+      "topic": "traversal",
+      "depth": 2,
+      "origin": "relance_lacune",
+      "status": "done",
+      "created": 0,
+      "rejected": 2,
+      "duplicates": 7,
+      "fetched": 2,
+      "notes": [],
+      "followups": []
     }
   ],
   "created": 0,
-  "fetched": 29,
-  "rejected": 29,
+  "fetched": 10,
+  "rejected": 10,
   "followups_added": 0,
   "seeded": 0,
   "recovered": 0,
@@ -67,32 +41,17 @@
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 2,
+      "pending": 0,
       "running": 0,
-      "done": 451,
+      "done": 453,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
       "date": "2026-12-26",
-      "items": 8,
-      "fetch": 61
+      "items": 10,
+      "fetch": 71
     },
-    "next": [
-      {
-        "query": "parkour climbing animation settings",
-        "topic": "traversal",
-        "priority": 4.0,
-        "depth": 2,
-        "origin": "relance"
-      },
-      {
-        "query": "parkour climbing animation Roblox Studio implementation compatibility step by step implementation tutorial code",
-        "topic": "traversal",
-        "priority": 4.0,
-        "depth": 2,
-        "origin": "relance_lacune"
-      }
-    ]
+    "next": []
   }
 }

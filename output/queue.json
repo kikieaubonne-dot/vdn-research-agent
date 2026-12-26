@@ -13434,11 +13434,23 @@
       "depth": 2,
       "parent": "8f6c902354dc3afd",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-db1980173410)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-25T19:52:20+00:00",
-      "updated": "2026-12-25T19:52:20+00:00",
-      "result": null
+      "updated": "2026-12-26T13:07:49+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 0,
+        "rejected": 8,
+        "duplicates": 3,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1798290457.0395734,
+      "finished_ts": 1798290469.928202
     },
     "bed6101596a24145": {
       "key": "bed6101596a24145",
@@ -13449,16 +13461,28 @@
       "depth": 2,
       "parent": "ed334a71d6dd5eda",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-26T00:00:36+00:00",
-      "updated": "2026-12-26T00:00:36+00:00",
-      "result": null
+      "updated": "2026-12-26T13:07:53+00:00",
+      "result": {
+        "returned": 9,
+        "fetched": 2,
+        "created": 0,
+        "rejected": 2,
+        "duplicates": 7,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1798290469.9396548,
+      "finished_ts": 1798290473.8617413
     }
   },
   "daily": {
     "date": "2026-12-26",
-    "items": 8,
-    "fetch": 61
+    "items": 10,
+    "fetch": 71
   }
 }

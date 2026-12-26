@@ -506,13 +506,13 @@
         "returned": 0
       },
       "terms": {
-        "n": 15,
+        "n": 17,
         "reward": 0.1192,
-        "returned": 60,
+        "returned": 68,
         "accepted": 1,
         "new": 1,
-        "offtopic": 30,
-        "duplicates": 29,
+        "offtopic": 35,
+        "duplicates": 32,
         "errors": 0,
         "empty": 0,
         "recent": [
@@ -586,17 +586,17 @@
         "returned": 3
       },
       "terms": {
-        "n": 13,
+        "n": 15,
         "reward": 0.12,
-        "returned": 38,
+        "returned": 43,
         "accepted": 0,
         "new": 0,
-        "offtopic": 32,
+        "offtopic": 36,
         "duplicates": 0,
         "errors": 0,
         "empty": 2,
         "recent": [
-          0.12,
+          0.0,
           0.0,
           0.0,
           0.0,
@@ -2425,13 +2425,13 @@
     },
     "roblox_docs:traversal": {
       "terms": {
-        "n": 13,
+        "n": 14,
         "reward": 0.142,
-        "returned": 52,
+        "returned": 56,
         "accepted": 0,
         "new": 0,
-        "offtopic": 29,
-        "duplicates": 23,
+        "offtopic": 30,
+        "duplicates": 26,
         "errors": 0,
         "empty": 0,
         "recent": [
@@ -2469,13 +2469,13 @@
         "best_mean": 0.012
       },
       "facet": {
-        "n": 12,
+        "n": 13,
         "reward": 0.0,
-        "returned": 48,
+        "returned": 52,
         "accepted": 0,
         "new": 0,
         "offtopic": 29,
-        "duplicates": 19,
+        "duplicates": 23,
         "errors": 0,
         "empty": 0,
         "recent": [
