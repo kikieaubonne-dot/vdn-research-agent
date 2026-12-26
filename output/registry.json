@@ -2327,6 +2327,34 @@
   "https://devforum.roblox.com/t/3308017": {
    "id": "vdn-68d9e054d975",
    "path": "knowledge/snow/68d9e054d975-realistic-snow.md"
+  },
+  "https://devforum.roblox.com/t/3148169": {
+   "id": "vdn-1e41665c73a3",
+   "path": "knowledge/vegetation/1e41665c73a3-foliage-tree-looks-pretty-wierd-like-it-has-a-hole.md"
+  },
+  "https://devforum.roblox.com/t/143889": {
+   "id": "vdn-acd0bf8287a9",
+   "path": "knowledge/vegetation/acd0bf8287a9-foliage-terrain-material.md"
+  },
+  "https://github.com/khrtz/blender-cardtree": {
+   "id": "vdn-a0dfa2c9933f",
+   "path": "knowledge/vegetation/a0dfa2c9933f-khrtz-blender-cardtree-procedural-card-based-trees.md"
+  },
+  "https://github.com/whitelightning450/swemlv2.0": {
+   "id": "vdn-4a535830f3d2",
+   "path": "knowledge/snow/4a535830f3d2-whitelightning450-swemlv2-0-the-evolution-of-the-s.md"
+  },
+  "https://github.com/vladyslavmyshynkin/interactive-snow-system": {
+   "id": "vdn-aefd2c24f164",
+   "path": "knowledge/snow/aefd2c24f164-vladyslavmyshynkin-interactive-snow-system-interac.md"
+  },
+  "https://devforum.roblox.com/t/2819534": {
+   "id": "vdn-15909ab0a9e1",
+   "path": "knowledge/lighting/15909ab0a9e1-how-to-make-ambient-sounds-for-day-and-night.md"
+  },
+  "https://github.com/monancho/pixel-biosphere": {
+   "id": "vdn-037bdb6f86e3",
+   "path": "knowledge/lighting/037bdb6f86e3-monancho-pixel-biosphere-procedural-pixel-art-plan.md"
   }
  },
  "fingerprints": {
@@ -5085,6 +5113,23 @@
   "7e2c2d8c2735bdc4": "vdn-dfef5fb72731",
   "ec88570b5eb1d818": "vdn-f08fe2f7133a",
   "83a3a505002f864b": "vdn-f08fe2f7133a",
-  "786a0de23a594f33": "vdn-f08fe2f7133a"
+  "786a0de23a594f33": "vdn-f08fe2f7133a",
+  "e6c6cee66f6fedaa": "vdn-1e41665c73a3",
+  "c02eb12860ecd254": "vdn-1e41665c73a3",
+  "a7dfc2cc0cf7abd7": "vdn-acd0bf8287a9",
+  "c7bf3bd12b16c1b7": "vdn-acd0bf8287a9",
+  "e7f508401d27915b": "vdn-acd0bf8287a9",
+  "81ccc53a5d070e39": "vdn-a0dfa2c9933f",
+  "09e571759bb27921": "vdn-a0dfa2c9933f",
+  "42ba96a13eaef5dc": "vdn-a0dfa2c9933f",
+  "c60f12dbb4d2e5a5": "vdn-a0dfa2c9933f",
+  "b369981ded488e09": "vdn-a0dfa2c9933f",
+  "e432af5a60f26d07": "vdn-a0dfa2c9933f",
+  "1bb9686cd3cc5f44": "vdn-a0dfa2c9933f",
+  "0ecb9e15c152c0f3": "vdn-a0dfa2c9933f",
+  "ed62f8e920082daa": "vdn-e752cf06c909",
+  "941ee345495b8b15": "vdn-4a535830f3d2",
+  "3c982eeb0c2bd068": "vdn-15909ab0a9e1",
+  "7d1bf72cd5b9f4b6": "vdn-037bdb6f86e3"
  }
 }

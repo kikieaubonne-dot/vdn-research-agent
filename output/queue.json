@@ -42,23 +42,31 @@
       "depth": 0,
       "parent": null,
       "reason": "requete de base du sujet",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-15T20:12:16+00:00",
-      "updated": "2026-12-26T18:06:07+00:00",
+      "updated": "2026-12-26T21:52:01+00:00",
       "result": {
-        "returned": 9,
-        "fetched": 8,
-        "created": 0,
-        "rejected": 8,
+        "returned": 6,
+        "fetched": 6,
+        "created": 3,
+        "rejected": 3,
         "duplicates": 0,
         "updated": 0,
-        "notes": [],
-        "followups": [],
+        "notes": [
+          "vdn-1e41665c73a3",
+          "vdn-acd0bf8287a9",
+          "vdn-a0dfa2c9933f"
+        ],
+        "followups": [
+          "tree foliage cards settings",
+          "tree foliage cards tutorial",
+          "tree foliage cards step by step implementation tutorial code"
+        ],
         "errors": 0
       },
-      "started_ts": 1794773709.9776177,
-      "finished_ts": 1794773722.5261054
+      "started_ts": 1798321913.0781808,
+      "finished_ts": 1798321921.8653681
     },
     "ce838405c1fe8039": {
       "key": "ce838405c1fe8039",
@@ -352,23 +360,26 @@
       "depth": 0,
       "parent": null,
       "reason": "requete de base du sujet",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-15T20:12:16+00:00",
-      "updated": "2026-12-26T18:06:07+00:00",
+      "updated": "2026-12-26T21:52:09+00:00",
       "result": {
-        "returned": 8,
-        "fetched": 7,
+        "returned": 6,
+        "fetched": 5,
         "created": 0,
-        "rejected": 7,
+        "rejected": 5,
         "duplicates": 1,
         "updated": 0,
         "notes": [],
-        "followups": [],
+        "followups": [
+          "flashlight shadows forest step by step implementation tutorial code",
+          "flashlight shadows forest Roblox Studio implementation compatibility"
+        ],
         "errors": 0
       },
-      "started_ts": 1794773722.5275025,
-      "finished_ts": 1794773734.1331906
+      "started_ts": 1798321921.8849661,
+      "finished_ts": 1798321929.818174
     },
     "93d093b7a44d6d90": {
       "key": "93d093b7a44d6d90",
@@ -566,25 +577,30 @@
       "depth": 0,
       "parent": null,
       "reason": "requete de base du sujet",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-15T20:12:16+00:00",
-      "updated": "2026-12-26T18:06:07+00:00",
+      "updated": "2026-12-26T21:52:22+00:00",
       "result": {
-        "returned": 9,
+        "returned": 12,
         "fetched": 8,
-        "created": 0,
-        "rejected": 8,
-        "duplicates": 0,
+        "created": 2,
+        "rejected": 6,
+        "duplicates": 3,
         "updated": 0,
-        "notes": [],
+        "notes": [
+          "vdn-4a535830f3d2",
+          "vdn-aefd2c24f164"
+        ],
         "followups": [
-          "snow accumulation mesh Roblox Studio implementation compatibility"
+          "snow accumulation mesh settings",
+          "snow accumulation mesh tutorial",
+          "snow accumulation mesh step by step implementation tutorial code"
         ],
         "errors": 0
       },
-      "started_ts": 1794810800.2376904,
-      "finished_ts": 1794810811.3742354
+      "started_ts": 1798321929.8387268,
+      "finished_ts": 1798321942.2958379
     },
     "86c3ffd38ee265dc": {
       "key": "86c3ffd38ee265dc",
@@ -759,23 +775,31 @@
       "depth": 0,
       "parent": null,
       "reason": "requete de base du sujet",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-15T20:12:16+00:00",
-      "updated": "2026-12-26T18:06:07+00:00",
+      "updated": "2026-12-26T21:52:35+00:00",
       "result": {
-        "returned": 11,
+        "returned": 8,
         "fetched": 8,
-        "created": 0,
-        "rejected": 8,
+        "created": 2,
+        "rejected": 6,
         "duplicates": 0,
         "updated": 0,
-        "notes": [],
-        "followups": [],
+        "notes": [
+          "vdn-15909ab0a9e1",
+          "vdn-037bdb6f86e3"
+        ],
+        "followups": [
+          "ambient exposure night settings",
+          "ambient exposure night tutorial",
+          "ambient exposure night step by step implementation tutorial code",
+          "ambient exposure night Roblox Studio implementation compatibility"
+        ],
         "errors": 0
       },
-      "started_ts": 1794965923.9077706,
-      "finished_ts": 1794965934.3899176
+      "started_ts": 1798321942.3172545,
+      "finished_ts": 1798321955.6066523
     },
     "431384b3280bdab2": {
       "key": "431384b3280bdab2",
@@ -13566,11 +13590,191 @@
       "created": "2026-12-26T18:06:48+00:00",
       "updated": "2026-12-26T18:06:48+00:00",
       "result": null
+    },
+    "d9d4a7c22acda3cf": {
+      "key": "d9d4a7c22acda3cf",
+      "topic": "spruce",
+      "query": "tree foliage cards settings",
+      "priority": 9.5,
+      "origin": "relance",
+      "depth": 1,
+      "parent": "3f271eab6bf88710",
+      "reason": "lacune : aucun parametre chiffre dans la source (vdn-1e41665c73a3)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-26T21:52:01+00:00",
+      "updated": "2026-12-26T21:52:01+00:00",
+      "result": null
+    },
+    "ad9172585f8ca951": {
+      "key": "ad9172585f8ca951",
+      "topic": "spruce",
+      "query": "tree foliage cards tutorial",
+      "priority": 9.5,
+      "origin": "relance",
+      "depth": 1,
+      "parent": "3f271eab6bf88710",
+      "reason": "lacune : aucune etape exploitable (vdn-1e41665c73a3)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-26T21:52:01+00:00",
+      "updated": "2026-12-26T21:52:01+00:00",
+      "result": null
+    },
+    "c98d673426993a64": {
+      "key": "c98d673426993a64",
+      "topic": "spruce",
+      "query": "tree foliage cards step by step implementation tutorial code",
+      "priority": 9.5,
+      "origin": "relance_lacune",
+      "depth": 1,
+      "parent": "3f271eab6bf88710",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-26T21:52:01+00:00",
+      "updated": "2026-12-26T21:52:01+00:00",
+      "result": null
+    },
+    "77895c766df4d633": {
+      "key": "77895c766df4d633",
+      "topic": "forest",
+      "query": "flashlight shadows forest step by step implementation tutorial code",
+      "priority": 9.5,
+      "origin": "relance_lacune",
+      "depth": 1,
+      "parent": "76d4593c78a99f5f",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-26T21:52:09+00:00",
+      "updated": "2026-12-26T21:52:09+00:00",
+      "result": null
+    },
+    "07e0c9e03abb55eb": {
+      "key": "07e0c9e03abb55eb",
+      "topic": "forest",
+      "query": "flashlight shadows forest Roblox Studio implementation compatibility",
+      "priority": 9.5,
+      "origin": "relance_lacune",
+      "depth": 1,
+      "parent": "76d4593c78a99f5f",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-26T21:52:09+00:00",
+      "updated": "2026-12-26T21:52:09+00:00",
+      "result": null
+    },
+    "c4dc0e6c88df8337": {
+      "key": "c4dc0e6c88df8337",
+      "topic": "snow",
+      "query": "snow accumulation mesh settings",
+      "priority": 8.5,
+      "origin": "relance",
+      "depth": 1,
+      "parent": "229b64e9399ff504",
+      "reason": "lacune : aucun parametre chiffre dans la source (vdn-4a535830f3d2)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-26T21:52:22+00:00",
+      "updated": "2026-12-26T21:52:22+00:00",
+      "result": null
+    },
+    "7db1a12f9135fd9e": {
+      "key": "7db1a12f9135fd9e",
+      "topic": "snow",
+      "query": "snow accumulation mesh tutorial",
+      "priority": 8.5,
+      "origin": "relance",
+      "depth": 1,
+      "parent": "229b64e9399ff504",
+      "reason": "lacune : aucune etape exploitable (vdn-4a535830f3d2)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-26T21:52:22+00:00",
+      "updated": "2026-12-26T21:52:22+00:00",
+      "result": null
+    },
+    "18bf1eec03d284f9": {
+      "key": "18bf1eec03d284f9",
+      "topic": "snow",
+      "query": "snow accumulation mesh step by step implementation tutorial code",
+      "priority": 8.5,
+      "origin": "relance_lacune",
+      "depth": 1,
+      "parent": "229b64e9399ff504",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-26T21:52:22+00:00",
+      "updated": "2026-12-26T21:52:22+00:00",
+      "result": null
+    },
+    "6e21859cc56b144e": {
+      "key": "6e21859cc56b144e",
+      "topic": "lighting",
+      "query": "ambient exposure night settings",
+      "priority": 8.5,
+      "origin": "relance",
+      "depth": 1,
+      "parent": "5a3acdef17dc70e6",
+      "reason": "lacune : aucun parametre chiffre dans la source (vdn-15909ab0a9e1)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-26T21:52:35+00:00",
+      "updated": "2026-12-26T21:52:35+00:00",
+      "result": null
+    },
+    "3ad35edc581f208a": {
+      "key": "3ad35edc581f208a",
+      "topic": "lighting",
+      "query": "ambient exposure night tutorial",
+      "priority": 8.5,
+      "origin": "relance",
+      "depth": 1,
+      "parent": "5a3acdef17dc70e6",
+      "reason": "lacune : aucune etape exploitable (vdn-15909ab0a9e1)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-26T21:52:35+00:00",
+      "updated": "2026-12-26T21:52:35+00:00",
+      "result": null
+    },
+    "2f709fdd22844d58": {
+      "key": "2f709fdd22844d58",
+      "topic": "lighting",
+      "query": "ambient exposure night step by step implementation tutorial code",
+      "priority": 8.5,
+      "origin": "relance_lacune",
+      "depth": 1,
+      "parent": "5a3acdef17dc70e6",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-26T21:52:35+00:00",
+      "updated": "2026-12-26T21:52:35+00:00",
+      "result": null
+    },
+    "edad881a1dcb4c18": {
+      "key": "edad881a1dcb4c18",
+      "topic": "lighting",
+      "query": "ambient exposure night Roblox Studio implementation compatibility",
+      "priority": 8.5,
+      "origin": "relance_lacune",
+      "depth": 1,
+      "parent": "5a3acdef17dc70e6",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-26T21:52:35+00:00",
+      "updated": "2026-12-26T21:52:35+00:00",
+      "result": null
     }
   },
   "daily": {
     "date": "2026-12-26",
-    "items": 14,
-    "fetch": 102
+    "items": 18,
+    "fetch": 129
   }
 }
