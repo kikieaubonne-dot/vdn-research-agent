@@ -1,21 +1,20 @@
 {
-  "started_utc": "2026-12-25T19:52:05+00:00",
+  "started_utc": "2026-12-26T00:01:01+00:00",
   "version": "5.0",
   "queries": 1,
   "trials": 3,
   "returned": 12,
   "fetched": 8,
-  "accepted": 1,
-  "created": 1,
+  "accepted": 0,
+  "created": 0,
   "updated": 0,
   "duplicates": 4,
-  "rejected": 7,
+  "rejected": 8,
   "errors": [],
   "rejection_reasons": {
-    "hors sujet": 6,
+    "hors sujet": 7,
     "pas assez de contenu technique": 6,
-    "aucun lien avec Roblox ou la chaîne Blender": 4,
-    "bruit : titre : « obby »": 1
+    "aucun lien avec Roblox ou la chaîne Blender": 4
   },
   "trials_detail": [
     {
@@ -23,24 +22,7 @@
       "topic": "traversal",
       "origin": "relance_lacune",
       "strategy": "synonyms",
-      "query": "ledge climbing animation step",
-      "returned": 4,
-      "accepted": 1,
-      "new": 1,
-      "updated": 0,
-      "duplicates": 2,
-      "offtopic": 1,
-      "error": null,
-      "technical_mean": 0.08,
-      "duration_s": 2.24,
-      "reward": 0.132
-    },
-    {
-      "provider": "devforum",
-      "topic": "traversal",
-      "origin": "relance_lacune",
-      "strategy": "terms",
-      "query": "parkour climbing animation step",
+      "query": "animation foot placement settings",
       "returned": 4,
       "accepted": 0,
       "new": 0,
@@ -48,16 +30,33 @@
       "duplicates": 2,
       "offtopic": 2,
       "error": null,
-      "technical_mean": 0.04,
-      "duration_s": 2.86,
+      "technical_mean": 0.06,
+      "duration_s": 2.08,
+      "reward": 0.0
+    },
+    {
+      "provider": "devforum",
+      "topic": "traversal",
+      "origin": "relance_lacune",
+      "strategy": "terms",
+      "query": "IK foot placement settings",
+      "returned": 4,
+      "accepted": 0,
+      "new": 0,
+      "updated": 0,
+      "duplicates": 2,
+      "offtopic": 2,
+      "error": null,
+      "technical_mean": 0.08,
+      "duration_s": 3.05,
       "reward": 0.0
     },
     {
       "provider": "github",
       "topic": "traversal",
       "origin": "relance_lacune",
-      "strategy": "terms",
-      "query": "parkour climbing animation step",
+      "strategy": "facet",
+      "query": "IK foot placement performance",
       "returned": 4,
       "accepted": 0,
       "new": 0,
@@ -65,95 +64,92 @@
       "duplicates": 0,
       "offtopic": 4,
       "error": null,
-      "technical_mean": 0.04,
-      "duration_s": 9.36,
+      "technical_mean": 0.31,
+      "duration_s": 7.92,
       "reward": 0.0
     }
   ],
-  "created_notes": [
-    {
-      "id": "vdn-db1980173410",
-      "path": "knowledge/animation/db1980173410-next-steps.md",
-      "status": "candidat",
-      "topic": "traversal",
-      "query": "parkour climbing animation step by step implementation tutorial code",
-      "url": "https://create.roblox.com/docs/education/educator-onboarding/5-next-steps"
-    }
-  ],
+  "created_notes": [],
   "rejected_candidates": [
     {
-      "topical": 0.25,
+      "topical": 0.083,
+      "technical": 0.12,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.083 < 0.5)",
+        "pas assez de contenu technique (0.12)"
+      ]
+    },
+    {
+      "topical": 0.083,
       "technical": 0.0,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.25 < 0.5)",
+        "hors sujet (pertinence 0.083 < 0.5)",
         "pas assez de contenu technique (0.0)"
       ]
     },
     {
+      "topical": 0.5,
+      "technical": 0.08,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "pas assez de contenu technique (0.08)"
+      ]
+    },
+    {
       "topical": 0.417,
-      "technical": 0.04,
+      "technical": 0.08,
       "roblox": true,
       "noise": [],
       "reasons": [
         "hors sujet (pertinence 0.417 < 0.5)",
-        "pas assez de contenu technique (0.04)"
+        "pas assez de contenu technique (0.08)"
       ]
     },
     {
-      "topical": 0.667,
-      "technical": 0.04,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "pas assez de contenu technique (0.04)"
-      ]
-    },
-    {
-      "topical": 0.417,
-      "technical": 0.0,
+      "topical": 0.333,
+      "technical": 0.36,
       "roblox": false,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.417 < 0.5)",
-        "aucun lien avec Roblox ou la chaîne Blender",
-        "pas assez de contenu technique (0.0)"
-      ]
-    },
-    {
-      "topical": 0.417,
-      "technical": 0.16,
-      "roblox": false,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.417 < 0.5)",
+        "hors sujet (pertinence 0.333 < 0.5)",
         "aucun lien avec Roblox ou la chaîne Blender"
       ]
     },
     {
       "topical": 0.417,
-      "technical": 0.0,
+      "technical": 0.08,
       "roblox": false,
       "noise": [],
       "reasons": [
         "hors sujet (pertinence 0.417 < 0.5)",
         "aucun lien avec Roblox ou la chaîne Blender",
-        "pas assez de contenu technique (0.0)"
+        "pas assez de contenu technique (0.08)"
       ]
     },
     {
-      "topical": 0.417,
-      "technical": 0.0,
+      "topical": 0.333,
+      "technical": 0.76,
       "roblox": false,
-      "noise": [
-        "titre : « obby »"
-      ],
+      "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.417 < 0.5)",
+        "hors sujet (pertinence 0.333 < 0.5)",
+        "aucun lien avec Roblox ou la chaîne Blender"
+      ]
+    },
+    {
+      "topical": 0.333,
+      "technical": 0.04,
+      "roblox": false,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.333 < 0.5)",
         "aucun lien avec Roblox ou la chaîne Blender",
-        "bruit : titre : « obby »",
-        "pas assez de contenu technique (0.0)"
+        "pas assez de contenu technique (0.04)"
       ]
     }
   ],
@@ -162,5 +158,5 @@
     "devforum",
     "github"
   ],
-  "finished_utc": "2026-12-25T19:52:20+00:00"
+  "finished_utc": "2026-12-26T00:01:14+00:00"
 }

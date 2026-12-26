@@ -2287,6 +2287,18 @@
   "https://create.roblox.com/docs/education/educator-onboarding/5-next-steps": {
    "id": "vdn-db1980173410",
    "path": "knowledge/animation/db1980173410-next-steps.md"
+  },
+  "https://create.roblox.com/docs/tutorials/use-case-tutorials/lighting/light-with-props": {
+   "id": "vdn-eaccd0136a7d",
+   "path": "knowledge/architecture/eaccd0136a7d-light-with-props.md"
+  },
+  "https://create.roblox.com/docs/tutorials/use-case-tutorials/lighting/create-flickering-lights": {
+   "id": "vdn-30718495e2a3",
+   "path": "knowledge/architecture/30718495e2a3-create-flickering-lights.md"
+  },
+  "https://create.roblox.com/docs/tutorials/fundamentals/coding-4/glow-lights-with-for-loops": {
+   "id": "vdn-9335c8df43a8",
+   "path": "knowledge/architecture/9335c8df43a8-glow-lights-with-for-loops.md"
   }
  },
  "fingerprints": {
@@ -5008,6 +5020,22 @@
   "fb41267b22f73f11": "vdn-973d483b2b51",
   "f8f41ddbdd474ea9": "vdn-973d483b2b51",
   "7bd6cd285e7d6cc4": "vdn-973d483b2b51",
-  "97363858c4d55061": "vdn-1d46c596fc0f"
+  "97363858c4d55061": "vdn-1d46c596fc0f",
+  "882fee99721af5bf": "vdn-b251bf61ef06",
+  "49140285af654d66": "vdn-b251bf61ef06",
+  "9d18f0a5a44a525a": "vdn-30718495e2a3",
+  "8f80c4c3d7da01a5": "vdn-30718495e2a3",
+  "ec93cac83573656f": "vdn-30718495e2a3",
+  "2cdae3a07017dbd5": "vdn-30718495e2a3",
+  "491e00a68e1a73b6": "vdn-30718495e2a3",
+  "487381fcd201417d": "vdn-30718495e2a3",
+  "453571c198666ded": "vdn-30718495e2a3",
+  "190946788a083e76": "vdn-21c937aa01b3",
+  "c6cf9baaf995dd59": "vdn-21c937aa01b3",
+  "cdc2009f8611f724": "vdn-3027c8846c67",
+  "f86cc86eb1073225": "vdn-3027c8846c67",
+  "4867900e1f926f41": "vdn-3027c8846c67",
+  "a876180cd890e66f": "vdn-3027c8846c67",
+  "e5165e28f191ecb7": "vdn-3027c8846c67"
  }
 }

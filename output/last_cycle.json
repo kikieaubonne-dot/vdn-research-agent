@@ -1,45 +1,90 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-25T19:51:24+00:00",
-  "finished": "2026-12-25T19:52:20+00:00",
+  "started": "2026-12-26T00:00:22+00:00",
+  "finished": "2026-12-26T00:01:15+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "ledge shimmy system tutorial",
+      "query": "parkour climbing animation Roblox Studio implementation compatibility",
       "topic": "traversal",
       "depth": 1,
-      "origin": "relance",
+      "origin": "relance_lacune",
       "status": "done",
       "created": 0,
       "rejected": 8,
-      "duplicates": 3,
+      "duplicates": 4,
       "fetched": 8,
       "notes": [],
       "followups": [
         {
-          "query": "ledge shimmy system tutorial Roblox Studio implementation compatibility",
-          "reason": "compatibilite Roblox non etablie",
+          "query": "parkour climbing animation Roblox Studio implementation compatibility step by step implementation tutorial code",
+          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
           "topic": "traversal"
         }
       ]
     },
     {
-      "query": "modular building kit settings step by step implementation tutorial code",
+      "query": "interior horror lighting tutorial Roblox Studio implementation compatibility",
       "topic": "manor",
+      "depth": 2,
+      "origin": "relance_lacune",
+      "status": "done",
+      "created": 3,
+      "rejected": 5,
+      "duplicates": 2,
+      "fetched": 8,
+      "notes": [
+        {
+          "id": "vdn-eaccd0136a7d",
+          "path": "knowledge/architecture/eaccd0136a7d-light-with-props.md",
+          "status": "documente",
+          "topic": "manor",
+          "query": "interior horror lighting tutorial Roblox Studio implementation compatibility",
+          "url": "https://create.roblox.com/docs/tutorials/use-case-tutorials/lighting/light-with-props",
+          "missing": [
+            "aucune limite Roblox citee"
+          ]
+        },
+        {
+          "id": "vdn-30718495e2a3",
+          "path": "knowledge/architecture/30718495e2a3-create-flickering-lights.md",
+          "status": "documente",
+          "topic": "manor",
+          "query": "interior horror lighting tutorial Roblox Studio implementation compatibility",
+          "url": "https://create.roblox.com/docs/tutorials/use-case-tutorials/lighting/create-flickering-lights",
+          "missing": []
+        },
+        {
+          "id": "vdn-9335c8df43a8",
+          "path": "knowledge/architecture/9335c8df43a8-glow-lights-with-for-loops.md",
+          "status": "documente",
+          "topic": "manor",
+          "query": "interior horror lighting tutorial Roblox Studio implementation compatibility",
+          "url": "https://create.roblox.com/docs/tutorials/fundamentals/coding-4/glow-lights-with-for-loops",
+          "missing": [
+            "aucune limite Roblox citee"
+          ]
+        }
+      ],
+      "followups": []
+    },
+    {
+      "query": "IK foot placement settings step by step implementation tutorial code",
+      "topic": "traversal",
       "depth": 2,
       "origin": "relance_lacune",
       "status": "done",
       "created": 0,
       "rejected": 8,
-      "duplicates": 1,
+      "duplicates": 4,
       "fetched": 8,
       "notes": [],
       "followups": []
     },
     {
-      "query": "ledge shimmy system Roblox Studio implementation compatibility",
+      "query": "IK foot placement settings Roblox Studio implementation compatibility",
       "topic": "traversal",
-      "depth": 1,
+      "depth": 2,
       "origin": "relance_lacune",
       "status": "done",
       "created": 0,
@@ -48,97 +93,64 @@
       "fetched": 8,
       "notes": [],
       "followups": []
-    },
-    {
-      "query": "parkour climbing animation step by step implementation tutorial code",
-      "topic": "traversal",
-      "depth": 1,
-      "origin": "relance_lacune",
-      "status": "done",
-      "created": 1,
-      "rejected": 7,
-      "duplicates": 4,
-      "fetched": 8,
-      "notes": [
-        {
-          "id": "vdn-db1980173410",
-          "path": "knowledge/animation/db1980173410-next-steps.md",
-          "status": "candidat",
-          "topic": "traversal",
-          "query": "parkour climbing animation step by step implementation tutorial code",
-          "url": "https://create.roblox.com/docs/education/educator-onboarding/5-next-steps",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee",
-            "aucune etape exploitable"
-          ]
-        }
-      ],
-      "followups": [
-        {
-          "query": "parkour climbing animation settings",
-          "reason": "lacune : aucun parametre chiffre dans la source (vdn-db1980173410)",
-          "topic": "traversal"
-        }
-      ]
     }
   ],
-  "created": 1,
+  "created": 3,
   "fetched": 32,
-  "rejected": 31,
-  "followups_added": 2,
+  "rejected": 29,
+  "followups_added": 1,
   "seeded": 0,
   "recovered": 0,
   "errors": [],
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 9,
+      "pending": 6,
       "running": 0,
-      "done": 443,
+      "done": 447,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
-      "date": "2026-12-25",
-      "items": 12,
-      "fetch": 89
+      "date": "2026-12-26",
+      "items": 4,
+      "fetch": 32
     },
     "next": [
-      {
-        "query": "parkour climbing animation Roblox Studio implementation compatibility",
-        "topic": "traversal",
-        "priority": 4.5,
-        "depth": 1,
-        "origin": "relance_lacune"
-      },
-      {
-        "query": "interior horror lighting tutorial Roblox Studio implementation compatibility",
-        "topic": "manor",
-        "priority": 4.0,
-        "depth": 2,
-        "origin": "relance_lacune"
-      },
-      {
-        "query": "IK foot placement settings step by step implementation tutorial code",
-        "topic": "traversal",
-        "priority": 4.0,
-        "depth": 2,
-        "origin": "relance_lacune"
-      },
-      {
-        "query": "IK foot placement settings Roblox Studio implementation compatibility",
-        "topic": "traversal",
-        "priority": 4.0,
-        "depth": 2,
-        "origin": "relance_lacune"
-      },
       {
         "query": "IK foot placement Roblox Studio implementation compatibility step by step implementation tutorial code",
         "topic": "traversal",
         "priority": 4.0,
         "depth": 2,
         "origin": "relance_lacune"
+      },
+      {
+        "query": "interior horror lighting settings step by step implementation tutorial code",
+        "topic": "manor",
+        "priority": 4.0,
+        "depth": 2,
+        "origin": "relance_lacune"
+      },
+      {
+        "query": "ledge shimmy system step by step implementation tutorial code Roblox Studio implementation compatibility",
+        "topic": "traversal",
+        "priority": 4.0,
+        "depth": 2,
+        "origin": "relance_lacune"
+      },
+      {
+        "query": "ledge shimmy system tutorial Roblox Studio implementation compatibility",
+        "topic": "traversal",
+        "priority": 4.0,
+        "depth": 2,
+        "origin": "relance_lacune"
+      },
+      {
+        "query": "parkour climbing animation settings",
+        "topic": "traversal",
+        "priority": 4.0,
+        "depth": 2,
+        "origin": "relance"
       }
     ]
   }

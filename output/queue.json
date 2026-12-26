@@ -12807,11 +12807,25 @@
       "depth": 1,
       "parent": "f2520511d21bddb4",
       "reason": "compatibilite Roblox non etablie",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-22T16:49:25+00:00",
-      "updated": "2026-12-22T16:49:25+00:00",
-      "result": null
+      "updated": "2026-12-26T00:00:36+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 0,
+        "rejected": 8,
+        "duplicates": 4,
+        "updated": 0,
+        "notes": [],
+        "followups": [
+          "parkour climbing animation Roblox Studio implementation compatibility step by step implementation tutorial code"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1798243222.6980577,
+      "finished_ts": 1798243236.109706
     },
     "8f851ba4b84d7bb8": {
       "key": "8f851ba4b84d7bb8",
@@ -13065,11 +13079,23 @@
       "depth": 2,
       "parent": "b129a339e2f2e52f",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-23T17:21:30+00:00",
-      "updated": "2026-12-23T17:21:30+00:00",
-      "result": null
+      "updated": "2026-12-26T00:01:01+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 0,
+        "rejected": 8,
+        "duplicates": 4,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1798243248.4640088,
+      "finished_ts": 1798243261.7381275
     },
     "c0d926b190b70aae": {
       "key": "c0d926b190b70aae",
@@ -13080,11 +13106,23 @@
       "depth": 2,
       "parent": "b129a339e2f2e52f",
       "reason": "compatibilite Roblox non etablie",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-23T17:21:30+00:00",
-      "updated": "2026-12-23T17:21:30+00:00",
-      "result": null
+      "updated": "2026-12-26T00:01:14+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 0,
+        "rejected": 8,
+        "duplicates": 4,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1798243261.7572536,
+      "finished_ts": 1798243274.8711035
     },
     "049339a59ec4dfbb": {
       "key": "049339a59ec4dfbb",
@@ -13149,11 +13187,27 @@
       "depth": 2,
       "parent": "106b877beb916b47",
       "reason": "compatibilite Roblox non etablie",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-24T03:18:01+00:00",
-      "updated": "2026-12-24T03:18:01+00:00",
-      "result": null
+      "updated": "2026-12-26T00:00:48+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 3,
+        "rejected": 5,
+        "duplicates": 2,
+        "updated": 0,
+        "notes": [
+          "vdn-eaccd0136a7d",
+          "vdn-30718495e2a3",
+          "vdn-9335c8df43a8"
+        ],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1798243236.1289277,
+      "finished_ts": 1798243248.4443634
     },
     "1a200fe0afac25ba": {
       "key": "1a200fe0afac25ba",
@@ -13337,11 +13391,26 @@
       "created": "2026-12-25T19:52:20+00:00",
       "updated": "2026-12-25T19:52:20+00:00",
       "result": null
+    },
+    "bed6101596a24145": {
+      "key": "bed6101596a24145",
+      "topic": "traversal",
+      "query": "parkour climbing animation Roblox Studio implementation compatibility step by step implementation tutorial code",
+      "priority": 4.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "ed334a71d6dd5eda",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-26T00:00:36+00:00",
+      "updated": "2026-12-26T00:00:36+00:00",
+      "result": null
     }
   },
   "daily": {
-    "date": "2026-12-25",
-    "items": 12,
-    "fetch": 89
+    "date": "2026-12-26",
+    "items": 4,
+    "fetch": 32
   }
 }

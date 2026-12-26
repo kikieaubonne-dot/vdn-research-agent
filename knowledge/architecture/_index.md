@@ -2,9 +2,12 @@
 
 Classement : statut, puis confiance, puis niveau de la source (1 = doc officielle). Les fiches rejetées sont en bas, gardées pour l'historique.
 
-## Documenté (3)
+## Documenté (6)
 
 - [[architecture/e421e636cea2-assemble-modular-environments|Assemble modular environments]] — niv. 1 · conf. moyenne — « Every mesh within the sample modular building kit uses a [custom material](/docs/en-us/parts/materials.md#custom-materials) from the sample … »
+- [[architecture/30718495e2a3-create-flickering-lights|Create flickering lights]] — niv. 1 · conf. moyenne — « url: /docs/en-us/tutorials/use-case-tutorials/lighting/create-flickering-lights »
+- [[architecture/9335c8df43a8-glow-lights-with-for-loops|Glow lights with for loops]] — niv. 1 · conf. moyenne — « In the **Explorer** ⟩ **Lighting**, change **ClockTime** to `0`.![image](../../../assets/education/coding-4/glowing-lights-setClockTime.png) »
+- [[architecture/eaccd0136a7d-light-with-props|Light with props]] — niv. 1 · conf. moyenne — « url: /docs/en-us/tutorials/use-case-tutorials/lighting/light-with-props »
 - [[architecture/912b2624f88d-how-can-i-improve-my-buildings-performance|How can I improve my Buildings Performance?]] — niv. 2 · conf. faible — « Setting Union/Mesh collision fidelity to, “Box” usually helps out a lot. »
 - [[architecture/7cfca40ab941-trim-textures-3d-modeling-and-unwrapping-trim-shee|Trim Textures - 3D Modeling and Unwrapping Trim Sheets]] — niv. 2 · conf. faible — « This article covers the topic of modeling and unwrapping meshes for use with trim textures (or trim sheets). »
 

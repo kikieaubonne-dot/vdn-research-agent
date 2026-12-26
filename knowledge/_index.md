@@ -5,7 +5,7 @@ Une fiche = une source/technique. Statuts : candidat → documenté → reprodui
 | Domaine | Validées | Reproduites | Documentées | Candidates | Rejetées |
 |---|---:|---:|---:|---:|---:|
 | [[animation/_index|animation]] | 0 | 0 | 44 | 102 | 8 |
-| [[architecture/_index|architecture]] | 0 | 0 | 3 | 8 | 9 |
+| [[architecture/_index|architecture]] | 0 | 0 | 6 | 8 | 9 |
 | [[audio/_index|audio]] | 0 | 0 | 2 | 8 | 0 |
 | [[characters/_index|characters]] | 0 | 0 | 7 | 12 | 9 |
 | [[forest/_index|forest]] | 0 | 0 | 9 | 14 | 12 |
@@ -17,4 +17,4 @@ Une fiche = une source/technique. Statuts : candidat → documenté → reprodui
 | [[terrain/_index|terrain]] | 0 | 0 | 15 | 34 | 0 |
 | [[vegetation/_index|vegetation]] | 0 | 0 | 13 | 23 | 4 |
 
-Total : 572 fiches. Mis à jour le 2026-12-25.
+Total : 575 fiches. Mis à jour le 2026-12-26.
