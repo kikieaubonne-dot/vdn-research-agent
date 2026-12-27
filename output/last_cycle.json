@@ -1,48 +1,40 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-27T16:12:32+00:00",
-  "finished": "2026-12-27T16:13:13+00:00",
+  "started": "2026-12-27T20:41:17+00:00",
+  "finished": "2026-12-27T20:42:06+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "tree leaves texture",
+      "query": "spruce branch atlas",
       "topic": "spruce",
       "depth": 0,
       "origin": "seed",
       "status": "done",
-      "created": 3,
-      "rejected": 5,
+      "created": 0,
+      "rejected": 8,
+      "duplicates": 0,
+      "fetched": 8,
+      "notes": [],
+      "followups": []
+    },
+    {
+      "query": "large forest performance",
+      "topic": "forest",
+      "depth": 0,
+      "origin": "seed",
+      "status": "done",
+      "created": 1,
+      "rejected": 7,
       "duplicates": 1,
       "fetched": 8,
       "notes": [
         {
-          "id": "vdn-627aa18781ab",
-          "path": "knowledge/vegetation/627aa18781ab-texture-generator.md",
-          "status": "documente",
-          "topic": "spruce",
-          "query": "tree leaves texture",
-          "url": "https://create.roblox.com/docs/studio/texture-generator",
-          "missing": []
-        },
-        {
-          "id": "vdn-a5af767f94da",
-          "path": "knowledge/vegetation/a5af767f94da-how-to-make-tree-leaves-textures-for-realistic-tre.md",
-          "status": "documente",
-          "topic": "spruce",
-          "query": "tree leaves texture",
-          "url": "https://devforum.roblox.com/t/1063280",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee"
-          ]
-        },
-        {
-          "id": "vdn-15f32821c735",
-          "path": "knowledge/vegetation/15f32821c735-how-are-the-leaves-on-most-trees-developed.md",
-          "status": "documente",
-          "topic": "spruce",
-          "query": "tree leaves texture",
-          "url": "https://devforum.roblox.com/t/333696",
+          "id": "vdn-577323db966d",
+          "path": "knowledge/forest/577323db966d-large-performance-issue-caused-by-corescripts-soun.md",
+          "status": "candidat",
+          "topic": "forest",
+          "query": "large forest performance",
+          "url": "https://devforum.roblox.com/t/2474602",
           "missing": [
             "aucun parametre chiffre dans la source",
             "aucune limite Roblox citee"
@@ -51,59 +43,127 @@
       ],
       "followups": [
         {
-          "query": "tree leaves texture settings",
-          "reason": "lacune : aucun parametre chiffre dans la source (vdn-a5af767f94da)",
-          "topic": "spruce"
-        },
-        {
-          "query": "tree leaves texture step by step implementation tutorial code",
-          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-          "topic": "spruce"
-        }
-      ]
-    },
-    {
-      "query": "dense forest optimization",
-      "topic": "forest",
-      "depth": 0,
-      "origin": "seed",
-      "status": "done",
-      "created": 0,
-      "rejected": 8,
-      "duplicates": 1,
-      "fetched": 8,
-      "notes": [],
-      "followups": [
-        {
-          "query": "dense forest optimization step by step implementation tutorial code",
-          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-          "topic": "forest"
-        },
-        {
-          "query": "dense forest optimization Roblox Studio implementation compatibility",
-          "reason": "compatibilite Roblox non etablie",
+          "query": "large forest performance settings",
+          "reason": "lacune : aucun parametre chiffre dans la source (vdn-577323db966d)",
           "topic": "forest"
         }
       ]
     },
     {
-      "query": "flashlight SpotLight shadows",
+      "query": "Future lighting night",
       "topic": "lighting",
       "depth": 0,
       "origin": "seed",
       "status": "done",
-      "created": 1,
-      "rejected": 3,
-      "duplicates": 2,
-      "fetched": 4,
+      "created": 4,
+      "rejected": 4,
+      "duplicates": 4,
+      "fetched": 8,
       "notes": [
         {
-          "id": "vdn-407fc7859bfe",
-          "path": "knowledge/lighting/407fc7859bfe-wierd-wall-shadows-with-spotlight.md",
+          "id": "vdn-995486401e44",
+          "path": "knowledge/lighting/995486401e44-lighting-and-effects.md",
+          "status": "documente",
+          "topic": "lighting",
+          "query": "Future lighting night",
+          "url": "https://create.roblox.com/docs/environment",
+          "missing": [
+            "aucune limite Roblox citee"
+          ]
+        },
+        {
+          "id": "vdn-6c0c4e8c95a2",
+          "path": "knowledge/lighting/6c0c4e8c95a2-tips-on-night-indoor-lighting.md",
           "status": "candidat",
           "topic": "lighting",
-          "query": "flashlight SpotLight shadows",
-          "url": "https://devforum.roblox.com/t/3381207",
+          "query": "Future lighting night",
+          "url": "https://devforum.roblox.com/t/897367",
+          "missing": [
+            "aucune etape exploitable"
+          ]
+        },
+        {
+          "id": "vdn-b14688a2b4e2",
+          "path": "knowledge/lighting/b14688a2b4e2-is-the-night-lighting-too-dark.md",
+          "status": "candidat",
+          "topic": "lighting",
+          "query": "Future lighting night",
+          "url": "https://devforum.roblox.com/t/2780094",
+          "missing": [
+            "aucune etape exploitable"
+          ]
+        },
+        {
+          "id": "vdn-0b5f7bbda5e4",
+          "path": "knowledge/lighting/0b5f7bbda5e4-future-lighting-problem.md",
+          "status": "candidat",
+          "topic": "lighting",
+          "query": "Future lighting night",
+          "url": "https://devforum.roblox.com/t/646556",
+          "missing": [
+            "aucune etape exploitable"
+          ]
+        }
+      ],
+      "followups": [
+        {
+          "query": "Lighting ClockTime",
+          "reason": "API citee par la source : Lighting.ClockTime (vdn-995486401e44)",
+          "topic": "lighting"
+        },
+        {
+          "query": "Lighting Brightness",
+          "reason": "API citee par la source : Lighting.Brightness (vdn-995486401e44)",
+          "topic": "lighting"
+        },
+        {
+          "query": "Future lighting night tutorial",
+          "reason": "lacune : aucune etape exploitable (vdn-6c0c4e8c95a2)",
+          "topic": "lighting"
+        },
+        {
+          "query": "Future lighting night step by step implementation tutorial code",
+          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+          "topic": "lighting"
+        },
+        {
+          "query": "Future lighting night Roblox Studio implementation compatibility",
+          "reason": "compatibilite Roblox non etablie",
+          "topic": "lighting"
+        }
+      ]
+    },
+    {
+      "query": "snow footprints decal",
+      "topic": "snow",
+      "depth": 0,
+      "origin": "seed",
+      "status": "done",
+      "created": 2,
+      "rejected": 3,
+      "duplicates": 4,
+      "fetched": 5,
+      "notes": [
+        {
+          "id": "vdn-578669f52246",
+          "path": "knowledge/snow/578669f52246-footprints-in-snow.md",
+          "status": "candidat",
+          "topic": "snow",
+          "query": "snow footprints decal",
+          "url": "https://devforum.roblox.com/t/917785",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee",
+            "aucune etape exploitable"
+          ]
+        },
+        {
+          "id": "vdn-bde52eec5ca3",
+          "path": "knowledge/snow/bde52eec5ca3-how-would-one-create-footprints-in-snow.md",
+          "status": "candidat",
+          "topic": "snow",
+          "query": "snow footprints decal",
+          "url": "https://devforum.roblox.com/t/384406",
           "missing": [
             "aucun parametre chiffre dans la source",
             "aucune limite Roblox citee",
@@ -113,63 +173,34 @@
       ],
       "followups": [
         {
-          "query": "flashlight SpotLight shadows settings",
-          "reason": "lacune : aucun parametre chiffre dans la source (vdn-407fc7859bfe)",
-          "topic": "lighting"
+          "query": "snow footprints decal settings",
+          "reason": "lacune : aucun parametre chiffre dans la source (vdn-578669f52246)",
+          "topic": "snow"
         },
         {
-          "query": "flashlight SpotLight shadows tutorial",
-          "reason": "lacune : aucune etape exploitable (vdn-407fc7859bfe)",
-          "topic": "lighting"
+          "query": "snow footprints decal tutorial",
+          "reason": "lacune : aucune etape exploitable (vdn-578669f52246)",
+          "topic": "snow"
         },
         {
-          "query": "flashlight SpotLight shadows step by step implementation tutorial code",
-          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-          "topic": "lighting"
-        },
-        {
-          "query": "flashlight SpotLight shadows Roblox Studio implementation compatibility",
+          "query": "snow footprints decal Roblox Studio implementation compatibility",
           "reason": "compatibilite Roblox non etablie",
-          "topic": "lighting"
-        }
-      ]
-    },
-    {
-      "query": "viewmodel arms camera",
-      "topic": "fps_camera",
-      "depth": 0,
-      "origin": "seed",
-      "status": "done",
-      "created": 0,
-      "rejected": 8,
-      "duplicates": 3,
-      "fetched": 8,
-      "notes": [],
-      "followups": [
-        {
-          "query": "viewmodel arms camera step by step implementation tutorial code",
-          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-          "topic": "fps_camera"
-        },
-        {
-          "query": "viewmodel arms camera Roblox Studio implementation compatibility",
-          "reason": "compatibilite Roblox non etablie",
-          "topic": "fps_camera"
+          "topic": "snow"
         }
       ]
     }
   ],
-  "created": 4,
-  "fetched": 28,
-  "rejected": 24,
-  "followups_added": 10,
+  "created": 7,
+  "fetched": 29,
+  "rejected": 22,
+  "followups_added": 9,
   "seeded": 0,
   "recovered": 0,
   "errors": [],
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 77,
+      "pending": 82,
       "running": 0,
       "done": 404,
       "failed": 0,
@@ -177,37 +208,23 @@
     },
     "daily": {
       "date": "2026-12-27",
-      "items": 12,
-      "fetch": 80
+      "items": 16,
+      "fetch": 109
     },
     "next": [
       {
-        "query": "spruce branch atlas",
+        "query": "pine tree mesh optimization",
         "topic": "spruce",
         "priority": 10.0,
         "depth": 0,
         "origin": "seed"
       },
       {
-        "query": "large forest performance",
+        "query": "forest atmosphere fog tutorial",
         "topic": "forest",
-        "priority": 10.0,
-        "depth": 0,
-        "origin": "seed"
-      },
-      {
-        "query": "Future lighting night",
-        "topic": "lighting",
-        "priority": 9.0,
-        "depth": 0,
-        "origin": "seed"
-      },
-      {
-        "query": "snow footprints decal",
-        "topic": "snow",
-        "priority": 9.0,
-        "depth": 0,
-        "origin": "seed"
+        "priority": 9.5,
+        "depth": 1,
+        "origin": "relance"
       },
       {
         "query": "first person camera",
@@ -215,6 +232,20 @@
         "priority": 9.0,
         "depth": 0,
         "origin": "seed"
+      },
+      {
+        "query": "Atmosphere density haze",
+        "topic": "lighting",
+        "priority": 9.0,
+        "depth": 0,
+        "origin": "seed"
+      },
+      {
+        "query": "snow terrain material tutorial step by step implementation tutorial code",
+        "topic": "snow",
+        "priority": 8.5,
+        "depth": 2,
+        "origin": "relance_lacune"
       }
     ]
   }

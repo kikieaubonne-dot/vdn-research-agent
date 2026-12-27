@@ -18,24 +18,24 @@
         "reward": 0.0
       },
       "terms": {
-        "n": 11,
+        "n": 12,
         "reward": 1.4392,
-        "returned": 44,
+        "returned": 48,
         "accepted": 9,
         "new": 9,
-        "offtopic": 33,
+        "offtopic": 37,
         "duplicates": 2,
         "errors": 0,
         "empty": 0,
         "recent": [
-          0.568,
           0.0,
           0.0,
           0.0,
           0.316,
           0.028,
           0.1992,
-          0.328
+          0.328,
+          0.0
         ],
         "best_mean": 0.142
       },
@@ -121,12 +121,12 @@
         "best_mean": 0.25763636363636366
       },
       "synonyms": {
-        "n": 6,
+        "n": 7,
         "reward": 0.552,
-        "returned": 9,
+        "returned": 13,
         "accepted": 1,
         "new": 1,
-        "offtopic": 4,
+        "offtopic": 8,
         "duplicates": 0,
         "errors": 0,
         "empty": 1,
@@ -136,6 +136,7 @@
           0.0,
           0.312,
           0.12,
+          0.0,
           0.0
         ],
         "best_mean": 0.11040000000000001
@@ -343,12 +344,12 @@
         "returned": 0
       },
       "terms": {
-        "n": 10,
-        "reward": 0.48,
-        "returned": 40,
-        "accepted": 4,
-        "new": 4,
-        "offtopic": 32,
+        "n": 11,
+        "reward": 0.564,
+        "returned": 44,
+        "accepted": 5,
+        "new": 5,
+        "offtopic": 35,
         "duplicates": 4,
         "errors": 0,
         "empty": 0,
@@ -357,10 +358,10 @@
           0.0,
           0.0,
           0.0,
-          0.0,
           0.272,
           0.0,
-          0.0
+          0.0,
+          0.084
         ],
         "best_mean": 0.12
       },
@@ -473,12 +474,12 @@
         "best_mean": 0.05226666666666666
       },
       "facet": {
-        "n": 8,
+        "n": 9,
         "reward": 0.1088,
-        "returned": 28,
+        "returned": 32,
         "accepted": 1,
         "new": 1,
-        "offtopic": 18,
+        "offtopic": 19,
         "duplicates": 1,
         "errors": 0,
         "empty": 1,
@@ -487,8 +488,8 @@
           0.0,
           0.0,
           0.0,
-          0.0,
           0.1088,
+          0.0,
           0.0,
           0.0
         ],
@@ -679,7 +680,7 @@
         "best_mean": 1.0
       },
       "synonyms": {
-        "n": 5,
+        "n": 6,
         "reward": 0.45,
         "returned": 13,
         "accepted": 1,
@@ -687,13 +688,14 @@
         "offtopic": 9,
         "duplicates": 3,
         "errors": 0,
-        "empty": 1,
+        "empty": 2,
         "recent": [
           0.0,
           0.0,
           0.0,
           0.0,
-          0.45
+          0.45,
+          0.0
         ],
         "best_mean": 0.09
       },
@@ -743,18 +745,19 @@
         "best_mean": 0.8
       },
       "synonyms": {
-        "n": 7,
+        "n": 8,
         "reward": 0.144,
-        "returned": 13,
+        "returned": 17,
         "accepted": 1,
         "new": 1,
-        "offtopic": 8,
-        "duplicates": 4,
+        "offtopic": 11,
+        "duplicates": 5,
         "errors": 0,
         "empty": 3,
         "recent": [
           0.0,
           0.144,
+          0.0,
           0.0,
           0.0,
           0.0,
@@ -788,24 +791,24 @@
     },
     "roblox_docs:snow": {
       "terms": {
-        "n": 23,
+        "n": 24,
         "reward": 3.934,
-        "returned": 82,
+        "returned": 83,
         "accepted": 9,
         "new": 9,
         "offtopic": 27,
-        "duplicates": 46,
+        "duplicates": 47,
         "errors": 0,
         "empty": 1,
         "recent": [
-          0.0,
           0.404,
           0.01,
           0.0,
           0.01,
           0.0,
           0.206,
-          0.068
+          0.068,
+          0.0
         ],
         "best_mean": 0.994
       },
@@ -855,24 +858,24 @@
     },
     "devforum:snow": {
       "terms": {
-        "n": 22,
-        "reward": 3.6560000000000006,
-        "returned": 85,
-        "accepted": 15,
-        "new": 15,
+        "n": 23,
+        "reward": 4.0760000000000005,
+        "returned": 89,
+        "accepted": 17,
+        "new": 17,
         "offtopic": 50,
-        "duplicates": 20,
+        "duplicates": 22,
         "errors": 0,
         "empty": 0,
         "recent": [
-          0.33,
           0.1,
           0.534,
           0.0,
           0.13,
           0.0,
           0.0,
-          0.0
+          0.0,
+          0.42
         ],
         "best_mean": 0.2074117647058824
       },
@@ -923,24 +926,24 @@
     },
     "github:snow": {
       "terms": {
-        "n": 20,
-        "reward": 2.4052,
-        "returned": 67,
+        "n": 21,
+        "reward": 2.4631999999999996,
+        "returned": 71,
         "accepted": 11,
         "new": 11,
-        "offtopic": 34,
-        "duplicates": 8,
+        "offtopic": 37,
+        "duplicates": 9,
         "errors": 0,
         "empty": 3,
         "recent": [
-          0.0,
           0.0,
           0.196,
           0.046,
           0.046,
           0.314,
           0.4792,
-          0.0
+          0.0,
+          0.058
         ],
         "best_mean": 0.15228571428571427
       },
@@ -991,24 +994,24 @@
     },
     "roblox_docs:lighting": {
       "terms": {
-        "n": 21,
-        "reward": 1.6059999999999999,
-        "returned": 63,
-        "accepted": 2,
-        "new": 2,
+        "n": 22,
+        "reward": 2.1559999999999997,
+        "returned": 67,
+        "accepted": 3,
+        "new": 3,
         "offtopic": 20,
-        "duplicates": 35,
+        "duplicates": 38,
         "errors": 0,
         "empty": 4,
         "recent": [
-          0.0,
           0.0,
           0.0,
           0.036,
           0.0,
           0.0,
           0.0,
-          0.0
+          0.0,
+          0.55
         ],
         "best_mean": 0.219
       },
@@ -1059,26 +1062,26 @@
     },
     "devforum:lighting": {
       "terms": {
-        "n": 19,
-        "reward": 2.4248000000000003,
-        "returned": 74,
-        "accepted": 14,
-        "new": 14,
+        "n": 20,
+        "reward": 3.0508,
+        "returned": 78,
+        "accepted": 17,
+        "new": 17,
         "offtopic": 38,
-        "duplicates": 17,
+        "duplicates": 18,
         "errors": 0,
         "empty": 0,
         "recent": [
-          0.0,
           0.748,
           0.014,
           0.374,
           0.02,
           0.0,
           0.2048,
-          0.148
+          0.148,
+          0.626
         ],
-        "best_mean": 0.1368
+        "best_mean": 0.15254
       },
       "synonyms": {
         "n": 8,
@@ -1127,22 +1130,22 @@
     },
     "github:lighting": {
       "terms": {
-        "n": 20,
+        "n": 21,
         "reward": 2.806,
-        "returned": 56,
+        "returned": 60,
         "accepted": 13,
         "new": 13,
-        "offtopic": 29,
+        "offtopic": 33,
         "duplicates": 8,
         "errors": 0,
         "empty": 5,
         "recent": [
-          0.098,
           0.238,
           0.568,
           0.0,
           0.0,
           0.02,
+          0.0,
           0.0,
           0.0
         ],

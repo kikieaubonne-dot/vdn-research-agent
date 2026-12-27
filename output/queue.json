@@ -135,23 +135,23 @@
       "depth": 0,
       "parent": null,
       "reason": "requete de base du sujet",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-15T20:12:16+00:00",
-      "updated": "2026-12-26T18:06:07+00:00",
+      "updated": "2026-12-27T20:41:31+00:00",
       "result": {
-        "returned": 5,
-        "fetched": 5,
+        "returned": 8,
+        "fetched": 8,
         "created": 0,
-        "rejected": 5,
+        "rejected": 8,
         "duplicates": 0,
         "updated": 0,
         "notes": [],
         "followups": [],
         "errors": 0
       },
-      "started_ts": 1794848643.9094415,
-      "finished_ts": 1794848651.8002932
+      "started_ts": 1798404077.7749915,
+      "finished_ts": 1798404091.4778082
     },
     "484ffbb7bb678639": {
       "key": "484ffbb7bb678639",
@@ -331,27 +331,27 @@
       "depth": 0,
       "parent": null,
       "reason": "requete de base du sujet",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-15T20:12:16+00:00",
-      "updated": "2026-12-26T18:06:07+00:00",
+      "updated": "2026-12-27T20:41:43+00:00",
       "result": {
         "returned": 12,
         "fetched": 8,
         "created": 1,
         "rejected": 7,
-        "duplicates": 0,
+        "duplicates": 1,
         "updated": 0,
         "notes": [
-          "vdn-38cabb39874f"
+          "vdn-577323db966d"
         ],
         "followups": [
           "large forest performance settings"
         ],
         "errors": 0
       },
-      "started_ts": 1794848651.802146,
-      "finished_ts": 1794848663.1460352
+      "started_ts": 1798404091.491597,
+      "finished_ts": 1798404103.394562
     },
     "76d4593c78a99f5f": {
       "key": "76d4593c78a99f5f",
@@ -488,32 +488,30 @@
       "depth": 0,
       "parent": null,
       "reason": "requete de base du sujet",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-15T20:12:16+00:00",
-      "updated": "2026-12-26T18:06:07+00:00",
+      "updated": "2026-12-27T20:42:05+00:00",
       "result": {
-        "returned": 10,
-        "fetched": 8,
+        "returned": 9,
+        "fetched": 5,
         "created": 2,
-        "rejected": 6,
-        "duplicates": 0,
+        "rejected": 3,
+        "duplicates": 4,
         "updated": 0,
         "notes": [
-          "vdn-0c6ae3fae482",
-          "vdn-fc2e67312ba6"
+          "vdn-578669f52246",
+          "vdn-bde52eec5ca3"
         ],
         "followups": [
-          "Decal settings",
-          "Decal Color3",
-          "Decal Transparency",
           "snow footprints decal settings",
-          "snow footprints decal tutorial"
+          "snow footprints decal tutorial",
+          "snow footprints decal Roblox Studio implementation compatibility"
         ],
         "errors": 0
       },
-      "started_ts": 1795027999.7982788,
-      "finished_ts": 1795028011.7709644
+      "started_ts": 1798404116.908537,
+      "finished_ts": 1798404125.9005716
     },
     "706f4ce105f136dc": {
       "key": "706f4ce105f136dc",
@@ -619,28 +617,34 @@
       "depth": 0,
       "parent": null,
       "reason": "requete de base du sujet",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-15T20:12:16+00:00",
-      "updated": "2026-12-26T18:06:07+00:00",
+      "updated": "2026-12-27T20:41:56+00:00",
       "result": {
         "returned": 12,
         "fetched": 8,
-        "created": 2,
-        "rejected": 6,
+        "created": 4,
+        "rejected": 4,
         "duplicates": 4,
         "updated": 0,
         "notes": [
-          "vdn-c867b97f5f0b",
-          "vdn-8d66e9dc20f3"
+          "vdn-995486401e44",
+          "vdn-6c0c4e8c95a2",
+          "vdn-b14688a2b4e2",
+          "vdn-0b5f7bbda5e4"
         ],
         "followups": [
-          "Future lighting night step by step implementation tutorial code"
+          "Lighting ClockTime",
+          "Lighting Brightness",
+          "Future lighting night tutorial",
+          "Future lighting night step by step implementation tutorial code",
+          "Future lighting night Roblox Studio implementation compatibility"
         ],
         "errors": 0
       },
-      "started_ts": 1795078309.6365037,
-      "finished_ts": 1795078323.1895547
+      "started_ts": 1798404103.4081056,
+      "finished_ts": 1798404116.8943336
     },
     "7add448f671e6e27": {
       "key": "7add448f671e6e27",
@@ -3209,10 +3213,10 @@
       "depth": 1,
       "parent": "c482fcd060522414",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-38cabb39874f)",
-      "status": "done",
+      "status": "pending",
       "attempts": 0,
       "created": "2026-11-16T17:04:23+00:00",
-      "updated": "2026-11-19T01:14:34+00:00",
+      "updated": "2026-12-27T20:41:43+00:00",
       "result": {
         "returned": 12,
         "fetched": 8,
@@ -3939,10 +3943,10 @@
       "depth": 1,
       "parent": "b194a61a4d147c60",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-fc2e67312ba6)",
-      "status": "done",
+      "status": "pending",
       "attempts": 0,
       "created": "2026-11-18T18:53:31+00:00",
-      "updated": "2026-11-21T15:23:45+00:00",
+      "updated": "2026-12-27T20:42:05+00:00",
       "result": {
         "returned": 12,
         "fetched": 8,
@@ -3968,10 +3972,10 @@
       "depth": 1,
       "parent": "b194a61a4d147c60",
       "reason": "lacune : aucune etape exploitable (vdn-fc2e67312ba6)",
-      "status": "done",
+      "status": "pending",
       "attempts": 0,
       "created": "2026-11-18T18:53:31+00:00",
-      "updated": "2026-11-21T00:00:42+00:00",
+      "updated": "2026-12-27T20:42:05+00:00",
       "result": {
         "returned": 12,
         "fetched": 8,
@@ -4228,10 +4232,10 @@
       "depth": 1,
       "parent": "86c3ffd38ee265dc",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "done",
+      "status": "pending",
       "attempts": 0,
       "created": "2026-11-19T08:52:03+00:00",
-      "updated": "2026-11-22T09:54:20+00:00",
+      "updated": "2026-12-27T20:41:56+00:00",
       "result": {
         "returned": 12,
         "fetched": 7,
@@ -13935,11 +13939,86 @@
       "created": "2026-12-27T16:13:12+00:00",
       "updated": "2026-12-27T16:13:12+00:00",
       "result": null
+    },
+    "654cd0d0a30b8451": {
+      "key": "654cd0d0a30b8451",
+      "topic": "lighting",
+      "query": "Lighting ClockTime",
+      "priority": 8.5,
+      "origin": "relance",
+      "depth": 1,
+      "parent": "86c3ffd38ee265dc",
+      "reason": "API citee par la source : Lighting.ClockTime (vdn-995486401e44)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-27T20:41:56+00:00",
+      "updated": "2026-12-27T20:41:56+00:00",
+      "result": null
+    },
+    "6d4b515b539d607b": {
+      "key": "6d4b515b539d607b",
+      "topic": "lighting",
+      "query": "Lighting Brightness",
+      "priority": 8.5,
+      "origin": "relance",
+      "depth": 1,
+      "parent": "86c3ffd38ee265dc",
+      "reason": "API citee par la source : Lighting.Brightness (vdn-995486401e44)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-27T20:41:56+00:00",
+      "updated": "2026-12-27T20:41:56+00:00",
+      "result": null
+    },
+    "aeb8560f37177bf7": {
+      "key": "aeb8560f37177bf7",
+      "topic": "lighting",
+      "query": "Future lighting night tutorial",
+      "priority": 8.5,
+      "origin": "relance",
+      "depth": 1,
+      "parent": "86c3ffd38ee265dc",
+      "reason": "lacune : aucune etape exploitable (vdn-6c0c4e8c95a2)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-27T20:41:56+00:00",
+      "updated": "2026-12-27T20:41:56+00:00",
+      "result": null
+    },
+    "ccd8db21ffa8b57a": {
+      "key": "ccd8db21ffa8b57a",
+      "topic": "lighting",
+      "query": "Future lighting night Roblox Studio implementation compatibility",
+      "priority": 8.5,
+      "origin": "relance_lacune",
+      "depth": 1,
+      "parent": "86c3ffd38ee265dc",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-27T20:41:56+00:00",
+      "updated": "2026-12-27T20:41:56+00:00",
+      "result": null
+    },
+    "abd54ba0d509e370": {
+      "key": "abd54ba0d509e370",
+      "topic": "snow",
+      "query": "snow footprints decal Roblox Studio implementation compatibility",
+      "priority": 8.5,
+      "origin": "relance_lacune",
+      "depth": 1,
+      "parent": "b194a61a4d147c60",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-27T20:42:05+00:00",
+      "updated": "2026-12-27T20:42:05+00:00",
+      "result": null
     }
   },
   "daily": {
     "date": "2026-12-27",
-    "items": 12,
-    "fetch": 80
+    "items": 16,
+    "fetch": 109
   }
 }

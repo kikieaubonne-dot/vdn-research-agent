@@ -2399,6 +2399,34 @@
   "https://devforum.roblox.com/t/3381207": {
    "id": "vdn-407fc7859bfe",
    "path": "knowledge/lighting/407fc7859bfe-wierd-wall-shadows-with-spotlight.md"
+  },
+  "https://devforum.roblox.com/t/2474602": {
+   "id": "vdn-577323db966d",
+   "path": "knowledge/forest/577323db966d-large-performance-issue-caused-by-corescripts-soun.md"
+  },
+  "https://create.roblox.com/docs/environment": {
+   "id": "vdn-995486401e44",
+   "path": "knowledge/lighting/995486401e44-lighting-and-effects.md"
+  },
+  "https://devforum.roblox.com/t/897367": {
+   "id": "vdn-6c0c4e8c95a2",
+   "path": "knowledge/lighting/6c0c4e8c95a2-tips-on-night-indoor-lighting.md"
+  },
+  "https://devforum.roblox.com/t/2780094": {
+   "id": "vdn-b14688a2b4e2",
+   "path": "knowledge/lighting/b14688a2b4e2-is-the-night-lighting-too-dark.md"
+  },
+  "https://devforum.roblox.com/t/646556": {
+   "id": "vdn-0b5f7bbda5e4",
+   "path": "knowledge/lighting/0b5f7bbda5e4-future-lighting-problem.md"
+  },
+  "https://devforum.roblox.com/t/917785": {
+   "id": "vdn-578669f52246",
+   "path": "knowledge/snow/578669f52246-footprints-in-snow.md"
+  },
+  "https://devforum.roblox.com/t/384406": {
+   "id": "vdn-bde52eec5ca3",
+   "path": "knowledge/snow/bde52eec5ca3-how-would-one-create-footprints-in-snow.md"
   }
  },
  "fingerprints": {
@@ -5228,6 +5256,35 @@
   "8ddfbdf3eb9a2e9f": "vdn-50145a45424c",
   "18d932425416a6c9": "vdn-50145a45424c",
   "13ab5d2be581e234": "vdn-407fc7859bfe",
-  "5cffd364ff1b0c42": "vdn-1e7978c20816"
+  "5cffd364ff1b0c42": "vdn-1e7978c20816",
+  "f0be5de81fc8cceb": "vdn-9d7b41dc52f0",
+  "f61300ccde282abe": "vdn-9d7b41dc52f0",
+  "2d4f697db0ca138a": "vdn-e1bdefb57389",
+  "323e19785452376e": "vdn-e1bdefb57389",
+  "cac5ed2fcb881478": "vdn-f4e8a84b8ef1",
+  "fb0eec32a32bafea": "vdn-577323db966d",
+  "7a496ba81231dcc8": "vdn-edbc7f4a9ce3",
+  "0912a16a0fa9d6f8": "vdn-d4942af3aebb",
+  "678733ad6e9e3373": "vdn-d4942af3aebb",
+  "4ba379528e8b3de8": "vdn-b14688a2b4e2",
+  "3564cad0345c8309": "vdn-b14688a2b4e2",
+  "7b03094cf59fdd0a": "vdn-b14688a2b4e2",
+  "7666c4ba7a65f7f8": "vdn-0b5f7bbda5e4",
+  "fa7c062af6b2b007": "vdn-0b5f7bbda5e4",
+  "1990df19676d8263": "vdn-0b5f7bbda5e4",
+  "8a2b1791bbda09ec": "vdn-0b5f7bbda5e4",
+  "177660d9dffd70f4": "vdn-578669f52246",
+  "9cb693a30f4619d1": "vdn-578669f52246",
+  "f85a6edfd16e383a": "vdn-bde52eec5ca3",
+  "bfea024dd63cadd4": "vdn-356750866eb9",
+  "6b5cadb13d96076a": "vdn-356750866eb9",
+  "d5161037ecafc46f": "vdn-880526d293eb",
+  "66c2ccfc04445747": "vdn-880526d293eb",
+  "43607d20375b0eb2": "vdn-880526d293eb",
+  "3dd9933827c527c7": "vdn-880526d293eb",
+  "420e50ae08e02105": "vdn-880526d293eb",
+  "ec9e0bc54b46c127": "vdn-880526d293eb",
+  "3ae1df3d7d2f2ea7": "vdn-880526d293eb",
+  "20055657df942d17": "vdn-880526d293eb"
  }
 }

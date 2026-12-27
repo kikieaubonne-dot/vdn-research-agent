@@ -309,10 +309,10 @@
     "night forest lighting": 3,
     "forest atmosphere fog": 3,
     "snow terrain material": 4,
-    "snow footprints decal": 2,
-    "Future lighting night": 3,
+    "snow footprints decal": 3,
+    "Future lighting night": 4,
     "flashlight SpotLight shadows": 4,
-    "large forest performance": 2,
+    "large forest performance": 3,
     "flashlight shadows forest": 3,
     "snowfall particles": 3,
     "snow MaterialVariant": 3,
@@ -340,7 +340,7 @@
     "tree leaves texture": 2,
     "dense forest optimization": 2,
     "Atmosphere Density": 1,
-    "spruce branch atlas": 1,
+    "spruce branch atlas": 2,
     "Atmosphere Haze": 1,
     "pine tree mesh optimization": 1,
     "Player settings": 1,
@@ -758,7 +758,7 @@
     "parkour climbing animation settings": 1,
     "parkour climbing animation Roblox Studio implementation compatibility step by step implementation tutorial code": 1
   },
-  "runs": 485,
+  "runs": 489,
   "errors": [],
   "rotation": 4
 }

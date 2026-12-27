@@ -14,7 +14,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[forest/7f5fd0196f65-important-shadow-rendering-problem|Important shadow rendering problem]] — niv. 2 · conf. faible — « ShadowMap Shadows Only Render When Close Building Support »
 - [[forest/a374396f6529-lighting-problems|Lighting problems]] — niv. 2 · conf. faible — « You can try setting it to night, but this will make it a bit darker, but you can up the brightness with color correction. »
 
-## Candidat (21)
+## Candidat (22)
 
 - [[forest/390b00a59e4b-avatar-settings|Avatar Settings]] — niv. 1 · conf. faible — « | **Animation Packs** | <ul><li>**Player Choice** (default): Keep user's platform animation style, including style packs</li><li>**Standard … »
 - [[forest/7c556484eae1-class-player|Class: Player]] — niv. 1 · conf. faible — « This property controls the engine's instance streaming behavior for the »
@@ -24,6 +24,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[forest/dfa80e61e0b3-how-do-you-make-atmosphere-fog-change-smoothly-to|How do you make atmosphere fog change smoothly to a red color?]] — niv. 2 · conf. faible — « How do you make atmosphere fog change smoothly to a red color using TweenService? »
 - [[forest/51334de66134-how-to-make-a-atmosphere-transition|How to make a atmosphere transition]] — niv. 2 · conf. faible — « Lighting.FogEnd = --Do your calculations here »
 - [[forest/50a4e88d1caf-i-dont-get-a-fog-setting-in-lightning-properties|I dont get a Fog setting in Lightning properties]] — niv. 2 · conf. faible — « [RÉPONSE ACCEPTÉE] To Enable the Fog Option in The Lighting properties, »
+- [[forest/577323db966d-large-performance-issue-caused-by-corescripts-soun|Large performance issue caused by "CoreScripts/SoundTelemtry"]] — niv. 2 · conf. faible — « Use a large world with Streaming enabled, and manuever around at an above average speed. »
 - [[forest/0e6d296c236e-lighting-settings-saver|Lighting Settings Saver]] — niv. 2 · conf. faible — « Every now and then I struggle to quickly switch between multiple lighting setting presets I have in my mind. »
 - [[forest/e38780c0f255-lighting-for-low-poly-forest|Lighting for low poly forest]] — niv. 2 · conf. faible — « I feel like this belongs to the category #help-and-feedback:game-design-support and not #help-and-feedback:building-support since lighting h… »
 - [[forest/7cb447a5113c-problem-setting-a-player-s-face-decal-texture-id|Problem setting a Player's face decal texture Id]] — niv. 2 · conf. faible — « local Decal = Head:WaitForChild("face",15) or Head:WaitForChild("Face",15) »

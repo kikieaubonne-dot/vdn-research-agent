@@ -2,12 +2,13 @@
 
 Classement : statut, puis confiance, puis niveau de la source (1 = doc officielle). Les fiches rejetées sont en bas, gardées pour l'historique.
 
-## Documenté (18)
+## Documenté (19)
 
 - [[lighting/d58d7cf22396-customize-global-lighting|Customize global lighting]] — niv. 1 · conf. moyenne — « description: "Explains how to use global lighting settings to refine the look and feel of your game." »
 - [[lighting/5d6828741270-future-lighting-not-working|Future Lighting not working]] — niv. 1 · conf. moyenne — « If you are talking about the small lighting change, refer to what @Self_Reflexive suggested. »
 - [[lighting/a96e07091a68-global-lighting|Global lighting]] — niv. 1 · conf. moyenne — « The `Class.Lighting` service contains properties that you can adjust to update and customize the global lighting in a game. »
 - [[lighting/0c907f49b2f4-light-sources|Light sources]] — niv. 1 · conf. moyenne — « By using the different types of light sources instead of just general global lighting through the `Class.Lighting` service, you can create i… »
+- [[lighting/995486401e44-lighting-and-effects|Lighting and effects]] — niv. 1 · conf. moyenne — « description: "Create more immersive environments through lighting, atmospheres, and special effects." »
 - [[lighting/f6dd6843cd6b-spotlight-not-working-in-certain-positions-due-to|SpotLight not working in certain positions due to shadow]] — niv. 1 · conf. moyenne — « Further testing has shown that the problem is due to the ‘Shadows’ property. »
 - [[lighting/2691c88af330-use-case-tutorials|Use case tutorials]] — niv. 1 · conf. moyenne — « Use third-party modeling tools like Blender to create meshes, then import them into Studio using the Importer. »
 - [[lighting/a4893023e7c3-class-spotlight|Class: SpotLight]] — niv. 1 · conf. faible — « - **Property `Brightness`** (`float`): Sets how bright the emitted light is, defaults to 1. »
@@ -23,23 +24,26 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[lighting/11a992f67514-localized-ambient-lighting-volumes|Localized Ambient Lighting Volumes]] — niv. 2 · conf. faible — « BaseParts inside Zone A will use its value (ex: Color3.new(0.5,0.5,0.5)) instead of Lighting.Ambient’s and become bright while BaseParts in … »
 - [[lighting/8d66e9dc20f3-weird-lighting-behavior-at-night|Weird lighting behavior at night]] — niv. 2 · conf. faible — « local toTween = game.Lighting.ClockTime+timeShift »
 
-## Candidat (38)
+## Candidat (41)
 
 - [[lighting/862f8f5abfce-class-atmosphere|Class: Atmosphere]] — niv. 1 · conf. faible — « - [Atmospheric Effects](/docs/en-us/environment/atmosphere.md) for property »
 - [[lighting/dcf7d5f0a361-atmosphere-haze-not-covering-entire-skybox|Atmosphere haze not covering entire skybox]] — niv. 2 · conf. faible — « The issue is, the atmosphere haze at max value won’t cover the entire skybox, leaving a strange hole of sky on top. »
 - [[lighting/3b9900893d4b-colored-shadows-tutorial|Colored Shadows Tutorial]] — niv. 2 · conf. faible
+- [[lighting/0b5f7bbda5e4-future-lighting-problem|Future Lighting problem]] — niv. 2 · conf. faible — « [RÉPONSE ACCEPTÉE] Make sure you use pointlight, max graphics then edit the brightness and range then you should be able to recreate it »
 - [[lighting/e1c00bb1490d-help-with-lighting|Help With Lighting]] — niv. 2 · conf. faible
 - [[lighting/83913efc3c12-help-with-lighting|Help with lighting]] — niv. 2 · conf. faible — « Disable GlobalShadows, or use Compatibility Lighting Technology. »
 - [[lighting/027640da2e6d-how-can-i-use-a-decal-to-project-shadows-using-a-s|How can I use a decal to project shadows using a spotlight?]] — niv. 2 · conf. faible — « I’ve tried it with parts, but i believe none of the lighting systems (including future) dont support that »
 - [[lighting/15909ab0a9e1-how-to-make-ambient-sounds-for-day-and-night|How to make ambient sounds for day and night?]] — niv. 2 · conf. faible — « then create a plugin that combines that all, and loadeds different sky boxes and lighting effects depending on time of day and zone… »
 - [[lighting/26ba09d37d6d-improve-lighting-step-by-step|Improve Lighting (STEP BY STEP)]] — niv. 2 · conf. faible — « (Change these settings inside of Terrain at the top of the Workspace in Explorer) »
 - [[lighting/7a3826117dfd-invisible-part-that-changes-atmosphere-density-onl|Invisible part that changes atmosphere density only while touched]] — niv. 2 · conf. faible — « (What it would look like in the location if the density switches to 0, ONLY if touching the invisible part). »
+- [[lighting/b14688a2b4e2-is-the-night-lighting-too-dark|Is the night lighting too dark?]] — niv. 2 · conf. faible — « After turning my monitors brightness up all the way it can, I could still only just resemble a truck and a road. »
 - [[lighting/8152f2156515-light-shadow-script|Light shadow script]] — niv. 2 · conf. faible — « if magnitude > 20 then workspace.Part.PointLight.Shadows = false »
 - [[lighting/0beff042bfb3-lighting-custom-ambient|Lighting - Custom Ambient]] — niv. 2 · conf. faible — « You can use this M̶i̶n̶i̶m̶a̶p̶ ̶C̶r̶e̶a̶t̶o̶r̶ ̶[̶R̶o̶R̶e̶n̶d̶e̶r̶]̶ DEPRECATED to render your game. »
 - [[lighting/6fb4cade25ec-lighting-and-shadows-issue|Lighting and shadows issue]] — niv. 2 · conf. faible
 - [[lighting/b7c6aa72293b-odd-shadow-bug-future-lighting|Odd shadow bug (future lighting)]] — niv. 2 · conf. faible — « It creates 3 layers above and under you within a set render distance. »
 - [[lighting/da2cc18756a0-shadows-breaking-when-using-flashlight|Shadows Breaking when using Flashlight]] — niv. 2 · conf. faible — « Whenever I use a flashlight ingame shadows break around the light most of the time. »
 - [[lighting/40333460d178-sun-shadow-vs-light-shadow-resolution|Sun Shadow vs Light Shadow Resolution]] — niv. 2 · conf. faible — « Sun shadows use cascaded shadow maps (CSM), which need to cover the entire visible scene across a large area. »
+- [[lighting/6c0c4e8c95a2-tips-on-night-indoor-lighting|Tips on Night Indoor Lighting?]] — niv. 2 · conf. faible — « If you want, try using only a single SpotLight to illuminate the room, adjusting color and brightness accordingly. »
 - [[lighting/3e118a38d386-what-are-some-good-atmosphere-settings|What are some good atmosphere settings]] — niv. 2 · conf. faible — « It’ll help make your game look nicer, also, use the lighting effect instances. »
 - [[lighting/179abb099a56-what-are-the-most-realistic-lighting-settings-that|What are the most realistic lighting settings that you use for each time of day?]] — niv. 2 · conf. faible — « https://devforum.roblox.com/t/showcase-your-lighting-settings/1189252/3?u=x5tb »
 - [[lighting/407fc7859bfe-wierd-wall-shadows-with-spotlight|Wierd wall shadows with spotlight]] — niv. 2 · conf. faible — « Ive been trying to make a flashlight and when i active shadows it makes these wierd lines and i have no idea on how to fix them that doesnt … »
