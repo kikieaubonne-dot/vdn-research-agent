@@ -2,18 +2,21 @@
 
 Classement : statut, puis confiance, puis niveau de la source (1 = doc officielle). Les fiches rejetées sont en bas, gardées pour l'historique.
 
-## Documenté (15)
+## Documenté (18)
 
 - [[vegetation/3a744e9c3550-class-bone|Class: Bone]] — niv. 1 · conf. moyenne — « [Bone](/docs/reference/engine/classes/Bone.md) objects can change the behavior of affected parts during posing »
 - [[vegetation/5bbf6043ed9c-class-surfaceappearance|Class: SurfaceAppearance]] — niv. 1 · conf. moyenne — « set of **Physically‑Based Rendering** (PBR) texture images, or maps, on a »
 - [[vegetation/befa61a86720-how-to-tween-transparency-of-multiple-particleemit|How to tween transparency of multiple ParticleEmitters? (Using for loop)]] — niv. 1 · conf. moyenne — « I found only how to tween transparency of one ParticleEmitter on the Developer Hub (using NumberValue), but what if I want multiple effects … »
 - [[vegetation/17ce482dd88d-skin-a-simple-mesh|Skin a simple mesh]] — niv. 1 · conf. moyenne — « You can create a skinned mesh using a third party modeling tool such as [Blender](https://www.blender.org) or [Maya](https://www.autodesk.co… »
+- [[vegetation/627aa18781ab-texture-generator|Texture Generator]] — niv. 1 · conf. moyenne — « The **Texture Generator** tool is designed to quickly create custom textures for your meshes through text or image prompts. »
 - [[vegetation/367f971eb87d-blender-tutorial-how-to-make-stylized-cartoonish-r|Blender Tutorial! How To Make Stylized Cartoonish Rocks For Your Game!]] — niv. 2 · conf. faible — « Make sure add the high poly mesh file in the bake settings. »
 - [[vegetation/ed75f5de5874-can-i-import-the-hair-particle-setting-from-blende|Can I Import The Hair Particle Setting From Blender Into Roblox?]] — niv. 2 · conf. faible — « Is there any way I can import the hair particle into studio? »
 - [[vegetation/aef6e9d2f6a8-do-normal-maps-have-the-same-effect-in-roblox|Do normal maps have the same effect in Roblox?]] — niv. 2 · conf. faible — « Of you use very high poly models with small details I recommend you bake them »
 - [[vegetation/acd0bf8287a9-foliage-terrain-material|Foliage Terrain Material]] — niv. 2 · conf. faible — « As a Roblox developer, it is currently too hard to create good-looking dense foliage. »
 - [[spruce/416e116697cfeae6caad-foliage-using-surfaceappearance-become-highly|Foliage Using SurfaceAppearance Become Highly Transparent at Distance in Roblox Player (Graphics +9) but Renders Correctly in Studio]] — niv. 2 · conf. faible
 - [[vegetation/352b770054bb-help-with-setting-part-rotation-to-bones|Help with setting part rotation to bones!]] — niv. 2 · conf. faible — « local defaultCFrame = rootPart.CFrame:Inverse() * bone.WorldCFrame »
+- [[vegetation/15f32821c735-how-are-the-leaves-on-most-trees-developed|How are the leaves on most trees developed?]] — niv. 2 · conf. faible — « I know that some people use decals to make realistic foliage, but this can be bad for performance. »
+- [[vegetation/a5af767f94da-how-to-make-tree-leaves-textures-for-realistic-tre|How to make tree leaves textures for realistic trees?]] — niv. 2 · conf. faible — « customizing the tree leaves is pretty simple you could just simple select the mesh-part for the leaves and change it’s texture. »
 - [[vegetation/acb8863bfb3b-materialvariant-alpha-becoming-black-in-the-distan|MaterialVariant alpha becoming black in the distance]] — niv. 2 · conf. faible — « This behavior only occurs when AlphaMode is set to Transparency. »
 - [[vegetation/938f47aac7d6-particleemitter-isn-t-changing-transparency|ParticleEmitter isn't changing transparency]] — niv. 2 · conf. faible — « script.Parent.Particle1.ParticleEmitter.Transparency = script.Parent.Particle1.ParticleEmitter.Transparency + 0.01 »
 - [[vegetation/e59d4172fbca-surface-appearance-normal-maps-aren-t-showing-up|Surface Appearance Normal Maps aren't showing up]] — niv. 2 · conf. faible — « Hello, i’m DevMaximun, i’m making a game which is about space travelling , i made rigs for the game, the rigs use Surface Appearance for the… »

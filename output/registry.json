@@ -2383,6 +2383,22 @@
   "https://devforum.roblox.com/t/4106814": {
    "id": "vdn-40333460d178",
    "path": "knowledge/lighting/40333460d178-sun-shadow-vs-light-shadow-resolution.md"
+  },
+  "https://create.roblox.com/docs/studio/texture-generator": {
+   "id": "vdn-627aa18781ab",
+   "path": "knowledge/vegetation/627aa18781ab-texture-generator.md"
+  },
+  "https://devforum.roblox.com/t/1063280": {
+   "id": "vdn-a5af767f94da",
+   "path": "knowledge/vegetation/a5af767f94da-how-to-make-tree-leaves-textures-for-realistic-tre.md"
+  },
+  "https://devforum.roblox.com/t/333696": {
+   "id": "vdn-15f32821c735",
+   "path": "knowledge/vegetation/15f32821c735-how-are-the-leaves-on-most-trees-developed.md"
+  },
+  "https://devforum.roblox.com/t/3381207": {
+   "id": "vdn-407fc7859bfe",
+   "path": "knowledge/lighting/407fc7859bfe-wierd-wall-shadows-with-spotlight.md"
   }
  },
  "fingerprints": {
@@ -5191,6 +5207,27 @@
   "96d7054fa601e2ab": "vdn-682a3500726e",
   "231367a64f657b6a": "vdn-682a3500726e",
   "669c0de428220356": "vdn-a197b86c308b",
-  "880cf601a8534912": "vdn-a197b86c308b"
+  "880cf601a8534912": "vdn-a197b86c308b",
+  "9a64b528df41af37": "vdn-627aa18781ab",
+  "150edef7ceabe170": "vdn-627aa18781ab",
+  "43c1ae91850cd6ce": "vdn-627aa18781ab",
+  "a5d519be4102420e": "vdn-627aa18781ab",
+  "d53bde338fc26911": "vdn-627aa18781ab",
+  "db93c2e5a5d7a56e": "vdn-627aa18781ab",
+  "1ad09233df98e1ca": "vdn-627aa18781ab",
+  "c0ff529c811ca9b5": "vdn-627aa18781ab",
+  "bc037107bcff1bce": "vdn-a5af767f94da",
+  "71ca72d2eac6b29c": "vdn-a5af767f94da",
+  "81981b8a374d7cb9": "vdn-a5af767f94da",
+  "d4305f31f73438d4": "vdn-15f32821c735",
+  "768231b3d1222be9": "vdn-15f32821c735",
+  "8ee99d8357e1f694": "vdn-15f32821c735",
+  "d5f200966e659dc7": "vdn-4346d194e30a",
+  "1f69a80587d14318": "vdn-4346d194e30a",
+  "1397af3d69e8fef2": "vdn-4346d194e30a",
+  "8ddfbdf3eb9a2e9f": "vdn-50145a45424c",
+  "18d932425416a6c9": "vdn-50145a45424c",
+  "13ab5d2be581e234": "vdn-407fc7859bfe",
+  "5cffd364ff1b0c42": "vdn-1e7978c20816"
  }
 }

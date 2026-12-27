@@ -1,150 +1,152 @@
 {
-  "started_utc": "2026-12-27T08:51:47+00:00",
+  "started_utc": "2026-12-27T16:13:01+00:00",
   "version": "5.0",
   "queries": 1,
   "trials": 3,
-  "returned": 12,
+  "returned": 11,
   "fetched": 8,
   "accepted": 0,
   "created": 0,
   "updated": 0,
-  "duplicates": 2,
+  "duplicates": 3,
   "rejected": 8,
   "errors": [],
   "rejection_reasons": {
     "hors sujet": 6,
-    "pas assez de contenu technique": 4,
+    "pas assez de contenu technique": 6,
     "aucun lien avec Roblox ou la chaîne Blender": 2
   },
   "trials_detail": [
     {
       "provider": "roblox_docs",
-      "topic": "snow",
+      "topic": "fps_camera",
       "origin": "seed",
       "strategy": "terms",
-      "query": "snowfall particles",
+      "query": "viewmodel arms camera",
       "returned": 4,
       "accepted": 0,
       "new": 0,
       "updated": 0,
-      "duplicates": 2,
-      "offtopic": 2,
+      "duplicates": 1,
+      "offtopic": 3,
       "error": null,
-      "technical_mean": 0.42,
-      "duration_s": 2.25,
-      "reward": 0.068
+      "technical_mean": 0.093,
+      "duration_s": 3.22,
+      "reward": 0.0
     },
     {
       "provider": "devforum",
-      "topic": "snow",
+      "topic": "fps_camera",
       "origin": "seed",
-      "strategy": "terms",
-      "query": "snowfall particles",
+      "strategy": "synonyms",
+      "query": "viewmodel arms camera",
       "returned": 4,
       "accepted": 0,
       "new": 0,
       "updated": 0,
-      "duplicates": 0,
-      "offtopic": 4,
+      "duplicates": 1,
+      "offtopic": 3,
       "error": null,
-      "technical_mean": 0.22,
-      "duration_s": 5.53,
+      "technical_mean": 0.08,
+      "duration_s": 4.42,
       "reward": 0.0
     },
     {
       "provider": "github",
-      "topic": "snow",
+      "topic": "fps_camera",
       "origin": "seed",
       "strategy": "terms",
-      "query": "snowfall particles",
-      "returned": 4,
+      "query": "viewmodel arms camera",
+      "returned": 3,
       "accepted": 0,
       "new": 0,
       "updated": 0,
-      "duplicates": 0,
+      "duplicates": 1,
       "offtopic": 2,
       "error": null,
-      "technical_mean": 0.02,
-      "duration_s": 4.51,
+      "technical_mean": 0.06,
+      "duration_s": 3.72,
       "reward": 0.0
     }
   ],
   "created_notes": [],
   "rejected_candidates": [
     {
-      "topical": 0.25,
-      "technical": 0.32,
+      "topical": 0.167,
+      "technical": 0.2,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.25 < 0.5)"
+        "hors sujet (pertinence 0.167 < 0.5)"
       ]
     },
     {
       "topical": 0.417,
-      "technical": 0.52,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.417 < 0.5)"
-      ]
-    },
-    {
-      "topical": 0.25,
-      "technical": 0.08,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.25 < 0.5)",
-        "pas assez de contenu technique (0.08)"
-      ]
-    },
-    {
-      "topical": 0.417,
-      "technical": 0.44,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.417 < 0.5)"
-      ]
-    },
-    {
-      "topical": 0.417,
-      "technical": 0.36,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.417 < 0.5)"
-      ]
-    },
-    {
-      "topical": 0.25,
-      "technical": 0.0,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.25 < 0.5)",
-        "pas assez de contenu technique (0.0)"
-      ]
-    },
-    {
-      "topical": 0.667,
       "technical": 0.04,
-      "roblox": false,
+      "roblox": true,
       "noise": [],
       "reasons": [
-        "aucun lien avec Roblox ou la chaîne Blender",
+        "hors sujet (pertinence 0.417 < 0.5)",
         "pas assez de contenu technique (0.04)"
       ]
     },
     {
-      "topical": 0.667,
-      "technical": 0.0,
+      "topical": 0.167,
+      "technical": 0.04,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.167 < 0.5)",
+        "pas assez de contenu technique (0.04)"
+      ]
+    },
+    {
+      "topical": 0.5,
+      "technical": 0.04,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "pas assez de contenu technique (0.04)"
+      ]
+    },
+    {
+      "topical": 0.333,
+      "technical": 0.04,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.333 < 0.5)",
+        "pas assez de contenu technique (0.04)"
+      ]
+    },
+    {
+      "topical": 0.333,
+      "technical": 0.16,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.333 < 0.5)"
+      ]
+    },
+    {
+      "topical": 0.5,
+      "technical": 0.08,
       "roblox": false,
       "noise": [],
       "reasons": [
         "aucun lien avec Roblox ou la chaîne Blender",
-        "pas assez de contenu technique (0.0)"
+        "pas assez de contenu technique (0.08)"
+      ]
+    },
+    {
+      "topical": 0.25,
+      "technical": 0.04,
+      "roblox": false,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.25 < 0.5)",
+        "aucun lien avec Roblox ou la chaîne Blender",
+        "pas assez de contenu technique (0.04)"
       ]
     }
   ],
@@ -153,5 +155,5 @@
     "devforum",
     "github"
   ],
-  "finished_utc": "2026-12-27T08:51:59+00:00"
+  "finished_utc": "2026-12-27T16:13:12+00:00"
 }

@@ -230,25 +230,30 @@
       "depth": 0,
       "parent": null,
       "reason": "requete de base du sujet",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-15T20:12:16+00:00",
-      "updated": "2026-12-26T18:06:07+00:00",
+      "updated": "2026-12-27T16:12:44+00:00",
       "result": {
-        "returned": 9,
+        "returned": 12,
         "fetched": 8,
-        "created": 0,
-        "rejected": 8,
-        "duplicates": 0,
+        "created": 3,
+        "rejected": 5,
+        "duplicates": 1,
         "updated": 0,
-        "notes": [],
+        "notes": [
+          "vdn-627aa18781ab",
+          "vdn-a5af767f94da",
+          "vdn-15f32821c735"
+        ],
         "followups": [
+          "tree leaves texture settings",
           "tree leaves texture step by step implementation tutorial code"
         ],
         "errors": 0
       },
-      "started_ts": 1794810766.89893,
-      "finished_ts": 1794810777.7496352
+      "started_ts": 1798387952.7609925,
+      "finished_ts": 1798387964.0951862
     },
     "33e1798bfba05b1c": {
       "key": "33e1798bfba05b1c",
@@ -420,23 +425,26 @@
       "depth": 0,
       "parent": null,
       "reason": "requete de base du sujet",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-15T20:12:16+00:00",
-      "updated": "2026-12-26T18:06:07+00:00",
+      "updated": "2026-12-27T16:12:54+00:00",
       "result": {
-        "returned": 10,
+        "returned": 12,
         "fetched": 8,
         "created": 0,
         "rejected": 8,
-        "duplicates": 0,
+        "duplicates": 1,
         "updated": 0,
         "notes": [],
-        "followups": [],
+        "followups": [
+          "dense forest optimization step by step implementation tutorial code",
+          "dense forest optimization Roblox Studio implementation compatibility"
+        ],
         "errors": 0
       },
-      "started_ts": 1794810777.7517729,
-      "finished_ts": 1794810789.6502657
+      "started_ts": 1798387964.1160328,
+      "finished_ts": 1798387974.9871264
     },
     "6ff082c5288b5032": {
       "key": "6ff082c5288b5032",
@@ -643,20 +651,19 @@
       "depth": 0,
       "parent": null,
       "reason": "requete de base du sujet",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-15T20:12:16+00:00",
-      "updated": "2026-12-26T18:06:07+00:00",
+      "updated": "2026-12-27T16:13:01+00:00",
       "result": {
-        "returned": 10,
-        "fetched": 8,
-        "created": 2,
-        "rejected": 6,
-        "duplicates": 1,
+        "returned": 6,
+        "fetched": 4,
+        "created": 1,
+        "rejected": 3,
+        "duplicates": 2,
         "updated": 0,
         "notes": [
-          "vdn-da2cc18756a0",
-          "vdn-027640da2e6d"
+          "vdn-407fc7859bfe"
         ],
         "followups": [
           "flashlight SpotLight shadows settings",
@@ -666,8 +673,8 @@
         ],
         "errors": 0
       },
-      "started_ts": 1795050884.2753203,
-      "finished_ts": 1795050896.604718
+      "started_ts": 1798387975.008732,
+      "finished_ts": 1798387981.2292988
     },
     "c822d6de5ef20240": {
       "key": "c822d6de5ef20240",
@@ -1814,29 +1821,26 @@
       "depth": 0,
       "parent": null,
       "reason": "requete de base du sujet",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-15T20:12:16+00:00",
-      "updated": "2026-12-26T18:06:07+00:00",
+      "updated": "2026-12-27T16:13:12+00:00",
       "result": {
         "returned": 11,
         "fetched": 8,
-        "created": 1,
-        "rejected": 7,
-        "duplicates": 1,
+        "created": 0,
+        "rejected": 8,
+        "duplicates": 3,
         "updated": 0,
-        "notes": [
-          "vdn-abfb1e76db63"
-        ],
+        "notes": [],
         "followups": [
-          "viewmodel arms camera settings",
-          "viewmodel arms camera tutorial",
-          "viewmodel arms camera step by step implementation tutorial code"
+          "viewmodel arms camera step by step implementation tutorial code",
+          "viewmodel arms camera Roblox Studio implementation compatibility"
         ],
         "errors": 0
       },
-      "started_ts": 1794996785.0229561,
-      "finished_ts": 1794996795.860819
+      "started_ts": 1798387981.249824,
+      "finished_ts": 1798387992.663263
     },
     "dfc37f98415f61fa": {
       "key": "dfc37f98415f61fa",
@@ -3088,10 +3092,10 @@
       "depth": 1,
       "parent": "a5bb3a3e65ec5689",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "done",
+      "status": "pending",
       "attempts": 0,
       "created": "2026-11-16T06:32:57+00:00",
-      "updated": "2026-11-18T10:12:59+00:00",
+      "updated": "2026-12-27T16:12:44+00:00",
       "result": {
         "returned": 9,
         "fetched": 7,
@@ -3677,10 +3681,10 @@
       "depth": 1,
       "parent": "969d6a82cbe10bef",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "done",
+      "status": "pending",
       "attempts": 0,
       "created": "2026-11-18T10:13:15+00:00",
-      "updated": "2026-11-20T17:50:48+00:00",
+      "updated": "2026-12-27T16:13:12+00:00",
       "result": {
         "returned": 9,
         "fetched": 6,
@@ -3991,10 +3995,10 @@
       "depth": 1,
       "parent": "7add448f671e6e27",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-da2cc18756a0)",
-      "status": "done",
+      "status": "pending",
       "attempts": 0,
       "created": "2026-11-19T01:14:56+00:00",
-      "updated": "2026-11-21T15:23:58+00:00",
+      "updated": "2026-12-27T16:13:01+00:00",
       "result": {
         "returned": 12,
         "fetched": 8,
@@ -4020,10 +4024,10 @@
       "depth": 1,
       "parent": "7add448f671e6e27",
       "reason": "lacune : aucune etape exploitable (vdn-da2cc18756a0)",
-      "status": "done",
+      "status": "pending",
       "attempts": 0,
       "created": "2026-11-19T01:14:56+00:00",
-      "updated": "2026-11-22T02:16:02+00:00",
+      "updated": "2026-12-27T16:13:01+00:00",
       "result": {
         "returned": 12,
         "fetched": 8,
@@ -4049,10 +4053,10 @@
       "depth": 1,
       "parent": "7add448f671e6e27",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "done",
+      "status": "pending",
       "attempts": 0,
       "created": "2026-11-19T01:14:56+00:00",
-      "updated": "2026-11-21T21:40:26+00:00",
+      "updated": "2026-12-27T16:13:01+00:00",
       "result": {
         "returned": 12,
         "fetched": 8,
@@ -4078,10 +4082,10 @@
       "depth": 1,
       "parent": "7add448f671e6e27",
       "reason": "compatibilite Roblox non etablie",
-      "status": "done",
+      "status": "pending",
       "attempts": 0,
       "created": "2026-11-19T01:14:56+00:00",
-      "updated": "2026-11-21T07:12:21+00:00",
+      "updated": "2026-12-27T16:13:01+00:00",
       "result": {
         "returned": 11,
         "fetched": 8,
@@ -13871,11 +13875,71 @@
       "created": "2026-12-27T08:51:59+00:00",
       "updated": "2026-12-27T08:51:59+00:00",
       "result": null
+    },
+    "653a2852d0914bd6": {
+      "key": "653a2852d0914bd6",
+      "topic": "spruce",
+      "query": "tree leaves texture settings",
+      "priority": 9.5,
+      "origin": "relance",
+      "depth": 1,
+      "parent": "a5bb3a3e65ec5689",
+      "reason": "lacune : aucun parametre chiffre dans la source (vdn-a5af767f94da)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-27T16:12:44+00:00",
+      "updated": "2026-12-27T16:12:44+00:00",
+      "result": null
+    },
+    "70d69930b7b66c42": {
+      "key": "70d69930b7b66c42",
+      "topic": "forest",
+      "query": "dense forest optimization step by step implementation tutorial code",
+      "priority": 9.5,
+      "origin": "relance_lacune",
+      "depth": 1,
+      "parent": "bda31c5ed4418069",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-27T16:12:54+00:00",
+      "updated": "2026-12-27T16:12:54+00:00",
+      "result": null
+    },
+    "aa68d70aad13834d": {
+      "key": "aa68d70aad13834d",
+      "topic": "forest",
+      "query": "dense forest optimization Roblox Studio implementation compatibility",
+      "priority": 9.5,
+      "origin": "relance_lacune",
+      "depth": 1,
+      "parent": "bda31c5ed4418069",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-27T16:12:54+00:00",
+      "updated": "2026-12-27T16:12:54+00:00",
+      "result": null
+    },
+    "50571b0717a48fb8": {
+      "key": "50571b0717a48fb8",
+      "topic": "fps_camera",
+      "query": "viewmodel arms camera Roblox Studio implementation compatibility",
+      "priority": 8.5,
+      "origin": "relance_lacune",
+      "depth": 1,
+      "parent": "969d6a82cbe10bef",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-27T16:13:12+00:00",
+      "updated": "2026-12-27T16:13:12+00:00",
+      "result": null
     }
   },
   "daily": {
     "date": "2026-12-27",
-    "items": 8,
-    "fetch": 52
+    "items": 12,
+    "fetch": 80
   }
 }

@@ -311,7 +311,7 @@
     "snow terrain material": 4,
     "snow footprints decal": 2,
     "Future lighting night": 3,
-    "flashlight SpotLight shadows": 3,
+    "flashlight SpotLight shadows": 4,
     "large forest performance": 2,
     "flashlight shadows forest": 3,
     "snowfall particles": 3,
@@ -337,8 +337,8 @@
     "forest streaming trees": 2,
     "foliage alpha distance": 2,
     "camera bobbing CFrame": 2,
-    "tree leaves texture": 1,
-    "dense forest optimization": 1,
+    "tree leaves texture": 2,
+    "dense forest optimization": 2,
     "Atmosphere Density": 1,
     "spruce branch atlas": 1,
     "Atmosphere Haze": 1,
@@ -358,7 +358,7 @@
     "Player FrustumStreaming tutorial": 1,
     "forest atmosphere fog tutorial": 1,
     "tree leaves texture step by step implementation tutorial code": 1,
-    "viewmodel arms camera": 1,
+    "viewmodel arms camera": 2,
     "forest atmosphere fog settings": 1,
     "foliage normal map tutorial": 1,
     "large forest performance settings": 1,
@@ -758,7 +758,7 @@
     "parkour climbing animation settings": 1,
     "parkour climbing animation Roblox Studio implementation compatibility step by step implementation tutorial code": 1
   },
-  "runs": 481,
+  "runs": 485,
   "errors": [],
   "rotation": 4
 }

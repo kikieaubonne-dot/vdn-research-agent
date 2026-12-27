@@ -1,51 +1,111 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-27T08:51:18+00:00",
-  "finished": "2026-12-27T08:52:00+00:00",
+  "started": "2026-12-27T16:12:32+00:00",
+  "finished": "2026-12-27T16:13:13+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "foliage alpha distance",
+      "query": "tree leaves texture",
       "topic": "spruce",
       "depth": 0,
       "origin": "seed",
       "status": "done",
-      "created": 1,
-      "rejected": 4,
-      "duplicates": 2,
-      "fetched": 5,
+      "created": 3,
+      "rejected": 5,
+      "duplicates": 1,
+      "fetched": 8,
       "notes": [
         {
-          "id": "vdn-acb8863bfb3b",
-          "path": "knowledge/vegetation/acb8863bfb3b-materialvariant-alpha-becoming-black-in-the-distan.md",
+          "id": "vdn-627aa18781ab",
+          "path": "knowledge/vegetation/627aa18781ab-texture-generator.md",
           "status": "documente",
           "topic": "spruce",
-          "query": "foliage alpha distance",
-          "url": "https://devforum.roblox.com/t/4616969",
+          "query": "tree leaves texture",
+          "url": "https://create.roblox.com/docs/studio/texture-generator",
           "missing": []
+        },
+        {
+          "id": "vdn-a5af767f94da",
+          "path": "knowledge/vegetation/a5af767f94da-how-to-make-tree-leaves-textures-for-realistic-tre.md",
+          "status": "documente",
+          "topic": "spruce",
+          "query": "tree leaves texture",
+          "url": "https://devforum.roblox.com/t/1063280",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee"
+          ]
+        },
+        {
+          "id": "vdn-15f32821c735",
+          "path": "knowledge/vegetation/15f32821c735-how-are-the-leaves-on-most-trees-developed.md",
+          "status": "documente",
+          "topic": "spruce",
+          "query": "tree leaves texture",
+          "url": "https://devforum.roblox.com/t/333696",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee"
+          ]
         }
       ],
-      "followups": []
+      "followups": [
+        {
+          "query": "tree leaves texture settings",
+          "reason": "lacune : aucun parametre chiffre dans la source (vdn-a5af767f94da)",
+          "topic": "spruce"
+        },
+        {
+          "query": "tree leaves texture step by step implementation tutorial code",
+          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+          "topic": "spruce"
+        }
+      ]
     },
     {
-      "query": "forest atmosphere fog",
+      "query": "dense forest optimization",
       "topic": "forest",
       "depth": 0,
       "origin": "seed",
       "status": "done",
+      "created": 0,
+      "rejected": 8,
+      "duplicates": 1,
+      "fetched": 8,
+      "notes": [],
+      "followups": [
+        {
+          "query": "dense forest optimization step by step implementation tutorial code",
+          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+          "topic": "forest"
+        },
+        {
+          "query": "dense forest optimization Roblox Studio implementation compatibility",
+          "reason": "compatibilite Roblox non etablie",
+          "topic": "forest"
+        }
+      ]
+    },
+    {
+      "query": "flashlight SpotLight shadows",
+      "topic": "lighting",
+      "depth": 0,
+      "origin": "seed",
+      "status": "done",
       "created": 1,
-      "rejected": 6,
+      "rejected": 3,
       "duplicates": 2,
-      "fetched": 7,
+      "fetched": 4,
       "notes": [
         {
-          "id": "vdn-9100f7c88ca3",
-          "path": "knowledge/forest/9100f7c88ca3-hanssetsun-glair-glair-is-an-immersive-first-perso.md",
+          "id": "vdn-407fc7859bfe",
+          "path": "knowledge/lighting/407fc7859bfe-wierd-wall-shadows-with-spotlight.md",
           "status": "candidat",
-          "topic": "forest",
-          "query": "forest atmosphere fog",
-          "url": "https://github.com/hanssetsun/glair",
+          "topic": "lighting",
+          "query": "flashlight SpotLight shadows",
+          "url": "https://devforum.roblox.com/t/3381207",
           "missing": [
+            "aucun parametre chiffre dans la source",
             "aucune limite Roblox citee",
             "aucune etape exploitable"
           ]
@@ -53,125 +113,91 @@
       ],
       "followups": [
         {
-          "query": "forest atmosphere fog tutorial",
-          "reason": "lacune : aucune etape exploitable (vdn-9100f7c88ca3)",
-          "topic": "forest"
-        }
-      ]
-    },
-    {
-      "query": "light shadows performance",
-      "topic": "lighting",
-      "depth": 0,
-      "origin": "seed",
-      "status": "done",
-      "created": 1,
-      "rejected": 4,
-      "duplicates": 5,
-      "fetched": 5,
-      "notes": [
-        {
-          "id": "vdn-40333460d178",
-          "path": "knowledge/lighting/40333460d178-sun-shadow-vs-light-shadow-resolution.md",
-          "status": "candidat",
-          "topic": "lighting",
-          "query": "light shadows performance",
-          "url": "https://devforum.roblox.com/t/4106814",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune etape exploitable"
-          ]
-        }
-      ],
-      "followups": [
-        {
-          "query": "light shadows performance settings",
-          "reason": "lacune : aucun parametre chiffre dans la source (vdn-40333460d178)",
+          "query": "flashlight SpotLight shadows settings",
+          "reason": "lacune : aucun parametre chiffre dans la source (vdn-407fc7859bfe)",
           "topic": "lighting"
         },
         {
-          "query": "light shadows performance tutorial",
-          "reason": "lacune : aucune etape exploitable (vdn-40333460d178)",
+          "query": "flashlight SpotLight shadows tutorial",
+          "reason": "lacune : aucune etape exploitable (vdn-407fc7859bfe)",
           "topic": "lighting"
         },
         {
-          "query": "light shadows performance Roblox Studio implementation compatibility",
+          "query": "flashlight SpotLight shadows step by step implementation tutorial code",
+          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+          "topic": "lighting"
+        },
+        {
+          "query": "flashlight SpotLight shadows Roblox Studio implementation compatibility",
           "reason": "compatibilite Roblox non etablie",
           "topic": "lighting"
         }
       ]
     },
     {
-      "query": "snowfall particles",
-      "topic": "snow",
+      "query": "viewmodel arms camera",
+      "topic": "fps_camera",
       "depth": 0,
       "origin": "seed",
       "status": "done",
       "created": 0,
       "rejected": 8,
-      "duplicates": 2,
+      "duplicates": 3,
       "fetched": 8,
       "notes": [],
       "followups": [
         {
-          "query": "snowfall particles step by step implementation tutorial code",
+          "query": "viewmodel arms camera step by step implementation tutorial code",
           "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-          "topic": "snow"
+          "topic": "fps_camera"
         },
         {
-          "query": "snowfall particles Roblox Studio implementation compatibility",
+          "query": "viewmodel arms camera Roblox Studio implementation compatibility",
           "reason": "compatibilite Roblox non etablie",
-          "topic": "snow"
+          "topic": "fps_camera"
         }
       ]
     }
   ],
-  "created": 3,
-  "fetched": 25,
-  "rejected": 22,
-  "followups_added": 6,
+  "created": 4,
+  "fetched": 28,
+  "rejected": 24,
+  "followups_added": 10,
   "seeded": 0,
   "recovered": 0,
   "errors": [],
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 71,
+      "pending": 77,
       "running": 0,
-      "done": 406,
+      "done": 404,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
       "date": "2026-12-27",
-      "items": 8,
-      "fetch": 52
+      "items": 12,
+      "fetch": 80
     },
     "next": [
       {
-        "query": "tree leaves texture",
+        "query": "spruce branch atlas",
         "topic": "spruce",
         "priority": 10.0,
         "depth": 0,
         "origin": "seed"
       },
       {
-        "query": "dense forest optimization",
+        "query": "large forest performance",
         "topic": "forest",
         "priority": 10.0,
         "depth": 0,
         "origin": "seed"
       },
       {
-        "query": "flashlight SpotLight shadows",
+        "query": "Future lighting night",
         "topic": "lighting",
-        "priority": 9.0,
-        "depth": 0,
-        "origin": "seed"
-      },
-      {
-        "query": "viewmodel arms camera",
-        "topic": "fps_camera",
         "priority": 9.0,
         "depth": 0,
         "origin": "seed"
@@ -179,6 +205,13 @@
       {
         "query": "snow footprints decal",
         "topic": "snow",
+        "priority": 9.0,
+        "depth": 0,
+        "origin": "seed"
+      },
+      {
+        "query": "first person camera",
+        "topic": "fps_camera",
         "priority": 9.0,
         "depth": 0,
         "origin": "seed"
