@@ -23,7 +23,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[lighting/11a992f67514-localized-ambient-lighting-volumes|Localized Ambient Lighting Volumes]] — niv. 2 · conf. faible — « BaseParts inside Zone A will use its value (ex: Color3.new(0.5,0.5,0.5)) instead of Lighting.Ambient’s and become bright while BaseParts in … »
 - [[lighting/8d66e9dc20f3-weird-lighting-behavior-at-night|Weird lighting behavior at night]] — niv. 2 · conf. faible — « local toTween = game.Lighting.ClockTime+timeShift »
 
-## Candidat (36)
+## Candidat (37)
 
 - [[lighting/862f8f5abfce-class-atmosphere|Class: Atmosphere]] — niv. 1 · conf. faible — « - [Atmospheric Effects](/docs/en-us/environment/atmosphere.md) for property »
 - [[lighting/dcf7d5f0a361-atmosphere-haze-not-covering-entire-skybox|Atmosphere haze not covering entire skybox]] — niv. 2 · conf. faible — « The issue is, the atmosphere haze at max value won’t cover the entire skybox, leaving a strange hole of sky on top. »
@@ -39,6 +39,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[lighting/6fb4cade25ec-lighting-and-shadows-issue|Lighting and shadows issue]] — niv. 2 · conf. faible
 - [[lighting/b7c6aa72293b-odd-shadow-bug-future-lighting|Odd shadow bug (future lighting)]] — niv. 2 · conf. faible — « It creates 3 layers above and under you within a set render distance. »
 - [[lighting/da2cc18756a0-shadows-breaking-when-using-flashlight|Shadows Breaking when using Flashlight]] — niv. 2 · conf. faible — « Whenever I use a flashlight ingame shadows break around the light most of the time. »
+- [[lighting/40333460d178-sun-shadow-vs-light-shadow-resolution|Sun Shadow vs Light Shadow Resolution]] — niv. 2 · conf. faible — « Sun shadows use cascaded shadow maps (CSM), which need to cover the entire visible scene across a large area. »
 - [[lighting/3e118a38d386-what-are-some-good-atmosphere-settings|What are some good atmosphere settings]] — niv. 2 · conf. faible — « It’ll help make your game look nicer, also, use the lighting effect instances. »
 - [[lighting/179abb099a56-what-are-the-most-realistic-lighting-settings-that|What are the most realistic lighting settings that you use for each time of day?]] — niv. 2 · conf. faible — « https://devforum.roblox.com/t/showcase-your-lighting-settings/1189252/3?u=x5tb »
 - [[lighting/afa9d6ba6850-gleamgriknife-stalker-2-graphics-enhancement-beyon|Gleamgriknife/stalker-2-graphics-enhancement — Beyond Epic settings: ray-traced GI, reworked Zone atmosphere, 8K texture streaming, and hand-tuned ReShade.]] — niv. 3 · conf. faible — « Beyond Epic settings: ray-traced GI, reworked Zone atmosphere, 8K texture streaming, and hand-tuned ReShade. »

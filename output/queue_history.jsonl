@@ -1471,3 +1471,17 @@
 {"utc": "2026-12-27T01:31:00+00:00", "event": "requeued", "key": "44e8fc13dad5cbf5", "query": "snow terrain material settings"}
 {"utc": "2026-12-27T01:31:00+00:00", "event": "requeued", "key": "05f080f3498a5fd1", "query": "snow terrain material step by step implementation tutorial code"}
 {"utc": "2026-12-27T01:31:00+00:00", "event": "done", "key": "6ff082c5288b5032", "query": "snow terrain material", "result": {"returned": 12, "fetched": 8, "created": 2, "rejected": 6, "duplicates": 3, "updated": 0, "notes": ["vdn-ff851b42ef33", "vdn-3cc2b36567b3"], "followups": ["snow terrain material settings", "snow terrain material step by step implementation tutorial code"], "errors": 0}}
+{"utc": "2026-12-27T08:51:18+00:00", "event": "started", "key": "9c482cd07099182c", "query": "foliage alpha distance"}
+{"utc": "2026-12-27T08:51:27+00:00", "event": "done", "key": "9c482cd07099182c", "query": "foliage alpha distance", "result": {"returned": 7, "fetched": 5, "created": 1, "rejected": 4, "duplicates": 2, "updated": 0, "notes": ["vdn-acb8863bfb3b"], "followups": [], "errors": 0}}
+{"utc": "2026-12-27T08:51:27+00:00", "event": "started", "key": "9d342eeb76b809f1", "query": "forest atmosphere fog"}
+{"utc": "2026-12-27T08:51:39+00:00", "event": "requeued", "key": "7c2cc9819381b163", "query": "forest atmosphere fog tutorial"}
+{"utc": "2026-12-27T08:51:39+00:00", "event": "done", "key": "9d342eeb76b809f1", "query": "forest atmosphere fog", "result": {"returned": 9, "fetched": 7, "created": 1, "rejected": 6, "duplicates": 2, "updated": 0, "notes": ["vdn-9100f7c88ca3"], "followups": ["forest atmosphere fog tutorial"], "errors": 0}}
+{"utc": "2026-12-27T08:51:39+00:00", "event": "started", "key": "68a09d5f4792831d", "query": "light shadows performance"}
+{"utc": "2026-12-27T08:51:47+00:00", "event": "requeued", "key": "610151593f1217cc", "query": "light shadows performance settings"}
+{"utc": "2026-12-27T08:51:47+00:00", "event": "requeued", "key": "197e12f70aa1401f", "query": "light shadows performance tutorial"}
+{"utc": "2026-12-27T08:51:47+00:00", "event": "requeued", "key": "ef9833e15fc7491f", "query": "light shadows performance Roblox Studio implementation compatibility"}
+{"utc": "2026-12-27T08:51:47+00:00", "event": "done", "key": "68a09d5f4792831d", "query": "light shadows performance", "result": {"returned": 10, "fetched": 5, "created": 1, "rejected": 4, "duplicates": 5, "updated": 0, "notes": ["vdn-40333460d178"], "followups": ["light shadows performance settings", "light shadows performance tutorial", "light shadows performance Roblox Studio implementation compatibility"], "errors": 0}}
+{"utc": "2026-12-27T08:51:47+00:00", "event": "started", "key": "706f4ce105f136dc", "query": "snowfall particles"}
+{"utc": "2026-12-27T08:51:59+00:00", "event": "requeued", "key": "d4cda5fb243847f2", "query": "snowfall particles step by step implementation tutorial code"}
+{"utc": "2026-12-27T08:51:59+00:00", "event": "added", "key": "3c8e6a1f8e8bdf22", "query": "snowfall particles Roblox Studio implementation compatibility", "topic": "snow", "origin": "relance_lacune", "depth": 1, "parent": "706f4ce105f136dc"}
+{"utc": "2026-12-27T08:51:59+00:00", "event": "done", "key": "706f4ce105f136dc", "query": "snowfall particles", "result": {"returned": 12, "fetched": 8, "created": 0, "rejected": 8, "duplicates": 2, "updated": 0, "notes": [], "followups": ["snowfall particles step by step implementation tutorial code", "snowfall particles Roblox Studio implementation compatibility"], "errors": 0}}

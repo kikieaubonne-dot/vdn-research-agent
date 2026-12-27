@@ -2,7 +2,7 @@
 
 Classement : statut, puis confiance, puis niveau de la source (1 = doc officielle). Les fiches rejetées sont en bas, gardées pour l'historique.
 
-## Documenté (14)
+## Documenté (15)
 
 - [[vegetation/3a744e9c3550-class-bone|Class: Bone]] — niv. 1 · conf. moyenne — « [Bone](/docs/reference/engine/classes/Bone.md) objects can change the behavior of affected parts during posing »
 - [[vegetation/5bbf6043ed9c-class-surfaceappearance|Class: SurfaceAppearance]] — niv. 1 · conf. moyenne — « set of **Physically‑Based Rendering** (PBR) texture images, or maps, on a »
@@ -14,6 +14,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[vegetation/acd0bf8287a9-foliage-terrain-material|Foliage Terrain Material]] — niv. 2 · conf. faible — « As a Roblox developer, it is currently too hard to create good-looking dense foliage. »
 - [[spruce/416e116697cfeae6caad-foliage-using-surfaceappearance-become-highly|Foliage Using SurfaceAppearance Become Highly Transparent at Distance in Roblox Player (Graphics +9) but Renders Correctly in Studio]] — niv. 2 · conf. faible
 - [[vegetation/352b770054bb-help-with-setting-part-rotation-to-bones|Help with setting part rotation to bones!]] — niv. 2 · conf. faible — « local defaultCFrame = rootPart.CFrame:Inverse() * bone.WorldCFrame »
+- [[vegetation/acb8863bfb3b-materialvariant-alpha-becoming-black-in-the-distan|MaterialVariant alpha becoming black in the distance]] — niv. 2 · conf. faible — « This behavior only occurs when AlphaMode is set to Transparency. »
 - [[vegetation/938f47aac7d6-particleemitter-isn-t-changing-transparency|ParticleEmitter isn't changing transparency]] — niv. 2 · conf. faible — « script.Parent.Particle1.ParticleEmitter.Transparency = script.Parent.Particle1.ParticleEmitter.Transparency + 0.01 »
 - [[vegetation/e59d4172fbca-surface-appearance-normal-maps-aren-t-showing-up|Surface Appearance Normal Maps aren't showing up]] — niv. 2 · conf. faible — « Hello, i’m DevMaximun, i’m making a game which is about space travelling , i made rigs for the game, the rigs use Surface Appearance for the… »
 - [[spruce/c20177c2856493a2bece-surfaceappearance-alphamode-transparency-rend|SurfaceAppearance AlphaMode.Transparency renders in bands on opaque MeshParts]] — niv. 2 · conf. faible

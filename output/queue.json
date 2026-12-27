@@ -106,28 +106,25 @@
       "depth": 0,
       "parent": null,
       "reason": "requete de base du sujet",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-15T20:12:16+00:00",
-      "updated": "2026-12-26T18:06:07+00:00",
+      "updated": "2026-12-27T08:51:27+00:00",
       "result": {
-        "returned": 9,
-        "fetched": 8,
+        "returned": 7,
+        "fetched": 5,
         "created": 1,
-        "rejected": 7,
-        "duplicates": 1,
+        "rejected": 4,
+        "duplicates": 2,
         "updated": 0,
         "notes": [
-          "vdn-d5dda0d02f6d"
+          "vdn-acb8863bfb3b"
         ],
-        "followups": [
-          "foliage alpha distance settings",
-          "foliage alpha distance tutorial"
-        ],
+        "followups": [],
         "errors": 0
       },
-      "started_ts": 1794785034.0015264,
-      "finished_ts": 1794785045.5103066
+      "started_ts": 1798361478.385762,
+      "finished_ts": 1798361487.3486817
     },
     "bf9e1d7a66f6f03f": {
       "key": "bf9e1d7a66f6f03f",
@@ -298,33 +295,27 @@
       "depth": 0,
       "parent": null,
       "reason": "requete de base du sujet",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-15T20:12:16+00:00",
-      "updated": "2026-12-26T18:06:07+00:00",
+      "updated": "2026-12-27T08:51:39+00:00",
       "result": {
-        "returned": 10,
-        "fetched": 8,
-        "created": 2,
+        "returned": 9,
+        "fetched": 7,
+        "created": 1,
         "rejected": 6,
-        "duplicates": 1,
+        "duplicates": 2,
         "updated": 0,
         "notes": [
-          "vdn-6055d2f0bb67",
-          "vdn-9be57b985b77"
+          "vdn-9100f7c88ca3"
         ],
         "followups": [
-          "Atmosphere Haze",
-          "Atmosphere Density",
-          "Atmosphere Offset",
-          "forest atmosphere fog settings",
-          "forest atmosphere fog tutorial",
-          "forest atmosphere fog step by step implementation tutorial code"
+          "forest atmosphere fog tutorial"
         ],
         "errors": 0
       },
-      "started_ts": 1794785045.5122778,
-      "finished_ts": 1794785058.0010662
+      "started_ts": 1798361487.3648517,
+      "finished_ts": 1798361499.3087645
     },
     "c482fcd060522414": {
       "key": "c482fcd060522414",
@@ -525,25 +516,26 @@
       "depth": 0,
       "parent": null,
       "reason": "requete de base du sujet",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-15T20:12:16+00:00",
-      "updated": "2026-12-26T18:06:07+00:00",
+      "updated": "2026-12-27T08:51:59+00:00",
       "result": {
         "returned": 12,
         "fetched": 8,
         "created": 0,
         "rejected": 8,
-        "duplicates": 0,
+        "duplicates": 2,
         "updated": 0,
         "notes": [],
         "followups": [
-          "snowfall particles step by step implementation tutorial code"
+          "snowfall particles step by step implementation tutorial code",
+          "snowfall particles Roblox Studio implementation compatibility"
         ],
         "errors": 0
       },
-      "started_ts": 1794876617.4077556,
-      "finished_ts": 1794876628.4753182
+      "started_ts": 1798361507.0943882,
+      "finished_ts": 1798361519.4344563
     },
     "112b264e87ab7e01": {
       "key": "112b264e87ab7e01",
@@ -746,31 +738,29 @@
       "depth": 0,
       "parent": null,
       "reason": "requete de base du sujet",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-15T20:12:16+00:00",
-      "updated": "2026-12-26T18:06:07+00:00",
+      "updated": "2026-12-27T08:51:47+00:00",
       "result": {
         "returned": 10,
-        "fetched": 7,
-        "created": 3,
+        "fetched": 5,
+        "created": 1,
         "rejected": 4,
-        "duplicates": 3,
+        "duplicates": 5,
         "updated": 0,
         "notes": [
-          "vdn-8152f2156515",
-          "vdn-b7c6aa72293b",
-          "vdn-cc87b5caa9dc"
+          "vdn-40333460d178"
         ],
         "followups": [
-          "light shadows performance tutorial",
           "light shadows performance settings",
+          "light shadows performance tutorial",
           "light shadows performance Roblox Studio implementation compatibility"
         ],
         "errors": 0
       },
-      "started_ts": 1795027988.1060185,
-      "finished_ts": 1795027999.7951412
+      "started_ts": 1798361499.324528,
+      "finished_ts": 1798361507.0786064
     },
     "5a3acdef17dc70e6": {
       "key": "5a3acdef17dc70e6",
@@ -2961,10 +2951,10 @@
       "depth": 1,
       "parent": "9d342eeb76b809f1",
       "reason": "lacune : aucune etape exploitable (vdn-9be57b985b77)",
-      "status": "done",
+      "status": "pending",
       "attempts": 0,
       "created": "2026-11-15T23:24:18+00:00",
-      "updated": "2026-11-18T10:12:50+00:00",
+      "updated": "2026-12-27T08:51:39+00:00",
       "result": {
         "returned": 10,
         "fetched": 8,
@@ -3357,10 +3347,10 @@
       "depth": 1,
       "parent": "706f4ce105f136dc",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "done",
+      "status": "pending",
       "attempts": 0,
       "created": "2026-11-17T00:50:28+00:00",
-      "updated": "2026-11-20T01:17:15+00:00",
+      "updated": "2026-12-27T08:51:59+00:00",
       "result": {
         "returned": 11,
         "fetched": 8,
@@ -3741,10 +3731,10 @@
       "depth": 1,
       "parent": "68a09d5f4792831d",
       "reason": "lacune : aucune etape exploitable (vdn-8152f2156515)",
-      "status": "done",
+      "status": "pending",
       "attempts": 0,
       "created": "2026-11-18T18:53:19+00:00",
-      "updated": "2026-11-20T08:40:50+00:00",
+      "updated": "2026-12-27T08:51:47+00:00",
       "result": {
         "returned": 12,
         "fetched": 8,
@@ -3775,10 +3765,10 @@
       "depth": 1,
       "parent": "68a09d5f4792831d",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-b7c6aa72293b)",
-      "status": "done",
+      "status": "pending",
       "attempts": 0,
       "created": "2026-11-18T18:53:19+00:00",
-      "updated": "2026-11-20T17:51:01+00:00",
+      "updated": "2026-12-27T08:51:47+00:00",
       "result": {
         "returned": 12,
         "fetched": 8,
@@ -3812,10 +3802,10 @@
       "depth": 1,
       "parent": "68a09d5f4792831d",
       "reason": "compatibilite Roblox non etablie",
-      "status": "done",
+      "status": "pending",
       "attempts": 0,
       "created": "2026-11-18T18:53:19+00:00",
-      "updated": "2026-11-21T00:00:29+00:00",
+      "updated": "2026-12-27T08:51:47+00:00",
       "result": {
         "returned": 12,
         "fetched": 8,
@@ -13866,11 +13856,26 @@
       "created": "2026-12-27T01:30:44+00:00",
       "updated": "2026-12-27T01:30:44+00:00",
       "result": null
+    },
+    "3c8e6a1f8e8bdf22": {
+      "key": "3c8e6a1f8e8bdf22",
+      "topic": "snow",
+      "query": "snowfall particles Roblox Studio implementation compatibility",
+      "priority": 8.5,
+      "origin": "relance_lacune",
+      "depth": 1,
+      "parent": "706f4ce105f136dc",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-27T08:51:59+00:00",
+      "updated": "2026-12-27T08:51:59+00:00",
+      "result": null
     }
   },
   "daily": {
     "date": "2026-12-27",
-    "items": 4,
-    "fetch": 27
+    "items": 8,
+    "fetch": 52
   }
 }

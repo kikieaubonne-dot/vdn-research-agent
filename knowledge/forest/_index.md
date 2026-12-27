@@ -14,7 +14,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[forest/7f5fd0196f65-important-shadow-rendering-problem|Important shadow rendering problem]] — niv. 2 · conf. faible — « ShadowMap Shadows Only Render When Close Building Support »
 - [[forest/a374396f6529-lighting-problems|Lighting problems]] — niv. 2 · conf. faible — « You can try setting it to night, but this will make it a bit darker, but you can up the brightness with color correction. »
 
-## Candidat (20)
+## Candidat (21)
 
 - [[forest/390b00a59e4b-avatar-settings|Avatar Settings]] — niv. 1 · conf. faible — « | **Animation Packs** | <ul><li>**Player Choice** (default): Keep user's platform animation style, including style packs</li><li>**Standard … »
 - [[forest/7c556484eae1-class-player|Class: Player]] — niv. 1 · conf. faible — « This property controls the engine's instance streaming behavior for the »
@@ -33,6 +33,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[forest/9be57b985b77-victorzakharov-dark-strands-real-time-3d-rendering|VictorZakharov/dark-strands — Real-time 3D rendering & engine tech demo in Babylon.js 9 (WebGPU/WebGL2) — procedural village, forests, weather, Gerstner-wave wa]] — niv. 3 · conf. faible — « - **Forests** — Procedurally generated trees via [ez-tree](https://github.com/dgreenheck/ez-tree): oak/ash/aspen deciduous trees, pine grove… »
 - [[forest/b64bdefac13d-ada20204-four-seasons-forest-shop-interactive-thre|ada20204/four-seasons-forest-shop — Interactive Three.js 3D miniature forest boutique with four seasons, day-to-night lighting, seasonal storefront wardrobe tai]] — niv. 3 · conf. faible — « - **自动化验证（`npm run verify:e2e`，无头 Firefox WebGL）**：`errors: []`、`midAssemblyActive: true`、四季粒子与橱窗换装（含秋冬披肩显隐）全部断言通过，夏夜萤火虫 `44` 粒、流转进度正常推进并平稳收… »
 - [[forest/9a47d5fb8bf7-concorde-speed-concorde-date-of-concorde-in-januar|concorde-speed/Concorde — Date of Concorde In January of the year 1976 after 29 years of the first to penetrate to the speed of sound military aircraft jet - Tw]] — niv. 3 · conf. faible
+- [[forest/9100f7c88ca3-hanssetsun-glair-glair-is-an-immersive-first-perso|hanssetsun/Glair — Glair is an immersive first-person horror experience where players navigate dark, fog-covered forests while managing limited resources and fa]] — niv. 3 · conf. faible — « <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1000&color=ff0000&center=true&vCenter=true&width=600… »
 - [[forest/713de5a2c6e6644d3390-leonisbel-night-hunt|leonisbel/night-hunt]] — niv. 3 · conf. faible
 - [[forest/9d9c44e331e5-mahibnasif-treasure-forest-game-2d-java-adventure|mahibnasif/treasure-forest-game — 2D Java adventure game with custom engine — combat, NPCs, inventory, pathfinding, and day/night lighting]] — niv. 3 · conf. faible — « - Lighting / day-night cycle with lantern support »
 - [[forest/b54e9367fc97-maxim-francesco-cpp-opengl-forest-simulation-a-c-o|maxim-francesco/CPP-OpenGL-Forest-Simulation — A C++ & OpenGL 4.1 3D simulation of a night forest featuring dynamic lighting, shadows, weather effects (rain/fog]] — niv. 3 · conf. faible

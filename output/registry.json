@@ -2371,6 +2371,18 @@
   "https://github.com/aidan-b07/procedural-world-generation": {
    "id": "vdn-3cc2b36567b3",
    "path": "knowledge/snow/3cc2b36567b3-aidan-b07-procedural-world-generation-procedural-t.md"
+  },
+  "https://devforum.roblox.com/t/4616969": {
+   "id": "vdn-acb8863bfb3b",
+   "path": "knowledge/vegetation/acb8863bfb3b-materialvariant-alpha-becoming-black-in-the-distan.md"
+  },
+  "https://github.com/hanssetsun/glair": {
+   "id": "vdn-9100f7c88ca3",
+   "path": "knowledge/forest/9100f7c88ca3-hanssetsun-glair-glair-is-an-immersive-first-perso.md"
+  },
+  "https://devforum.roblox.com/t/4106814": {
+   "id": "vdn-40333460d178",
+   "path": "knowledge/lighting/40333460d178-sun-shadow-vs-light-shadow-resolution.md"
   }
  },
  "fingerprints": {
@@ -5167,6 +5179,18 @@
   "2c066a1b5d7a18b1": "vdn-3cc2b36567b3",
   "e19be756095a2904": "vdn-3cc2b36567b3",
   "2141ad8eb5495f63": "vdn-3cc2b36567b3",
-  "9b39b55f708ffe29": "vdn-3cc2b36567b3"
+  "9b39b55f708ffe29": "vdn-3cc2b36567b3",
+  "e38bc45a6b05ef6f": "vdn-acb8863bfb3b",
+  "e0c4fbe80542190a": "vdn-acb8863bfb3b",
+  "62e5723ffb2ba1aa": "vdn-acb8863bfb3b",
+  "2f476f9488495862": "vdn-acb8863bfb3b",
+  "3fe6b70af11a8c97": "vdn-acb8863bfb3b",
+  "6725ab7da2cb6d7f": "vdn-8c03b4d208d2",
+  "1fec7f7b347fe082": "vdn-9100f7c88ca3",
+  "baa7c398780c2c4f": "vdn-682a3500726e",
+  "96d7054fa601e2ab": "vdn-682a3500726e",
+  "231367a64f657b6a": "vdn-682a3500726e",
+  "669c0de428220356": "vdn-a197b86c308b",
+  "880cf601a8534912": "vdn-a197b86c308b"
  }
 }
