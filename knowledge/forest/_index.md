@@ -14,12 +14,13 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[forest/7f5fd0196f65-important-shadow-rendering-problem|Important shadow rendering problem]] — niv. 2 · conf. faible — « ShadowMap Shadows Only Render When Close Building Support »
 - [[forest/a374396f6529-lighting-problems|Lighting problems]] — niv. 2 · conf. faible — « You can try setting it to night, but this will make it a bit darker, but you can up the brightness with color correction. »
 
-## Candidat (19)
+## Candidat (20)
 
 - [[forest/390b00a59e4b-avatar-settings|Avatar Settings]] — niv. 1 · conf. faible — « | **Animation Packs** | <ul><li>**Player Choice** (default): Keep user's platform animation style, including style packs</li><li>**Standard … »
 - [[forest/7c556484eae1-class-player|Class: Player]] — niv. 1 · conf. faible — « This property controls the engine's instance streaming behavior for the »
 - [[forest/f20516d22ede-creator-spotlight-the-story-behind-99-nights-in-th|Creator Spotlight: The Story Behind 99 Nights in the Forest]] — niv. 1 · conf. faible — « [PERSONNEL ROBLOX] You see a shadow standing at a distance in the dense forest you set up camp in… is it a bear? »
 - [[forest/0df57a89fa73-design-for-performance|Design for performance]] — niv. 1 · conf. faible — « - If you want to support lower-end devices, choose at least one "baseline" device, [test your game on it](/docs/en-us/performance-optimizati… »
+- [[forest/2dba0c253cda-forest-lag-trees|Forest Lag- Trees]] — niv. 2 · conf. faible — « Usually games start to lag at around 500,000 triangles. »
 - [[forest/dfa80e61e0b3-how-do-you-make-atmosphere-fog-change-smoothly-to|How do you make atmosphere fog change smoothly to a red color?]] — niv. 2 · conf. faible — « How do you make atmosphere fog change smoothly to a red color using TweenService? »
 - [[forest/51334de66134-how-to-make-a-atmosphere-transition|How to make a atmosphere transition]] — niv. 2 · conf. faible — « Lighting.FogEnd = --Do your calculations here »
 - [[forest/50a4e88d1caf-i-dont-get-a-fog-setting-in-lightning-properties|I dont get a Fog setting in Lightning properties]] — niv. 2 · conf. faible — « [RÉPONSE ACCEPTÉE] To Enable the Fog Option in The Lighting properties, »

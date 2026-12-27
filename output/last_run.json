@@ -1,95 +1,104 @@
 {
-  "started_utc": "2026-12-26T21:52:22+00:00",
+  "started_utc": "2026-12-27T01:30:48+00:00",
   "version": "5.0",
   "queries": 1,
   "trials": 3,
-  "returned": 8,
+  "returned": 12,
   "fetched": 8,
   "accepted": 2,
   "created": 2,
   "updated": 0,
-  "duplicates": 0,
+  "duplicates": 3,
   "rejected": 6,
   "errors": [],
   "rejection_reasons": {
-    "pas assez de contenu technique": 6,
-    "hors sujet": 2,
-    "aucun lien avec Roblox ou la chaîne Blender": 1
+    "hors sujet": 1,
+    "pas assez de contenu technique": 4,
+    "bruit : début du texte : « looking for »": 1
   },
   "trials_detail": [
     {
       "provider": "roblox_docs",
-      "topic": "lighting",
+      "topic": "snow",
       "origin": "seed",
       "strategy": "terms",
-      "query": "ambient exposure night",
-      "returned": 0,
+      "query": "snow terrain material",
+      "returned": 4,
+      "accepted": 0,
+      "new": 0,
+      "updated": 0,
+      "duplicates": 3,
+      "offtopic": 1,
+      "error": null,
+      "technical_mean": 0.64,
+      "duration_s": 1.05,
+      "reward": 0.206
+    },
+    {
+      "provider": "devforum",
+      "topic": "snow",
+      "origin": "seed",
+      "strategy": "terms",
+      "query": "snow terrain material",
+      "returned": 4,
       "accepted": 0,
       "new": 0,
       "updated": 0,
       "duplicates": 0,
-      "offtopic": 0,
+      "offtopic": 4,
       "error": null,
-      "technical_mean": 0.0,
-      "duration_s": 0.01,
+      "technical_mean": 0.14,
+      "duration_s": 5.56,
       "reward": 0.0
     },
     {
-      "provider": "devforum",
-      "topic": "lighting",
-      "origin": "seed",
-      "strategy": "terms",
-      "query": "ambient exposure night",
-      "returned": 4,
-      "accepted": 1,
-      "new": 1,
-      "updated": 0,
-      "duplicates": 0,
-      "offtopic": 3,
-      "error": null,
-      "technical_mean": 0.05,
-      "duration_s": 5.42,
-      "reward": 0.02
-    },
-    {
       "provider": "github",
-      "topic": "lighting",
+      "topic": "snow",
       "origin": "seed",
       "strategy": "terms",
-      "query": "ambient exposure night",
+      "query": "snow terrain material",
       "returned": 4,
-      "accepted": 1,
-      "new": 1,
+      "accepted": 2,
+      "new": 2,
       "updated": 0,
       "duplicates": 0,
-      "offtopic": 3,
+      "offtopic": 1,
       "error": null,
-      "technical_mean": 0.05,
-      "duration_s": 7.81,
-      "reward": 0.02
+      "technical_mean": 0.573,
+      "duration_s": 5.19,
+      "reward": 0.4792
     }
   ],
   "created_notes": [
     {
-      "id": "vdn-15909ab0a9e1",
-      "path": "knowledge/lighting/15909ab0a9e1-how-to-make-ambient-sounds-for-day-and-night.md",
+      "id": "vdn-ff851b42ef33",
+      "path": "knowledge/snow/ff851b42ef33-mekedron-ck3-lowspec-real-snow-ck3-the-real-snow-m.md",
       "status": "candidat",
-      "topic": "lighting",
-      "query": "ambient exposure night",
-      "url": "https://devforum.roblox.com/t/2819534"
+      "topic": "snow",
+      "query": "snow terrain material",
+      "url": "https://github.com/mekedron/ck3-lowspec-real-snow"
     },
     {
-      "id": "vdn-037bdb6f86e3",
-      "path": "knowledge/lighting/037bdb6f86e3-monancho-pixel-biosphere-procedural-pixel-art-plan.md",
+      "id": "vdn-3cc2b36567b3",
+      "path": "knowledge/snow/3cc2b36567b3-aidan-b07-procedural-world-generation-procedural-t.md",
       "status": "candidat",
-      "topic": "lighting",
-      "query": "ambient exposure night",
-      "url": "https://github.com/monancho/pixel-biosphere"
+      "topic": "snow",
+      "query": "snow terrain material",
+      "url": "https://github.com/aidan-b07/procedural-world-generation"
     }
   ],
   "rejected_candidates": [
     {
-      "topical": 0.5,
+      "topical": 0.167,
+      "technical": 0.64,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.167 < 0.5)"
+      ]
+    },
+    {
+      "topical": 0.667,
       "technical": 0.04,
       "roblox": true,
       "noise": [],
@@ -98,51 +107,41 @@
       ]
     },
     {
-      "topical": 0.333,
-      "technical": 0.0,
+      "topical": 0.833,
+      "technical": 0.12,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.333 < 0.5)",
-        "pas assez de contenu technique (0.0)"
+        "pas assez de contenu technique (0.12)"
       ]
     },
     {
-      "topical": 0.333,
-      "technical": 0.0,
+      "topical": 0.833,
+      "technical": 0.32,
+      "roblox": true,
+      "noise": [
+        "début du texte : « looking for »"
+      ],
+      "reasons": [
+        "bruit : début du texte : « looking for »"
+      ]
+    },
+    {
+      "topical": 0.833,
+      "technical": 0.08,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.333 < 0.5)",
-        "pas assez de contenu technique (0.0)"
+        "pas assez de contenu technique (0.08)"
       ]
     },
     {
-      "topical": 0.5,
-      "technical": 0.0,
-      "roblox": false,
-      "noise": [],
-      "reasons": [
-        "aucun lien avec Roblox ou la chaîne Blender",
-        "pas assez de contenu technique (0.0)"
-      ]
-    },
-    {
-      "topical": 0.5,
-      "technical": 0.0,
+      "topical": 0.833,
+      "technical": 0.08,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "pas assez de contenu technique (0.0)"
-      ]
-    },
-    {
-      "topical": 0.5,
-      "technical": 0.0,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "pas assez de contenu technique (0.0)"
+        "pas assez de contenu technique (0.08)"
       ]
     }
   ],
@@ -151,5 +150,5 @@
     "devforum",
     "github"
   ],
-  "finished_utc": "2026-12-26T21:52:35+00:00"
+  "finished_utc": "2026-12-27T01:31:00+00:00"
 }

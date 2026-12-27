@@ -1,100 +1,108 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-26T21:51:53+00:00",
-  "finished": "2026-12-26T21:52:36+00:00",
+  "started": "2026-12-27T01:30:18+00:00",
+  "finished": "2026-12-27T01:31:01+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "tree foliage cards",
+      "query": "tree wind bones",
       "topic": "spruce",
       "depth": 0,
       "origin": "seed",
       "status": "done",
-      "created": 3,
-      "rejected": 3,
-      "duplicates": 0,
-      "fetched": 6,
+      "created": 1,
+      "rejected": 7,
+      "duplicates": 2,
+      "fetched": 8,
       "notes": [
         {
-          "id": "vdn-1e41665c73a3",
-          "path": "knowledge/vegetation/1e41665c73a3-foliage-tree-looks-pretty-wierd-like-it-has-a-hole.md",
+          "id": "vdn-54ca31cb7607",
+          "path": "knowledge/vegetation/54ca31cb7607-wind-trees-and-particles.md",
           "status": "candidat",
           "topic": "spruce",
-          "query": "tree foliage cards",
-          "url": "https://devforum.roblox.com/t/3148169",
+          "query": "tree wind bones",
+          "url": "https://devforum.roblox.com/t/5267",
           "missing": [
-            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee",
             "aucune etape exploitable"
-          ]
-        },
-        {
-          "id": "vdn-acd0bf8287a9",
-          "path": "knowledge/vegetation/acd0bf8287a9-foliage-terrain-material.md",
-          "status": "documente",
-          "topic": "spruce",
-          "query": "tree foliage cards",
-          "url": "https://devforum.roblox.com/t/143889",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee"
-          ]
-        },
-        {
-          "id": "vdn-a0dfa2c9933f",
-          "path": "knowledge/vegetation/a0dfa2c9933f-khrtz-blender-cardtree-procedural-card-based-trees.md",
-          "status": "candidat",
-          "topic": "spruce",
-          "query": "tree foliage cards",
-          "url": "https://github.com/khrtz/blender-cardtree",
-          "missing": [
-            "aucune limite Roblox citee"
           ]
         }
       ],
       "followups": [
         {
-          "query": "tree foliage cards settings",
-          "reason": "lacune : aucun parametre chiffre dans la source (vdn-1e41665c73a3)",
+          "query": "tree wind bones tutorial",
+          "reason": "lacune : aucune etape exploitable (vdn-54ca31cb7607)",
           "topic": "spruce"
         },
         {
-          "query": "tree foliage cards tutorial",
-          "reason": "lacune : aucune etape exploitable (vdn-1e41665c73a3)",
-          "topic": "spruce"
-        },
-        {
-          "query": "tree foliage cards step by step implementation tutorial code",
+          "query": "tree wind bones step by step implementation tutorial code",
           "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+          "topic": "spruce"
+        },
+        {
+          "query": "tree wind bones Roblox Studio implementation compatibility",
+          "reason": "compatibilite Roblox non etablie",
           "topic": "spruce"
         }
       ]
     },
     {
-      "query": "flashlight shadows forest",
+      "query": "forest streaming trees",
       "topic": "forest",
       "depth": 0,
       "origin": "seed",
       "status": "done",
-      "created": 0,
-      "rejected": 5,
-      "duplicates": 1,
-      "fetched": 5,
-      "notes": [],
+      "created": 1,
+      "rejected": 7,
+      "duplicates": 0,
+      "fetched": 8,
+      "notes": [
+        {
+          "id": "vdn-2dba0c253cda",
+          "path": "knowledge/forest/2dba0c253cda-forest-lag-trees.md",
+          "status": "candidat",
+          "topic": "forest",
+          "query": "forest streaming trees",
+          "url": "https://devforum.roblox.com/t/949692",
+          "missing": [
+            "aucune limite Roblox citee",
+            "aucune etape exploitable"
+          ]
+        }
+      ],
       "followups": [
         {
-          "query": "flashlight shadows forest step by step implementation tutorial code",
+          "query": "forest streaming trees tutorial",
+          "reason": "lacune : aucune etape exploitable (vdn-2dba0c253cda)",
+          "topic": "forest"
+        },
+        {
+          "query": "forest streaming trees step by step implementation tutorial code",
           "reason": "sources pertinentes mais sans etapes techniques suffisantes",
           "topic": "forest"
         },
         {
-          "query": "flashlight shadows forest Roblox Studio implementation compatibility",
+          "query": "forest streaming trees Roblox Studio implementation compatibility",
           "reason": "compatibilite Roblox non etablie",
           "topic": "forest"
         }
       ]
     },
     {
-      "query": "snow accumulation mesh",
+      "query": "ColorCorrection horror",
+      "topic": "lighting",
+      "depth": 0,
+      "origin": "seed",
+      "status": "done",
+      "created": 0,
+      "rejected": 3,
+      "duplicates": 1,
+      "fetched": 3,
+      "notes": [],
+      "followups": []
+    },
+    {
+      "query": "snow terrain material",
       "topic": "snow",
       "depth": 0,
       "origin": "seed",
@@ -105,156 +113,87 @@
       "fetched": 8,
       "notes": [
         {
-          "id": "vdn-4a535830f3d2",
-          "path": "knowledge/snow/4a535830f3d2-whitelightning450-swemlv2-0-the-evolution-of-the-s.md",
+          "id": "vdn-ff851b42ef33",
+          "path": "knowledge/snow/ff851b42ef33-mekedron-ck3-lowspec-real-snow-ck3-the-real-snow-m.md",
           "status": "candidat",
           "topic": "snow",
-          "query": "snow accumulation mesh",
-          "url": "https://github.com/whitelightning450/swemlv2.0",
+          "query": "snow terrain material",
+          "url": "https://github.com/mekedron/ck3-lowspec-real-snow",
           "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune etape exploitable"
+            "aucun parametre chiffre dans la source"
           ]
         },
         {
-          "id": "vdn-aefd2c24f164",
-          "path": "knowledge/snow/aefd2c24f164-vladyslavmyshynkin-interactive-snow-system-interac.md",
+          "id": "vdn-3cc2b36567b3",
+          "path": "knowledge/snow/3cc2b36567b3-aidan-b07-procedural-world-generation-procedural-t.md",
           "status": "candidat",
           "topic": "snow",
-          "query": "snow accumulation mesh",
-          "url": "https://github.com/vladyslavmyshynkin/interactive-snow-system",
+          "query": "snow terrain material",
+          "url": "https://github.com/aidan-b07/procedural-world-generation",
           "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee",
-            "aucune etape exploitable"
+            "aucune limite Roblox citee"
           ]
         }
       ],
       "followups": [
         {
-          "query": "snow accumulation mesh settings",
-          "reason": "lacune : aucun parametre chiffre dans la source (vdn-4a535830f3d2)",
+          "query": "snow terrain material settings",
+          "reason": "lacune : aucun parametre chiffre dans la source (vdn-ff851b42ef33)",
           "topic": "snow"
         },
         {
-          "query": "snow accumulation mesh tutorial",
-          "reason": "lacune : aucune etape exploitable (vdn-4a535830f3d2)",
-          "topic": "snow"
-        },
-        {
-          "query": "snow accumulation mesh step by step implementation tutorial code",
+          "query": "snow terrain material step by step implementation tutorial code",
           "reason": "sources pertinentes mais sans etapes techniques suffisantes",
           "topic": "snow"
-        }
-      ]
-    },
-    {
-      "query": "ambient exposure night",
-      "topic": "lighting",
-      "depth": 0,
-      "origin": "seed",
-      "status": "done",
-      "created": 2,
-      "rejected": 6,
-      "duplicates": 0,
-      "fetched": 8,
-      "notes": [
-        {
-          "id": "vdn-15909ab0a9e1",
-          "path": "knowledge/lighting/15909ab0a9e1-how-to-make-ambient-sounds-for-day-and-night.md",
-          "status": "candidat",
-          "topic": "lighting",
-          "query": "ambient exposure night",
-          "url": "https://devforum.roblox.com/t/2819534",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee",
-            "aucune etape exploitable"
-          ]
-        },
-        {
-          "id": "vdn-037bdb6f86e3",
-          "path": "knowledge/lighting/037bdb6f86e3-monancho-pixel-biosphere-procedural-pixel-art-plan.md",
-          "status": "candidat",
-          "topic": "lighting",
-          "query": "ambient exposure night",
-          "url": "https://github.com/monancho/pixel-biosphere",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee",
-            "aucune etape exploitable"
-          ]
-        }
-      ],
-      "followups": [
-        {
-          "query": "ambient exposure night settings",
-          "reason": "lacune : aucun parametre chiffre dans la source (vdn-15909ab0a9e1)",
-          "topic": "lighting"
-        },
-        {
-          "query": "ambient exposure night tutorial",
-          "reason": "lacune : aucune etape exploitable (vdn-15909ab0a9e1)",
-          "topic": "lighting"
-        },
-        {
-          "query": "ambient exposure night step by step implementation tutorial code",
-          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-          "topic": "lighting"
-        },
-        {
-          "query": "ambient exposure night Roblox Studio implementation compatibility",
-          "reason": "compatibilite Roblox non etablie",
-          "topic": "lighting"
         }
       ]
     }
   ],
-  "created": 7,
+  "created": 4,
   "fetched": 27,
-  "rejected": 20,
-  "followups_added": 12,
+  "rejected": 23,
+  "followups_added": 8,
   "seeded": 0,
   "recovered": 0,
   "errors": [],
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 65,
+      "pending": 69,
       "running": 0,
-      "done": 405,
+      "done": 407,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
-      "date": "2026-12-26",
-      "items": 18,
-      "fetch": 129
+      "date": "2026-12-27",
+      "items": 4,
+      "fetch": 27
     },
     "next": [
       {
-        "query": "tree wind bones",
+        "query": "foliage alpha distance",
         "topic": "spruce",
         "priority": 10.0,
         "depth": 0,
         "origin": "seed"
       },
       {
-        "query": "forest streaming trees",
+        "query": "forest atmosphere fog",
         "topic": "forest",
         "priority": 10.0,
         "depth": 0,
         "origin": "seed"
       },
       {
-        "query": "ColorCorrection horror",
+        "query": "light shadows performance",
         "topic": "lighting",
         "priority": 9.0,
         "depth": 0,
         "origin": "seed"
       },
       {
-        "query": "snow terrain material",
+        "query": "snowfall particles",
         "topic": "snow",
         "priority": 9.0,
         "depth": 0,

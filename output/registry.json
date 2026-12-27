@@ -2355,6 +2355,22 @@
   "https://github.com/monancho/pixel-biosphere": {
    "id": "vdn-037bdb6f86e3",
    "path": "knowledge/lighting/037bdb6f86e3-monancho-pixel-biosphere-procedural-pixel-art-plan.md"
+  },
+  "https://devforum.roblox.com/t/5267": {
+   "id": "vdn-54ca31cb7607",
+   "path": "knowledge/vegetation/54ca31cb7607-wind-trees-and-particles.md"
+  },
+  "https://devforum.roblox.com/t/949692": {
+   "id": "vdn-2dba0c253cda",
+   "path": "knowledge/forest/2dba0c253cda-forest-lag-trees.md"
+  },
+  "https://github.com/mekedron/ck3-lowspec-real-snow": {
+   "id": "vdn-ff851b42ef33",
+   "path": "knowledge/snow/ff851b42ef33-mekedron-ck3-lowspec-real-snow-ck3-the-real-snow-m.md"
+  },
+  "https://github.com/aidan-b07/procedural-world-generation": {
+   "id": "vdn-3cc2b36567b3",
+   "path": "knowledge/snow/3cc2b36567b3-aidan-b07-procedural-world-generation-procedural-t.md"
   }
  },
  "fingerprints": {
@@ -5130,6 +5146,27 @@
   "ed62f8e920082daa": "vdn-e752cf06c909",
   "941ee345495b8b15": "vdn-4a535830f3d2",
   "3c982eeb0c2bd068": "vdn-15909ab0a9e1",
-  "7d1bf72cd5b9f4b6": "vdn-037bdb6f86e3"
+  "7d1bf72cd5b9f4b6": "vdn-037bdb6f86e3",
+  "32939e46e284cbc3": "vdn-54ca31cb7607",
+  "9fa4cafe9ce0a487": "vdn-2dba0c253cda",
+  "c5046050b6e1d838": "vdn-7ddddc86d8c6",
+  "b86b7d258a6f43fd": "vdn-7ddddc86d8c6",
+  "42cfa9945344f775": "vdn-7ddddc86d8c6",
+  "dc96d9f87f5a1053": "vdn-617a9c378080",
+  "f760c674848f3a93": "vdn-617a9c378080",
+  "a256c48f6ad5ff90": "vdn-e5ce5fa1782c",
+  "8e817eb3a42ef101": "vdn-e5ce5fa1782c",
+  "8b7b5874c5b30523": "vdn-9eca1cccde0d",
+  "4012a9f37913dcbd": "vdn-72ba7440a3db",
+  "fd62c33be3362837": "vdn-72ba7440a3db",
+  "3540dbf114dffe66": "vdn-ff851b42ef33",
+  "2acfc796f12caf52": "vdn-ff851b42ef33",
+  "514f97fe91811ab1": "vdn-ff851b42ef33",
+  "e2bd5db6acc8ec2a": "vdn-ff851b42ef33",
+  "60441921ed7cd1ef": "vdn-3cc2b36567b3",
+  "2c066a1b5d7a18b1": "vdn-3cc2b36567b3",
+  "e19be756095a2904": "vdn-3cc2b36567b3",
+  "2141ad8eb5495f63": "vdn-3cc2b36567b3",
+  "9b39b55f708ffe29": "vdn-3cc2b36567b3"
  }
 }

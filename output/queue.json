@@ -165,23 +165,29 @@
       "depth": 0,
       "parent": null,
       "reason": "requete de base du sujet",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-15T20:12:16+00:00",
-      "updated": "2026-12-26T18:06:07+00:00",
+      "updated": "2026-12-27T01:30:31+00:00",
       "result": {
-        "returned": 11,
+        "returned": 12,
         "fetched": 8,
-        "created": 0,
-        "rejected": 8,
-        "duplicates": 0,
+        "created": 1,
+        "rejected": 7,
+        "duplicates": 2,
         "updated": 0,
-        "notes": [],
-        "followups": [],
+        "notes": [
+          "vdn-54ca31cb7607"
+        ],
+        "followups": [
+          "tree wind bones tutorial",
+          "tree wind bones step by step implementation tutorial code",
+          "tree wind bones Roblox Studio implementation compatibility"
+        ],
         "errors": 0
       },
-      "started_ts": 1794782432.377946,
-      "finished_ts": 1794782444.2415025
+      "started_ts": 1798335018.8515213,
+      "finished_ts": 1798335031.0839086
     },
     "dfa72d0b0747a3e4": {
       "key": "dfa72d0b0747a3e4",
@@ -390,28 +396,29 @@
       "depth": 0,
       "parent": null,
       "reason": "requete de base du sujet",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-15T20:12:16+00:00",
-      "updated": "2026-12-26T18:06:07+00:00",
+      "updated": "2026-12-27T01:30:44+00:00",
       "result": {
-        "returned": 12,
+        "returned": 8,
         "fetched": 8,
         "created": 1,
         "rejected": 7,
         "duplicates": 0,
         "updated": 0,
         "notes": [
-          "vdn-a97042f85138"
+          "vdn-2dba0c253cda"
         ],
         "followups": [
-          "Player settings",
-          "Player FrustumStreaming"
+          "forest streaming trees tutorial",
+          "forest streaming trees step by step implementation tutorial code",
+          "forest streaming trees Roblox Studio implementation compatibility"
         ],
         "errors": 0
       },
-      "started_ts": 1794782444.2435546,
-      "finished_ts": 1794782454.9113927
+      "started_ts": 1798335031.1039119,
+      "finished_ts": 1798335044.19482
     },
     "bda31c5ed4418069": {
       "key": "bda31c5ed4418069",
@@ -449,28 +456,29 @@
       "depth": 0,
       "parent": null,
       "reason": "requete de base du sujet",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-15T20:12:16+00:00",
-      "updated": "2026-12-26T18:06:07+00:00",
+      "updated": "2026-12-27T01:31:00+00:00",
       "result": {
         "returned": 12,
         "fetched": 8,
         "created": 2,
         "rejected": 6,
-        "duplicates": 4,
+        "duplicates": 3,
         "updated": 0,
         "notes": [
-          "vdn-84b0dbab4cb6",
-          "vdn-dc0fb8c0f0a2"
+          "vdn-ff851b42ef33",
+          "vdn-3cc2b36567b3"
         ],
         "followups": [
-          "snow terrain material tutorial"
+          "snow terrain material settings",
+          "snow terrain material step by step implementation tutorial code"
         ],
         "errors": 0
       },
-      "started_ts": 1794848675.3324647,
-      "finished_ts": 1794848688.9053102
+      "started_ts": 1798335048.8371127,
+      "finished_ts": 1798335060.655588
     },
     "b194a61a4d147c60": {
       "key": "b194a61a4d147c60",
@@ -711,25 +719,23 @@
       "depth": 0,
       "parent": null,
       "reason": "requete de base du sujet",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-15T20:12:16+00:00",
-      "updated": "2026-12-26T18:06:07+00:00",
+      "updated": "2026-12-27T01:30:48+00:00",
       "result": {
         "returned": 4,
-        "fetched": 4,
+        "fetched": 3,
         "created": 0,
-        "rejected": 4,
-        "duplicates": 0,
+        "rejected": 3,
+        "duplicates": 1,
         "updated": 0,
         "notes": [],
-        "followups": [
-          "ColorCorrection horror step by step implementation tutorial code"
-        ],
+        "followups": [],
         "errors": 0
       },
-      "started_ts": 1794996779.2415202,
-      "finished_ts": 1794996785.0200615
+      "started_ts": 1798335044.2260256,
+      "finished_ts": 1798335048.8168344
     },
     "68a09d5f4792831d": {
       "key": "68a09d5f4792831d",
@@ -4391,15 +4397,15 @@
       "key": "44e8fc13dad5cbf5",
       "topic": "snow",
       "query": "snow terrain material settings",
-      "priority": 8.0,
+      "priority": 8.5,
       "origin": "relance",
       "depth": 2,
       "parent": "a1f1a2c05a21f8ef",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-bea2db0c0eb0)",
-      "status": "done",
+      "status": "pending",
       "attempts": 0,
       "created": "2026-11-19T18:19:40+00:00",
-      "updated": "2026-11-22T02:16:27+00:00",
+      "updated": "2026-12-27T01:31:00+00:00",
       "result": {
         "returned": 12,
         "fetched": 8,
@@ -4418,15 +4424,15 @@
       "key": "05f080f3498a5fd1",
       "topic": "snow",
       "query": "snow terrain material tutorial step by step implementation tutorial code",
-      "priority": 8.0,
+      "priority": 8.5,
       "origin": "relance_lacune",
       "depth": 2,
       "parent": "a1f1a2c05a21f8ef",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "done",
+      "status": "pending",
       "attempts": 0,
       "created": "2026-11-19T18:19:40+00:00",
-      "updated": "2026-11-21T21:40:51+00:00",
+      "updated": "2026-12-27T01:31:00+00:00",
       "result": {
         "returned": 12,
         "fetched": 8,
@@ -13770,11 +13776,101 @@
       "created": "2026-12-26T21:52:35+00:00",
       "updated": "2026-12-26T21:52:35+00:00",
       "result": null
+    },
+    "13dff1b4945d7684": {
+      "key": "13dff1b4945d7684",
+      "topic": "spruce",
+      "query": "tree wind bones tutorial",
+      "priority": 9.5,
+      "origin": "relance",
+      "depth": 1,
+      "parent": "484ffbb7bb678639",
+      "reason": "lacune : aucune etape exploitable (vdn-54ca31cb7607)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-27T01:30:31+00:00",
+      "updated": "2026-12-27T01:30:31+00:00",
+      "result": null
+    },
+    "d8fe14454e6099d0": {
+      "key": "d8fe14454e6099d0",
+      "topic": "spruce",
+      "query": "tree wind bones step by step implementation tutorial code",
+      "priority": 9.5,
+      "origin": "relance_lacune",
+      "depth": 1,
+      "parent": "484ffbb7bb678639",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-27T01:30:31+00:00",
+      "updated": "2026-12-27T01:30:31+00:00",
+      "result": null
+    },
+    "041659a6e8b9ccf3": {
+      "key": "041659a6e8b9ccf3",
+      "topic": "spruce",
+      "query": "tree wind bones Roblox Studio implementation compatibility",
+      "priority": 9.5,
+      "origin": "relance_lacune",
+      "depth": 1,
+      "parent": "484ffbb7bb678639",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-27T01:30:31+00:00",
+      "updated": "2026-12-27T01:30:31+00:00",
+      "result": null
+    },
+    "39d1b931f14893f8": {
+      "key": "39d1b931f14893f8",
+      "topic": "forest",
+      "query": "forest streaming trees tutorial",
+      "priority": 9.5,
+      "origin": "relance",
+      "depth": 1,
+      "parent": "93d093b7a44d6d90",
+      "reason": "lacune : aucune etape exploitable (vdn-2dba0c253cda)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-27T01:30:44+00:00",
+      "updated": "2026-12-27T01:30:44+00:00",
+      "result": null
+    },
+    "7fa3fe928dc00e2f": {
+      "key": "7fa3fe928dc00e2f",
+      "topic": "forest",
+      "query": "forest streaming trees step by step implementation tutorial code",
+      "priority": 9.5,
+      "origin": "relance_lacune",
+      "depth": 1,
+      "parent": "93d093b7a44d6d90",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-27T01:30:44+00:00",
+      "updated": "2026-12-27T01:30:44+00:00",
+      "result": null
+    },
+    "49111507b0b28658": {
+      "key": "49111507b0b28658",
+      "topic": "forest",
+      "query": "forest streaming trees Roblox Studio implementation compatibility",
+      "priority": 9.5,
+      "origin": "relance_lacune",
+      "depth": 1,
+      "parent": "93d093b7a44d6d90",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-27T01:30:44+00:00",
+      "updated": "2026-12-27T01:30:44+00:00",
+      "result": null
     }
   },
   "daily": {
-    "date": "2026-12-26",
-    "items": 18,
-    "fetch": 129
+    "date": "2026-12-27",
+    "items": 4,
+    "fetch": 27
   }
 }
