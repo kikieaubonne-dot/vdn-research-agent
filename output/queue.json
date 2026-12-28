@@ -3057,23 +3057,23 @@
       "depth": 1,
       "parent": "3909733dfcfef203",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-15T23:24:29+00:00",
-      "updated": "2026-12-26T18:07:01+00:00",
+      "updated": "2026-12-28T19:04:11+00:00",
       "result": {
         "returned": 12,
         "fetched": 8,
         "created": 0,
         "rejected": 8,
-        "duplicates": 2,
+        "duplicates": 1,
         "updated": 0,
         "notes": [],
         "followups": [],
         "errors": 0
       },
-      "started_ts": 1795137412.172384,
-      "finished_ts": 1795137424.7539172
+      "started_ts": 1798484639.1486936,
+      "finished_ts": 1798484651.0582113
     },
     "cc76e2b9ce598dc7": {
       "key": "cc76e2b9ce598dc7",
@@ -3084,23 +3084,25 @@
       "depth": 1,
       "parent": "a5bb3a3e65ec5689",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-16T06:32:57+00:00",
-      "updated": "2026-12-27T16:12:44+00:00",
+      "updated": "2026-12-28T19:03:34+00:00",
       "result": {
-        "returned": 9,
-        "fetched": 7,
+        "returned": 12,
+        "fetched": 8,
         "created": 0,
-        "rejected": 7,
+        "rejected": 8,
         "duplicates": 2,
         "updated": 0,
         "notes": [],
-        "followups": [],
+        "followups": [
+          "tree leaves texture step by step implementation tutorial code Roblox Studio implementation compatibility"
+        ],
         "errors": 0
       },
-      "started_ts": 1794996770.2017424,
-      "finished_ts": 1794996779.2306411
+      "started_ts": 1798484602.579235,
+      "finished_ts": 1798484614.7556374
     },
     "18087c8cda38d1ad": {
       "key": "18087c8cda38d1ad",
@@ -4390,23 +4392,25 @@
       "depth": 2,
       "parent": "a1f1a2c05a21f8ef",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-bea2db0c0eb0)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-19T18:19:40+00:00",
-      "updated": "2026-12-27T01:31:00+00:00",
+      "updated": "2026-12-28T19:03:59+00:00",
       "result": {
         "returned": 12,
         "fetched": 8,
-        "created": 0,
-        "rejected": 8,
-        "duplicates": 4,
+        "created": 1,
+        "rejected": 7,
+        "duplicates": 3,
         "updated": 0,
-        "notes": [],
+        "notes": [
+          "vdn-6971c28f19d6"
+        ],
         "followups": [],
         "errors": 0
       },
-      "started_ts": 1795313774.43957,
-      "finished_ts": 1795313787.6846557
+      "started_ts": 1798484625.686944,
+      "finished_ts": 1798484639.13475
     },
     "05f080f3498a5fd1": {
       "key": "05f080f3498a5fd1",
@@ -13521,11 +13525,23 @@
       "depth": 1,
       "parent": "33e1798bfba05b1c",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-f20516d22ede)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-26T18:06:21+00:00",
-      "updated": "2026-12-26T18:06:21+00:00",
-      "result": null
+      "updated": "2026-12-28T19:03:45+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 6,
+        "created": 0,
+        "rejected": 6,
+        "duplicates": 6,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1798484614.7695355,
+      "finished_ts": 1798484625.673269
     },
     "a62f3067e70844d4": {
       "key": "a62f3067e70844d4",
@@ -14081,11 +14097,26 @@
       "created": "2026-12-28T08:09:29+00:00",
       "updated": "2026-12-28T08:09:29+00:00",
       "result": null
+    },
+    "e016400458a30d4b": {
+      "key": "e016400458a30d4b",
+      "topic": "spruce",
+      "query": "tree leaves texture step by step implementation tutorial code Roblox Studio implementation compatibility",
+      "priority": 9.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "cc76e2b9ce598dc7",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-28T19:03:34+00:00",
+      "updated": "2026-12-28T19:03:34+00:00",
+      "result": null
     }
   },
   "daily": {
     "date": "2026-12-28",
-    "items": 8,
-    "fetch": 59
+    "items": 12,
+    "fetch": 89
   }
 }

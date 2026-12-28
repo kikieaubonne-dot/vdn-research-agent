@@ -26,7 +26,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[snow/0bbf5df63d38-setting-transparency-of-an-accessory|Setting transparency of an accessory?]] — niv. 2 · conf. faible — « The problem is that I cannot get the transparency of the accessory to display correctly as transparency is not a child of the accessory. »
 - [[snow/5bcef5f1ea49-uses-of-neon-material|Uses Of Neon Material]] — niv. 2 · conf. faible — « Combining this material with others can create many cool assets such as glowing mushrooms and matching trees,etc »
 
-## Candidat (24)
+## Candidat (25)
 
 - [[snow/d0775e8e13bd-decal-transparency-not-working-for-heads|Decal Transparency not working for heads]] — niv. 1 · conf. faible — « I looked into making the transparency property work for faces briefly a few weeks ago and didn’t see an obvious way to do it. »
 - [[snow/0258c29be0fa-footprint-decals-overlapping|Footprint Decals Overlapping]] — niv. 1 · conf. faible — « It works well but the only issue is that sometimes if you get to the edge of the snow the decal may overlap onto the concrete instead of the… »
@@ -40,6 +40,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[snow/84b0dbab4cb6-invisible-terrain-bug|Invisible terrain bug]] — niv. 2 · conf. faible — « What is actually going on is that there is a single voxel that has a very low value, in a material that has a weird shape, which makes this … »
 - [[snow/591e8536ef4e-neon-material-visibility|Neon Material Visibility]] — niv. 2 · conf. faible — « I’m designing an emergency lighting system for my vehicles, and it’s slated to use neon bricks that change transparency along with a BloomEf… »
 - [[snow/e763f1e7fb2a-suggestion-materials-in-meshparts|[Suggestion] Materials in Meshparts]] — niv. 2 · conf. faible — « when we add material support which will not happen in the first release but will happen »
+- [[snow/6971c28f19d6-alexvoda12-snow-desktop-snowfall-overlay-for-linux|Alexvoda12/snow-desktop — ❄ Snowfall overlay for Linux with click-through layer and tray settings]] — niv. 3 · conf. faible — « python3 -c "import gi; gi.require_version('GtkLayerShell','0.1'); from gi.repository import GtkLayerShell; print('ok')" »
 - [[snow/0df3dbb111ca-binok123456hi-antilag-for-v-in-pairs-workspace-get|Binok123456hi/antilag — for _,v in pairs(workspace:GetDescendants()) do if v.ClassName == "Part" or v.ClassName == "SpawnLocation" or v.ClassName == "WedgePart"]] — niv. 3 · conf. faible — « for _,v in pairs(workspace:GetDescendants()) do if v.ClassName == "Part" or v.ClassName == "SpawnLocation" or v.ClassName == "WedgePart" or … »
 - [[snow/fc2e67312ba6-cl3mus33-snowfixer-skyrim-se-le-tool-that-fixes-sn|Cl3mus33/SnowFixer — Skyrim SE/LE tool that fixes snow visuals across your load order - vertex colors, shader flags, footstep sounds, decal z-fighting, glacier ]] — niv. 3 · conf. faible
 - [[snow/aefd2c24f164-vladyslavmyshynkin-interactive-snow-system-interac|VladyslavMyshynkin/interactive-snow-system — Interactive snow system for Unity featuring terrain-based snow coverage, mesh LOD and persistent snow deformation.]] — niv. 3 · conf. faible

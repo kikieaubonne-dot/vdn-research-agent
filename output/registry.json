@@ -2447,6 +2447,10 @@
   "https://devforum.roblox.com/t/1572469": {
    "id": "vdn-6030aac261dc",
    "path": "knowledge/snow/6030aac261dc-christmas-snow-tree-low-poly-tutorial.md"
+  },
+  "https://github.com/alexvoda12/snow-desktop": {
+   "id": "vdn-6971c28f19d6",
+   "path": "knowledge/snow/6971c28f19d6-alexvoda12-snow-desktop-snowfall-overlay-for-linux.md"
   }
  },
  "fingerprints": {
@@ -5340,6 +5344,22 @@
   "82c9f733efe072ba": "vdn-0fa4d92aaa2a",
   "5fd6bbe55cd8c3d7": "vdn-4f25edfb63ed",
   "5803248231b20996": "vdn-4f25edfb63ed",
-  "03fe24678f636004": "vdn-6030aac261dc"
+  "03fe24678f636004": "vdn-6030aac261dc",
+  "a0e6c31a3480334a": "vdn-904ef1df9db6",
+  "44cd003f4f08cb4f": "vdn-904ef1df9db6",
+  "5cb9b098038732ab": "vdn-904ef1df9db6",
+  "42776a2e700b3d2f": "vdn-904ef1df9db6",
+  "fd6445cab4d4a340": "vdn-904ef1df9db6",
+  "15c3654786e435fa": "vdn-904ef1df9db6",
+  "a8e48fb7ec6d11cb": "vdn-fdf885eeddec",
+  "d2c6df39ffbc03be": "vdn-fdf885eeddec",
+  "033a270f95818801": "vdn-fdf885eeddec",
+  "5f77bd4bb00ac6c0": "vdn-fdf885eeddec",
+  "2d7628eb82d57582": "vdn-fdf885eeddec",
+  "0ab4dd829923ed33": "vdn-fdf885eeddec",
+  "cdcc8fa74b2639ce": "vdn-fdf885eeddec",
+  "579be03be793298a": "vdn-fdf885eeddec",
+  "742daddf40044fa4": "vdn-6971c28f19d6",
+  "6ad41b6098789486": "vdn-d5305e427f1c"
  }
 }

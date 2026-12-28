@@ -357,7 +357,7 @@
     "forest atmosphere fog step by step implementation tutorial code": 1,
     "Player FrustumStreaming tutorial": 1,
     "forest atmosphere fog tutorial": 2,
-    "tree leaves texture step by step implementation tutorial code": 1,
+    "tree leaves texture step by step implementation tutorial code": 2,
     "viewmodel arms camera": 2,
     "forest atmosphere fog settings": 1,
     "foliage normal map tutorial": 1,
@@ -371,7 +371,7 @@
     "camera bobbing CFrame tutorial": 1,
     "snow terrain material tutorial": 1,
     "Atmosphere Offset tutorial": 1,
-    "camera bobbing CFrame step by step implementation tutorial code": 1,
+    "camera bobbing CFrame step by step implementation tutorial code": 2,
     "snowfall particles step by step implementation tutorial code": 1,
     "ColorCorrection horror step by step implementation tutorial code": 1,
     "Atmosphere Offset step by step implementation tutorial code": 1,
@@ -400,7 +400,7 @@
     "arms Motor6D viewmodel": 1,
     "flashlight SpotLight shadows tutorial": 1,
     "first person camera tutorial": 1,
-    "snow terrain material settings": 1,
+    "snow terrain material settings": 2,
     "triangle count performance": 1,
     "first person camera step by step implementation tutorial code": 1,
     "Future lighting night step by step implementation tutorial code": 1,
@@ -756,9 +756,10 @@
     "ledge shimmy system step by step implementation tutorial code Roblox Studio implementation compatibility": 1,
     "ledge shimmy system tutorial Roblox Studio implementation compatibility": 1,
     "parkour climbing animation settings": 1,
-    "parkour climbing animation Roblox Studio implementation compatibility step by step implementation tutorial code": 1
+    "parkour climbing animation Roblox Studio implementation compatibility step by step implementation tutorial code": 1,
+    "night forest lighting settings": 1
   },
-  "runs": 497,
+  "runs": 501,
   "errors": [],
   "rotation": 4
 }

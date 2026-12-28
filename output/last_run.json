@@ -1,62 +1,45 @@
 {
-  "started_utc": "2026-12-28T08:09:40+00:00",
+  "started_utc": "2026-12-28T19:03:59+00:00",
   "version": "5.0",
   "queries": 1,
   "trials": 3,
   "returned": 12,
-  "fetched": 7,
-  "accepted": 1,
-  "created": 1,
+  "fetched": 8,
+  "accepted": 0,
+  "created": 0,
   "updated": 0,
-  "duplicates": 5,
-  "rejected": 6,
+  "duplicates": 1,
+  "rejected": 8,
   "errors": [],
   "rejection_reasons": {
+    "hors sujet": 6,
     "pas assez de contenu technique": 6,
-    "hors sujet": 4,
-    "aucun lien avec Roblox ou la chaîne Blender": 4
+    "aucun lien avec Roblox ou la chaîne Blender": 1
   },
   "trials_detail": [
     {
       "provider": "roblox_docs",
-      "topic": "snow",
+      "topic": "fps_camera",
       "origin": "relance_lacune",
-      "strategy": "terms",
-      "query": "snow terrain material tutorial",
+      "strategy": "synonyms",
+      "query": "camera bobbing CFrame step",
       "returned": 4,
       "accepted": 0,
       "new": 0,
       "updated": 0,
-      "duplicates": 4,
-      "offtopic": 0,
+      "duplicates": 1,
+      "offtopic": 3,
       "error": null,
-      "technical_mean": 0.0,
-      "duration_s": 0.01,
+      "technical_mean": 0.08,
+      "duration_s": 3.39,
       "reward": 0.0
     },
     {
       "provider": "devforum",
-      "topic": "snow",
+      "topic": "fps_camera",
       "origin": "relance_lacune",
       "strategy": "terms",
-      "query": "snow terrain material tutorial",
-      "returned": 4,
-      "accepted": 1,
-      "new": 1,
-      "updated": 0,
-      "duplicates": 1,
-      "offtopic": 2,
-      "error": null,
-      "technical_mean": 0.147,
-      "duration_s": 4.19,
-      "reward": 0.1088
-    },
-    {
-      "provider": "github",
-      "topic": "snow",
-      "origin": "relance_lacune",
-      "strategy": "terms",
-      "query": "snow terrain material tutorial",
+      "query": "camera bobbing CFrame step",
       "returned": 4,
       "accepted": 0,
       "new": 0,
@@ -64,80 +47,103 @@
       "duplicates": 0,
       "offtopic": 4,
       "error": null,
+      "technical_mean": 0.04,
+      "duration_s": 5.65,
+      "reward": 0.0
+    },
+    {
+      "provider": "github",
+      "topic": "fps_camera",
+      "origin": "relance_lacune",
+      "strategy": "terms",
+      "query": "camera bobbing CFrame step",
+      "returned": 4,
+      "accepted": 0,
+      "new": 0,
+      "updated": 0,
+      "duplicates": 0,
+      "offtopic": 1,
+      "error": null,
       "technical_mean": 0.0,
-      "duration_s": 8.07,
+      "duration_s": 2.83,
       "reward": 0.0
     }
   ],
-  "created_notes": [
-    {
-      "id": "vdn-6030aac261dc",
-      "path": "knowledge/snow/6030aac261dc-christmas-snow-tree-low-poly-tutorial.md",
-      "status": "candidat",
-      "topic": "snow",
-      "query": "snow terrain material tutorial step by step implementation tutorial code",
-      "url": "https://devforum.roblox.com/t/1572469"
-    }
-  ],
+  "created_notes": [],
   "rejected_candidates": [
     {
-      "topical": 0.5,
+      "topical": 0.333,
+      "technical": 0.0,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.333 < 0.5)",
+        "pas assez de contenu technique (0.0)"
+      ]
+    },
+    {
+      "topical": 0.083,
+      "technical": 0.2,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.083 < 0.5)"
+      ]
+    },
+    {
+      "topical": 0.417,
       "technical": 0.04,
       "roblox": true,
       "noise": [],
       "reasons": [
+        "hors sujet (pertinence 0.417 < 0.5)",
         "pas assez de contenu technique (0.04)"
       ]
     },
     {
-      "topical": 0.583,
-      "technical": 0.12,
+      "topical": 0.333,
+      "technical": 0.16,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "pas assez de contenu technique (0.12)"
+        "hors sujet (pertinence 0.333 < 0.5)"
       ]
     },
     {
-      "topical": 0.333,
+      "topical": 0.5,
       "technical": 0.0,
-      "roblox": false,
+      "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.333 < 0.5)",
-        "aucun lien avec Roblox ou la chaîne Blender",
         "pas assez de contenu technique (0.0)"
       ]
     },
     {
-      "topical": 0.417,
+      "topical": 0.667,
       "technical": 0.0,
-      "roblox": false,
+      "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.417 < 0.5)",
-        "aucun lien avec Roblox ou la chaîne Blender",
-        "pas assez de contenu technique (0.0)"
-      ]
-    },
-    {
-      "topical": 0.417,
-      "technical": 0.0,
-      "roblox": false,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.417 < 0.5)",
-        "aucun lien avec Roblox ou la chaîne Blender",
         "pas assez de contenu technique (0.0)"
       ]
     },
     {
       "topical": 0.333,
       "technical": 0.0,
-      "roblox": false,
+      "roblox": true,
       "noise": [],
       "reasons": [
         "hors sujet (pertinence 0.333 < 0.5)",
+        "pas assez de contenu technique (0.0)"
+      ]
+    },
+    {
+      "topical": 0.25,
+      "technical": 0.0,
+      "roblox": false,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.25 < 0.5)",
         "aucun lien avec Roblox ou la chaîne Blender",
         "pas assez de contenu technique (0.0)"
       ]
@@ -148,5 +154,5 @@
     "devforum",
     "github"
   ],
-  "finished_utc": "2026-12-28T08:09:53+00:00"
+  "finished_utc": "2026-12-28T19:04:11+00:00"
 }

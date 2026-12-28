@@ -1,132 +1,127 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-28T08:09:06+00:00",
-  "finished": "2026-12-28T08:09:54+00:00",
+  "started": "2026-12-28T19:03:22+00:00",
+  "finished": "2026-12-28T19:04:11+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "foliage normal map",
+      "query": "tree leaves texture step by step implementation tutorial code",
       "topic": "spruce",
-      "depth": 0,
-      "origin": "seed",
+      "depth": 1,
+      "origin": "relance_lacune",
       "status": "done",
       "created": 0,
       "rejected": 8,
-      "duplicates": 1,
+      "duplicates": 2,
       "fetched": 8,
       "notes": [],
-      "followups": []
+      "followups": [
+        {
+          "query": "tree leaves texture step by step implementation tutorial code Roblox Studio implementation compatibility",
+          "reason": "compatibilite Roblox non etablie",
+          "topic": "spruce"
+        }
+      ]
     },
     {
-      "query": "large forest performance settings",
+      "query": "night forest lighting settings",
       "topic": "forest",
       "depth": 1,
       "origin": "relance",
       "status": "done",
       "created": 0,
-      "rejected": 7,
-      "duplicates": 5,
-      "fetched": 7,
+      "rejected": 6,
+      "duplicates": 6,
+      "fetched": 6,
       "notes": [],
-      "followups": [
-        {
-          "query": "large forest performance settings step by step implementation tutorial code",
-          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-          "topic": "forest"
-        }
-      ]
+      "followups": []
     },
     {
-      "query": "camera sway mouse",
+      "query": "snow terrain material settings",
+      "topic": "snow",
+      "depth": 2,
+      "origin": "relance",
+      "status": "done",
+      "created": 1,
+      "rejected": 7,
+      "duplicates": 3,
+      "fetched": 8,
+      "notes": [
+        {
+          "id": "vdn-6971c28f19d6",
+          "path": "knowledge/snow/6971c28f19d6-alexvoda12-snow-desktop-snowfall-overlay-for-linux.md",
+          "status": "candidat",
+          "topic": "snow",
+          "query": "snow terrain material settings",
+          "url": "https://github.com/alexvoda12/snow-desktop",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee",
+            "aucune etape exploitable"
+          ]
+        }
+      ],
+      "followups": []
+    },
+    {
+      "query": "camera bobbing CFrame step by step implementation tutorial code",
       "topic": "fps_camera",
-      "depth": 0,
-      "origin": "seed",
+      "depth": 1,
+      "origin": "relance_lacune",
       "status": "done",
       "created": 0,
       "rejected": 8,
       "duplicates": 1,
       "fetched": 8,
       "notes": [],
-      "followups": [
-        {
-          "query": "camera sway mouse step by step implementation tutorial code",
-          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-          "topic": "fps_camera"
-        }
-      ]
-    },
-    {
-      "query": "snow terrain material tutorial step by step implementation tutorial code",
-      "topic": "snow",
-      "depth": 2,
-      "origin": "relance_lacune",
-      "status": "done",
-      "created": 1,
-      "rejected": 6,
-      "duplicates": 5,
-      "fetched": 7,
-      "notes": [
-        {
-          "id": "vdn-6030aac261dc",
-          "path": "knowledge/snow/6030aac261dc-christmas-snow-tree-low-poly-tutorial.md",
-          "status": "candidat",
-          "topic": "snow",
-          "query": "snow terrain material tutorial step by step implementation tutorial code",
-          "url": "https://devforum.roblox.com/t/1572469",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee"
-          ]
-        }
-      ],
       "followups": []
     }
   ],
   "created": 1,
   "fetched": 30,
   "rejected": 29,
-  "followups_added": 2,
+  "followups_added": 1,
   "seeded": 0,
   "recovered": 0,
   "errors": [],
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 84,
+      "pending": 81,
       "running": 0,
-      "done": 407,
+      "done": 411,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
       "date": "2026-12-28",
-      "items": 8,
-      "fetch": 59
+      "items": 12,
+      "fetch": 89
     },
     "next": [
       {
-        "query": "tree leaves texture step by step implementation tutorial code",
-        "topic": "spruce",
-        "priority": 9.5,
-        "depth": 1,
-        "origin": "relance_lacune"
-      },
-      {
-        "query": "night forest lighting settings",
+        "query": "night forest lighting tutorial",
         "topic": "forest",
         "priority": 9.5,
         "depth": 1,
         "origin": "relance"
       },
       {
-        "query": "snow terrain material settings",
-        "topic": "snow",
-        "priority": 8.5,
-        "depth": 2,
+        "query": "foliage SurfaceAppearance transparency settings",
+        "topic": "spruce",
+        "priority": 9.5,
+        "depth": 1,
         "origin": "relance"
       },
       {
-        "query": "camera bobbing CFrame step by step implementation tutorial code",
+        "query": "snowfall particles step by step implementation tutorial code",
+        "topic": "snow",
+        "priority": 8.5,
+        "depth": 1,
+        "origin": "relance_lacune"
+      },
+      {
+        "query": "viewmodel arms camera step by step implementation tutorial code",
         "topic": "fps_camera",
         "priority": 8.5,
         "depth": 1,
