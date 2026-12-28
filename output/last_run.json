@@ -1,31 +1,33 @@
 {
-  "started_utc": "2026-12-28T01:08:14+00:00",
+  "started_utc": "2026-12-28T08:09:40+00:00",
   "version": "5.0",
   "queries": 1,
   "trials": 3,
-  "returned": 9,
-  "fetched": 6,
-  "accepted": 2,
-  "created": 2,
+  "returned": 12,
+  "fetched": 7,
+  "accepted": 1,
+  "created": 1,
   "updated": 0,
-  "duplicates": 3,
-  "rejected": 4,
+  "duplicates": 5,
+  "rejected": 6,
   "errors": [],
   "rejection_reasons": {
-    "pas assez de contenu technique": 4
+    "pas assez de contenu technique": 6,
+    "hors sujet": 4,
+    "aucun lien avec Roblox ou la chaîne Blender": 4
   },
   "trials_detail": [
     {
       "provider": "roblox_docs",
-      "topic": "lighting",
-      "origin": "seed",
+      "topic": "snow",
+      "origin": "relance_lacune",
       "strategy": "terms",
-      "query": "Atmosphere density haze",
-      "returned": 1,
+      "query": "snow terrain material tutorial",
+      "returned": 4,
       "accepted": 0,
       "new": 0,
       "updated": 0,
-      "duplicates": 1,
+      "duplicates": 4,
       "offtopic": 0,
       "error": null,
       "technical_mean": 0.0,
@@ -34,55 +36,47 @@
     },
     {
       "provider": "devforum",
-      "topic": "lighting",
-      "origin": "seed",
+      "topic": "snow",
+      "origin": "relance_lacune",
       "strategy": "terms",
-      "query": "Atmosphere density haze",
+      "query": "snow terrain material tutorial",
+      "returned": 4,
+      "accepted": 1,
+      "new": 1,
+      "updated": 0,
+      "duplicates": 1,
+      "offtopic": 2,
+      "error": null,
+      "technical_mean": 0.147,
+      "duration_s": 4.19,
+      "reward": 0.1088
+    },
+    {
+      "provider": "github",
+      "topic": "snow",
+      "origin": "relance_lacune",
+      "strategy": "terms",
+      "query": "snow terrain material tutorial",
       "returned": 4,
       "accepted": 0,
       "new": 0,
       "updated": 0,
-      "duplicates": 2,
-      "offtopic": 2,
-      "error": null,
-      "technical_mean": 0.04,
-      "duration_s": 3.03,
-      "reward": 0.0
-    },
-    {
-      "provider": "github",
-      "topic": "lighting",
-      "origin": "seed",
-      "strategy": "terms",
-      "query": "Atmosphere density haze",
-      "returned": 4,
-      "accepted": 2,
-      "new": 2,
-      "updated": 0,
       "duplicates": 0,
-      "offtopic": 2,
+      "offtopic": 4,
       "error": null,
-      "technical_mean": 0.26,
-      "duration_s": 7.4,
-      "reward": 0.304
+      "technical_mean": 0.0,
+      "duration_s": 8.07,
+      "reward": 0.0
     }
   ],
   "created_notes": [
     {
-      "id": "vdn-6ca6db6f4283",
-      "path": "knowledge/lighting/6ca6db6f4283-zhe-chen-95-haze-ml-zhe-chen-use-methods-of-machin.md",
+      "id": "vdn-6030aac261dc",
+      "path": "knowledge/snow/6030aac261dc-christmas-snow-tree-low-poly-tutorial.md",
       "status": "candidat",
-      "topic": "lighting",
-      "query": "Atmosphere density haze",
-      "url": "https://github.com/zhe-chen-95/haze_ml_zhe_chen"
-    },
-    {
-      "id": "vdn-482e2bc79587",
-      "path": "knowledge/lighting/482e2bc79587-amalmehta-firstlight-physically-based-sky-sun-and.md",
-      "status": "candidat",
-      "topic": "lighting",
-      "query": "Atmosphere density haze",
-      "url": "https://github.com/amalmehta/firstlight"
+      "topic": "snow",
+      "query": "snow terrain material tutorial step by step implementation tutorial code",
+      "url": "https://devforum.roblox.com/t/1572469"
     }
   ],
   "rejected_candidates": [
@@ -96,30 +90,56 @@
       ]
     },
     {
-      "topical": 0.5,
-      "technical": 0.04,
+      "topical": 0.583,
+      "technical": 0.12,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "pas assez de contenu technique (0.04)"
+        "pas assez de contenu technique (0.12)"
       ]
     },
     {
-      "topical": 0.5,
-      "technical": 0.04,
-      "roblox": true,
+      "topical": 0.333,
+      "technical": 0.0,
+      "roblox": false,
       "noise": [],
       "reasons": [
-        "pas assez de contenu technique (0.04)"
+        "hors sujet (pertinence 0.333 < 0.5)",
+        "aucun lien avec Roblox ou la chaîne Blender",
+        "pas assez de contenu technique (0.0)"
       ]
     },
     {
-      "topical": 0.667,
-      "technical": 0.08,
-      "roblox": true,
+      "topical": 0.417,
+      "technical": 0.0,
+      "roblox": false,
       "noise": [],
       "reasons": [
-        "pas assez de contenu technique (0.08)"
+        "hors sujet (pertinence 0.417 < 0.5)",
+        "aucun lien avec Roblox ou la chaîne Blender",
+        "pas assez de contenu technique (0.0)"
+      ]
+    },
+    {
+      "topical": 0.417,
+      "technical": 0.0,
+      "roblox": false,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.417 < 0.5)",
+        "aucun lien avec Roblox ou la chaîne Blender",
+        "pas assez de contenu technique (0.0)"
+      ]
+    },
+    {
+      "topical": 0.333,
+      "technical": 0.0,
+      "roblox": false,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.333 < 0.5)",
+        "aucun lien avec Roblox ou la chaîne Blender",
+        "pas assez de contenu technique (0.0)"
       ]
     }
   ],
@@ -128,5 +148,5 @@
     "devforum",
     "github"
   ],
-  "finished_utc": "2026-12-28T01:08:24+00:00"
+  "finished_utc": "2026-12-28T08:09:53+00:00"
 }

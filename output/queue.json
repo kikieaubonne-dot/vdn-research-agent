@@ -196,31 +196,23 @@
       "depth": 0,
       "parent": null,
       "reason": "requete de base du sujet",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-15T20:12:16+00:00",
-      "updated": "2026-12-26T18:06:07+00:00",
+      "updated": "2026-12-28T08:09:17+00:00",
       "result": {
-        "returned": 10,
-        "fetched": 7,
-        "created": 4,
-        "rejected": 3,
-        "duplicates": 3,
+        "returned": 9,
+        "fetched": 8,
+        "created": 0,
+        "rejected": 8,
+        "duplicates": 1,
         "updated": 0,
-        "notes": [
-          "vdn-c1379b6d7d62",
-          "vdn-aef6e9d2f6a8",
-          "vdn-e59d4172fbca",
-          "vdn-7e073d17a2e1"
-        ],
-        "followups": [
-          "foliage normal map settings",
-          "foliage normal map tutorial"
-        ],
+        "notes": [],
+        "followups": [],
         "errors": 0
       },
-      "started_ts": 1794906888.404041,
-      "finished_ts": 1794906898.3590434
+      "started_ts": 1798445346.7531142,
+      "finished_ts": 1798445357.2291822
     },
     "a5bb3a3e65ec5689": {
       "key": "a5bb3a3e65ec5689",
@@ -1850,30 +1842,25 @@
       "depth": 0,
       "parent": null,
       "reason": "requete de base du sujet",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-15T20:12:16+00:00",
-      "updated": "2026-12-26T18:06:07+00:00",
+      "updated": "2026-12-28T08:09:40+00:00",
       "result": {
         "returned": 12,
         "fetched": 8,
-        "created": 2,
-        "rejected": 6,
+        "created": 0,
+        "rejected": 8,
         "duplicates": 1,
         "updated": 0,
-        "notes": [
-          "vdn-861abcc4858c",
-          "vdn-20871b10ce2c"
-        ],
+        "notes": [],
         "followups": [
-          "camera sway mouse settings",
-          "camera sway mouse tutorial",
           "camera sway mouse step by step implementation tutorial code"
         ],
         "errors": 0
       },
-      "started_ts": 1795078323.1933246,
-      "finished_ts": 1795078334.7041812
+      "started_ts": 1798445369.2815568,
+      "finished_ts": 1798445380.755855
     },
     "d0e4428b919a818d": {
       "key": "d0e4428b919a818d",
@@ -3214,23 +3201,25 @@
       "depth": 1,
       "parent": "c482fcd060522414",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-38cabb39874f)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-16T17:04:23+00:00",
-      "updated": "2026-12-27T20:41:43+00:00",
+      "updated": "2026-12-28T08:09:29+00:00",
       "result": {
         "returned": 12,
-        "fetched": 8,
+        "fetched": 7,
         "created": 0,
-        "rejected": 8,
-        "duplicates": 3,
+        "rejected": 7,
+        "duplicates": 5,
         "updated": 0,
         "notes": [],
-        "followups": [],
+        "followups": [
+          "large forest performance settings step by step implementation tutorial code"
+        ],
         "errors": 0
       },
-      "started_ts": 1795050861.2040243,
-      "finished_ts": 1795050874.5838196
+      "started_ts": 1798445357.2496717,
+      "finished_ts": 1798445369.2611713
     },
     "1c7ecf13490658f1": {
       "key": "1c7ecf13490658f1",
@@ -4316,10 +4305,10 @@
       "depth": 1,
       "parent": "dfc37f98415f61fa",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "done",
+      "status": "pending",
       "attempts": 0,
       "created": "2026-11-19T08:52:14+00:00",
-      "updated": "2026-11-22T23:37:27+00:00",
+      "updated": "2026-12-28T08:09:40+00:00",
       "result": {
         "returned": 12,
         "fetched": 8,
@@ -4428,23 +4417,25 @@
       "depth": 2,
       "parent": "a1f1a2c05a21f8ef",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-19T18:19:40+00:00",
-      "updated": "2026-12-27T01:31:00+00:00",
+      "updated": "2026-12-28T08:09:53+00:00",
       "result": {
         "returned": 12,
-        "fetched": 8,
-        "created": 0,
-        "rejected": 8,
-        "duplicates": 4,
+        "fetched": 7,
+        "created": 1,
+        "rejected": 6,
+        "duplicates": 5,
         "updated": 0,
-        "notes": [],
+        "notes": [
+          "vdn-6030aac261dc"
+        ],
         "followups": [],
         "errors": 0
       },
-      "started_ts": 1795297238.388411,
-      "finished_ts": 1795297251.10923
+      "started_ts": 1798445380.7762578,
+      "finished_ts": 1798445393.0662687
     },
     "5102fa99d4041c33": {
       "key": "5102fa99d4041c33",
@@ -14075,11 +14066,26 @@
       "created": "2026-12-28T01:08:24+00:00",
       "updated": "2026-12-28T01:08:24+00:00",
       "result": null
+    },
+    "7107f7486041529f": {
+      "key": "7107f7486041529f",
+      "topic": "forest",
+      "query": "large forest performance settings step by step implementation tutorial code",
+      "priority": 9.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "eb2bf4adc01ce79a",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-28T08:09:29+00:00",
+      "updated": "2026-12-28T08:09:29+00:00",
+      "result": null
     }
   },
   "daily": {
     "date": "2026-12-28",
-    "items": 4,
-    "fetch": 29
+    "items": 8,
+    "fetch": 59
   }
 }

@@ -2443,6 +2443,10 @@
   "https://github.com/amalmehta/firstlight": {
    "id": "vdn-482e2bc79587",
    "path": "knowledge/lighting/482e2bc79587-amalmehta-firstlight-physically-based-sky-sun-and.md"
+  },
+  "https://devforum.roblox.com/t/1572469": {
+   "id": "vdn-6030aac261dc",
+   "path": "knowledge/snow/6030aac261dc-christmas-snow-tree-low-poly-tutorial.md"
   }
  },
  "fingerprints": {
@@ -5324,6 +5328,18 @@
   "7386d0fd5d23a2c2": "vdn-482e2bc79587",
   "cb7c47e6291db02e": "vdn-482e2bc79587",
   "440ab6e3a945c6d7": "vdn-482e2bc79587",
-  "c6d5925054ca8e45": "vdn-482e2bc79587"
+  "c6d5925054ca8e45": "vdn-482e2bc79587",
+  "3a26ce5d9954e09f": "vdn-7635b32c6d0a",
+  "32fb9a869b8a260e": "vdn-0fa4d92aaa2a",
+  "fa7138e6c31539ca": "vdn-0fa4d92aaa2a",
+  "fe090fb20f52cf44": "vdn-0fa4d92aaa2a",
+  "18be14a77e60fcfd": "vdn-0fa4d92aaa2a",
+  "3342d07107bcab66": "vdn-0fa4d92aaa2a",
+  "5fe536cbd78d8a1b": "vdn-0fa4d92aaa2a",
+  "112f97469b5209cd": "vdn-0fa4d92aaa2a",
+  "82c9f733efe072ba": "vdn-0fa4d92aaa2a",
+  "5fd6bbe55cd8c3d7": "vdn-4f25edfb63ed",
+  "5803248231b20996": "vdn-4f25edfb63ed",
+  "03fe24678f636004": "vdn-6030aac261dc"
  }
 }

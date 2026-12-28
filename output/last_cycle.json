@@ -1,83 +1,43 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-28T01:07:39+00:00",
-  "finished": "2026-12-28T01:08:25+00:00",
+  "started": "2026-12-28T08:09:06+00:00",
+  "finished": "2026-12-28T08:09:54+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "pine tree mesh optimization",
+      "query": "foliage normal map",
       "topic": "spruce",
       "depth": 0,
       "origin": "seed",
       "status": "done",
       "created": 0,
-      "rejected": 7,
-      "duplicates": 2,
-      "fetched": 7,
+      "rejected": 8,
+      "duplicates": 1,
+      "fetched": 8,
       "notes": [],
-      "followups": [
-        {
-          "query": "pine tree mesh optimization step by step implementation tutorial code",
-          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-          "topic": "spruce"
-        },
-        {
-          "query": "pine tree mesh optimization Roblox Studio implementation compatibility",
-          "reason": "compatibilite Roblox non etablie",
-          "topic": "spruce"
-        }
-      ]
+      "followups": []
     },
     {
-      "query": "forest atmosphere fog tutorial",
+      "query": "large forest performance settings",
       "topic": "forest",
       "depth": 1,
       "origin": "relance",
       "status": "done",
-      "created": 2,
-      "rejected": 6,
-      "duplicates": 4,
-      "fetched": 8,
-      "notes": [
-        {
-          "id": "vdn-83adc3b9935f",
-          "path": "knowledge/forest/83adc3b9935f-fog-vs-atmosphere-lighting-feedback.md",
-          "status": "documente",
-          "topic": "forest",
-          "query": "forest atmosphere fog tutorial",
-          "url": "https://devforum.roblox.com/t/601667",
-          "missing": [
-            "aucun parametre chiffre dans la source"
-          ]
-        },
-        {
-          "id": "vdn-35f0bc2109a4",
-          "path": "knowledge/forest/35f0bc2109a4-how-can-i-make-custom-fog-around-player-without-at.md",
-          "status": "documente",
-          "topic": "forest",
-          "query": "forest atmosphere fog tutorial",
-          "url": "https://devforum.roblox.com/t/2861032",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee"
-          ]
-        }
-      ],
+      "created": 0,
+      "rejected": 7,
+      "duplicates": 5,
+      "fetched": 7,
+      "notes": [],
       "followups": [
         {
-          "query": "forest atmosphere fog settings",
-          "reason": "lacune : aucun parametre chiffre dans la source (vdn-83adc3b9935f)",
-          "topic": "forest"
-        },
-        {
-          "query": "forest atmosphere fog tutorial Roblox Studio implementation compatibility",
-          "reason": "compatibilite Roblox non etablie",
+          "query": "large forest performance settings step by step implementation tutorial code",
+          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
           "topic": "forest"
         }
       ]
     },
     {
-      "query": "first person camera",
+      "query": "camera sway mouse",
       "topic": "fps_camera",
       "depth": 0,
       "origin": "seed",
@@ -89,112 +49,87 @@
       "notes": [],
       "followups": [
         {
-          "query": "first person camera step by step implementation tutorial code",
+          "query": "camera sway mouse step by step implementation tutorial code",
           "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-          "topic": "fps_camera"
-        },
-        {
-          "query": "first person camera Roblox Studio implementation compatibility",
-          "reason": "compatibilite Roblox non etablie",
           "topic": "fps_camera"
         }
       ]
     },
     {
-      "query": "Atmosphere density haze",
-      "topic": "lighting",
-      "depth": 0,
-      "origin": "seed",
+      "query": "snow terrain material tutorial step by step implementation tutorial code",
+      "topic": "snow",
+      "depth": 2,
+      "origin": "relance_lacune",
       "status": "done",
-      "created": 2,
-      "rejected": 4,
-      "duplicates": 3,
-      "fetched": 6,
+      "created": 1,
+      "rejected": 6,
+      "duplicates": 5,
+      "fetched": 7,
       "notes": [
         {
-          "id": "vdn-6ca6db6f4283",
-          "path": "knowledge/lighting/6ca6db6f4283-zhe-chen-95-haze-ml-zhe-chen-use-methods-of-machin.md",
+          "id": "vdn-6030aac261dc",
+          "path": "knowledge/snow/6030aac261dc-christmas-snow-tree-low-poly-tutorial.md",
           "status": "candidat",
-          "topic": "lighting",
-          "query": "Atmosphere density haze",
-          "url": "https://github.com/zhe-chen-95/haze_ml_zhe_chen",
+          "topic": "snow",
+          "query": "snow terrain material tutorial step by step implementation tutorial code",
+          "url": "https://devforum.roblox.com/t/1572469",
           "missing": [
-            "aucune limite Roblox citee",
-            "aucune etape exploitable"
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee"
           ]
-        },
-        {
-          "id": "vdn-482e2bc79587",
-          "path": "knowledge/lighting/482e2bc79587-amalmehta-firstlight-physically-based-sky-sun-and.md",
-          "status": "candidat",
-          "topic": "lighting",
-          "query": "Atmosphere density haze",
-          "url": "https://github.com/amalmehta/firstlight",
-          "missing": []
         }
       ],
-      "followups": [
-        {
-          "query": "Atmosphere density haze tutorial",
-          "reason": "lacune : aucune etape exploitable (vdn-6ca6db6f4283)",
-          "topic": "lighting"
-        },
-        {
-          "query": "Atmosphere density haze step by step implementation tutorial code",
-          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-          "topic": "lighting"
-        }
-      ]
+      "followups": []
     }
   ],
-  "created": 4,
-  "fetched": 29,
-  "rejected": 25,
-  "followups_added": 8,
+  "created": 1,
+  "fetched": 30,
+  "rejected": 29,
+  "followups_added": 2,
   "seeded": 0,
   "recovered": 0,
   "errors": [],
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 86,
+      "pending": 84,
       "running": 0,
-      "done": 404,
+      "done": 407,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
       "date": "2026-12-28",
-      "items": 4,
-      "fetch": 29
+      "items": 8,
+      "fetch": 59
     },
     "next": [
       {
-        "query": "foliage normal map",
+        "query": "tree leaves texture step by step implementation tutorial code",
         "topic": "spruce",
-        "priority": 10.0,
-        "depth": 0,
-        "origin": "seed"
+        "priority": 9.5,
+        "depth": 1,
+        "origin": "relance_lacune"
       },
       {
-        "query": "large forest performance settings",
+        "query": "night forest lighting settings",
         "topic": "forest",
         "priority": 9.5,
         "depth": 1,
         "origin": "relance"
       },
       {
-        "query": "camera sway mouse",
-        "topic": "fps_camera",
-        "priority": 9.0,
-        "depth": 0,
-        "origin": "seed"
-      },
-      {
-        "query": "snow terrain material tutorial step by step implementation tutorial code",
+        "query": "snow terrain material settings",
         "topic": "snow",
         "priority": 8.5,
         "depth": 2,
+        "origin": "relance"
+      },
+      {
+        "query": "camera bobbing CFrame step by step implementation tutorial code",
+        "topic": "fps_camera",
+        "priority": 8.5,
+        "depth": 1,
         "origin": "relance_lacune"
       },
       {

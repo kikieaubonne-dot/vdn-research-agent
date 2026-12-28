@@ -26,12 +26,13 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[snow/0bbf5df63d38-setting-transparency-of-an-accessory|Setting transparency of an accessory?]] — niv. 2 · conf. faible — « The problem is that I cannot get the transparency of the accessory to display correctly as transparency is not a child of the accessory. »
 - [[snow/5bcef5f1ea49-uses-of-neon-material|Uses Of Neon Material]] — niv. 2 · conf. faible — « Combining this material with others can create many cool assets such as glowing mushrooms and matching trees,etc »
 
-## Candidat (23)
+## Candidat (24)
 
 - [[snow/d0775e8e13bd-decal-transparency-not-working-for-heads|Decal Transparency not working for heads]] — niv. 1 · conf. faible — « I looked into making the transparency property work for faces briefly a few weeks ago and didn’t see an obvious way to do it. »
 - [[snow/0258c29be0fa-footprint-decals-overlapping|Footprint Decals Overlapping]] — niv. 1 · conf. faible — « It works well but the only issue is that sometimes if you get to the edge of the snow the decal may overlap onto the concrete instead of the… »
 - [[snow/0ab84d1b35db-setting-decal-by-id-does-not-work|Setting decal by ID does not work]] — niv. 1 · conf. faible — « game.Workspace.Background.Decal.Texture = "rbxassetid//"..txt »
 - [[snow/4171a6c5328d-because-color3-tint-not-working-on-textures-clone|Because Color3 tint not working on textures: Clone texture and flip it for Decal]] — niv. 2 · conf. faible — « Because textures do not use Color3 to get tinted but decals do (If you know how to make color3 tint on textures, let me know…), I have to us… »
+- [[snow/6030aac261dc-christmas-snow-tree-low-poly-tutorial|Christmas snow tree low poly tutorial!]] — niv. 2 · conf. faible — « You can do this with an ico-sphere in blender and export it and use that as low poly terrain but I’ll be using a part. »
 - [[snow/fe4c577081af-collisions-on-meshs|Collisions On Meshs]] — niv. 2 · conf. faible — « You can get polygon perfect collisions by setting the “collision fidelity” option to Precise Convex Decomposition »
 - [[snow/578669f52246-footprints-in-snow|Footprints in snow?]] — niv. 2 · conf. faible — « I would say use a raycast from the feet and use detection for more checks on snow. »
 - [[snow/dc0fb8c0f0a2-how-to-detect-terrain-material|How to Detect Terrain Material]] — niv. 2 · conf. faible — « Detect smooth terrain material under part Scripting Support »
