@@ -1,40 +1,62 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-27T20:41:17+00:00",
-  "finished": "2026-12-27T20:42:06+00:00",
+  "started": "2026-12-28T01:07:39+00:00",
+  "finished": "2026-12-28T01:08:25+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "spruce branch atlas",
+      "query": "pine tree mesh optimization",
       "topic": "spruce",
       "depth": 0,
       "origin": "seed",
       "status": "done",
       "created": 0,
-      "rejected": 8,
-      "duplicates": 0,
-      "fetched": 8,
+      "rejected": 7,
+      "duplicates": 2,
+      "fetched": 7,
       "notes": [],
-      "followups": []
+      "followups": [
+        {
+          "query": "pine tree mesh optimization step by step implementation tutorial code",
+          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+          "topic": "spruce"
+        },
+        {
+          "query": "pine tree mesh optimization Roblox Studio implementation compatibility",
+          "reason": "compatibilite Roblox non etablie",
+          "topic": "spruce"
+        }
+      ]
     },
     {
-      "query": "large forest performance",
+      "query": "forest atmosphere fog tutorial",
       "topic": "forest",
-      "depth": 0,
-      "origin": "seed",
+      "depth": 1,
+      "origin": "relance",
       "status": "done",
-      "created": 1,
-      "rejected": 7,
-      "duplicates": 1,
+      "created": 2,
+      "rejected": 6,
+      "duplicates": 4,
       "fetched": 8,
       "notes": [
         {
-          "id": "vdn-577323db966d",
-          "path": "knowledge/forest/577323db966d-large-performance-issue-caused-by-corescripts-soun.md",
-          "status": "candidat",
+          "id": "vdn-83adc3b9935f",
+          "path": "knowledge/forest/83adc3b9935f-fog-vs-atmosphere-lighting-feedback.md",
+          "status": "documente",
           "topic": "forest",
-          "query": "large forest performance",
-          "url": "https://devforum.roblox.com/t/2474602",
+          "query": "forest atmosphere fog tutorial",
+          "url": "https://devforum.roblox.com/t/601667",
+          "missing": [
+            "aucun parametre chiffre dans la source"
+          ]
+        },
+        {
+          "id": "vdn-35f0bc2109a4",
+          "path": "knowledge/forest/35f0bc2109a4-how-can-i-make-custom-fog-around-player-without-at.md",
+          "status": "documente",
+          "topic": "forest",
+          "query": "forest atmosphere fog tutorial",
+          "url": "https://devforum.roblox.com/t/2861032",
           "missing": [
             "aucun parametre chiffre dans la source",
             "aucune limite Roblox citee"
@@ -43,199 +65,127 @@
       ],
       "followups": [
         {
-          "query": "large forest performance settings",
-          "reason": "lacune : aucun parametre chiffre dans la source (vdn-577323db966d)",
+          "query": "forest atmosphere fog settings",
+          "reason": "lacune : aucun parametre chiffre dans la source (vdn-83adc3b9935f)",
+          "topic": "forest"
+        },
+        {
+          "query": "forest atmosphere fog tutorial Roblox Studio implementation compatibility",
+          "reason": "compatibilite Roblox non etablie",
           "topic": "forest"
         }
       ]
     },
     {
-      "query": "Future lighting night",
-      "topic": "lighting",
+      "query": "first person camera",
+      "topic": "fps_camera",
       "depth": 0,
       "origin": "seed",
       "status": "done",
-      "created": 4,
-      "rejected": 4,
-      "duplicates": 4,
+      "created": 0,
+      "rejected": 8,
+      "duplicates": 1,
       "fetched": 8,
-      "notes": [
-        {
-          "id": "vdn-995486401e44",
-          "path": "knowledge/lighting/995486401e44-lighting-and-effects.md",
-          "status": "documente",
-          "topic": "lighting",
-          "query": "Future lighting night",
-          "url": "https://create.roblox.com/docs/environment",
-          "missing": [
-            "aucune limite Roblox citee"
-          ]
-        },
-        {
-          "id": "vdn-6c0c4e8c95a2",
-          "path": "knowledge/lighting/6c0c4e8c95a2-tips-on-night-indoor-lighting.md",
-          "status": "candidat",
-          "topic": "lighting",
-          "query": "Future lighting night",
-          "url": "https://devforum.roblox.com/t/897367",
-          "missing": [
-            "aucune etape exploitable"
-          ]
-        },
-        {
-          "id": "vdn-b14688a2b4e2",
-          "path": "knowledge/lighting/b14688a2b4e2-is-the-night-lighting-too-dark.md",
-          "status": "candidat",
-          "topic": "lighting",
-          "query": "Future lighting night",
-          "url": "https://devforum.roblox.com/t/2780094",
-          "missing": [
-            "aucune etape exploitable"
-          ]
-        },
-        {
-          "id": "vdn-0b5f7bbda5e4",
-          "path": "knowledge/lighting/0b5f7bbda5e4-future-lighting-problem.md",
-          "status": "candidat",
-          "topic": "lighting",
-          "query": "Future lighting night",
-          "url": "https://devforum.roblox.com/t/646556",
-          "missing": [
-            "aucune etape exploitable"
-          ]
-        }
-      ],
+      "notes": [],
       "followups": [
         {
-          "query": "Lighting ClockTime",
-          "reason": "API citee par la source : Lighting.ClockTime (vdn-995486401e44)",
-          "topic": "lighting"
-        },
-        {
-          "query": "Lighting Brightness",
-          "reason": "API citee par la source : Lighting.Brightness (vdn-995486401e44)",
-          "topic": "lighting"
-        },
-        {
-          "query": "Future lighting night tutorial",
-          "reason": "lacune : aucune etape exploitable (vdn-6c0c4e8c95a2)",
-          "topic": "lighting"
-        },
-        {
-          "query": "Future lighting night step by step implementation tutorial code",
+          "query": "first person camera step by step implementation tutorial code",
           "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-          "topic": "lighting"
+          "topic": "fps_camera"
         },
         {
-          "query": "Future lighting night Roblox Studio implementation compatibility",
+          "query": "first person camera Roblox Studio implementation compatibility",
           "reason": "compatibilite Roblox non etablie",
-          "topic": "lighting"
+          "topic": "fps_camera"
         }
       ]
     },
     {
-      "query": "snow footprints decal",
-      "topic": "snow",
+      "query": "Atmosphere density haze",
+      "topic": "lighting",
       "depth": 0,
       "origin": "seed",
       "status": "done",
       "created": 2,
-      "rejected": 3,
-      "duplicates": 4,
-      "fetched": 5,
+      "rejected": 4,
+      "duplicates": 3,
+      "fetched": 6,
       "notes": [
         {
-          "id": "vdn-578669f52246",
-          "path": "knowledge/snow/578669f52246-footprints-in-snow.md",
+          "id": "vdn-6ca6db6f4283",
+          "path": "knowledge/lighting/6ca6db6f4283-zhe-chen-95-haze-ml-zhe-chen-use-methods-of-machin.md",
           "status": "candidat",
-          "topic": "snow",
-          "query": "snow footprints decal",
-          "url": "https://devforum.roblox.com/t/917785",
+          "topic": "lighting",
+          "query": "Atmosphere density haze",
+          "url": "https://github.com/zhe-chen-95/haze_ml_zhe_chen",
           "missing": [
-            "aucun parametre chiffre dans la source",
             "aucune limite Roblox citee",
             "aucune etape exploitable"
           ]
         },
         {
-          "id": "vdn-bde52eec5ca3",
-          "path": "knowledge/snow/bde52eec5ca3-how-would-one-create-footprints-in-snow.md",
+          "id": "vdn-482e2bc79587",
+          "path": "knowledge/lighting/482e2bc79587-amalmehta-firstlight-physically-based-sky-sun-and.md",
           "status": "candidat",
-          "topic": "snow",
-          "query": "snow footprints decal",
-          "url": "https://devforum.roblox.com/t/384406",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee",
-            "aucune etape exploitable"
-          ]
+          "topic": "lighting",
+          "query": "Atmosphere density haze",
+          "url": "https://github.com/amalmehta/firstlight",
+          "missing": []
         }
       ],
       "followups": [
         {
-          "query": "snow footprints decal settings",
-          "reason": "lacune : aucun parametre chiffre dans la source (vdn-578669f52246)",
-          "topic": "snow"
+          "query": "Atmosphere density haze tutorial",
+          "reason": "lacune : aucune etape exploitable (vdn-6ca6db6f4283)",
+          "topic": "lighting"
         },
         {
-          "query": "snow footprints decal tutorial",
-          "reason": "lacune : aucune etape exploitable (vdn-578669f52246)",
-          "topic": "snow"
-        },
-        {
-          "query": "snow footprints decal Roblox Studio implementation compatibility",
-          "reason": "compatibilite Roblox non etablie",
-          "topic": "snow"
+          "query": "Atmosphere density haze step by step implementation tutorial code",
+          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+          "topic": "lighting"
         }
       ]
     }
   ],
-  "created": 7,
+  "created": 4,
   "fetched": 29,
-  "rejected": 22,
-  "followups_added": 9,
+  "rejected": 25,
+  "followups_added": 8,
   "seeded": 0,
   "recovered": 0,
   "errors": [],
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 82,
+      "pending": 86,
       "running": 0,
       "done": 404,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
-      "date": "2026-12-27",
-      "items": 16,
-      "fetch": 109
+      "date": "2026-12-28",
+      "items": 4,
+      "fetch": 29
     },
     "next": [
       {
-        "query": "pine tree mesh optimization",
+        "query": "foliage normal map",
         "topic": "spruce",
         "priority": 10.0,
         "depth": 0,
         "origin": "seed"
       },
       {
-        "query": "forest atmosphere fog tutorial",
+        "query": "large forest performance settings",
         "topic": "forest",
         "priority": 9.5,
         "depth": 1,
         "origin": "relance"
       },
       {
-        "query": "first person camera",
+        "query": "camera sway mouse",
         "topic": "fps_camera",
-        "priority": 9.0,
-        "depth": 0,
-        "origin": "seed"
-      },
-      {
-        "query": "Atmosphere density haze",
-        "topic": "lighting",
         "priority": 9.0,
         "depth": 0,
         "origin": "seed"
@@ -246,6 +196,13 @@
         "priority": 8.5,
         "depth": 2,
         "origin": "relance_lacune"
+      },
+      {
+        "query": "light shadows performance tutorial",
+        "topic": "lighting",
+        "priority": 8.5,
+        "depth": 1,
+        "origin": "relance"
       }
     ]
   }

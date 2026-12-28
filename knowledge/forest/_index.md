@@ -2,7 +2,7 @@
 
 Classement : statut, puis confiance, puis niveau de la source (1 = doc officielle). Les fiches rejetées sont en bas, gardées pour l'historique.
 
-## Documenté (9)
+## Documenté (11)
 
 - [[forest/6055d2f0bb67-atmospheric-effects|Atmospheric effects]] — niv. 1 · conf. moyenne — « Every property of the `Class.Atmosphere` object inside the `Class.Lighting` service works together to support the overall vision, themes, an… »
 - [[forest/a27deff12d34-class-lighting|Class: Lighting]] — niv. 1 · conf. moyenne — « It includes a range of adjustable properties that you can use to change how lighting appears and interacts with other objects." »
@@ -11,6 +11,8 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[forest/a97042f85138-frustum-streaming|Frustum Streaming]] — niv. 1 · conf. moyenne — « When you enable frustum streaming for a player, the server also streams instances within a frustum shape matching the player's camera view, … »
 - [[forest/5aa463725976-improve-performance|Improve performance]] — niv. 1 · conf. moyenne — « description: "Lists common performance problems and steps to mitigate them." »
 - [[forest/38cabb39874f-microprofiler|MicroProfiler]] — niv. 1 · conf. moyenne — « To use the MicroProfiler, you must understand the relationship between **frame time** and **frame rate**. »
+- [[forest/83adc3b9935f-fog-vs-atmosphere-lighting-feedback|Fog vs Atmosphere [LIGHTING FEEDBACK]]] — niv. 2 · conf. faible — « Biggest difference between the 2 lighting settings is that Atmosphere is missing all these areas that should be shaded on max graphics »
+- [[forest/35f0bc2109a4-how-can-i-make-custom-fog-around-player-without-at|How can i make custom fog around player without atmosphere?]] — niv. 2 · conf. faible — « And they made some fog around player, but i have problem… If i will use lighting fog it will be super bright, and if i will make it not brig… »
 - [[forest/7f5fd0196f65-important-shadow-rendering-problem|Important shadow rendering problem]] — niv. 2 · conf. faible — « ShadowMap Shadows Only Render When Close Building Support »
 - [[forest/a374396f6529-lighting-problems|Lighting problems]] — niv. 2 · conf. faible — « You can try setting it to night, but this will make it a bit darker, but you can up the brightness with color correction. »
 

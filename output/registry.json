@@ -2427,6 +2427,22 @@
   "https://devforum.roblox.com/t/384406": {
    "id": "vdn-bde52eec5ca3",
    "path": "knowledge/snow/bde52eec5ca3-how-would-one-create-footprints-in-snow.md"
+  },
+  "https://devforum.roblox.com/t/601667": {
+   "id": "vdn-83adc3b9935f",
+   "path": "knowledge/forest/83adc3b9935f-fog-vs-atmosphere-lighting-feedback.md"
+  },
+  "https://devforum.roblox.com/t/2861032": {
+   "id": "vdn-35f0bc2109a4",
+   "path": "knowledge/forest/35f0bc2109a4-how-can-i-make-custom-fog-around-player-without-at.md"
+  },
+  "https://github.com/zhe-chen-95/haze_ml_zhe_chen": {
+   "id": "vdn-6ca6db6f4283",
+   "path": "knowledge/lighting/6ca6db6f4283-zhe-chen-95-haze-ml-zhe-chen-use-methods-of-machin.md"
+  },
+  "https://github.com/amalmehta/firstlight": {
+   "id": "vdn-482e2bc79587",
+   "path": "knowledge/lighting/482e2bc79587-amalmehta-firstlight-physically-based-sky-sun-and.md"
   }
  },
  "fingerprints": {
@@ -5285,6 +5301,29 @@
   "420e50ae08e02105": "vdn-880526d293eb",
   "ec9e0bc54b46c127": "vdn-880526d293eb",
   "3ae1df3d7d2f2ea7": "vdn-880526d293eb",
-  "20055657df942d17": "vdn-880526d293eb"
+  "20055657df942d17": "vdn-880526d293eb",
+  "ed25e9d801470226": "vdn-48674d4c7e39",
+  "15804a2850620704": "vdn-83adc3b9935f",
+  "ec2a0405a470c6f9": "vdn-83adc3b9935f",
+  "9725abdcf5db9d50": "vdn-83adc3b9935f",
+  "f4992a3210a989f6": "vdn-35f0bc2109a4",
+  "5c0ac811bb6e82cf": "vdn-35f0bc2109a4",
+  "626b4198385d3194": "vdn-bdee9f8c7074",
+  "48055ce80e1703af": "vdn-bdee9f8c7074",
+  "f15da6ee26b88060": "vdn-bdee9f8c7074",
+  "73ee77072b7acc86": "vdn-bdee9f8c7074",
+  "fe61b243cce89c76": "vdn-bdee9f8c7074",
+  "04ac7ed6b6e07e10": "vdn-bdee9f8c7074",
+  "b7656222b9167534": "vdn-bdee9f8c7074",
+  "ad6a01a95e56c4b4": "vdn-bdee9f8c7074",
+  "7e4f722792bc238e": "vdn-e9fe40245813",
+  "bcac9f09273be2b4": "vdn-e9fe40245813",
+  "f5fef9595c857825": "vdn-e9fe40245813",
+  "f9c14192f48df340": "vdn-e9fe40245813",
+  "5b60e01e9ae3654e": "vdn-6ca6db6f4283",
+  "7386d0fd5d23a2c2": "vdn-482e2bc79587",
+  "cb7c47e6291db02e": "vdn-482e2bc79587",
+  "440ab6e3a945c6d7": "vdn-482e2bc79587",
+  "c6d5925054ca8e45": "vdn-482e2bc79587"
  }
 }

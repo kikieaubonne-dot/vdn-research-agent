@@ -77,25 +77,26 @@
       "depth": 0,
       "parent": null,
       "reason": "requete de base du sujet",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-15T20:12:16+00:00",
-      "updated": "2026-12-26T18:06:07+00:00",
+      "updated": "2026-12-28T01:07:49+00:00",
       "result": {
-        "returned": 12,
-        "fetched": 8,
-        "created": 1,
+        "returned": 9,
+        "fetched": 7,
+        "created": 0,
         "rejected": 7,
-        "duplicates": 0,
+        "duplicates": 2,
         "updated": 0,
-        "notes": [
-          "vdn-17ce482dd88d"
+        "notes": [],
+        "followups": [
+          "pine tree mesh optimization step by step implementation tutorial code",
+          "pine tree mesh optimization Roblox Studio implementation compatibility"
         ],
-        "followups": [],
         "errors": 0
       },
-      "started_ts": 1794876581.9296925,
-      "finished_ts": 1794876593.015143
+      "started_ts": 1798420059.9896524,
+      "finished_ts": 1798420069.7279751
     },
     "9c482cd07099182c": {
       "key": "9c482cd07099182c",
@@ -689,29 +690,29 @@
       "depth": 0,
       "parent": null,
       "reason": "requete de base du sujet",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-15T20:12:16+00:00",
-      "updated": "2026-12-26T18:06:07+00:00",
+      "updated": "2026-12-28T01:08:24+00:00",
       "result": {
-        "returned": 7,
-        "fetched": 3,
+        "returned": 9,
+        "fetched": 6,
         "created": 2,
-        "rejected": 1,
-        "duplicates": 4,
+        "rejected": 4,
+        "duplicates": 3,
         "updated": 0,
         "notes": [
-          "vdn-dcf7d5f0a361",
-          "vdn-217fa5a553eb"
+          "vdn-6ca6db6f4283",
+          "vdn-482e2bc79587"
         ],
         "followups": [
           "Atmosphere density haze tutorial",
-          "Atmosphere density haze settings"
+          "Atmosphere density haze step by step implementation tutorial code"
         ],
         "errors": 0
       },
-      "started_ts": 1795112349.279263,
-      "finished_ts": 1795112354.5168207
+      "started_ts": 1798420094.0908556,
+      "finished_ts": 1798420104.574523
     },
     "5ac24bf9fb1061b7": {
       "key": "5ac24bf9fb1061b7",
@@ -1760,32 +1761,26 @@
       "depth": 0,
       "parent": null,
       "reason": "requete de base du sujet",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-15T20:12:16+00:00",
-      "updated": "2026-12-26T18:06:07+00:00",
+      "updated": "2026-12-28T01:08:14+00:00",
       "result": {
         "returned": 12,
         "fetched": 8,
-        "created": 3,
-        "rejected": 5,
-        "duplicates": 2,
+        "created": 0,
+        "rejected": 8,
+        "duplicates": 1,
         "updated": 0,
-        "notes": [
-          "vdn-1cc1e90f40db",
-          "vdn-4b69f77126dd",
-          "vdn-61a66cca6497"
-        ],
+        "notes": [],
         "followups": [
-          "first person camera settings",
-          "first person camera tutorial",
           "first person camera step by step implementation tutorial code",
           "first person camera Roblox Studio implementation compatibility"
         ],
         "errors": 0
       },
-      "started_ts": 1795050896.6085663,
-      "finished_ts": 1795050908.6787727
+      "started_ts": 1798420082.8683264,
+      "finished_ts": 1798420094.0705736
     },
     "3909733dfcfef203": {
       "key": "3909733dfcfef203",
@@ -2922,15 +2917,15 @@
       "key": "afc374ed09840c9c",
       "topic": "forest",
       "query": "forest atmosphere fog settings",
-      "priority": 9.5,
+      "priority": 9.0,
       "origin": "relance",
       "depth": 1,
       "parent": "9d342eeb76b809f1",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-9be57b985b77)",
-      "status": "done",
+      "status": "pending",
       "attempts": 0,
       "created": "2026-11-15T23:24:18+00:00",
-      "updated": "2026-11-18T18:52:55+00:00",
+      "updated": "2026-12-28T01:08:02+00:00",
       "result": {
         "returned": 12,
         "fetched": 8,
@@ -2959,23 +2954,29 @@
       "depth": 1,
       "parent": "9d342eeb76b809f1",
       "reason": "lacune : aucune etape exploitable (vdn-9be57b985b77)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-15T23:24:18+00:00",
-      "updated": "2026-12-27T08:51:39+00:00",
+      "updated": "2026-12-28T01:08:02+00:00",
       "result": {
-        "returned": 10,
+        "returned": 12,
         "fetched": 8,
-        "created": 0,
-        "rejected": 8,
-        "duplicates": 2,
+        "created": 2,
+        "rejected": 6,
+        "duplicates": 4,
         "updated": 0,
-        "notes": [],
-        "followups": [],
+        "notes": [
+          "vdn-83adc3b9935f",
+          "vdn-35f0bc2109a4"
+        ],
+        "followups": [
+          "forest atmosphere fog settings",
+          "forest atmosphere fog tutorial Roblox Studio implementation compatibility"
+        ],
         "errors": 0
       },
-      "started_ts": 1794996756.441522,
-      "finished_ts": 1794996770.1989014
+      "started_ts": 1798420069.7477593,
+      "finished_ts": 1798420082.8483536
     },
     "29090f33648fdd07": {
       "key": "29090f33648fdd07",
@@ -4172,10 +4173,10 @@
       "depth": 1,
       "parent": "b8df3720537dcf96",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "done",
+      "status": "pending",
       "attempts": 0,
       "created": "2026-11-19T01:15:08+00:00",
-      "updated": "2026-11-22T09:54:08+00:00",
+      "updated": "2026-12-28T01:08:14+00:00",
       "result": {
         "returned": 11,
         "fetched": 8,
@@ -4201,10 +4202,10 @@
       "depth": 1,
       "parent": "b8df3720537dcf96",
       "reason": "compatibilite Roblox non etablie",
-      "status": "done",
+      "status": "pending",
       "attempts": 0,
       "created": "2026-11-19T01:15:08+00:00",
-      "updated": "2026-11-21T21:40:38+00:00",
+      "updated": "2026-12-28T01:08:14+00:00",
       "result": {
         "returned": 10,
         "fetched": 8,
@@ -4344,10 +4345,10 @@
       "depth": 1,
       "parent": "c822d6de5ef20240",
       "reason": "lacune : aucune etape exploitable (vdn-dcf7d5f0a361)",
-      "status": "done",
+      "status": "pending",
       "attempts": 0,
       "created": "2026-11-19T18:19:14+00:00",
-      "updated": "2026-11-22T17:51:54+00:00",
+      "updated": "2026-12-28T01:08:24+00:00",
       "result": {
         "returned": 12,
         "fetched": 7,
@@ -14014,11 +14015,71 @@
       "created": "2026-12-27T20:42:05+00:00",
       "updated": "2026-12-27T20:42:05+00:00",
       "result": null
+    },
+    "0c648ef08152190e": {
+      "key": "0c648ef08152190e",
+      "topic": "spruce",
+      "query": "pine tree mesh optimization step by step implementation tutorial code",
+      "priority": 9.5,
+      "origin": "relance_lacune",
+      "depth": 1,
+      "parent": "ce838405c1fe8039",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-28T01:07:49+00:00",
+      "updated": "2026-12-28T01:07:49+00:00",
+      "result": null
+    },
+    "f1f11918cdda2255": {
+      "key": "f1f11918cdda2255",
+      "topic": "spruce",
+      "query": "pine tree mesh optimization Roblox Studio implementation compatibility",
+      "priority": 9.5,
+      "origin": "relance_lacune",
+      "depth": 1,
+      "parent": "ce838405c1fe8039",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-28T01:07:49+00:00",
+      "updated": "2026-12-28T01:07:49+00:00",
+      "result": null
+    },
+    "cbd25a0ea2e21e29": {
+      "key": "cbd25a0ea2e21e29",
+      "topic": "forest",
+      "query": "forest atmosphere fog tutorial Roblox Studio implementation compatibility",
+      "priority": 9.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "7c2cc9819381b163",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-28T01:08:02+00:00",
+      "updated": "2026-12-28T01:08:02+00:00",
+      "result": null
+    },
+    "75a92e1e9d385d06": {
+      "key": "75a92e1e9d385d06",
+      "topic": "lighting",
+      "query": "Atmosphere density haze step by step implementation tutorial code",
+      "priority": 8.5,
+      "origin": "relance_lacune",
+      "depth": 1,
+      "parent": "c822d6de5ef20240",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-28T01:08:24+00:00",
+      "updated": "2026-12-28T01:08:24+00:00",
+      "result": null
     }
   },
   "daily": {
-    "date": "2026-12-27",
-    "items": 16,
-    "fetch": 109
+    "date": "2026-12-28",
+    "items": 4,
+    "fetch": 29
   }
 }
