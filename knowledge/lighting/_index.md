@@ -2,7 +2,7 @@
 
 Classement : statut, puis confiance, puis niveau de la source (1 = doc officielle). Les fiches rejetées sont en bas, gardées pour l'historique.
 
-## Documenté (19)
+## Documenté (20)
 
 - [[lighting/d58d7cf22396-customize-global-lighting|Customize global lighting]] — niv. 1 · conf. moyenne — « description: "Explains how to use global lighting settings to refine the look and feel of your game." »
 - [[lighting/5d6828741270-future-lighting-not-working|Future Lighting not working]] — niv. 1 · conf. moyenne — « If you are talking about the small lighting change, refer to what @Self_Reflexive suggested. »
@@ -22,6 +22,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[lighting/7ec6bcdb75a2-how-to-add-ambient-lighting|How to Add Ambient Lighting?]] — niv. 2 · conf. faible — « Every time I Google this, it only shows the lighting objects for parts. »
 - [[lighting/e18a99b6f1c8-how-to-have-good-lighting|How to have good lighting?]] — niv. 2 · conf. faible — « Hi, I’m creating a Parkour game, but so far I can’t decide which lighting to use. »
 - [[lighting/11a992f67514-localized-ambient-lighting-volumes|Localized Ambient Lighting Volumes]] — niv. 2 · conf. faible — « BaseParts inside Zone A will use its value (ex: Color3.new(0.5,0.5,0.5)) instead of Lighting.Ambient’s and become bright while BaseParts in … »
+- [[lighting/c84c688ead4e-the-problem-with-shadows-from-light-sources|The problem with shadows from light sources]] — niv. 2 · conf. faible — « How can I properly adjust the lighting so that everything looks beautiful? »
 - [[lighting/8d66e9dc20f3-weird-lighting-behavior-at-night|Weird lighting behavior at night]] — niv. 2 · conf. faible — « local toTween = game.Lighting.ClockTime+timeShift »
 
 ## Candidat (43)

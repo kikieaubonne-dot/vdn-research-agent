@@ -2467,6 +2467,10 @@
   "https://github.com/dobrdigital/android.webcam.obs": {
    "id": "vdn-ccf0608e96c3",
    "path": "knowledge/forest/ccf0608e96c3-dobrdigital-android-webcam-obs-old-android-phone-w.md"
+  },
+  "https://devforum.roblox.com/t/2074681": {
+   "id": "vdn-c84c688ead4e",
+   "path": "knowledge/lighting/c84c688ead4e-the-problem-with-shadows-from-light-sources.md"
   }
  },
  "fingerprints": {
@@ -5401,6 +5405,11 @@
   "fc70be4dc6292a8c": "vdn-ccf0608e96c3",
   "fd73b7d7bc901c81": "vdn-ccf0608e96c3",
   "eb76a1ab0e72c644": "vdn-ccf0608e96c3",
-  "b6540ad74eb77bf8": "vdn-ba5deb37c57b"
+  "b6540ad74eb77bf8": "vdn-ba5deb37c57b",
+  "cfa9ba52e89035c5": "vdn-a2ab5b8b62b6",
+  "d8c5d1ee8c440d64": "vdn-de7673eb31ea",
+  "e4b4a5f18da27ede": "vdn-de7673eb31ea",
+  "89ea1ee14028bdaa": "vdn-ea3643b2d492",
+  "c5224939da85822f": "vdn-ea3643b2d492"
  }
 }

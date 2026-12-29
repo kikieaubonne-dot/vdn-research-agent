@@ -380,7 +380,7 @@
     "Decal Color3": 1,
     "Atmosphere Offset Roblox Studio implementation compatibility": 1,
     "viewmodel arms camera step by step implementation tutorial code": 2,
-    "light shadows performance settings": 1,
+    "light shadows performance settings": 2,
     "Decal Transparency": 1,
     "forest atmosphere fog settings step by step implementation tutorial code": 1,
     "viewmodel arms camera tutorial": 1,
@@ -390,7 +390,7 @@
     "Decal settings": 1,
     "flashlight SpotLight shadows Roblox Studio implementation compatibility": 1,
     "Blender animation export Roblox": 1,
-    "snow footprints decal settings": 1,
+    "snow footprints decal settings": 2,
     "flashlight SpotLight shadows settings": 1,
     "first person camera settings": 1,
     "hands flashlight animation": 1,
@@ -761,9 +761,11 @@
     "night forest lighting tutorial": 1,
     "foliage SurfaceAppearance transparency settings": 1,
     "foliage SurfaceAppearance transparency step by step implementation tutorial code": 1,
-    "flashlight shadows forest Roblox Studio implementation compatibility": 1
+    "flashlight shadows forest Roblox Studio implementation compatibility": 1,
+    "tree foliage cards tutorial": 1,
+    "flashlight shadows forest step by step implementation tutorial code": 1
   },
-  "runs": 509,
+  "runs": 513,
   "errors": [],
   "rotation": 4
 }

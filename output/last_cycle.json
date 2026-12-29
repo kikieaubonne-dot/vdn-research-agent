@@ -1,160 +1,129 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-29T11:01:22+00:00",
-  "finished": "2026-12-29T11:02:03+00:00",
+  "started": "2026-12-29T18:50:56+00:00",
+  "finished": "2026-12-29T18:51:35+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "foliage SurfaceAppearance transparency step by step implementation tutorial code",
+      "query": "tree foliage cards tutorial",
       "topic": "spruce",
       "depth": 1,
-      "origin": "relance_lacune",
+      "origin": "relance",
       "status": "done",
       "created": 0,
       "rejected": 8,
-      "duplicates": 4,
+      "duplicates": 3,
       "fetched": 8,
       "notes": [],
       "followups": []
     },
     {
-      "query": "flashlight shadows forest Roblox Studio implementation compatibility",
+      "query": "flashlight shadows forest step by step implementation tutorial code",
       "topic": "forest",
       "depth": 1,
       "origin": "relance_lacune",
       "status": "done",
-      "created": 2,
-      "rejected": 3,
-      "duplicates": 3,
-      "fetched": 5,
-      "notes": [
-        {
-          "id": "vdn-1933546d8cf8",
-          "path": "knowledge/forest/1933546d8cf8-tunbridgep-doom-flashlight-adds-a-simple-flashligh.md",
-          "status": "candidat",
-          "topic": "forest",
-          "query": "flashlight shadows forest Roblox Studio implementation compatibility",
-          "url": "https://github.com/tunbridgep/doom-flashlight",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee",
-            "aucune etape exploitable"
-          ]
-        },
-        {
-          "id": "vdn-ccf0608e96c3",
-          "path": "knowledge/forest/ccf0608e96c3-dobrdigital-android-webcam-obs-old-android-phone-w.md",
-          "status": "candidat",
-          "topic": "forest",
-          "query": "flashlight shadows forest Roblox Studio implementation compatibility",
-          "url": "https://github.com/dobrdigital/android.webcam.obs",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee",
-            "aucune etape exploitable"
-          ]
-        }
-      ],
+      "created": 0,
+      "rejected": 6,
+      "duplicates": 6,
+      "fetched": 6,
+      "notes": [],
       "followups": [
         {
-          "query": "flashlight shadows forest settings",
-          "reason": "lacune : aucun parametre chiffre dans la source (vdn-1933546d8cf8)",
-          "topic": "forest"
-        },
-        {
-          "query": "flashlight shadows forest tutorial",
-          "reason": "lacune : aucune etape exploitable (vdn-1933546d8cf8)",
+          "query": "flashlight shadows forest step by step implementation tutorial code Roblox Studio implementation compatibility",
+          "reason": "compatibilite Roblox non etablie",
           "topic": "forest"
         }
       ]
     },
     {
-      "query": "light shadows performance tutorial",
+      "query": "light shadows performance settings",
       "topic": "lighting",
       "depth": 1,
       "origin": "relance",
       "status": "done",
-      "created": 0,
-      "rejected": 5,
-      "duplicates": 7,
-      "fetched": 5,
-      "notes": [],
+      "created": 1,
+      "rejected": 2,
+      "duplicates": 9,
+      "fetched": 3,
+      "notes": [
+        {
+          "id": "vdn-c84c688ead4e",
+          "path": "knowledge/lighting/c84c688ead4e-the-problem-with-shadows-from-light-sources.md",
+          "status": "documente",
+          "topic": "lighting",
+          "query": "light shadows performance settings",
+          "url": "https://devforum.roblox.com/t/2074681",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee"
+          ]
+        }
+      ],
       "followups": [
         {
-          "query": "light shadows performance tutorial step by step implementation tutorial code",
-          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-          "topic": "lighting"
-        },
-        {
-          "query": "light shadows performance tutorial Roblox Studio implementation compatibility",
+          "query": "light shadows performance settings Roblox Studio implementation compatibility",
           "reason": "compatibilite Roblox non etablie",
           "topic": "lighting"
         }
       ]
     },
     {
-      "query": "snow footprints decal tutorial",
+      "query": "snow footprints decal settings",
       "topic": "snow",
       "depth": 1,
       "origin": "relance",
       "status": "done",
       "created": 0,
-      "rejected": 4,
-      "duplicates": 8,
-      "fetched": 4,
+      "rejected": 6,
+      "duplicates": 6,
+      "fetched": 6,
       "notes": [],
       "followups": []
     }
   ],
-  "created": 2,
-  "fetched": 22,
-  "rejected": 20,
-  "followups_added": 4,
+  "created": 1,
+  "fetched": 23,
+  "rejected": 22,
+  "followups_added": 2,
   "seeded": 0,
   "recovered": 0,
   "errors": [],
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 77,
+      "pending": 75,
       "running": 0,
-      "done": 419,
+      "done": 422,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
       "date": "2026-12-29",
-      "items": 8,
-      "fetch": 46
+      "items": 12,
+      "fetch": 69
     },
     "next": [
       {
-        "query": "tree foliage cards tutorial",
+        "query": "tree foliage cards step by step implementation tutorial code",
         "topic": "spruce",
-        "priority": 9.5,
-        "depth": 1,
-        "origin": "relance"
-      },
-      {
-        "query": "flashlight shadows forest step by step implementation tutorial code",
-        "topic": "forest",
         "priority": 9.5,
         "depth": 1,
         "origin": "relance_lacune"
       },
       {
-        "query": "light shadows performance settings",
-        "topic": "lighting",
-        "priority": 8.5,
+        "query": "forest streaming trees tutorial",
+        "topic": "forest",
+        "priority": 9.5,
         "depth": 1,
         "origin": "relance"
       },
       {
-        "query": "snow footprints decal settings",
-        "topic": "snow",
+        "query": "light shadows performance Roblox Studio implementation compatibility",
+        "topic": "lighting",
         "priority": 8.5,
         "depth": 1,
-        "origin": "relance"
+        "origin": "relance_lacune"
       },
       {
         "query": "first person camera Roblox Studio implementation compatibility",
@@ -162,6 +131,13 @@
         "priority": 8.5,
         "depth": 1,
         "origin": "relance_lacune"
+      },
+      {
+        "query": "snow MaterialVariant settings",
+        "topic": "snow",
+        "priority": 8.5,
+        "depth": 1,
+        "origin": "relance"
       }
     ]
   }

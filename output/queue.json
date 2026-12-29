@@ -3761,33 +3761,27 @@
       "depth": 1,
       "parent": "68a09d5f4792831d",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-b7c6aa72293b)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-18T18:53:19+00:00",
-      "updated": "2026-12-27T08:51:47+00:00",
+      "updated": "2026-12-29T18:51:24+00:00",
       "result": {
         "returned": 12,
-        "fetched": 8,
-        "created": 3,
-        "rejected": 5,
-        "duplicates": 4,
+        "fetched": 3,
+        "created": 1,
+        "rejected": 2,
+        "duplicates": 9,
         "updated": 0,
         "notes": [
-          "vdn-a96e07091a68",
-          "vdn-6fb4cade25ec",
-          "vdn-6feceb8ca722"
+          "vdn-c84c688ead4e"
         ],
         "followups": [
-          "Lighting settings",
-          "Lighting Ambient",
-          "Lighting OutdoorAmbient",
-          "light shadows performance settings step by step implementation tutorial code",
           "light shadows performance settings Roblox Studio implementation compatibility"
         ],
         "errors": 0
       },
-      "started_ts": 1795197048.5772502,
-      "finished_ts": 1795197061.0571053
+      "started_ts": 1798570279.563846,
+      "finished_ts": 1798570284.8113582
     },
     "ef9833e15fc7491f": {
       "key": "ef9833e15fc7491f",
@@ -3931,25 +3925,23 @@
       "depth": 1,
       "parent": "b194a61a4d147c60",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-fc2e67312ba6)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-18T18:53:31+00:00",
-      "updated": "2026-12-27T20:42:05+00:00",
+      "updated": "2026-12-29T18:51:34+00:00",
       "result": {
         "returned": 12,
-        "fetched": 8,
-        "created": 1,
-        "rejected": 7,
-        "duplicates": 3,
+        "fetched": 6,
+        "created": 0,
+        "rejected": 6,
+        "duplicates": 6,
         "updated": 0,
-        "notes": [
-          "vdn-0258c29be0fa"
-        ],
+        "notes": [],
         "followups": [],
         "errors": 0
       },
-      "started_ts": 1795274612.318433,
-      "finished_ts": 1795274625.7923598
+      "started_ts": 1798570284.829051,
+      "finished_ts": 1798570294.461415
     },
     "7aaaeb1b839b3096": {
       "key": "7aaaeb1b839b3096",
@@ -4684,10 +4676,10 @@
       "depth": 2,
       "parent": "610151593f1217cc",
       "reason": "compatibilite Roblox non etablie",
-      "status": "done",
+      "status": "pending",
       "attempts": 0,
       "created": "2026-11-20T17:51:01+00:00",
-      "updated": "2026-11-25T00:46:28+00:00",
+      "updated": "2026-12-29T18:51:24+00:00",
       "result": {
         "returned": 12,
         "fetched": 7,
@@ -13663,11 +13655,23 @@
       "depth": 1,
       "parent": "3f271eab6bf88710",
       "reason": "lacune : aucune etape exploitable (vdn-1e41665c73a3)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-26T21:52:01+00:00",
-      "updated": "2026-12-26T21:52:01+00:00",
-      "result": null
+      "updated": "2026-12-29T18:51:09+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 0,
+        "rejected": 8,
+        "duplicates": 3,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1798570256.4429767,
+      "finished_ts": 1798570269.5294526
     },
     "c98d673426993a64": {
       "key": "c98d673426993a64",
@@ -13693,11 +13697,25 @@
       "depth": 1,
       "parent": "76d4593c78a99f5f",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-26T21:52:09+00:00",
-      "updated": "2026-12-26T21:52:09+00:00",
-      "result": null
+      "updated": "2026-12-29T18:51:19+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 6,
+        "created": 0,
+        "rejected": 6,
+        "duplicates": 6,
+        "updated": 0,
+        "notes": [],
+        "followups": [
+          "flashlight shadows forest step by step implementation tutorial code Roblox Studio implementation compatibility"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1798570269.5473926,
+      "finished_ts": 1798570279.5467076
     },
     "07e0c9e03abb55eb": {
       "key": "07e0c9e03abb55eb",
@@ -14226,11 +14244,26 @@
       "created": "2026-12-29T11:01:54+00:00",
       "updated": "2026-12-29T11:01:54+00:00",
       "result": null
+    },
+    "ae69bee3d5ba38f6": {
+      "key": "ae69bee3d5ba38f6",
+      "topic": "forest",
+      "query": "flashlight shadows forest step by step implementation tutorial code Roblox Studio implementation compatibility",
+      "priority": 9.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "77895c766df4d633",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-29T18:51:19+00:00",
+      "updated": "2026-12-29T18:51:19+00:00",
+      "result": null
     }
   },
   "daily": {
     "date": "2026-12-29",
-    "items": 8,
-    "fetch": 46
+    "items": 12,
+    "fetch": 69
   }
 }
