@@ -1,19 +1,19 @@
 {
-  "started_utc": "2026-12-28T19:03:59+00:00",
+  "started_utc": "2026-12-29T02:25:47+00:00",
   "version": "5.0",
   "queries": 1,
   "trials": 3,
-  "returned": 12,
-  "fetched": 8,
+  "returned": 9,
+  "fetched": 5,
   "accepted": 0,
   "created": 0,
   "updated": 0,
-  "duplicates": 1,
-  "rejected": 8,
+  "duplicates": 4,
+  "rejected": 5,
   "errors": [],
   "rejection_reasons": {
-    "hors sujet": 6,
-    "pas assez de contenu technique": 6,
+    "hors sujet": 5,
+    "pas assez de contenu technique": 3,
     "aucun lien avec Roblox ou la chaîne Blender": 1
   },
   "trials_detail": [
@@ -21,66 +21,56 @@
       "provider": "roblox_docs",
       "topic": "fps_camera",
       "origin": "relance_lacune",
-      "strategy": "synonyms",
-      "query": "camera bobbing CFrame step",
+      "strategy": "terms",
+      "query": "viewmodel arms camera step",
       "returned": 4,
       "accepted": 0,
       "new": 0,
       "updated": 0,
-      "duplicates": 1,
-      "offtopic": 3,
+      "duplicates": 2,
+      "offtopic": 2,
       "error": null,
-      "technical_mean": 0.08,
-      "duration_s": 3.39,
+      "technical_mean": 0.12,
+      "duration_s": 2.19,
       "reward": 0.0
     },
     {
       "provider": "devforum",
       "topic": "fps_camera",
       "origin": "relance_lacune",
-      "strategy": "terms",
-      "query": "camera bobbing CFrame step",
+      "strategy": "synonyms",
+      "query": "viewmodel arms camera step",
       "returned": 4,
       "accepted": 0,
       "new": 0,
       "updated": 0,
-      "duplicates": 0,
-      "offtopic": 4,
+      "duplicates": 2,
+      "offtopic": 2,
       "error": null,
-      "technical_mean": 0.04,
-      "duration_s": 5.65,
+      "technical_mean": 0.1,
+      "duration_s": 2.96,
       "reward": 0.0
     },
     {
       "provider": "github",
       "topic": "fps_camera",
       "origin": "relance_lacune",
-      "strategy": "terms",
-      "query": "camera bobbing CFrame step",
-      "returned": 4,
+      "strategy": "facet",
+      "query": "viewmodel arms camera settings",
+      "returned": 1,
       "accepted": 0,
       "new": 0,
       "updated": 0,
       "duplicates": 0,
       "offtopic": 1,
       "error": null,
-      "technical_mean": 0.0,
-      "duration_s": 2.83,
+      "technical_mean": 0.04,
+      "duration_s": 2.31,
       "reward": 0.0
     }
   ],
   "created_notes": [],
   "rejected_candidates": [
-    {
-      "topical": 0.333,
-      "technical": 0.0,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.333 < 0.5)",
-        "pas assez de contenu technique (0.0)"
-      ]
-    },
     {
       "topical": 0.083,
       "technical": 0.2,
@@ -91,12 +81,12 @@
       ]
     },
     {
-      "topical": 0.417,
+      "topical": 0.333,
       "technical": 0.04,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.417 < 0.5)",
+        "hors sujet (pertinence 0.333 < 0.5)",
         "pas assez de contenu technique (0.04)"
       ]
     },
@@ -110,42 +100,24 @@
       ]
     },
     {
-      "topical": 0.5,
-      "technical": 0.0,
+      "topical": 0.25,
+      "technical": 0.04,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "pas assez de contenu technique (0.0)"
-      ]
-    },
-    {
-      "topical": 0.667,
-      "technical": 0.0,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "pas assez de contenu technique (0.0)"
-      ]
-    },
-    {
-      "topical": 0.333,
-      "technical": 0.0,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.333 < 0.5)",
-        "pas assez de contenu technique (0.0)"
+        "hors sujet (pertinence 0.25 < 0.5)",
+        "pas assez de contenu technique (0.04)"
       ]
     },
     {
       "topical": 0.25,
-      "technical": 0.0,
+      "technical": 0.04,
       "roblox": false,
       "noise": [],
       "reasons": [
         "hors sujet (pertinence 0.25 < 0.5)",
         "aucun lien avec Roblox ou la chaîne Blender",
-        "pas assez de contenu technique (0.0)"
+        "pas assez de contenu technique (0.04)"
       ]
     }
   ],
@@ -154,5 +126,5 @@
     "devforum",
     "github"
   ],
-  "finished_utc": "2026-12-28T19:04:11+00:00"
+  "finished_utc": "2026-12-29T02:25:54+00:00"
 }

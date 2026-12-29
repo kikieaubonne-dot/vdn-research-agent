@@ -2,7 +2,7 @@
 
 Classement : statut, puis confiance, puis niveau de la source (1 = doc officielle). Les fiches rejetées sont en bas, gardées pour l'historique.
 
-## Documenté (11)
+## Documenté (12)
 
 - [[forest/6055d2f0bb67-atmospheric-effects|Atmospheric effects]] — niv. 1 · conf. moyenne — « Every property of the `Class.Atmosphere` object inside the `Class.Lighting` service works together to support the overall vision, themes, an… »
 - [[forest/a27deff12d34-class-lighting|Class: Lighting]] — niv. 1 · conf. moyenne — « It includes a range of adjustable properties that you can use to change how lighting appears and interacts with other objects." »
@@ -14,6 +14,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[forest/83adc3b9935f-fog-vs-atmosphere-lighting-feedback|Fog vs Atmosphere [LIGHTING FEEDBACK]]] — niv. 2 · conf. faible — « Biggest difference between the 2 lighting settings is that Atmosphere is missing all these areas that should be shaded on max graphics »
 - [[forest/35f0bc2109a4-how-can-i-make-custom-fog-around-player-without-at|How can i make custom fog around player without atmosphere?]] — niv. 2 · conf. faible — « And they made some fog around player, but i have problem… If i will use lighting fog it will be super bright, and if i will make it not brig… »
 - [[forest/7f5fd0196f65-important-shadow-rendering-problem|Important shadow rendering problem]] — niv. 2 · conf. faible — « ShadowMap Shadows Only Render When Close Building Support »
+- [[forest/4597535dfd0c-lighting-tutorial-how-to-use-lighting|Lighting Tutorial - How to use Lighting]] — niv. 2 · conf. faible — « Especially for modern builds, realistic sunrays, fog, and atmosphere can set the correct tone. »
 - [[forest/a374396f6529-lighting-problems|Lighting problems]] — niv. 2 · conf. faible — « You can try setting it to night, but this will make it a bit darker, but you can up the brightness with color correction. »
 
 ## Candidat (22)

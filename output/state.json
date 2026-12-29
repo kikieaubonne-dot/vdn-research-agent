@@ -372,14 +372,14 @@
     "snow terrain material tutorial": 1,
     "Atmosphere Offset tutorial": 1,
     "camera bobbing CFrame step by step implementation tutorial code": 2,
-    "snowfall particles step by step implementation tutorial code": 1,
+    "snowfall particles step by step implementation tutorial code": 2,
     "ColorCorrection horror step by step implementation tutorial code": 1,
     "Atmosphere Offset step by step implementation tutorial code": 1,
     "camera bobbing CFrame settings": 1,
     "light shadows performance tutorial": 1,
     "Decal Color3": 1,
     "Atmosphere Offset Roblox Studio implementation compatibility": 1,
-    "viewmodel arms camera step by step implementation tutorial code": 1,
+    "viewmodel arms camera step by step implementation tutorial code": 2,
     "light shadows performance settings": 1,
     "Decal Transparency": 1,
     "forest atmosphere fog settings step by step implementation tutorial code": 1,
@@ -757,9 +757,11 @@
     "ledge shimmy system tutorial Roblox Studio implementation compatibility": 1,
     "parkour climbing animation settings": 1,
     "parkour climbing animation Roblox Studio implementation compatibility step by step implementation tutorial code": 1,
-    "night forest lighting settings": 1
+    "night forest lighting settings": 1,
+    "night forest lighting tutorial": 1,
+    "foliage SurfaceAppearance transparency settings": 1
   },
-  "runs": 501,
+  "runs": 505,
   "errors": [],
   "rotation": 4
 }

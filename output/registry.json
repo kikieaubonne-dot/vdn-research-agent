@@ -2451,6 +2451,14 @@
   "https://github.com/alexvoda12/snow-desktop": {
    "id": "vdn-6971c28f19d6",
    "path": "knowledge/snow/6971c28f19d6-alexvoda12-snow-desktop-snowfall-overlay-for-linux.md"
+  },
+  "https://devforum.roblox.com/t/817013": {
+   "id": "vdn-4597535dfd0c",
+   "path": "knowledge/forest/4597535dfd0c-lighting-tutorial-how-to-use-lighting.md"
+  },
+  "https://github.com/jaix-byte/foliage-audit": {
+   "id": "vdn-759c834b6c81",
+   "path": "knowledge/vegetation/759c834b6c81-jaix-byte-foliage-audit-finds-the-settings-that-ma.md"
   }
  },
  "fingerprints": {
@@ -5360,6 +5368,19 @@
   "cdcc8fa74b2639ce": "vdn-fdf885eeddec",
   "579be03be793298a": "vdn-fdf885eeddec",
   "742daddf40044fa4": "vdn-6971c28f19d6",
-  "6ad41b6098789486": "vdn-d5305e427f1c"
+  "6ad41b6098789486": "vdn-d5305e427f1c",
+  "ff67eb3b0b8cc825": "vdn-4597535dfd0c",
+  "90c72d9d4e106c29": "vdn-4597535dfd0c",
+  "137a137ded73d4ea": "vdn-4597535dfd0c",
+  "b1748e2bc075ab68": "vdn-4597535dfd0c",
+  "8474c5aa474a8604": "vdn-4597535dfd0c",
+  "360deb3b92f54934": "vdn-8961473c9e3b",
+  "a1cdc074b4207e91": "vdn-759c834b6c81",
+  "4501d341a5cff524": "vdn-759c834b6c81",
+  "81b0a0449bfd8613": "vdn-759c834b6c81",
+  "26cd654c28fd8968": "vdn-759c834b6c81",
+  "b1240a62804955a5": "vdn-1f15bee576dd",
+  "8b138ea26acc9cbe": "vdn-a725f6f277f1",
+  "ab44fc4c5e1a5ee5": "vdn-a725f6f277f1"
  }
 }
