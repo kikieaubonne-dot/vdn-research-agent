@@ -2459,6 +2459,14 @@
   "https://github.com/jaix-byte/foliage-audit": {
    "id": "vdn-759c834b6c81",
    "path": "knowledge/vegetation/759c834b6c81-jaix-byte-foliage-audit-finds-the-settings-that-ma.md"
+  },
+  "https://github.com/tunbridgep/doom-flashlight": {
+   "id": "vdn-1933546d8cf8",
+   "path": "knowledge/forest/1933546d8cf8-tunbridgep-doom-flashlight-adds-a-simple-flashligh.md"
+  },
+  "https://github.com/dobrdigital/android.webcam.obs": {
+   "id": "vdn-ccf0608e96c3",
+   "path": "knowledge/forest/ccf0608e96c3-dobrdigital-android-webcam-obs-old-android-phone-w.md"
   }
  },
  "fingerprints": {
@@ -5381,6 +5389,18 @@
   "26cd654c28fd8968": "vdn-759c834b6c81",
   "b1240a62804955a5": "vdn-1f15bee576dd",
   "8b138ea26acc9cbe": "vdn-a725f6f277f1",
-  "ab44fc4c5e1a5ee5": "vdn-a725f6f277f1"
+  "ab44fc4c5e1a5ee5": "vdn-a725f6f277f1",
+  "0b134583226b0a09": "vdn-88fb009b4310",
+  "5080815b688d3297": "vdn-88fb009b4310",
+  "60f8977903355f3c": "vdn-88fb009b4310",
+  "02be7ff7ae405c5b": "vdn-88fb009b4310",
+  "f69723d5d419f01b": "vdn-88fb009b4310",
+  "47124797aa122a7a": "vdn-88fb009b4310",
+  "4f56846721609ad9": "vdn-88fb009b4310",
+  "45975d7c335845c4": "vdn-88fb009b4310",
+  "fc70be4dc6292a8c": "vdn-ccf0608e96c3",
+  "fd73b7d7bc901c81": "vdn-ccf0608e96c3",
+  "eb76a1ab0e72c644": "vdn-ccf0608e96c3",
+  "b6540ad74eb77bf8": "vdn-ba5deb37c57b"
  }
 }

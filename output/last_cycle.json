@@ -1,88 +1,115 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-29T02:25:12+00:00",
-  "finished": "2026-12-29T02:25:55+00:00",
+  "started": "2026-12-29T11:01:22+00:00",
+  "finished": "2026-12-29T11:02:03+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "night forest lighting tutorial",
-      "topic": "forest",
-      "depth": 1,
-      "origin": "relance",
-      "status": "done",
-      "created": 1,
-      "rejected": 5,
-      "duplicates": 6,
-      "fetched": 6,
-      "notes": [
-        {
-          "id": "vdn-4597535dfd0c",
-          "path": "knowledge/forest/4597535dfd0c-lighting-tutorial-how-to-use-lighting.md",
-          "status": "documente",
-          "topic": "forest",
-          "query": "night forest lighting tutorial",
-          "url": "https://devforum.roblox.com/t/817013",
-          "missing": [
-            "aucun parametre chiffre dans la source"
-          ]
-        }
-      ],
-      "followups": []
-    },
-    {
-      "query": "foliage SurfaceAppearance transparency settings",
+      "query": "foliage SurfaceAppearance transparency step by step implementation tutorial code",
       "topic": "spruce",
-      "depth": 1,
-      "origin": "relance",
-      "status": "done",
-      "created": 1,
-      "rejected": 7,
-      "duplicates": 4,
-      "fetched": 8,
-      "notes": [
-        {
-          "id": "vdn-759c834b6c81",
-          "path": "knowledge/vegetation/759c834b6c81-jaix-byte-foliage-audit-finds-the-settings-that-ma.md",
-          "status": "candidat",
-          "topic": "spruce",
-          "query": "foliage SurfaceAppearance transparency settings",
-          "url": "https://github.com/jaix-byte/foliage-audit",
-          "missing": []
-        }
-      ],
-      "followups": []
-    },
-    {
-      "query": "snowfall particles step by step implementation tutorial code",
-      "topic": "snow",
       "depth": 1,
       "origin": "relance_lacune",
       "status": "done",
       "created": 0,
-      "rejected": 5,
-      "duplicates": 5,
-      "fetched": 5,
+      "rejected": 8,
+      "duplicates": 4,
+      "fetched": 8,
       "notes": [],
       "followups": []
     },
     {
-      "query": "viewmodel arms camera step by step implementation tutorial code",
-      "topic": "fps_camera",
+      "query": "flashlight shadows forest Roblox Studio implementation compatibility",
+      "topic": "forest",
       "depth": 1,
       "origin": "relance_lacune",
       "status": "done",
+      "created": 2,
+      "rejected": 3,
+      "duplicates": 3,
+      "fetched": 5,
+      "notes": [
+        {
+          "id": "vdn-1933546d8cf8",
+          "path": "knowledge/forest/1933546d8cf8-tunbridgep-doom-flashlight-adds-a-simple-flashligh.md",
+          "status": "candidat",
+          "topic": "forest",
+          "query": "flashlight shadows forest Roblox Studio implementation compatibility",
+          "url": "https://github.com/tunbridgep/doom-flashlight",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee",
+            "aucune etape exploitable"
+          ]
+        },
+        {
+          "id": "vdn-ccf0608e96c3",
+          "path": "knowledge/forest/ccf0608e96c3-dobrdigital-android-webcam-obs-old-android-phone-w.md",
+          "status": "candidat",
+          "topic": "forest",
+          "query": "flashlight shadows forest Roblox Studio implementation compatibility",
+          "url": "https://github.com/dobrdigital/android.webcam.obs",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee",
+            "aucune etape exploitable"
+          ]
+        }
+      ],
+      "followups": [
+        {
+          "query": "flashlight shadows forest settings",
+          "reason": "lacune : aucun parametre chiffre dans la source (vdn-1933546d8cf8)",
+          "topic": "forest"
+        },
+        {
+          "query": "flashlight shadows forest tutorial",
+          "reason": "lacune : aucune etape exploitable (vdn-1933546d8cf8)",
+          "topic": "forest"
+        }
+      ]
+    },
+    {
+      "query": "light shadows performance tutorial",
+      "topic": "lighting",
+      "depth": 1,
+      "origin": "relance",
+      "status": "done",
       "created": 0,
       "rejected": 5,
-      "duplicates": 4,
+      "duplicates": 7,
       "fetched": 5,
+      "notes": [],
+      "followups": [
+        {
+          "query": "light shadows performance tutorial step by step implementation tutorial code",
+          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+          "topic": "lighting"
+        },
+        {
+          "query": "light shadows performance tutorial Roblox Studio implementation compatibility",
+          "reason": "compatibilite Roblox non etablie",
+          "topic": "lighting"
+        }
+      ]
+    },
+    {
+      "query": "snow footprints decal tutorial",
+      "topic": "snow",
+      "depth": 1,
+      "origin": "relance",
+      "status": "done",
+      "created": 0,
+      "rejected": 4,
+      "duplicates": 8,
+      "fetched": 4,
       "notes": [],
       "followups": []
     }
   ],
   "created": 2,
-  "fetched": 24,
-  "rejected": 22,
-  "followups_added": 0,
+  "fetched": 22,
+  "rejected": 20,
+  "followups_added": 4,
   "seeded": 0,
   "recovered": 0,
   "errors": [],
@@ -91,39 +118,39 @@
     "counts": {
       "pending": 77,
       "running": 0,
-      "done": 415,
+      "done": 419,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
       "date": "2026-12-29",
-      "items": 4,
-      "fetch": 24
+      "items": 8,
+      "fetch": 46
     },
     "next": [
       {
-        "query": "foliage SurfaceAppearance transparency step by step implementation tutorial code",
+        "query": "tree foliage cards tutorial",
         "topic": "spruce",
         "priority": 9.5,
         "depth": 1,
-        "origin": "relance_lacune"
+        "origin": "relance"
       },
       {
-        "query": "flashlight shadows forest Roblox Studio implementation compatibility",
+        "query": "flashlight shadows forest step by step implementation tutorial code",
         "topic": "forest",
         "priority": 9.5,
         "depth": 1,
         "origin": "relance_lacune"
       },
       {
-        "query": "light shadows performance tutorial",
+        "query": "light shadows performance settings",
         "topic": "lighting",
         "priority": 8.5,
         "depth": 1,
         "origin": "relance"
       },
       {
-        "query": "snow footprints decal tutorial",
+        "query": "snow footprints decal settings",
         "topic": "snow",
         "priority": 8.5,
         "depth": 1,

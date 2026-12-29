@@ -376,7 +376,7 @@
     "ColorCorrection horror step by step implementation tutorial code": 1,
     "Atmosphere Offset step by step implementation tutorial code": 1,
     "camera bobbing CFrame settings": 1,
-    "light shadows performance tutorial": 1,
+    "light shadows performance tutorial": 2,
     "Decal Color3": 1,
     "Atmosphere Offset Roblox Studio implementation compatibility": 1,
     "viewmodel arms camera step by step implementation tutorial code": 2,
@@ -385,7 +385,7 @@
     "forest atmosphere fog settings step by step implementation tutorial code": 1,
     "viewmodel arms camera tutorial": 1,
     "light shadows performance Roblox Studio implementation compatibility": 1,
-    "snow footprints decal tutorial": 1,
+    "snow footprints decal tutorial": 2,
     "viewmodel arms camera settings": 1,
     "Decal settings": 1,
     "flashlight SpotLight shadows Roblox Studio implementation compatibility": 1,
@@ -759,9 +759,11 @@
     "parkour climbing animation Roblox Studio implementation compatibility step by step implementation tutorial code": 1,
     "night forest lighting settings": 1,
     "night forest lighting tutorial": 1,
-    "foliage SurfaceAppearance transparency settings": 1
+    "foliage SurfaceAppearance transparency settings": 1,
+    "foliage SurfaceAppearance transparency step by step implementation tutorial code": 1,
+    "flashlight shadows forest Roblox Studio implementation compatibility": 1
   },
-  "runs": 505,
+  "runs": 509,
   "errors": [],
   "rotation": 4
 }

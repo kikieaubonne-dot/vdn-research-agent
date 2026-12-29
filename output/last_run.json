@@ -1,123 +1,118 @@
 {
-  "started_utc": "2026-12-29T02:25:47+00:00",
+  "started_utc": "2026-12-29T11:01:54+00:00",
   "version": "5.0",
   "queries": 1,
   "trials": 3,
-  "returned": 9,
-  "fetched": 5,
+  "returned": 12,
+  "fetched": 4,
   "accepted": 0,
   "created": 0,
   "updated": 0,
-  "duplicates": 4,
-  "rejected": 5,
+  "duplicates": 8,
+  "rejected": 4,
   "errors": [],
   "rejection_reasons": {
-    "hors sujet": 5,
-    "pas assez de contenu technique": 3,
-    "aucun lien avec Roblox ou la chaîne Blender": 1
+    "hors sujet": 4,
+    "aucun lien avec Roblox ou la chaîne Blender": 4,
+    "pas assez de contenu technique": 4
   },
   "trials_detail": [
     {
       "provider": "roblox_docs",
-      "topic": "fps_camera",
-      "origin": "relance_lacune",
+      "topic": "snow",
+      "origin": "relance",
       "strategy": "terms",
-      "query": "viewmodel arms camera step",
+      "query": "snow footprints decal tutorial",
       "returned": 4,
       "accepted": 0,
       "new": 0,
       "updated": 0,
-      "duplicates": 2,
-      "offtopic": 2,
+      "duplicates": 4,
+      "offtopic": 0,
       "error": null,
-      "technical_mean": 0.12,
-      "duration_s": 2.19,
+      "technical_mean": 0.0,
+      "duration_s": 0.01,
       "reward": 0.0
     },
     {
       "provider": "devforum",
-      "topic": "fps_camera",
-      "origin": "relance_lacune",
-      "strategy": "synonyms",
-      "query": "viewmodel arms camera step",
+      "topic": "snow",
+      "origin": "relance",
+      "strategy": "terms",
+      "query": "snow footprints decal tutorial",
       "returned": 4,
       "accepted": 0,
       "new": 0,
       "updated": 0,
-      "duplicates": 2,
-      "offtopic": 2,
+      "duplicates": 4,
+      "offtopic": 0,
       "error": null,
-      "technical_mean": 0.1,
-      "duration_s": 2.96,
+      "technical_mean": 0.0,
+      "duration_s": 0.39,
       "reward": 0.0
     },
     {
       "provider": "github",
-      "topic": "fps_camera",
-      "origin": "relance_lacune",
-      "strategy": "facet",
-      "query": "viewmodel arms camera settings",
-      "returned": 1,
+      "topic": "snow",
+      "origin": "relance",
+      "strategy": "terms",
+      "query": "snow footprints decal tutorial",
+      "returned": 4,
       "accepted": 0,
       "new": 0,
       "updated": 0,
       "duplicates": 0,
-      "offtopic": 1,
+      "offtopic": 4,
       "error": null,
-      "technical_mean": 0.04,
-      "duration_s": 2.31,
+      "technical_mean": 0.0,
+      "duration_s": 7.76,
       "reward": 0.0
     }
   ],
   "created_notes": [],
   "rejected_candidates": [
     {
-      "topical": 0.083,
-      "technical": 0.2,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.083 < 0.5)"
-      ]
-    },
-    {
-      "topical": 0.333,
-      "technical": 0.04,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.333 < 0.5)",
-        "pas assez de contenu technique (0.04)"
-      ]
-    },
-    {
-      "topical": 0.333,
-      "technical": 0.16,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.333 < 0.5)"
-      ]
-    },
-    {
-      "topical": 0.25,
-      "technical": 0.04,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.25 < 0.5)",
-        "pas assez de contenu technique (0.04)"
-      ]
-    },
-    {
-      "topical": 0.25,
-      "technical": 0.04,
+      "topical": 0.417,
+      "technical": 0.0,
       "roblox": false,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.25 < 0.5)",
+        "hors sujet (pertinence 0.417 < 0.5)",
         "aucun lien avec Roblox ou la chaîne Blender",
-        "pas assez de contenu technique (0.04)"
+        "pas assez de contenu technique (0.0)"
+      ]
+    },
+    {
+      "topical": 0.292,
+      "technical": 0.0,
+      "roblox": false,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.292 < 0.5)",
+        "aucun lien avec Roblox ou la chaîne Blender",
+        "pas assez de contenu technique (0.0)"
+      ]
+    },
+    {
+      "topical": 0.417,
+      "technical": 0.0,
+      "roblox": false,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.417 < 0.5)",
+        "aucun lien avec Roblox ou la chaîne Blender",
+        "pas assez de contenu technique (0.0)"
+      ]
+    },
+    {
+      "topical": 0.417,
+      "technical": 0.0,
+      "roblox": false,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.417 < 0.5)",
+        "aucun lien avec Roblox ou la chaîne Blender",
+        "pas assez de contenu technique (0.0)"
       ]
     }
   ],
@@ -126,5 +121,5 @@
     "devforum",
     "github"
   ],
-  "finished_utc": "2026-12-29T02:25:54+00:00"
+  "finished_utc": "2026-12-29T11:02:02+00:00"
 }

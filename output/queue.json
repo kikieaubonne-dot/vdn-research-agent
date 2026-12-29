@@ -3731,30 +3731,26 @@
       "depth": 1,
       "parent": "68a09d5f4792831d",
       "reason": "lacune : aucune etape exploitable (vdn-8152f2156515)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-18T18:53:19+00:00",
-      "updated": "2026-12-27T08:51:47+00:00",
+      "updated": "2026-12-29T11:01:54+00:00",
       "result": {
         "returned": 12,
-        "fetched": 8,
-        "created": 4,
-        "rejected": 4,
-        "duplicates": 3,
+        "fetched": 5,
+        "created": 0,
+        "rejected": 5,
+        "duplicates": 7,
         "updated": 0,
-        "notes": [
-          "vdn-d58d7cf22396",
-          "vdn-3b9900893d4b",
-          "vdn-2a7fa8075366",
-          "vdn-82c6546401ed"
-        ],
+        "notes": [],
         "followups": [
-          "Lighting limitations"
+          "light shadows performance tutorial step by step implementation tutorial code",
+          "light shadows performance tutorial Roblox Studio implementation compatibility"
         ],
         "errors": 0
       },
-      "started_ts": 1795164037.7104585,
-      "finished_ts": 1795164050.7947998
+      "started_ts": 1798542104.9854672,
+      "finished_ts": 1798542114.117291
     },
     "610151593f1217cc": {
       "key": "610151593f1217cc",
@@ -3964,23 +3960,23 @@
       "depth": 1,
       "parent": "b194a61a4d147c60",
       "reason": "lacune : aucune etape exploitable (vdn-fc2e67312ba6)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-18T18:53:31+00:00",
-      "updated": "2026-12-27T20:42:05+00:00",
+      "updated": "2026-12-29T11:02:02+00:00",
       "result": {
         "returned": 12,
-        "fetched": 8,
+        "fetched": 4,
         "created": 0,
-        "rejected": 8,
-        "duplicates": 4,
+        "rejected": 4,
+        "duplicates": 8,
         "updated": 0,
         "notes": [],
         "followups": [],
         "errors": 0
       },
-      "started_ts": 1795219229.2556088,
-      "finished_ts": 1795219242.4984841
+      "started_ts": 1798542114.133157,
+      "finished_ts": 1798542122.3327196
     },
     "a3b36bb8e2bae314": {
       "key": "a3b36bb8e2bae314",
@@ -13610,11 +13606,23 @@
       "depth": 1,
       "parent": "3d6dbac63e2e91e9",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-26T18:06:35+00:00",
-      "updated": "2026-12-26T18:06:35+00:00",
-      "result": null
+      "updated": "2026-12-29T11:01:36+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 0,
+        "rejected": 8,
+        "duplicates": 4,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1798542082.7854698,
+      "finished_ts": 1798542096.2212703
     },
     "e794be2016960fcf": {
       "key": "e794be2016960fcf",
@@ -13700,11 +13708,29 @@
       "depth": 1,
       "parent": "76d4593c78a99f5f",
       "reason": "compatibilite Roblox non etablie",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-26T21:52:09+00:00",
-      "updated": "2026-12-26T21:52:09+00:00",
-      "result": null
+      "updated": "2026-12-29T11:01:44+00:00",
+      "result": {
+        "returned": 8,
+        "fetched": 5,
+        "created": 2,
+        "rejected": 3,
+        "duplicates": 3,
+        "updated": 0,
+        "notes": [
+          "vdn-1933546d8cf8",
+          "vdn-ccf0608e96c3"
+        ],
+        "followups": [
+          "flashlight shadows forest settings",
+          "flashlight shadows forest tutorial"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1798542096.3141272,
+      "finished_ts": 1798542104.9695125
     },
     "c4dc0e6c88df8337": {
       "key": "c4dc0e6c88df8337",
@@ -14140,11 +14166,71 @@
       "created": "2026-12-28T19:03:34+00:00",
       "updated": "2026-12-28T19:03:34+00:00",
       "result": null
+    },
+    "f8eb616dcbf24830": {
+      "key": "f8eb616dcbf24830",
+      "topic": "forest",
+      "query": "flashlight shadows forest settings",
+      "priority": 9.0,
+      "origin": "relance",
+      "depth": 2,
+      "parent": "07e0c9e03abb55eb",
+      "reason": "lacune : aucun parametre chiffre dans la source (vdn-1933546d8cf8)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-29T11:01:44+00:00",
+      "updated": "2026-12-29T11:01:44+00:00",
+      "result": null
+    },
+    "be1bfdbfe81532fc": {
+      "key": "be1bfdbfe81532fc",
+      "topic": "forest",
+      "query": "flashlight shadows forest tutorial",
+      "priority": 9.0,
+      "origin": "relance",
+      "depth": 2,
+      "parent": "07e0c9e03abb55eb",
+      "reason": "lacune : aucune etape exploitable (vdn-1933546d8cf8)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-29T11:01:44+00:00",
+      "updated": "2026-12-29T11:01:44+00:00",
+      "result": null
+    },
+    "e27cc4a754cce250": {
+      "key": "e27cc4a754cce250",
+      "topic": "lighting",
+      "query": "light shadows performance tutorial step by step implementation tutorial code",
+      "priority": 8.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "197e12f70aa1401f",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-29T11:01:54+00:00",
+      "updated": "2026-12-29T11:01:54+00:00",
+      "result": null
+    },
+    "f92264456c880dca": {
+      "key": "f92264456c880dca",
+      "topic": "lighting",
+      "query": "light shadows performance tutorial Roblox Studio implementation compatibility",
+      "priority": 8.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "197e12f70aa1401f",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-29T11:01:54+00:00",
+      "updated": "2026-12-29T11:01:54+00:00",
+      "result": null
     }
   },
   "daily": {
     "date": "2026-12-29",
-    "items": 4,
-    "fetch": 24
+    "items": 8,
+    "fetch": 46
   }
 }
