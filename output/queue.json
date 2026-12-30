@@ -3792,25 +3792,25 @@
       "depth": 1,
       "parent": "68a09d5f4792831d",
       "reason": "compatibilite Roblox non etablie",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-18T18:53:19+00:00",
-      "updated": "2026-12-27T08:51:47+00:00",
+      "updated": "2026-12-30T00:40:46+00:00",
       "result": {
-        "returned": 12,
-        "fetched": 8,
-        "created": 1,
-        "rejected": 7,
-        "duplicates": 3,
+        "returned": 9,
+        "fetched": 4,
+        "created": 0,
+        "rejected": 4,
+        "duplicates": 5,
         "updated": 0,
-        "notes": [
-          "vdn-1eeec06b8f0f"
+        "notes": [],
+        "followups": [
+          "light shadows performance Roblox Studio implementation compatibility step by step implementation tutorial code"
         ],
-        "followups": [],
         "errors": 0
       },
-      "started_ts": 1795219216.2562282,
-      "finished_ts": 1795219229.2505338
+      "started_ts": 1798591240.4343615,
+      "finished_ts": 1798591246.7693005
     },
     "9b834002cfcc973a": {
       "key": "9b834002cfcc973a",
@@ -4181,27 +4181,25 @@
       "depth": 1,
       "parent": "b8df3720537dcf96",
       "reason": "compatibilite Roblox non etablie",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-19T01:15:08+00:00",
-      "updated": "2026-12-28T01:08:14+00:00",
+      "updated": "2026-12-30T00:40:57+00:00",
       "result": {
         "returned": 10,
         "fetched": 8,
-        "created": 1,
-        "rejected": 7,
+        "created": 0,
+        "rejected": 8,
         "duplicates": 2,
         "updated": 0,
-        "notes": [
-          "vdn-429ee16a736d"
-        ],
+        "notes": [],
         "followups": [
           "first person camera Roblox Studio implementation compatibility step by step implementation tutorial code"
         ],
         "errors": 0
       },
-      "started_ts": 1795297226.9032443,
-      "finished_ts": 1795297238.3828404
+      "started_ts": 1798591246.780792,
+      "finished_ts": 1798591257.8216112
     },
     "f6c2f7ad10b58b38": {
       "key": "f6c2f7ad10b58b38",
@@ -5200,10 +5198,10 @@
       "depth": 2,
       "parent": "4d15fe5b6d6ca012",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "done",
+      "status": "pending",
       "attempts": 0,
       "created": "2026-11-21T21:40:38+00:00",
-      "updated": "2026-11-25T09:52:54+00:00",
+      "updated": "2026-12-30T00:40:57+00:00",
       "result": {
         "returned": 12,
         "fetched": 8,
@@ -13682,11 +13680,23 @@
       "depth": 1,
       "parent": "3f271eab6bf88710",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-26T21:52:01+00:00",
-      "updated": "2026-12-26T21:52:01+00:00",
-      "result": null
+      "updated": "2026-12-30T00:40:27+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 0,
+        "rejected": 8,
+        "duplicates": 3,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1798591214.7597544,
+      "finished_ts": 1798591227.8312848
     },
     "77895c766df4d633": {
       "key": "77895c766df4d633",
@@ -13909,11 +13919,25 @@
       "depth": 1,
       "parent": "93d093b7a44d6d90",
       "reason": "lacune : aucune etape exploitable (vdn-2dba0c253cda)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-27T01:30:44+00:00",
-      "updated": "2026-12-27T01:30:44+00:00",
-      "result": null
+      "updated": "2026-12-30T00:40:40+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 7,
+        "created": 0,
+        "rejected": 7,
+        "duplicates": 5,
+        "updated": 0,
+        "notes": [],
+        "followups": [
+          "forest streaming trees tutorial Roblox Studio implementation compatibility"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1798591227.8429768,
+      "finished_ts": 1798591240.4223013
     },
     "7fa3fe928dc00e2f": {
       "key": "7fa3fe928dc00e2f",
@@ -14259,11 +14283,41 @@
       "created": "2026-12-29T18:51:19+00:00",
       "updated": "2026-12-29T18:51:19+00:00",
       "result": null
+    },
+    "c603d38ed19499da": {
+      "key": "c603d38ed19499da",
+      "topic": "forest",
+      "query": "forest streaming trees tutorial Roblox Studio implementation compatibility",
+      "priority": 9.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "39d1b931f14893f8",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-30T00:40:40+00:00",
+      "updated": "2026-12-30T00:40:40+00:00",
+      "result": null
+    },
+    "74adf0ac23c4da28": {
+      "key": "74adf0ac23c4da28",
+      "topic": "lighting",
+      "query": "light shadows performance Roblox Studio implementation compatibility step by step implementation tutorial code",
+      "priority": 8.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "ef9833e15fc7491f",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-30T00:40:46+00:00",
+      "updated": "2026-12-30T00:40:46+00:00",
+      "result": null
     }
   },
   "daily": {
-    "date": "2026-12-29",
-    "items": 12,
-    "fetch": 69
+    "date": "2026-12-30",
+    "items": 4,
+    "fetch": 27
   }
 }
