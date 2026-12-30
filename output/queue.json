@@ -4038,25 +4038,23 @@
       "depth": 1,
       "parent": "7add448f671e6e27",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-19T01:14:56+00:00",
-      "updated": "2026-12-27T16:13:01+00:00",
+      "updated": "2026-12-30T22:07:21+00:00",
       "result": {
         "returned": 12,
-        "fetched": 8,
+        "fetched": 7,
         "created": 0,
-        "rejected": 8,
-        "duplicates": 3,
+        "rejected": 7,
+        "duplicates": 5,
         "updated": 0,
         "notes": [],
-        "followups": [
-          "flashlight SpotLight shadows step by step implementation tutorial code Roblox Studio implementation compatibility"
-        ],
+        "followups": [],
         "errors": 0
       },
-      "started_ts": 1795297214.4749053,
-      "finished_ts": 1795297226.8979125
+      "started_ts": 1798668430.9914553,
+      "finished_ts": 1798668441.904442
     },
     "361c4157325d13d8": {
       "key": "361c4157325d13d8",
@@ -13622,11 +13620,26 @@
       "depth": 1,
       "parent": "112b264e87ab7e01",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-68d9e054d975)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-26T18:06:48+00:00",
-      "updated": "2026-12-26T18:06:48+00:00",
-      "result": null
+      "updated": "2026-12-30T22:07:31+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 5,
+        "created": 0,
+        "rejected": 5,
+        "duplicates": 7,
+        "updated": 0,
+        "notes": [],
+        "followups": [
+          "snow MaterialVariant settings step by step implementation tutorial code",
+          "snow MaterialVariant settings Roblox Studio implementation compatibility"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1798668441.9257333,
+      "finished_ts": 1798668451.068457
     },
     "d9d4a7c22acda3cf": {
       "key": "d9d4a7c22acda3cf",
@@ -13885,11 +13898,23 @@
       "depth": 1,
       "parent": "484ffbb7bb678639",
       "reason": "lacune : aucune etape exploitable (vdn-54ca31cb7607)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-27T01:30:31+00:00",
-      "updated": "2026-12-27T01:30:31+00:00",
-      "result": null
+      "updated": "2026-12-30T22:07:03+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 6,
+        "created": 0,
+        "rejected": 6,
+        "duplicates": 6,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1798668412.8948221,
+      "finished_ts": 1798668423.3490627
     },
     "d8fe14454e6099d0": {
       "key": "d8fe14454e6099d0",
@@ -14055,11 +14080,23 @@
       "depth": 1,
       "parent": "bda31c5ed4418069",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-27T16:12:54+00:00",
-      "updated": "2026-12-27T16:12:54+00:00",
-      "result": null
+      "updated": "2026-12-30T22:07:10+00:00",
+      "result": {
+        "returned": 9,
+        "fetched": 5,
+        "created": 0,
+        "rejected": 5,
+        "duplicates": 4,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1798668423.3664043,
+      "finished_ts": 1798668430.9753094
     },
     "aa68d70aad13834d": {
       "key": "aa68d70aad13834d",
@@ -14390,11 +14427,41 @@
       "created": "2026-12-30T16:08:19+00:00",
       "updated": "2026-12-30T16:08:19+00:00",
       "result": null
+    },
+    "df59f7e0b8052c59": {
+      "key": "df59f7e0b8052c59",
+      "topic": "snow",
+      "query": "snow MaterialVariant settings step by step implementation tutorial code",
+      "priority": 8.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "e794be2016960fcf",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-30T22:07:31+00:00",
+      "updated": "2026-12-30T22:07:31+00:00",
+      "result": null
+    },
+    "603fb63ae49dcf01": {
+      "key": "603fb63ae49dcf01",
+      "topic": "snow",
+      "query": "snow MaterialVariant settings Roblox Studio implementation compatibility",
+      "priority": 8.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "e794be2016960fcf",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-30T22:07:31+00:00",
+      "updated": "2026-12-30T22:07:31+00:00",
+      "result": null
     }
   },
   "daily": {
     "date": "2026-12-30",
-    "items": 12,
-    "fetch": 80
+    "items": 16,
+    "fetch": 103
   }
 }

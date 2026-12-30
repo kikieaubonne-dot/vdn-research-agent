@@ -1,76 +1,76 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-30T16:07:46+00:00",
-  "finished": "2026-12-30T16:08:33+00:00",
+  "started": "2026-12-30T22:06:52+00:00",
+  "finished": "2026-12-30T22:07:31+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "tree wind bones Roblox Studio implementation compatibility",
+      "query": "tree wind bones tutorial",
       "topic": "spruce",
       "depth": 1,
-      "origin": "relance_lacune",
+      "origin": "relance",
       "status": "done",
       "created": 0,
-      "rejected": 7,
-      "duplicates": 4,
-      "fetched": 7,
+      "rejected": 6,
+      "duplicates": 6,
+      "fetched": 6,
       "notes": [],
       "followups": []
     },
     {
-      "query": "forest streaming trees step by step implementation tutorial code",
+      "query": "dense forest optimization step by step implementation tutorial code",
       "topic": "forest",
       "depth": 1,
       "origin": "relance_lacune",
       "status": "done",
       "created": 0,
-      "rejected": 3,
-      "duplicates": 6,
-      "fetched": 3,
+      "rejected": 5,
+      "duplicates": 4,
+      "fetched": 5,
       "notes": [],
       "followups": []
     },
     {
-      "query": "flashlight SpotLight shadows settings",
+      "query": "flashlight SpotLight shadows step by step implementation tutorial code",
       "topic": "lighting",
       "depth": 1,
-      "origin": "relance",
+      "origin": "relance_lacune",
       "status": "done",
       "created": 0,
       "rejected": 7,
       "duplicates": 5,
       "fetched": 7,
       "notes": [],
-      "followups": [
-        {
-          "query": "flashlight SpotLight shadows settings step by step implementation tutorial code",
-          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-          "topic": "lighting"
-        },
-        {
-          "query": "flashlight SpotLight shadows settings Roblox Studio implementation compatibility",
-          "reason": "compatibilite Roblox non etablie",
-          "topic": "lighting"
-        }
-      ]
+      "followups": []
     },
     {
-      "query": "camera sway mouse step by step implementation tutorial code",
-      "topic": "fps_camera",
+      "query": "snow MaterialVariant settings",
+      "topic": "snow",
       "depth": 1,
-      "origin": "relance_lacune",
+      "origin": "relance",
       "status": "done",
       "created": 0,
-      "rejected": 8,
-      "duplicates": 1,
-      "fetched": 8,
+      "rejected": 5,
+      "duplicates": 7,
+      "fetched": 5,
       "notes": [],
-      "followups": []
+      "followups": [
+        {
+          "query": "snow MaterialVariant settings step by step implementation tutorial code",
+          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+          "topic": "snow"
+        },
+        {
+          "query": "snow MaterialVariant settings Roblox Studio implementation compatibility",
+          "reason": "compatibilite Roblox non etablie",
+          "topic": "snow"
+        }
+      ]
     }
   ],
   "created": 0,
-  "fetched": 25,
-  "rejected": 25,
+  "fetched": 23,
+  "rejected": 23,
   "followups_added": 2,
   "seeded": 0,
   "recovered": 0,
@@ -78,45 +78,45 @@
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 69,
+      "pending": 67,
       "running": 0,
-      "done": 432,
+      "done": 436,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
       "date": "2026-12-30",
-      "items": 12,
-      "fetch": 80
+      "items": 16,
+      "fetch": 103
     },
     "next": [
       {
-        "query": "tree wind bones tutorial",
+        "query": "tree wind bones step by step implementation tutorial code",
         "topic": "spruce",
         "priority": 9.5,
         "depth": 1,
-        "origin": "relance"
+        "origin": "relance_lacune"
       },
       {
-        "query": "dense forest optimization step by step implementation tutorial code",
+        "query": "dense forest optimization Roblox Studio implementation compatibility",
         "topic": "forest",
         "priority": 9.5,
         "depth": 1,
         "origin": "relance_lacune"
       },
       {
-        "query": "flashlight SpotLight shadows step by step implementation tutorial code",
+        "query": "flashlight SpotLight shadows tutorial",
         "topic": "lighting",
         "priority": 8.5,
         "depth": 1,
-        "origin": "relance_lacune"
+        "origin": "relance"
       },
       {
-        "query": "snow MaterialVariant settings",
+        "query": "snow accumulation mesh step by step implementation tutorial code",
         "topic": "snow",
         "priority": 8.5,
         "depth": 1,
-        "origin": "relance"
+        "origin": "relance_lacune"
       },
       {
         "query": "viewmodel arms camera Roblox Studio implementation compatibility",

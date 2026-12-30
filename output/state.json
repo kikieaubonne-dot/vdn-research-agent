@@ -394,7 +394,7 @@
     "flashlight SpotLight shadows settings": 2,
     "first person camera settings": 1,
     "hands flashlight animation": 1,
-    "flashlight SpotLight shadows step by step implementation tutorial code": 1,
+    "flashlight SpotLight shadows step by step implementation tutorial code": 2,
     "first person camera Roblox Studio implementation compatibility": 2,
     "snow terrain material tutorial step by step implementation tutorial code": 2,
     "arms Motor6D viewmodel": 1,
@@ -769,9 +769,12 @@
     "tree foliage cards settings": 1,
     "forest streaming trees Roblox Studio implementation compatibility": 1,
     "tree wind bones Roblox Studio implementation compatibility": 1,
-    "forest streaming trees step by step implementation tutorial code": 1
+    "forest streaming trees step by step implementation tutorial code": 1,
+    "tree wind bones tutorial": 1,
+    "dense forest optimization step by step implementation tutorial code": 1,
+    "snow MaterialVariant settings": 1
   },
-  "runs": 525,
+  "runs": 529,
   "errors": [],
   "rotation": 4
 }
