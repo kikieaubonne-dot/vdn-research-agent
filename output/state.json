@@ -388,7 +388,7 @@
     "snow footprints decal tutorial": 2,
     "viewmodel arms camera settings": 1,
     "Decal settings": 1,
-    "flashlight SpotLight shadows Roblox Studio implementation compatibility": 1,
+    "flashlight SpotLight shadows Roblox Studio implementation compatibility": 2,
     "Blender animation export Roblox": 1,
     "snow footprints decal settings": 2,
     "flashlight SpotLight shadows settings": 1,
@@ -402,7 +402,7 @@
     "first person camera tutorial": 1,
     "snow terrain material settings": 2,
     "triangle count performance": 1,
-    "first person camera step by step implementation tutorial code": 1,
+    "first person camera step by step implementation tutorial code": 2,
     "Future lighting night step by step implementation tutorial code": 1,
     "Decal Color3 settings": 1,
     "camera sway mouse settings": 1,
@@ -765,9 +765,11 @@
     "tree foliage cards tutorial": 1,
     "flashlight shadows forest step by step implementation tutorial code": 1,
     "tree foliage cards step by step implementation tutorial code": 1,
-    "forest streaming trees tutorial": 1
+    "forest streaming trees tutorial": 1,
+    "tree foliage cards settings": 1,
+    "forest streaming trees Roblox Studio implementation compatibility": 1
   },
-  "runs": 517,
+  "runs": 521,
   "errors": [],
   "rotation": 4
 }

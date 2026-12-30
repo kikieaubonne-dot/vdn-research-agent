@@ -4066,23 +4066,25 @@
       "depth": 1,
       "parent": "7add448f671e6e27",
       "reason": "compatibilite Roblox non etablie",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-19T01:14:56+00:00",
-      "updated": "2026-12-27T16:13:01+00:00",
+      "updated": "2026-12-30T07:56:01+00:00",
       "result": {
-        "returned": 11,
-        "fetched": 8,
+        "returned": 9,
+        "fetched": 5,
         "created": 0,
-        "rejected": 8,
-        "duplicates": 3,
+        "rejected": 5,
+        "duplicates": 4,
         "updated": 0,
         "notes": [],
-        "followups": [],
+        "followups": [
+          "flashlight SpotLight shadows Roblox Studio implementation compatibility step by step implementation tutorial code"
+        ],
         "errors": 0
       },
-      "started_ts": 1795245127.8550777,
-      "finished_ts": 1795245141.9035618
+      "started_ts": 1798617353.5828965,
+      "finished_ts": 1798617361.2076569
     },
     "26691311b060f3eb": {
       "key": "26691311b060f3eb",
@@ -4152,25 +4154,23 @@
       "depth": 1,
       "parent": "b8df3720537dcf96",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-19T01:15:08+00:00",
-      "updated": "2026-12-28T01:08:14+00:00",
+      "updated": "2026-12-30T07:56:12+00:00",
       "result": {
-        "returned": 11,
+        "returned": 12,
         "fetched": 8,
-        "created": 1,
-        "rejected": 7,
-        "duplicates": 3,
+        "created": 0,
+        "rejected": 8,
+        "duplicates": 1,
         "updated": 0,
-        "notes": [
-          "vdn-8bf656dd2188"
-        ],
+        "notes": [],
         "followups": [],
         "errors": 0
       },
-      "started_ts": 1795341235.9994168,
-      "finished_ts": 1795341248.3313222
+      "started_ts": 1798617361.223083,
+      "finished_ts": 1798617372.8552346
     },
     "4d15fe5b6d6ca012": {
       "key": "4d15fe5b6d6ca012",
@@ -5171,10 +5171,10 @@
       "depth": 2,
       "parent": "b016a9fe65d38a16",
       "reason": "compatibilite Roblox non etablie",
-      "status": "done",
+      "status": "pending",
       "attempts": 0,
       "created": "2026-11-21T21:40:26+00:00",
-      "updated": "2026-11-25T19:57:15+00:00",
+      "updated": "2026-12-30T07:56:01+00:00",
       "result": {
         "returned": 12,
         "fetched": 8,
@@ -13638,11 +13638,23 @@
       "depth": 1,
       "parent": "3f271eab6bf88710",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-1e41665c73a3)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-26T21:52:01+00:00",
-      "updated": "2026-12-26T21:52:01+00:00",
-      "result": null
+      "updated": "2026-12-30T07:55:41+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 0,
+        "rejected": 8,
+        "duplicates": 2,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1798617328.4535055,
+      "finished_ts": 1798617341.206579
     },
     "ad9172585f8ca951": {
       "key": "ad9172585f8ca951",
@@ -13963,11 +13975,23 @@
       "depth": 1,
       "parent": "93d093b7a44d6d90",
       "reason": "compatibilite Roblox non etablie",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-27T01:30:44+00:00",
-      "updated": "2026-12-27T01:30:44+00:00",
-      "result": null
+      "updated": "2026-12-30T07:55:53+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 7,
+        "created": 0,
+        "rejected": 7,
+        "duplicates": 5,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1798617341.222839,
+      "finished_ts": 1798617353.5676172
     },
     "3c8e6a1f8e8bdf22": {
       "key": "3c8e6a1f8e8bdf22",
@@ -14317,7 +14341,7 @@
   },
   "daily": {
     "date": "2026-12-30",
-    "items": 4,
-    "fetch": 27
+    "items": 8,
+    "fetch": 55
   }
 }

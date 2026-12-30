@@ -1,125 +1,113 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-30T00:40:14+00:00",
-  "finished": "2026-12-30T00:40:58+00:00",
+  "started": "2026-12-30T07:55:28+00:00",
+  "finished": "2026-12-30T07:56:13+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "tree foliage cards step by step implementation tutorial code",
+      "query": "tree foliage cards settings",
       "topic": "spruce",
       "depth": 1,
-      "origin": "relance_lacune",
-      "status": "done",
-      "created": 0,
-      "rejected": 8,
-      "duplicates": 3,
-      "fetched": 8,
-      "notes": [],
-      "followups": []
-    },
-    {
-      "query": "forest streaming trees tutorial",
-      "topic": "forest",
-      "depth": 1,
       "origin": "relance",
-      "status": "done",
-      "created": 0,
-      "rejected": 7,
-      "duplicates": 5,
-      "fetched": 7,
-      "notes": [],
-      "followups": [
-        {
-          "query": "forest streaming trees tutorial Roblox Studio implementation compatibility",
-          "reason": "compatibilite Roblox non etablie",
-          "topic": "forest"
-        }
-      ]
-    },
-    {
-      "query": "light shadows performance Roblox Studio implementation compatibility",
-      "topic": "lighting",
-      "depth": 1,
-      "origin": "relance_lacune",
-      "status": "done",
-      "created": 0,
-      "rejected": 4,
-      "duplicates": 5,
-      "fetched": 4,
-      "notes": [],
-      "followups": [
-        {
-          "query": "light shadows performance Roblox Studio implementation compatibility step by step implementation tutorial code",
-          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-          "topic": "lighting"
-        }
-      ]
-    },
-    {
-      "query": "first person camera Roblox Studio implementation compatibility",
-      "topic": "fps_camera",
-      "depth": 1,
-      "origin": "relance_lacune",
       "status": "done",
       "created": 0,
       "rejected": 8,
       "duplicates": 2,
       "fetched": 8,
       "notes": [],
+      "followups": []
+    },
+    {
+      "query": "forest streaming trees Roblox Studio implementation compatibility",
+      "topic": "forest",
+      "depth": 1,
+      "origin": "relance_lacune",
+      "status": "done",
+      "created": 0,
+      "rejected": 7,
+      "duplicates": 5,
+      "fetched": 7,
+      "notes": [],
+      "followups": []
+    },
+    {
+      "query": "flashlight SpotLight shadows Roblox Studio implementation compatibility",
+      "topic": "lighting",
+      "depth": 1,
+      "origin": "relance_lacune",
+      "status": "done",
+      "created": 0,
+      "rejected": 5,
+      "duplicates": 4,
+      "fetched": 5,
+      "notes": [],
       "followups": [
         {
-          "query": "first person camera Roblox Studio implementation compatibility step by step implementation tutorial code",
+          "query": "flashlight SpotLight shadows Roblox Studio implementation compatibility step by step implementation tutorial code",
           "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-          "topic": "fps_camera"
+          "topic": "lighting"
         }
       ]
+    },
+    {
+      "query": "first person camera step by step implementation tutorial code",
+      "topic": "fps_camera",
+      "depth": 1,
+      "origin": "relance_lacune",
+      "status": "done",
+      "created": 0,
+      "rejected": 8,
+      "duplicates": 1,
+      "fetched": 8,
+      "notes": [],
+      "followups": []
     }
   ],
   "created": 0,
-  "fetched": 27,
-  "rejected": 27,
-  "followups_added": 3,
+  "fetched": 28,
+  "rejected": 28,
+  "followups_added": 1,
   "seeded": 0,
   "recovered": 0,
   "errors": [],
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 74,
+      "pending": 71,
       "running": 0,
-      "done": 425,
+      "done": 428,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
       "date": "2026-12-30",
-      "items": 4,
-      "fetch": 27
+      "items": 8,
+      "fetch": 55
     },
     "next": [
       {
-        "query": "tree foliage cards settings",
+        "query": "tree wind bones Roblox Studio implementation compatibility",
         "topic": "spruce",
         "priority": 9.5,
         "depth": 1,
-        "origin": "relance"
+        "origin": "relance_lacune"
       },
       {
-        "query": "forest streaming trees Roblox Studio implementation compatibility",
+        "query": "forest streaming trees step by step implementation tutorial code",
         "topic": "forest",
         "priority": 9.5,
         "depth": 1,
         "origin": "relance_lacune"
       },
       {
-        "query": "flashlight SpotLight shadows Roblox Studio implementation compatibility",
+        "query": "flashlight SpotLight shadows settings",
         "topic": "lighting",
         "priority": 8.5,
         "depth": 1,
-        "origin": "relance_lacune"
+        "origin": "relance"
       },
       {
-        "query": "first person camera step by step implementation tutorial code",
+        "query": "camera sway mouse step by step implementation tutorial code",
         "topic": "fps_camera",
         "priority": 8.5,
         "depth": 1,
