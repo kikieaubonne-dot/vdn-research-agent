@@ -391,7 +391,7 @@
     "flashlight SpotLight shadows Roblox Studio implementation compatibility": 2,
     "Blender animation export Roblox": 1,
     "snow footprints decal settings": 2,
-    "flashlight SpotLight shadows settings": 1,
+    "flashlight SpotLight shadows settings": 2,
     "first person camera settings": 1,
     "hands flashlight animation": 1,
     "flashlight SpotLight shadows step by step implementation tutorial code": 1,
@@ -409,7 +409,7 @@
     "Atmosphere density haze tutorial": 1,
     "Decal Color3 tutorial": 1,
     "texture resolution limit": 1,
-    "camera sway mouse step by step implementation tutorial code": 1,
+    "camera sway mouse step by step implementation tutorial code": 2,
     "Atmosphere density haze settings": 1,
     "Decal Transparency Roblox Studio implementation compatibility": 1,
     "viewmodel animation": 1,
@@ -767,9 +767,11 @@
     "tree foliage cards step by step implementation tutorial code": 1,
     "forest streaming trees tutorial": 1,
     "tree foliage cards settings": 1,
-    "forest streaming trees Roblox Studio implementation compatibility": 1
+    "forest streaming trees Roblox Studio implementation compatibility": 1,
+    "tree wind bones Roblox Studio implementation compatibility": 1,
+    "forest streaming trees step by step implementation tutorial code": 1
   },
-  "runs": 521,
+  "runs": 525,
   "errors": [],
   "rotation": 4
 }
