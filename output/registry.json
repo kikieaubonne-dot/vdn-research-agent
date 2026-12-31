@@ -2479,6 +2479,10 @@
   "https://github.com/jeremykenedy/canopy-drift": {
    "id": "vdn-af4c4e4d9ee6",
    "path": "knowledge/vegetation/af4c4e4d9ee6-jeremykenedy-canopy-drift-a-3d-forest-screensaver.md"
+  },
+  "https://github.com/loinyx/sims3-apexradiance": {
+   "id": "vdn-287b754c58b6",
+   "path": "knowledge/snow/287b754c58b6-loinyx-sims3-apexradiance-lighting-visuals-and-per.md"
   }
  },
  "fingerprints": {
@@ -5457,6 +5461,15 @@
   "197702c35a3e204d": "vdn-c80c8f509b6f",
   "d33f8af715130c5f": "vdn-af4c4e4d9ee6",
   "4f6ed8ca3e343943": "vdn-af4c4e4d9ee6",
-  "6d48bad1eae5866f": "vdn-065ecdef7bae"
+  "6d48bad1eae5866f": "vdn-065ecdef7bae",
+  "a9a861a4851323f3": "vdn-7e057871f8cf",
+  "40790bff492cefbf": "vdn-287b754c58b6",
+  "33365b04cc42e6ae": "vdn-287b754c58b6",
+  "c9427b689d16c9a2": "vdn-287b754c58b6",
+  "5af2a1d21e3bb873": "vdn-287b754c58b6",
+  "1eb97c7c6933b17d": "vdn-287b754c58b6",
+  "13043fb53294e030": "vdn-287b754c58b6",
+  "713721f52ef5b35e": "vdn-287b754c58b6",
+  "f0daacf35b546007": "vdn-287b754c58b6"
  }
 }

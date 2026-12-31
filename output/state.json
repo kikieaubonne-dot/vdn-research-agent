@@ -406,7 +406,7 @@
     "Future lighting night step by step implementation tutorial code": 2,
     "Decal Color3 settings": 1,
     "camera sway mouse settings": 1,
-    "Atmosphere density haze tutorial": 1,
+    "Atmosphere density haze tutorial": 2,
     "Decal Color3 tutorial": 1,
     "texture resolution limit": 1,
     "camera sway mouse step by step implementation tutorial code": 2,
@@ -778,9 +778,12 @@
     "snow accumulation mesh step by step implementation tutorial code": 1,
     "tree leaves texture settings": 1,
     "forest atmosphere fog tutorial Roblox Studio implementation compatibility": 1,
-    "snow accumulation mesh tutorial": 1
+    "snow accumulation mesh tutorial": 1,
+    "pine tree mesh optimization step by step implementation tutorial code": 1,
+    "large forest performance settings step by step implementation tutorial code": 1,
+    "snow accumulation mesh settings": 1
   },
-  "runs": 537,
+  "runs": 541,
   "errors": [],
   "rotation": 4
 }

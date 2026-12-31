@@ -1,93 +1,92 @@
 {
-  "started_utc": "2026-12-31T10:59:22+00:00",
+  "started_utc": "2026-12-31T18:48:25+00:00",
   "version": "5.0",
   "queries": 1,
   "trials": 3,
   "returned": 12,
   "fetched": 8,
-  "accepted": 0,
-  "created": 0,
+  "accepted": 1,
+  "created": 1,
   "updated": 0,
   "duplicates": 4,
-  "rejected": 8,
+  "rejected": 7,
   "errors": [],
   "rejection_reasons": {
-    "hors sujet": 8,
-    "pas assez de contenu technique": 7,
-    "aucun lien avec Roblox ou la chaîne Blender": 4
+    "hors sujet": 6,
+    "pas assez de contenu technique": 5,
+    "aucun lien avec Roblox ou la chaîne Blender": 2
   },
   "trials_detail": [
     {
       "provider": "roblox_docs",
       "topic": "snow",
       "origin": "relance",
-      "strategy": "facet",
-      "query": "snow accumulation mesh limit",
+      "strategy": "terms",
+      "query": "snow accumulation mesh settings",
       "returned": 4,
       "accepted": 0,
       "new": 0,
       "updated": 0,
-      "duplicates": 2,
-      "offtopic": 2,
+      "duplicates": 3,
+      "offtopic": 1,
       "error": null,
-      "technical_mean": 0.08,
-      "duration_s": 2.22,
-      "reward": 0.0
+      "technical_mean": 0.16,
+      "duration_s": 1.04,
+      "reward": 0.014
     },
     {
       "provider": "devforum",
       "topic": "snow",
       "origin": "relance",
       "strategy": "terms",
-      "query": "snow accumulation mesh tutorial",
+      "query": "snow accumulation mesh settings",
       "returned": 4,
       "accepted": 0,
       "new": 0,
       "updated": 0,
-      "duplicates": 2,
-      "offtopic": 2,
+      "duplicates": 1,
+      "offtopic": 3,
       "error": null,
       "technical_mean": 0.04,
-      "duration_s": 2.66,
+      "duration_s": 4.08,
       "reward": 0.0
     },
     {
       "provider": "github",
       "topic": "snow",
       "origin": "relance",
-      "strategy": "terms",
-      "query": "snow accumulation mesh tutorial",
+      "strategy": "facet",
+      "query": "snow accumulation mesh performance",
       "returned": 4,
-      "accepted": 0,
-      "new": 0,
+      "accepted": 1,
+      "new": 1,
       "updated": 0,
       "duplicates": 0,
-      "offtopic": 4,
+      "offtopic": 3,
       "error": null,
-      "technical_mean": 0.0,
-      "duration_s": 8.75,
-      "reward": 0.0
+      "technical_mean": 0.34,
+      "duration_s": 7.53,
+      "reward": 0.136
     }
   ],
-  "created_notes": [],
+  "created_notes": [
+    {
+      "id": "vdn-287b754c58b6",
+      "path": "knowledge/snow/287b754c58b6-loinyx-sims3-apexradiance-lighting-visuals-and-per.md",
+      "status": "candidat",
+      "topic": "snow",
+      "query": "snow accumulation mesh settings",
+      "url": "https://github.com/loinyx/sims3-apexradiance"
+    }
+  ],
   "rejected_candidates": [
     {
-      "topical": 0.0,
-      "technical": 0.0,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.0 < 0.5)",
-        "pas assez de contenu technique (0.0)"
-      ]
-    },
-    {
-      "topical": 0.417,
+      "topical": 0.292,
       "technical": 0.16,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.417 < 0.5)"
+        "hors sujet (pertinence 0.292 < 0.5)"
       ]
     },
     {
@@ -101,57 +100,53 @@
       ]
     },
     {
-      "topical": 0.292,
+      "topical": 0.417,
+      "technical": 0.04,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.417 < 0.5)",
+        "pas assez de contenu technique (0.04)"
+      ]
+    },
+    {
+      "topical": 0.417,
       "technical": 0.08,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.292 < 0.5)",
+        "hors sujet (pertinence 0.417 < 0.5)",
         "pas assez de contenu technique (0.08)"
       ]
     },
     {
-      "topical": 0.417,
-      "technical": 0.0,
+      "topical": 0.458,
+      "technical": 0.2,
       "roblox": false,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.417 < 0.5)",
-        "aucun lien avec Roblox ou la chaîne Blender",
-        "pas assez de contenu technique (0.0)"
+        "hors sujet (pertinence 0.458 < 0.5)",
+        "aucun lien avec Roblox ou la chaîne Blender"
+      ]
+    },
+    {
+      "topical": 0.583,
+      "technical": 0.12,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "pas assez de contenu technique (0.12)"
       ]
     },
     {
       "topical": 0.292,
-      "technical": 0.0,
+      "technical": 0.04,
       "roblox": false,
       "noise": [],
       "reasons": [
         "hors sujet (pertinence 0.292 < 0.5)",
         "aucun lien avec Roblox ou la chaîne Blender",
-        "pas assez de contenu technique (0.0)"
-      ]
-    },
-    {
-      "topical": 0.417,
-      "technical": 0.0,
-      "roblox": false,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.417 < 0.5)",
-        "aucun lien avec Roblox ou la chaîne Blender",
-        "pas assez de contenu technique (0.0)"
-      ]
-    },
-    {
-      "topical": 0.417,
-      "technical": 0.0,
-      "roblox": false,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.417 < 0.5)",
-        "aucun lien avec Roblox ou la chaîne Blender",
-        "pas assez de contenu technique (0.0)"
+        "pas assez de contenu technique (0.04)"
       ]
     }
   ],
@@ -160,5 +155,5 @@
     "devforum",
     "github"
   ],
-  "finished_utc": "2026-12-31T10:59:35+00:00"
+  "finished_utc": "2026-12-31T18:48:37+00:00"
 }
