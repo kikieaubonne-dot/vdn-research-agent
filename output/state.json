@@ -398,7 +398,7 @@
     "first person camera Roblox Studio implementation compatibility": 2,
     "snow terrain material tutorial step by step implementation tutorial code": 2,
     "arms Motor6D viewmodel": 1,
-    "flashlight SpotLight shadows tutorial": 1,
+    "flashlight SpotLight shadows tutorial": 2,
     "first person camera tutorial": 1,
     "snow terrain material settings": 2,
     "triangle count performance": 1,
@@ -772,9 +772,12 @@
     "forest streaming trees step by step implementation tutorial code": 1,
     "tree wind bones tutorial": 1,
     "dense forest optimization step by step implementation tutorial code": 1,
-    "snow MaterialVariant settings": 1
+    "snow MaterialVariant settings": 1,
+    "tree wind bones step by step implementation tutorial code": 1,
+    "dense forest optimization Roblox Studio implementation compatibility": 1,
+    "snow accumulation mesh step by step implementation tutorial code": 1
   },
-  "runs": 529,
+  "runs": 533,
   "errors": [],
   "rotation": 4
 }

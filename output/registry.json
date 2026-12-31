@@ -2471,6 +2471,10 @@
   "https://devforum.roblox.com/t/2074681": {
    "id": "vdn-c84c688ead4e",
    "path": "knowledge/lighting/c84c688ead4e-the-problem-with-shadows-from-light-sources.md"
+  },
+  "https://github.com/zzpolariszz/obsidian-snowflake-method": {
+   "id": "vdn-c80c8f509b6f",
+   "path": "knowledge/snow/c80c8f509b6f-zzpolariszz-obsidian-snowflake-method-plan-and-wri.md"
   }
  },
  "fingerprints": {
@@ -5428,6 +5432,24 @@
   "b8ba888b406cfc8a": "vdn-1a068a0226fd",
   "52b3ab74c0f8ffc0": "vdn-5b6a4a56a712",
   "aaf870d38ef03364": "vdn-dadb77dd9cbd",
-  "189f939d45075f5b": "vdn-dadb77dd9cbd"
+  "189f939d45075f5b": "vdn-dadb77dd9cbd",
+  "92edf10546ea3c98": "vdn-d70e289c26cf",
+  "0cb1df16ef2d7203": "vdn-d70e289c26cf",
+  "2ecf4a9d9a960ba8": "vdn-d70e289c26cf",
+  "2257ea88b7ce4e00": "vdn-d70e289c26cf",
+  "4104d599677b4d93": "vdn-d70e289c26cf",
+  "45b59f9654b24781": "vdn-d70e289c26cf",
+  "8a4e32771cd44c89": "vdn-d70e289c26cf",
+  "137c204d4509198c": "vdn-d70e289c26cf",
+  "47ff01891fde8db5": "vdn-d9981703ba97",
+  "5f272eaa80b54902": "vdn-4c6de09f38d8",
+  "634b733f252acc1f": "vdn-c80c8f509b6f",
+  "51241d99b1bb6e10": "vdn-c80c8f509b6f",
+  "5584f9b7ad550ee8": "vdn-c80c8f509b6f",
+  "830b752fdf9df071": "vdn-c80c8f509b6f",
+  "706f15ed1999070e": "vdn-c80c8f509b6f",
+  "5e56470f0a91b2c7": "vdn-c80c8f509b6f",
+  "5e13821b5a073dfb": "vdn-c80c8f509b6f",
+  "197702c35a3e204d": "vdn-c80c8f509b6f"
  }
 }

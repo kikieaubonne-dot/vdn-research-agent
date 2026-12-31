@@ -4009,25 +4009,23 @@
       "depth": 1,
       "parent": "7add448f671e6e27",
       "reason": "lacune : aucune etape exploitable (vdn-da2cc18756a0)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-19T01:14:56+00:00",
-      "updated": "2026-12-27T16:13:01+00:00",
+      "updated": "2026-12-31T02:45:13+00:00",
       "result": {
         "returned": 12,
-        "fetched": 8,
+        "fetched": 7,
         "created": 0,
-        "rejected": 8,
-        "duplicates": 4,
+        "rejected": 7,
+        "duplicates": 5,
         "updated": 0,
         "notes": [],
-        "followups": [
-          "flashlight SpotLight shadows tutorial Roblox Studio implementation compatibility"
-        ],
+        "followups": [],
         "errors": 0
       },
-      "started_ts": 1795313749.4428296,
-      "finished_ts": 1795313762.4429297
+      "started_ts": 1798685101.1701002,
+      "finished_ts": 1798685113.5283613
     },
     "b016a9fe65d38a16": {
       "key": "b016a9fe65d38a16",
@@ -13823,11 +13821,25 @@
       "depth": 1,
       "parent": "229b64e9399ff504",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-26T21:52:22+00:00",
-      "updated": "2026-12-26T21:52:22+00:00",
-      "result": null
+      "updated": "2026-12-31T02:45:25+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 7,
+        "created": 1,
+        "rejected": 6,
+        "duplicates": 5,
+        "updated": 0,
+        "notes": [
+          "vdn-c80c8f509b6f"
+        ],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1798685113.5488198,
+      "finished_ts": 1798685125.7400634
     },
     "6e21859cc56b144e": {
       "key": "6e21859cc56b144e",
@@ -13925,11 +13937,23 @@
       "depth": 1,
       "parent": "484ffbb7bb678639",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-27T01:30:31+00:00",
-      "updated": "2026-12-27T01:30:31+00:00",
-      "result": null
+      "updated": "2026-12-31T02:44:48+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 0,
+        "rejected": 8,
+        "duplicates": 4,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1798685074.196784,
+      "finished_ts": 1798685088.7856414
     },
     "041659a6e8b9ccf3": {
       "key": "041659a6e8b9ccf3",
@@ -14107,11 +14131,23 @@
       "depth": 1,
       "parent": "bda31c5ed4418069",
       "reason": "compatibilite Roblox non etablie",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-27T16:12:54+00:00",
-      "updated": "2026-12-27T16:12:54+00:00",
-      "result": null
+      "updated": "2026-12-31T02:45:01+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 0,
+        "rejected": 8,
+        "duplicates": 3,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1798685088.805988,
+      "finished_ts": 1798685101.1491728
     },
     "50571b0717a48fb8": {
       "key": "50571b0717a48fb8",
@@ -14460,8 +14496,8 @@
     }
   },
   "daily": {
-    "date": "2026-12-30",
-    "items": 16,
-    "fetch": 103
+    "date": "2026-12-31",
+    "items": 4,
+    "fetch": 30
   }
 }

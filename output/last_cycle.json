@@ -1,40 +1,40 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-30T22:06:52+00:00",
-  "finished": "2026-12-30T22:07:31+00:00",
+  "started": "2026-12-31T02:44:34+00:00",
+  "finished": "2026-12-31T02:45:26+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "tree wind bones tutorial",
+      "query": "tree wind bones step by step implementation tutorial code",
       "topic": "spruce",
       "depth": 1,
-      "origin": "relance",
+      "origin": "relance_lacune",
       "status": "done",
       "created": 0,
-      "rejected": 6,
-      "duplicates": 6,
-      "fetched": 6,
+      "rejected": 8,
+      "duplicates": 4,
+      "fetched": 8,
       "notes": [],
       "followups": []
     },
     {
-      "query": "dense forest optimization step by step implementation tutorial code",
+      "query": "dense forest optimization Roblox Studio implementation compatibility",
       "topic": "forest",
       "depth": 1,
       "origin": "relance_lacune",
       "status": "done",
       "created": 0,
-      "rejected": 5,
-      "duplicates": 4,
-      "fetched": 5,
+      "rejected": 8,
+      "duplicates": 3,
+      "fetched": 8,
       "notes": [],
       "followups": []
     },
     {
-      "query": "flashlight SpotLight shadows step by step implementation tutorial code",
+      "query": "flashlight SpotLight shadows tutorial",
       "topic": "lighting",
       "depth": 1,
-      "origin": "relance_lacune",
+      "origin": "relance",
       "status": "done",
       "created": 0,
       "rejected": 7,
@@ -44,79 +44,81 @@
       "followups": []
     },
     {
-      "query": "snow MaterialVariant settings",
+      "query": "snow accumulation mesh step by step implementation tutorial code",
       "topic": "snow",
       "depth": 1,
-      "origin": "relance",
+      "origin": "relance_lacune",
       "status": "done",
-      "created": 0,
-      "rejected": 5,
-      "duplicates": 7,
-      "fetched": 5,
-      "notes": [],
-      "followups": [
+      "created": 1,
+      "rejected": 6,
+      "duplicates": 5,
+      "fetched": 7,
+      "notes": [
         {
-          "query": "snow MaterialVariant settings step by step implementation tutorial code",
-          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-          "topic": "snow"
-        },
-        {
-          "query": "snow MaterialVariant settings Roblox Studio implementation compatibility",
-          "reason": "compatibilite Roblox non etablie",
-          "topic": "snow"
+          "id": "vdn-c80c8f509b6f",
+          "path": "knowledge/snow/c80c8f509b6f-zzpolariszz-obsidian-snowflake-method-plan-and-wri.md",
+          "status": "candidat",
+          "topic": "snow",
+          "query": "snow accumulation mesh step by step implementation tutorial code",
+          "url": "https://github.com/zzpolariszz/obsidian-snowflake-method",
+          "missing": [
+            "aucune limite Roblox citee",
+            "aucune etape exploitable"
+          ]
         }
-      ]
+      ],
+      "followups": []
     }
   ],
-  "created": 0,
-  "fetched": 23,
-  "rejected": 23,
-  "followups_added": 2,
+  "created": 1,
+  "fetched": 30,
+  "rejected": 29,
+  "followups_added": 0,
   "seeded": 0,
   "recovered": 0,
   "errors": [],
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 67,
+      "pending": 63,
       "running": 0,
-      "done": 436,
+      "done": 440,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
-      "date": "2026-12-30",
-      "items": 16,
-      "fetch": 103
+      "date": "2026-12-31",
+      "items": 4,
+      "fetch": 30
     },
     "next": [
       {
-        "query": "tree wind bones step by step implementation tutorial code",
+        "query": "tree leaves texture settings",
         "topic": "spruce",
         "priority": 9.5,
-        "depth": 1,
-        "origin": "relance_lacune"
-      },
-      {
-        "query": "dense forest optimization Roblox Studio implementation compatibility",
-        "topic": "forest",
-        "priority": 9.5,
-        "depth": 1,
-        "origin": "relance_lacune"
-      },
-      {
-        "query": "flashlight SpotLight shadows tutorial",
-        "topic": "lighting",
-        "priority": 8.5,
         "depth": 1,
         "origin": "relance"
       },
       {
-        "query": "snow accumulation mesh step by step implementation tutorial code",
-        "topic": "snow",
+        "query": "forest atmosphere fog tutorial Roblox Studio implementation compatibility",
+        "topic": "forest",
+        "priority": 9.0,
+        "depth": 2,
+        "origin": "relance_lacune"
+      },
+      {
+        "query": "Future lighting night step by step implementation tutorial code",
+        "topic": "lighting",
         "priority": 8.5,
         "depth": 1,
         "origin": "relance_lacune"
+      },
+      {
+        "query": "snow accumulation mesh tutorial",
+        "topic": "snow",
+        "priority": 8.5,
+        "depth": 1,
+        "origin": "relance"
       },
       {
         "query": "viewmodel arms camera Roblox Studio implementation compatibility",
