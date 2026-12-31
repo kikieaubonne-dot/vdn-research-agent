@@ -403,7 +403,7 @@
     "snow terrain material settings": 2,
     "triangle count performance": 1,
     "first person camera step by step implementation tutorial code": 2,
-    "Future lighting night step by step implementation tutorial code": 1,
+    "Future lighting night step by step implementation tutorial code": 2,
     "Decal Color3 settings": 1,
     "camera sway mouse settings": 1,
     "Atmosphere density haze tutorial": 1,
@@ -775,9 +775,12 @@
     "snow MaterialVariant settings": 1,
     "tree wind bones step by step implementation tutorial code": 1,
     "dense forest optimization Roblox Studio implementation compatibility": 1,
-    "snow accumulation mesh step by step implementation tutorial code": 1
+    "snow accumulation mesh step by step implementation tutorial code": 1,
+    "tree leaves texture settings": 1,
+    "forest atmosphere fog tutorial Roblox Studio implementation compatibility": 1,
+    "snow accumulation mesh tutorial": 1
   },
-  "runs": 533,
+  "runs": 537,
   "errors": [],
   "rotation": 4
 }

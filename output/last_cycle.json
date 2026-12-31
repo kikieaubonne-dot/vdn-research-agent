@@ -1,14 +1,77 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-31T02:44:34+00:00",
-  "finished": "2026-12-31T02:45:26+00:00",
+  "started": "2026-12-31T10:58:54+00:00",
+  "finished": "2026-12-31T10:59:36+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "tree wind bones step by step implementation tutorial code",
+      "query": "tree leaves texture settings",
       "topic": "spruce",
       "depth": 1,
+      "origin": "relance",
+      "status": "done",
+      "created": 1,
+      "rejected": 3,
+      "duplicates": 6,
+      "fetched": 4,
+      "notes": [
+        {
+          "id": "vdn-af4c4e4d9ee6",
+          "path": "knowledge/vegetation/af4c4e4d9ee6-jeremykenedy-canopy-drift-a-3d-forest-screensaver.md",
+          "status": "candidat",
+          "topic": "spruce",
+          "query": "tree leaves texture settings",
+          "url": "https://github.com/jeremykenedy/canopy-drift",
+          "missing": [
+            "aucune limite Roblox citee"
+          ]
+        }
+      ],
+      "followups": [
+        {
+          "query": "tree leaves texture settings step by step implementation tutorial code",
+          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+          "topic": "spruce"
+        }
+      ]
+    },
+    {
+      "query": "forest atmosphere fog tutorial Roblox Studio implementation compatibility",
+      "topic": "forest",
+      "depth": 2,
       "origin": "relance_lacune",
+      "status": "done",
+      "created": 0,
+      "rejected": 6,
+      "duplicates": 6,
+      "fetched": 6,
+      "notes": [],
+      "followups": []
+    },
+    {
+      "query": "Future lighting night step by step implementation tutorial code",
+      "topic": "lighting",
+      "depth": 1,
+      "origin": "relance_lacune",
+      "status": "done",
+      "created": 0,
+      "rejected": 4,
+      "duplicates": 8,
+      "fetched": 4,
+      "notes": [],
+      "followups": [
+        {
+          "query": "Future lighting night step by step implementation tutorial code Roblox Studio implementation compatibility",
+          "reason": "compatibilite Roblox non etablie",
+          "topic": "lighting"
+        }
+      ]
+    },
+    {
+      "query": "snow accumulation mesh tutorial",
+      "topic": "snow",
+      "depth": 1,
+      "origin": "relance",
       "status": "done",
       "created": 0,
       "rejected": 8,
@@ -16,105 +79,53 @@
       "fetched": 8,
       "notes": [],
       "followups": []
-    },
-    {
-      "query": "dense forest optimization Roblox Studio implementation compatibility",
-      "topic": "forest",
-      "depth": 1,
-      "origin": "relance_lacune",
-      "status": "done",
-      "created": 0,
-      "rejected": 8,
-      "duplicates": 3,
-      "fetched": 8,
-      "notes": [],
-      "followups": []
-    },
-    {
-      "query": "flashlight SpotLight shadows tutorial",
-      "topic": "lighting",
-      "depth": 1,
-      "origin": "relance",
-      "status": "done",
-      "created": 0,
-      "rejected": 7,
-      "duplicates": 5,
-      "fetched": 7,
-      "notes": [],
-      "followups": []
-    },
-    {
-      "query": "snow accumulation mesh step by step implementation tutorial code",
-      "topic": "snow",
-      "depth": 1,
-      "origin": "relance_lacune",
-      "status": "done",
-      "created": 1,
-      "rejected": 6,
-      "duplicates": 5,
-      "fetched": 7,
-      "notes": [
-        {
-          "id": "vdn-c80c8f509b6f",
-          "path": "knowledge/snow/c80c8f509b6f-zzpolariszz-obsidian-snowflake-method-plan-and-wri.md",
-          "status": "candidat",
-          "topic": "snow",
-          "query": "snow accumulation mesh step by step implementation tutorial code",
-          "url": "https://github.com/zzpolariszz/obsidian-snowflake-method",
-          "missing": [
-            "aucune limite Roblox citee",
-            "aucune etape exploitable"
-          ]
-        }
-      ],
-      "followups": []
     }
   ],
   "created": 1,
-  "fetched": 30,
-  "rejected": 29,
-  "followups_added": 0,
+  "fetched": 22,
+  "rejected": 21,
+  "followups_added": 2,
   "seeded": 0,
   "recovered": 0,
   "errors": [],
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 63,
+      "pending": 61,
       "running": 0,
-      "done": 440,
+      "done": 444,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
       "date": "2026-12-31",
-      "items": 4,
-      "fetch": 30
+      "items": 8,
+      "fetch": 52
     },
     "next": [
       {
-        "query": "tree leaves texture settings",
+        "query": "pine tree mesh optimization step by step implementation tutorial code",
         "topic": "spruce",
         "priority": 9.5,
         "depth": 1,
-        "origin": "relance"
+        "origin": "relance_lacune"
       },
       {
-        "query": "forest atmosphere fog tutorial Roblox Studio implementation compatibility",
+        "query": "large forest performance settings step by step implementation tutorial code",
         "topic": "forest",
         "priority": 9.0,
         "depth": 2,
         "origin": "relance_lacune"
       },
       {
-        "query": "Future lighting night step by step implementation tutorial code",
+        "query": "Atmosphere density haze tutorial",
         "topic": "lighting",
         "priority": 8.5,
         "depth": 1,
-        "origin": "relance_lacune"
+        "origin": "relance"
       },
       {
-        "query": "snow accumulation mesh tutorial",
+        "query": "snow accumulation mesh settings",
         "topic": "snow",
         "priority": 8.5,
         "depth": 1,

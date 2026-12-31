@@ -2475,6 +2475,10 @@
   "https://github.com/zzpolariszz/obsidian-snowflake-method": {
    "id": "vdn-c80c8f509b6f",
    "path": "knowledge/snow/c80c8f509b6f-zzpolariszz-obsidian-snowflake-method-plan-and-wri.md"
+  },
+  "https://github.com/jeremykenedy/canopy-drift": {
+   "id": "vdn-af4c4e4d9ee6",
+   "path": "knowledge/vegetation/af4c4e4d9ee6-jeremykenedy-canopy-drift-a-3d-forest-screensaver.md"
   }
  },
  "fingerprints": {
@@ -5450,6 +5454,9 @@
   "706f15ed1999070e": "vdn-c80c8f509b6f",
   "5e56470f0a91b2c7": "vdn-c80c8f509b6f",
   "5e13821b5a073dfb": "vdn-c80c8f509b6f",
-  "197702c35a3e204d": "vdn-c80c8f509b6f"
+  "197702c35a3e204d": "vdn-c80c8f509b6f",
+  "d33f8af715130c5f": "vdn-af4c4e4d9ee6",
+  "4f6ed8ca3e343943": "vdn-af4c4e4d9ee6",
+  "6d48bad1eae5866f": "vdn-065ecdef7bae"
  }
 }

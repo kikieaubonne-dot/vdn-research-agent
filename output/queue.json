@@ -4207,23 +4207,25 @@
       "depth": 1,
       "parent": "86c3ffd38ee265dc",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-19T08:52:03+00:00",
-      "updated": "2026-12-27T20:41:56+00:00",
+      "updated": "2026-12-31T10:59:22+00:00",
       "result": {
         "returned": 12,
-        "fetched": 7,
+        "fetched": 4,
         "created": 0,
-        "rejected": 7,
-        "duplicates": 5,
+        "rejected": 4,
+        "duplicates": 8,
         "updated": 0,
         "notes": [],
-        "followups": [],
+        "followups": [
+          "Future lighting night step by step implementation tutorial code Roblox Studio implementation compatibility"
+        ],
         "errors": 0
       },
-      "started_ts": 1795341248.337511,
-      "finished_ts": 1795341260.3521628
+      "started_ts": 1798714753.2779694,
+      "finished_ts": 1798714762.0710282
     },
     "10eafb9faef1fee8": {
       "key": "10eafb9faef1fee8",
@@ -13806,11 +13808,23 @@
       "depth": 1,
       "parent": "229b64e9399ff504",
       "reason": "lacune : aucune etape exploitable (vdn-4a535830f3d2)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-26T21:52:22+00:00",
-      "updated": "2026-12-26T21:52:22+00:00",
-      "result": null
+      "updated": "2026-12-31T10:59:35+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 0,
+        "rejected": 8,
+        "duplicates": 4,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1798714762.08678,
+      "finished_ts": 1798714775.7217214
     },
     "18bf1eec03d284f9": {
       "key": "18bf1eec03d284f9",
@@ -14089,11 +14103,27 @@
       "depth": 1,
       "parent": "a5bb3a3e65ec5689",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-a5af767f94da)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-27T16:12:44+00:00",
-      "updated": "2026-12-27T16:12:44+00:00",
-      "result": null
+      "updated": "2026-12-31T10:59:01+00:00",
+      "result": {
+        "returned": 10,
+        "fetched": 4,
+        "created": 1,
+        "rejected": 3,
+        "duplicates": 6,
+        "updated": 0,
+        "notes": [
+          "vdn-af4c4e4d9ee6"
+        ],
+        "followups": [
+          "tree leaves texture settings step by step implementation tutorial code"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1798714734.645434,
+      "finished_ts": 1798714741.622257
     },
     "70d69930b7b66c42": {
       "key": "70d69930b7b66c42",
@@ -14278,11 +14308,23 @@
       "depth": 2,
       "parent": "7c2cc9819381b163",
       "reason": "compatibilite Roblox non etablie",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-28T01:08:02+00:00",
-      "updated": "2026-12-28T01:08:02+00:00",
-      "result": null
+      "updated": "2026-12-31T10:59:13+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 6,
+        "created": 0,
+        "rejected": 6,
+        "duplicates": 6,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1798714741.6343524,
+      "finished_ts": 1798714753.2560146
     },
     "75a92e1e9d385d06": {
       "key": "75a92e1e9d385d06",
@@ -14493,11 +14535,41 @@
       "created": "2026-12-30T22:07:31+00:00",
       "updated": "2026-12-30T22:07:31+00:00",
       "result": null
+    },
+    "a578746949a59d14": {
+      "key": "a578746949a59d14",
+      "topic": "spruce",
+      "query": "tree leaves texture settings step by step implementation tutorial code",
+      "priority": 9.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "653a2852d0914bd6",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-31T10:59:01+00:00",
+      "updated": "2026-12-31T10:59:01+00:00",
+      "result": null
+    },
+    "6118a6aef8230f25": {
+      "key": "6118a6aef8230f25",
+      "topic": "lighting",
+      "query": "Future lighting night step by step implementation tutorial code Roblox Studio implementation compatibility",
+      "priority": 8.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "f6c2f7ad10b58b38",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2026-12-31T10:59:22+00:00",
+      "updated": "2026-12-31T10:59:22+00:00",
+      "result": null
     }
   },
   "daily": {
     "date": "2026-12-31",
-    "items": 4,
-    "fetch": 30
+    "items": 8,
+    "fetch": 52
   }
 }

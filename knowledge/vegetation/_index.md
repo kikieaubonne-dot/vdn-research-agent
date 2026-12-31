@@ -23,7 +23,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[spruce/c20177c2856493a2bece-surfaceappearance-alphamode-transparency-rend|SurfaceAppearance AlphaMode.Transparency renders in bands on opaque MeshParts]] — niv. 2 · conf. faible
 - [[spruce/7de7a1a415ccdf51b0fe-texture-atlases-creating-foliage-texture-and-|Texture Atlases - Creating Foliage Texture and Meshes]] — niv. 2 · conf. faible
 
-## Candidat (28)
+## Candidat (29)
 
 - [[vegetation/6d81bcadd882-is-setting-a-bones-transform-faster-then-setting-i|Is setting a bones Transform faster then setting it's WorldPosition?]] — niv. 1 · conf. faible — « table.insert(bones, {bone = b, originalPos = b.WorldPosition}) »
 - [[vegetation/d5dda0d02f6d-manage-level-of-detail-settings-on-roblox|Manage level of detail settings on Roblox]] — niv. 1 · conf. faible — « ## Manage level of detail settings on Roblox: Introduction to LOD ([0:00](https://www.youtube.com/watch?v=Wwj8EkMWFhI&t=0s)) »
@@ -50,6 +50,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[vegetation/f7672435c747-elderlansouza-c4d-colmap-tracking-importer-cinema|elderlansouza/c4d-colmap-tracking-importer — Cinema 4D Python importer for COLMAP/GLOMAP camera tracking. Builds Redshift-compatible animated cameras, imports s]] — niv. 3 · conf. faible — « ⚠️ **Note**: To visualise the point cloud in the Cinema 4D viewport, you must manually set the **Matrix object Distribution to Vertex**. »
 - [[vegetation/464308eb3b68-florentpoux-3d-data-materials-runnable-python-behi|florentPoux/3d-data-materials — Runnable Python behind my 3D data science tutorials. Point clouds, LiDAR, Gaussian splatting, meshing and spatial AI.]] — niv. 3 · conf. faible — « Filter, densify and Poisson-mesh a trained 3D Gaussian splat, then bake a real texture. »
 - [[vegetation/f0a590dbe049-iamtechartist-stained-glass-game-vfx-real-time-gam|iamtechartist/stained-glass-game-vfx — Real-time game VFX in three.js (WebGPU + TSL): a stained-glass shield that shatters and re-forms into a sword, rock spike]] — niv. 3 · conf. faible
+- [[vegetation/af4c4e4d9ee6-jeremykenedy-canopy-drift-a-3d-forest-screensaver|jeremykenedy/canopy-drift — A 3D forest screensaver for Fire TV and Android TV with seasonal leaves, textured trees, riverside scenery, wind, lighting, a clock ]] — niv. 3 · conf. faible — « | Appearance and motion | Set haze, brightness, camera movement, water ripples and the requested frame rate. »
 - [[vegetation/a0dfa2c9933f-khrtz-blender-cardtree-procedural-card-based-trees|khrtz/blender-cardtree — Procedural card-based trees for games in Blender: crown lobes filled with leaf cards, blended volume/card normals, dark inner shell, wi]] — niv. 3 · conf. faible — « Procedural card-based trees for games in Blender: crown lobes filled with leaf cards, blended volume/card normals, dark inner shell, wind we… »
 - [[vegetation/460694c15f88-lugasrmdhn-blender-export-pipelines-3d-blender-exp|lugasrmdhn/blender-export-pipelines — [3d-blender] Export from Blender 5.3 with verified presets - Roblox (FBX/glTF, cages, R15, SurfaceAppearance), Unity (FBX,]] — niv. 3 · conf. faible
 - [[spruce/4b3e4c63ddab358ee1df-nightcycle-quick-part|nightcycle/quick-part]] — niv. 3 · conf. faible

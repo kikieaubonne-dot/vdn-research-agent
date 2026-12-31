@@ -1,45 +1,28 @@
 {
-  "started_utc": "2026-12-31T02:45:13+00:00",
+  "started_utc": "2026-12-31T10:59:22+00:00",
   "version": "5.0",
   "queries": 1,
   "trials": 3,
   "returned": 12,
-  "fetched": 7,
-  "accepted": 1,
-  "created": 1,
+  "fetched": 8,
+  "accepted": 0,
+  "created": 0,
   "updated": 0,
-  "duplicates": 5,
-  "rejected": 6,
+  "duplicates": 4,
+  "rejected": 8,
   "errors": [],
   "rejection_reasons": {
-    "hors sujet": 6,
-    "pas assez de contenu technique": 5,
-    "aucun lien avec Roblox ou la chaîne Blender": 2
+    "hors sujet": 8,
+    "pas assez de contenu technique": 7,
+    "aucun lien avec Roblox ou la chaîne Blender": 4
   },
   "trials_detail": [
     {
       "provider": "roblox_docs",
       "topic": "snow",
-      "origin": "relance_lacune",
-      "strategy": "terms",
-      "query": "snow accumulation mesh step",
-      "returned": 4,
-      "accepted": 0,
-      "new": 0,
-      "updated": 0,
-      "duplicates": 3,
-      "offtopic": 1,
-      "error": null,
-      "technical_mean": 0.16,
-      "duration_s": 1.14,
-      "reward": 0.014
-    },
-    {
-      "provider": "devforum",
-      "topic": "snow",
-      "origin": "relance_lacune",
-      "strategy": "terms",
-      "query": "snow accumulation mesh step",
+      "origin": "relance",
+      "strategy": "facet",
+      "query": "snow accumulation mesh limit",
       "returned": 4,
       "accepted": 0,
       "new": 0,
@@ -47,75 +30,104 @@
       "duplicates": 2,
       "offtopic": 2,
       "error": null,
-      "technical_mean": 0.02,
-      "duration_s": 2.94,
+      "technical_mean": 0.08,
+      "duration_s": 2.22,
+      "reward": 0.0
+    },
+    {
+      "provider": "devforum",
+      "topic": "snow",
+      "origin": "relance",
+      "strategy": "terms",
+      "query": "snow accumulation mesh tutorial",
+      "returned": 4,
+      "accepted": 0,
+      "new": 0,
+      "updated": 0,
+      "duplicates": 2,
+      "offtopic": 2,
+      "error": null,
+      "technical_mean": 0.04,
+      "duration_s": 2.66,
       "reward": 0.0
     },
     {
       "provider": "github",
       "topic": "snow",
-      "origin": "relance_lacune",
+      "origin": "relance",
       "strategy": "terms",
-      "query": "snow accumulation mesh step",
+      "query": "snow accumulation mesh tutorial",
       "returned": 4,
-      "accepted": 1,
-      "new": 1,
+      "accepted": 0,
+      "new": 0,
       "updated": 0,
       "duplicates": 0,
-      "offtopic": 3,
+      "offtopic": 4,
       "error": null,
-      "technical_mean": 0.25,
-      "duration_s": 8.04,
-      "reward": 0.1
+      "technical_mean": 0.0,
+      "duration_s": 8.75,
+      "reward": 0.0
     }
   ],
-  "created_notes": [
-    {
-      "id": "vdn-c80c8f509b6f",
-      "path": "knowledge/snow/c80c8f509b6f-zzpolariszz-obsidian-snowflake-method-plan-and-wri.md",
-      "status": "candidat",
-      "topic": "snow",
-      "query": "snow accumulation mesh step by step implementation tutorial code",
-      "url": "https://github.com/zzpolariszz/obsidian-snowflake-method"
-    }
-  ],
+  "created_notes": [],
   "rejected_candidates": [
     {
-      "topical": 0.333,
-      "technical": 0.16,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.333 < 0.5)"
-      ]
-    },
-    {
-      "topical": 0.083,
-      "technical": 0.04,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.083 < 0.5)",
-        "pas assez de contenu technique (0.04)"
-      ]
-    },
-    {
-      "topical": 0.25,
+      "topical": 0.0,
       "technical": 0.0,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.25 < 0.5)",
+        "hors sujet (pertinence 0.0 < 0.5)",
         "pas assez de contenu technique (0.0)"
       ]
     },
     {
-      "topical": 0.333,
+      "topical": 0.417,
+      "technical": 0.16,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.417 < 0.5)"
+      ]
+    },
+    {
+      "topical": 0.292,
+      "technical": 0.0,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.292 < 0.5)",
+        "pas assez de contenu technique (0.0)"
+      ]
+    },
+    {
+      "topical": 0.292,
+      "technical": 0.08,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.292 < 0.5)",
+        "pas assez de contenu technique (0.08)"
+      ]
+    },
+    {
+      "topical": 0.417,
       "technical": 0.0,
       "roblox": false,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.333 < 0.5)",
+        "hors sujet (pertinence 0.417 < 0.5)",
+        "aucun lien avec Roblox ou la chaîne Blender",
+        "pas assez de contenu technique (0.0)"
+      ]
+    },
+    {
+      "topical": 0.292,
+      "technical": 0.0,
+      "roblox": false,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.292 < 0.5)",
         "aucun lien avec Roblox ou la chaîne Blender",
         "pas assez de contenu technique (0.0)"
       ]
@@ -132,12 +144,13 @@
       ]
     },
     {
-      "topical": 0.167,
+      "topical": 0.417,
       "technical": 0.0,
-      "roblox": true,
+      "roblox": false,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.167 < 0.5)",
+        "hors sujet (pertinence 0.417 < 0.5)",
+        "aucun lien avec Roblox ou la chaîne Blender",
         "pas assez de contenu technique (0.0)"
       ]
     }
@@ -147,5 +160,5 @@
     "devforum",
     "github"
   ],
-  "finished_utc": "2026-12-31T02:45:25+00:00"
+  "finished_utc": "2026-12-31T10:59:35+00:00"
 }
