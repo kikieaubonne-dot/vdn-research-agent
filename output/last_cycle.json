@@ -1,11 +1,11 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2026-12-31T18:47:53+00:00",
-  "finished": "2026-12-31T18:48:38+00:00",
+  "started": "2027-01-01T00:38:55+00:00",
+  "finished": "2027-01-01T00:39:36+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "pine tree mesh optimization step by step implementation tutorial code",
+      "query": "pine tree mesh optimization Roblox Studio implementation compatibility",
       "topic": "spruce",
       "depth": 1,
       "origin": "relance_lacune",
@@ -18,66 +18,54 @@
       "followups": []
     },
     {
-      "query": "large forest performance settings step by step implementation tutorial code",
+      "query": "flashlight shadows forest tutorial",
       "topic": "forest",
       "depth": 2,
+      "origin": "relance",
+      "status": "done",
+      "created": 0,
+      "rejected": 6,
+      "duplicates": 6,
+      "fetched": 6,
+      "notes": [],
+      "followups": []
+    },
+    {
+      "query": "ambient exposure night step by step implementation tutorial code",
+      "topic": "lighting",
+      "depth": 1,
       "origin": "relance_lacune",
       "status": "done",
       "created": 0,
-      "rejected": 7,
-      "duplicates": 5,
-      "fetched": 7,
+      "rejected": 6,
+      "duplicates": 6,
+      "fetched": 6,
       "notes": [],
-      "followups": []
-    },
-    {
-      "query": "Atmosphere density haze tutorial",
-      "topic": "lighting",
-      "depth": 1,
-      "origin": "relance",
-      "status": "done",
-      "created": 0,
-      "rejected": 4,
-      "duplicates": 8,
-      "fetched": 4,
-      "notes": [],
-      "followups": []
-    },
-    {
-      "query": "snow accumulation mesh settings",
-      "topic": "snow",
-      "depth": 1,
-      "origin": "relance",
-      "status": "done",
-      "created": 1,
-      "rejected": 7,
-      "duplicates": 4,
-      "fetched": 8,
-      "notes": [
-        {
-          "id": "vdn-287b754c58b6",
-          "path": "knowledge/snow/287b754c58b6-loinyx-sims3-apexradiance-lighting-visuals-and-per.md",
-          "status": "candidat",
-          "topic": "snow",
-          "query": "snow accumulation mesh settings",
-          "url": "https://github.com/loinyx/sims3-apexradiance",
-          "missing": [
-            "aucune limite Roblox citee"
-          ]
-        }
-      ],
       "followups": [
         {
-          "query": "snow accumulation mesh settings step by step implementation tutorial code",
-          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-          "topic": "snow"
+          "query": "ambient exposure night step by step implementation tutorial code Roblox Studio implementation compatibility",
+          "reason": "compatibilite Roblox non etablie",
+          "topic": "lighting"
         }
       ]
+    },
+    {
+      "query": "snowfall particles Roblox Studio implementation compatibility",
+      "topic": "snow",
+      "depth": 1,
+      "origin": "relance_lacune",
+      "status": "done",
+      "created": 0,
+      "rejected": 5,
+      "duplicates": 5,
+      "fetched": 5,
+      "notes": [],
+      "followups": []
     }
   ],
-  "created": 1,
-  "fetched": 27,
-  "rejected": 26,
+  "created": 0,
+  "fetched": 25,
+  "rejected": 25,
   "followups_added": 1,
   "seeded": 0,
   "recovered": 0,
@@ -85,49 +73,49 @@
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 58,
+      "pending": 55,
       "running": 0,
-      "done": 448,
+      "done": 452,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
-      "date": "2026-12-31",
-      "items": 12,
-      "fetch": 79
+      "date": "2027-01-01",
+      "items": 4,
+      "fetch": 25
     },
     "next": [
       {
-        "query": "pine tree mesh optimization Roblox Studio implementation compatibility",
+        "query": "tree leaves texture step by step implementation tutorial code Roblox Studio implementation compatibility",
         "topic": "spruce",
-        "priority": 9.5,
-        "depth": 1,
+        "priority": 9.0,
+        "depth": 2,
         "origin": "relance_lacune"
       },
       {
-        "query": "flashlight shadows forest tutorial",
+        "query": "flashlight shadows forest settings",
         "topic": "forest",
         "priority": 9.0,
         "depth": 2,
         "origin": "relance"
       },
       {
-        "query": "ambient exposure night step by step implementation tutorial code",
+        "query": "ambient exposure night tutorial",
         "topic": "lighting",
         "priority": 8.5,
         "depth": 1,
-        "origin": "relance_lacune"
-      },
-      {
-        "query": "snowfall particles Roblox Studio implementation compatibility",
-        "topic": "snow",
-        "priority": 8.5,
-        "depth": 1,
-        "origin": "relance_lacune"
+        "origin": "relance"
       },
       {
         "query": "viewmodel arms camera Roblox Studio implementation compatibility",
         "topic": "fps_camera",
+        "priority": 8.5,
+        "depth": 1,
+        "origin": "relance_lacune"
+      },
+      {
+        "query": "snow footprints decal Roblox Studio implementation compatibility",
+        "topic": "snow",
         "priority": 8.5,
         "depth": 1,
         "origin": "relance_lacune"

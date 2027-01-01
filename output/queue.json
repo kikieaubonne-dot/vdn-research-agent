@@ -13910,11 +13910,25 @@
       "depth": 1,
       "parent": "5a3acdef17dc70e6",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-26T21:52:35+00:00",
-      "updated": "2026-12-26T21:52:35+00:00",
-      "result": null
+      "updated": "2027-01-01T00:39:28+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 6,
+        "created": 0,
+        "rejected": 6,
+        "duplicates": 6,
+        "updated": 0,
+        "notes": [],
+        "followups": [
+          "ambient exposure night step by step implementation tutorial code Roblox Studio implementation compatibility"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1798763958.416567,
+      "finished_ts": 1798763968.3974648
     },
     "edad881a1dcb4c18": {
       "key": "edad881a1dcb4c18",
@@ -14104,11 +14118,23 @@
       "depth": 1,
       "parent": "706f4ce105f136dc",
       "reason": "compatibilite Roblox non etablie",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-27T08:51:59+00:00",
-      "updated": "2026-12-27T08:51:59+00:00",
-      "result": null
+      "updated": "2027-01-01T00:39:35+00:00",
+      "result": {
+        "returned": 10,
+        "fetched": 5,
+        "created": 0,
+        "rejected": 5,
+        "duplicates": 5,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1798763968.4141614,
+      "finished_ts": 1798763975.91254
     },
     "653a2852d0914bd6": {
       "key": "653a2852d0914bd6",
@@ -14321,11 +14347,23 @@
       "depth": 1,
       "parent": "ce838405c1fe8039",
       "reason": "compatibilite Roblox non etablie",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-28T01:07:49+00:00",
-      "updated": "2026-12-28T01:07:49+00:00",
-      "result": null
+      "updated": "2027-01-01T00:39:07+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 0,
+        "rejected": 8,
+        "duplicates": 2,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1798763935.0967584,
+      "finished_ts": 1798763947.691653
     },
     "cbd25a0ea2e21e29": {
       "key": "cbd25a0ea2e21e29",
@@ -14435,11 +14473,23 @@
       "depth": 2,
       "parent": "07e0c9e03abb55eb",
       "reason": "lacune : aucune etape exploitable (vdn-1933546d8cf8)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-29T11:01:44+00:00",
-      "updated": "2026-12-29T11:01:44+00:00",
-      "result": null
+      "updated": "2027-01-01T00:39:18+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 6,
+        "created": 0,
+        "rejected": 6,
+        "duplicates": 6,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1798763947.7865465,
+      "finished_ts": 1798763958.4003098
     },
     "e27cc4a754cce250": {
       "key": "e27cc4a754cce250",
@@ -14620,11 +14670,26 @@
       "created": "2026-12-31T18:48:37+00:00",
       "updated": "2026-12-31T18:48:37+00:00",
       "result": null
+    },
+    "6ba7932e3330ebf7": {
+      "key": "6ba7932e3330ebf7",
+      "topic": "lighting",
+      "query": "ambient exposure night step by step implementation tutorial code Roblox Studio implementation compatibility",
+      "priority": 8.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "2f709fdd22844d58",
+      "reason": "compatibilite Roblox non etablie",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2027-01-01T00:39:28+00:00",
+      "updated": "2027-01-01T00:39:28+00:00",
+      "result": null
     }
   },
   "daily": {
-    "date": "2026-12-31",
-    "items": 12,
-    "fetch": 79
+    "date": "2027-01-01",
+    "items": 4,
+    "fetch": 25
   }
 }
