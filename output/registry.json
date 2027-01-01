@@ -2483,6 +2483,14 @@
   "https://github.com/loinyx/sims3-apexradiance": {
    "id": "vdn-287b754c58b6",
    "path": "knowledge/snow/287b754c58b6-loinyx-sims3-apexradiance-lighting-visuals-and-per.md"
+  },
+  "https://devforum.roblox.com/t/5027426": {
+   "id": "vdn-7f01e925cd3e",
+   "path": "knowledge/lighting/7f01e925cd3e-is-it-possible-to-make-different-light-settings-fo.md"
+  },
+  "https://github.com/rj200/glamarye_fast_effects_for_reshade": {
+   "id": "vdn-731c8e55f4f3",
+   "path": "knowledge/lighting/731c8e55f4f3-rj200-glamarye-fast-effects-for-reshade-designed-f.md"
   }
  },
  "fingerprints": {
@@ -5487,6 +5495,21 @@
   "dc1c559364809efa": "vdn-b9883c941aa5",
   "4a1692a37cfb6143": "vdn-b9883c941aa5",
   "5001ab9439100fa7": "vdn-b9883c941aa5",
-  "b169f6999c333b1c": "vdn-fd35eb8ba8bc"
+  "b169f6999c333b1c": "vdn-fd35eb8ba8bc",
+  "d955bf08ceb49db8": "vdn-7f01e925cd3e",
+  "cf4d0de1d83700a9": "vdn-7f01e925cd3e",
+  "3457ef139ed73e4e": "vdn-5d76b1177a4b",
+  "fb18adb47564221a": "vdn-5d76b1177a4b",
+  "e5083894caf11c5a": "vdn-5d76b1177a4b",
+  "1769a5e8aa54e700": "vdn-5d76b1177a4b",
+  "77f63cdc434c6bc0": "vdn-731c8e55f4f3",
+  "13ea1aa9fc1af236": "vdn-731c8e55f4f3",
+  "cd3cbf9f13e9993c": "vdn-731c8e55f4f3",
+  "02080c5a1bd704b1": "vdn-731c8e55f4f3",
+  "3478c67c1c5cf088": "vdn-731c8e55f4f3",
+  "a56e984c73aad775": "vdn-731c8e55f4f3",
+  "767ede5fe8262482": "vdn-731c8e55f4f3",
+  "c280c6456666bde0": "vdn-731c8e55f4f3",
+  "08be8ef3fa75d183": "vdn-986395eb08ed"
  }
 }

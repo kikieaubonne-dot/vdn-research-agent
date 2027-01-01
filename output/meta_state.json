@@ -18,13 +18,13 @@
         "reward": 0.0
       },
       "terms": {
-        "n": 20,
+        "n": 21,
         "reward": 1.4392,
-        "returned": 80,
+        "returned": 84,
         "accepted": 9,
         "new": 9,
-        "offtopic": 60,
-        "duplicates": 11,
+        "offtopic": 62,
+        "duplicates": 13,
         "errors": 0,
         "empty": 0,
         "recent": [
@@ -102,21 +102,21 @@
         "reward": 0.0
       },
       "terms": {
-        "n": 24,
+        "n": 25,
         "reward": 3.5300000000000002,
-        "returned": 67,
+        "returned": 69,
         "accepted": 7,
         "new": 7,
         "offtopic": 32,
-        "duplicates": 4,
+        "duplicates": 6,
         "errors": 0,
         "empty": 3,
         "recent": [
           0.0,
           0.0,
           0.0,
-          0.0,
           0.46,
+          0.0,
           0.0,
           0.0,
           0.0
@@ -350,13 +350,13 @@
         "returned": 0
       },
       "terms": {
-        "n": 26,
+        "n": 27,
         "reward": 1.128,
-        "returned": 104,
+        "returned": 108,
         "accepted": 8,
         "new": 8,
-        "offtopic": 64,
-        "duplicates": 32,
+        "offtopic": 65,
+        "duplicates": 35,
         "errors": 0,
         "empty": 0,
         "recent": [
@@ -436,12 +436,12 @@
         "returned": 3
       },
       "terms": {
-        "n": 26,
+        "n": 27,
         "reward": 1.3176999999999999,
-        "returned": 87,
+        "returned": 91,
         "accepted": 7,
         "new": 7,
-        "offtopic": 60,
+        "offtopic": 64,
         "duplicates": 3,
         "errors": 0,
         "empty": 2,
@@ -664,13 +664,13 @@
     },
     "roblox_docs:spruce": {
       "terms": {
-        "n": 24,
+        "n": 25,
         "reward": 2.6663999999999994,
-        "returned": 71,
+        "returned": 75,
         "accepted": 4,
         "new": 4,
-        "offtopic": 37,
-        "duplicates": 30,
+        "offtopic": 38,
+        "duplicates": 33,
         "errors": 0,
         "empty": 3,
         "recent": [
@@ -678,9 +678,9 @@
           0.0,
           0.0,
           0.0,
+          0.02,
+          0.02,
           0.0,
-          0.02,
-          0.02,
           0.0
         ],
         "best_mean": 1.0
@@ -732,13 +732,13 @@
     },
     "roblox_docs:forest": {
       "terms": {
-        "n": 29,
+        "n": 30,
         "reward": 1.814,
-        "returned": 98,
+        "returned": 102,
         "accepted": 4,
         "new": 4,
-        "offtopic": 30,
-        "duplicates": 64,
+        "offtopic": 31,
+        "duplicates": 67,
         "errors": 0,
         "empty": 3,
         "recent": [
@@ -844,43 +844,43 @@
         "best_mean": 0.3333
       },
       "facet": {
-        "n": 11,
-        "reward": 0.216,
-        "returned": 44,
+        "n": 12,
+        "reward": 0.278,
+        "returned": 48,
         "accepted": 0,
         "new": 0,
-        "offtopic": 22,
-        "duplicates": 22,
+        "offtopic": 23,
+        "duplicates": 25,
         "errors": 0,
         "empty": 0,
         "recent": [
-          0.0,
           0.0,
           0.01,
           0.0,
           0.206,
           0.0,
           0.0,
-          0.0
+          0.0,
+          0.062
         ],
         "best_mean": 0.027
       }
     },
     "devforum:snow": {
       "terms": {
-        "n": 33,
+        "n": 34,
         "reward": 4.5348,
-        "returned": 129,
+        "returned": 133,
         "accepted": 18,
         "new": 18,
         "offtopic": 67,
-        "duplicates": 44,
+        "duplicates": 48,
         "errors": 0,
         "empty": 0,
         "recent": [
           0.0,
-          0.0,
           0.35,
+          0.0,
           0.0,
           0.0,
           0.0,
@@ -936,23 +936,23 @@
     },
     "github:snow": {
       "terms": {
-        "n": 27,
+        "n": 28,
         "reward": 2.6399999999999997,
-        "returned": 95,
+        "returned": 99,
         "accepted": 13,
         "new": 13,
-        "offtopic": 57,
+        "offtopic": 61,
         "duplicates": 10,
         "errors": 0,
         "empty": 3,
         "recent": [
-          0.0,
           0.058,
           0.0,
           0.0768,
           0.0,
           0.0,
           0.1,
+          0.0,
           0.0
         ],
         "best_mean": 0.15228571428571427
@@ -1004,13 +1004,13 @@
     },
     "roblox_docs:lighting": {
       "terms": {
-        "n": 34,
+        "n": 35,
         "reward": 2.1559999999999997,
-        "returned": 110,
+        "returned": 114,
         "accepted": 3,
         "new": 3,
-        "offtopic": 29,
-        "duplicates": 72,
+        "offtopic": 30,
+        "duplicates": 75,
         "errors": 0,
         "empty": 4,
         "recent": [
@@ -1072,24 +1072,24 @@
     },
     "devforum:lighting": {
       "terms": {
-        "n": 30,
-        "reward": 3.3087999999999997,
-        "returned": 118,
-        "accepted": 18,
-        "new": 18,
-        "offtopic": 53,
-        "duplicates": 42,
+        "n": 31,
+        "reward": 3.428,
+        "returned": 122,
+        "accepted": 19,
+        "new": 19,
+        "offtopic": 55,
+        "duplicates": 43,
         "errors": 0,
         "empty": 0,
         "recent": [
-          0.244,
           0.0,
           0.0,
           0.0,
           0.0,
           0.0,
           0.0,
-          0.0
+          0.0,
+          0.1192
         ],
         "best_mean": 0.15254
       },
@@ -1140,12 +1140,12 @@
     },
     "github:lighting": {
       "terms": {
-        "n": 33,
-        "reward": 3.3579999999999997,
-        "returned": 104,
-        "accepted": 15,
-        "new": 15,
-        "offtopic": 67,
+        "n": 34,
+        "reward": 3.542,
+        "returned": 108,
+        "accepted": 16,
+        "new": 16,
+        "offtopic": 70,
         "duplicates": 16,
         "errors": 0,
         "empty": 5,
@@ -1155,9 +1155,9 @@
           0.0,
           0.0,
           0.0,
-          0.0,
           0.01,
-          0.0
+          0.0,
+          0.184
         ],
         "best_mean": 0.18573333333333333
       },

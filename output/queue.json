@@ -13880,11 +13880,28 @@
       "depth": 1,
       "parent": "5a3acdef17dc70e6",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-15909ab0a9e1)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-26T21:52:35+00:00",
-      "updated": "2026-12-26T21:52:35+00:00",
-      "result": null
+      "updated": "2027-01-01T17:27:53+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 2,
+        "rejected": 6,
+        "duplicates": 4,
+        "updated": 0,
+        "notes": [
+          "vdn-7f01e925cd3e",
+          "vdn-731c8e55f4f3"
+        ],
+        "followups": [
+          "ambient exposure night settings step by step implementation tutorial code"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1798824460.2300324,
+      "finished_ts": 1798824473.070365
     },
     "3ad35edc581f208a": {
       "key": "3ad35edc581f208a",
@@ -14329,11 +14346,25 @@
       "depth": 1,
       "parent": "b194a61a4d147c60",
       "reason": "compatibilite Roblox non etablie",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-27T20:42:05+00:00",
-      "updated": "2026-12-27T20:42:05+00:00",
-      "result": null
+      "updated": "2027-01-01T17:28:02+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 5,
+        "created": 0,
+        "rejected": 5,
+        "duplicates": 7,
+        "updated": 0,
+        "notes": [],
+        "followups": [
+          "snow footprints decal Roblox Studio implementation compatibility step by step implementation tutorial code"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1798824473.0828862,
+      "finished_ts": 1798824482.4655497
     },
     "0c648ef08152190e": {
       "key": "0c648ef08152190e",
@@ -14578,11 +14609,23 @@
       "depth": 2,
       "parent": "77895c766df4d633",
       "reason": "compatibilite Roblox non etablie",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-29T18:51:19+00:00",
-      "updated": "2026-12-29T18:51:19+00:00",
-      "result": null
+      "updated": "2027-01-01T17:27:35+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 6,
+        "created": 0,
+        "rejected": 6,
+        "duplicates": 6,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1798824445.16299,
+      "finished_ts": 1798824455.909854
     },
     "c603d38ed19499da": {
       "key": "c603d38ed19499da",
@@ -14683,11 +14726,23 @@
       "depth": 2,
       "parent": "653a2852d0914bd6",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-31T10:59:01+00:00",
-      "updated": "2026-12-31T10:59:01+00:00",
-      "result": null
+      "updated": "2027-01-01T17:27:40+00:00",
+      "result": {
+        "returned": 10,
+        "fetched": 3,
+        "created": 0,
+        "rejected": 3,
+        "duplicates": 7,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1798824455.9235704,
+      "finished_ts": 1798824460.2150812
     },
     "6118a6aef8230f25": {
       "key": "6118a6aef8230f25",
@@ -14733,11 +14788,41 @@
       "created": "2027-01-01T00:39:28+00:00",
       "updated": "2027-01-01T00:39:28+00:00",
       "result": null
+    },
+    "84dc0af094f58273": {
+      "key": "84dc0af094f58273",
+      "topic": "lighting",
+      "query": "ambient exposure night settings step by step implementation tutorial code",
+      "priority": 8.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "6e21859cc56b144e",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2027-01-01T17:27:53+00:00",
+      "updated": "2027-01-01T17:27:53+00:00",
+      "result": null
+    },
+    "80a46aaf8f911cbc": {
+      "key": "80a46aaf8f911cbc",
+      "topic": "snow",
+      "query": "snow footprints decal Roblox Studio implementation compatibility step by step implementation tutorial code",
+      "priority": 8.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "abd54ba0d509e370",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2027-01-01T17:28:02+00:00",
+      "updated": "2027-01-01T17:28:02+00:00",
+      "result": null
     }
   },
   "daily": {
     "date": "2027-01-01",
-    "items": 8,
-    "fetch": 56
+    "items": 12,
+    "fetch": 78
   }
 }

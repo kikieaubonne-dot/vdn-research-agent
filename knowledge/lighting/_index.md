@@ -2,7 +2,7 @@
 
 Classement : statut, puis confiance, puis niveau de la source (1 = doc officielle). Les fiches rejetées sont en bas, gardées pour l'historique.
 
-## Documenté (20)
+## Documenté (21)
 
 - [[lighting/d58d7cf22396-customize-global-lighting|Customize global lighting]] — niv. 1 · conf. moyenne — « description: "Explains how to use global lighting settings to refine the look and feel of your game." »
 - [[lighting/5d6828741270-future-lighting-not-working|Future Lighting not working]] — niv. 1 · conf. moyenne — « If you are talking about the small lighting change, refer to what @Self_Reflexive suggested. »
@@ -21,11 +21,12 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[lighting/6f9509608a5e-help-with-a-lighting-issue|Help with a lighting issue]] — niv. 2 · conf. faible — « So I am having a really annoying issue with lighting, where it looks a certain way for me in studio, but it looks different for other team c… »
 - [[lighting/7ec6bcdb75a2-how-to-add-ambient-lighting|How to Add Ambient Lighting?]] — niv. 2 · conf. faible — « Every time I Google this, it only shows the lighting objects for parts. »
 - [[lighting/e18a99b6f1c8-how-to-have-good-lighting|How to have good lighting?]] — niv. 2 · conf. faible — « Hi, I’m creating a Parkour game, but so far I can’t decide which lighting to use. »
+- [[lighting/7f01e925cd3e-is-it-possible-to-make-different-light-settings-fo|Is it possible to make different light settings for day and night?]] — niv. 2 · conf. faible — « As far as I know, while editing in studio, you can’t automatically set lighting settings when switching between day and night times. »
 - [[lighting/11a992f67514-localized-ambient-lighting-volumes|Localized Ambient Lighting Volumes]] — niv. 2 · conf. faible — « BaseParts inside Zone A will use its value (ex: Color3.new(0.5,0.5,0.5)) instead of Lighting.Ambient’s and become bright while BaseParts in … »
 - [[lighting/c84c688ead4e-the-problem-with-shadows-from-light-sources|The problem with shadows from light sources]] — niv. 2 · conf. faible — « How can I properly adjust the lighting so that everything looks beautiful? »
 - [[lighting/8d66e9dc20f3-weird-lighting-behavior-at-night|Weird lighting behavior at night]] — niv. 2 · conf. faible — « local toTween = game.Lighting.ClockTime+timeShift »
 
-## Candidat (43)
+## Candidat (44)
 
 - [[lighting/862f8f5abfce-class-atmosphere|Class: Atmosphere]] — niv. 1 · conf. faible — « - [Atmospheric Effects](/docs/en-us/environment/atmosphere.md) for property »
 - [[lighting/dcf7d5f0a361-atmosphere-haze-not-covering-entire-skybox|Atmosphere haze not covering entire skybox]] — niv. 2 · conf. faible — « The issue is, the atmosphere haze at max value won’t cover the entire skybox, leaving a strange hole of sky on top. »
@@ -61,6 +62,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[lighting/037bdb6f86e3-monancho-pixel-biosphere-procedural-pixel-art-plan|monancho/pixel-biosphere — Procedural pixel-art planet generator in TypeScript + WebGPU (proof of concept). Zoom from an orbiting globe down to a single riverba]] — niv. 3 · conf. faible — « | Per-pixel light, water, fog and weather are expensive | Static ground, water and plants are baked; sun, shadows, ripples, fog and clouds a… »
 - [[lighting/217fa5a553eb-opensimfx-atomsfx-atmosfx-builds-a-complete-atmosp|opensimfx/atomsfx — AtmosFX builds a complete atmosphere in one click: a Nishita sky driven by a real sun position, a star field with recognisable constellation]] — niv. 3 · conf. faible — « - **28 presets** in five categories ([docs/PRESETS.md](docs/PRESETS.md)); export/import your own as JSON. »
 - [[lighting/6feceb8ca722-paimonemergencyf00d-fivem-fps-optimizer-fivem-esx|paimonemergencyf00d/fivem-fps-optimizer — FiveM ESX client script optimizing game performance by dynamically adjusting graphics quality, shadows, lighting, and ]] — niv. 3 · conf. faible — « Adjust graphical settings dynamically to improve performance on lower-end machines or customize visuals to your liking. »
+- [[lighting/731c8e55f4f3-rj200-glamarye-fast-effects-for-reshade-designed-f|rj200/Glamarye_Fast_Effects_for_ReShade — Designed for speed, this shader for ReShade is for people who can't just run everything at max settings but want good ]] — niv. 3 · conf. faible — « - Note: turn off "performance mode" in Reshade (bottom of panel) to configure, Turn it on when you're happy with the configuration. »
 - [[lighting/2a7fa8075366-salehahmed99-opengl-tutorials-modern-opengl-3-3-co|salehahmed99/opengl-tutorials — Modern OpenGL 3.3 Core Profile C++ tutorials and examples, covering everything from fundamental rendering to advanced lighting a]] — niv. 3 · conf. faible — « - **[stb_image](https://github.com/nothings/stb)** — Image loading (projects that use textures) »
 - [[lighting/fea21e2bbdea-schemann-phaix-godot-08-light-and-atmosphere-godot|schemann/phaix-godot-08-light-and-atmosphere — Godot 4 tutorial 08 by Phaix: Light and Atmosphere in Godot 4 (project files, every step as its own folder)]] — niv. 3 · conf. faible — « Godot 4 tutorial 08 by Phaix: Light and Atmosphere in Godot 4 (project files, every step as its own folder) »
 - [[lighting/28a3ff82aeeb-scofferr-autoexec-these-configs-were-generated-by|scofferr/autoexec — // These configs were generated by the tf2mate configuration file generator by compton. // Create your own tailored configs at: http://clugu]] — niv. 3 · conf. faible — « r_queued_post_processing "1" r_renderoverlayfragment "0" r_rootlod "2" // Root LOD r_ropetranslucent "0" r_drawdetailprops "0" r_spray_lifet… »

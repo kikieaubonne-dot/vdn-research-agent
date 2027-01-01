@@ -1,108 +1,129 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2027-01-01T08:23:03+00:00",
-  "finished": "2027-01-01T08:23:56+00:00",
+  "started": "2027-01-01T17:27:25+00:00",
+  "finished": "2027-01-01T17:28:03+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "tree leaves texture step by step implementation tutorial code Roblox Studio implementation compatibility",
+      "query": "flashlight shadows forest step by step implementation tutorial code Roblox Studio implementation compatibility",
+      "topic": "forest",
+      "depth": 2,
+      "origin": "relance_lacune",
+      "status": "done",
+      "created": 0,
+      "rejected": 6,
+      "duplicates": 6,
+      "fetched": 6,
+      "notes": [],
+      "followups": []
+    },
+    {
+      "query": "tree leaves texture settings step by step implementation tutorial code",
       "topic": "spruce",
       "depth": 2,
       "origin": "relance_lacune",
       "status": "done",
       "created": 0,
-      "rejected": 8,
-      "duplicates": 4,
-      "fetched": 8,
+      "rejected": 3,
+      "duplicates": 7,
+      "fetched": 3,
       "notes": [],
       "followups": []
     },
     {
-      "query": "flashlight shadows forest settings",
-      "topic": "forest",
-      "depth": 2,
-      "origin": "relance",
-      "status": "done",
-      "created": 0,
-      "rejected": 8,
-      "duplicates": 4,
-      "fetched": 8,
-      "notes": [],
-      "followups": []
-    },
-    {
-      "query": "ambient exposure night tutorial",
+      "query": "ambient exposure night settings",
       "topic": "lighting",
       "depth": 1,
       "origin": "relance",
       "status": "done",
-      "created": 0,
-      "rejected": 7,
-      "duplicates": 5,
-      "fetched": 7,
-      "notes": [],
-      "followups": []
+      "created": 2,
+      "rejected": 6,
+      "duplicates": 4,
+      "fetched": 8,
+      "notes": [
+        {
+          "id": "vdn-7f01e925cd3e",
+          "path": "knowledge/lighting/7f01e925cd3e-is-it-possible-to-make-different-light-settings-fo.md",
+          "status": "documente",
+          "topic": "lighting",
+          "query": "ambient exposure night settings",
+          "url": "https://devforum.roblox.com/t/5027426",
+          "missing": [
+            "aucune limite Roblox citee"
+          ]
+        },
+        {
+          "id": "vdn-731c8e55f4f3",
+          "path": "knowledge/lighting/731c8e55f4f3-rj200-glamarye-fast-effects-for-reshade-designed-f.md",
+          "status": "candidat",
+          "topic": "lighting",
+          "query": "ambient exposure night settings",
+          "url": "https://github.com/rj200/glamarye_fast_effects_for_reshade",
+          "missing": [
+            "aucune etape exploitable"
+          ]
+        }
+      ],
+      "followups": [
+        {
+          "query": "ambient exposure night settings step by step implementation tutorial code",
+          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+          "topic": "lighting"
+        }
+      ]
     },
     {
-      "query": "viewmodel arms camera Roblox Studio implementation compatibility",
-      "topic": "fps_camera",
+      "query": "snow footprints decal Roblox Studio implementation compatibility",
+      "topic": "snow",
       "depth": 1,
       "origin": "relance_lacune",
       "status": "done",
       "created": 0,
-      "rejected": 8,
-      "duplicates": 2,
-      "fetched": 8,
+      "rejected": 5,
+      "duplicates": 7,
+      "fetched": 5,
       "notes": [],
-      "followups": []
+      "followups": [
+        {
+          "query": "snow footprints decal Roblox Studio implementation compatibility step by step implementation tutorial code",
+          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+          "topic": "snow"
+        }
+      ]
     }
   ],
-  "created": 0,
-  "fetched": 31,
-  "rejected": 31,
-  "followups_added": 0,
+  "created": 2,
+  "fetched": 22,
+  "rejected": 20,
+  "followups_added": 2,
   "seeded": 0,
   "recovered": 0,
   "errors": [],
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 51,
+      "pending": 49,
       "running": 0,
-      "done": 456,
+      "done": 460,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
       "date": "2027-01-01",
-      "items": 8,
-      "fetch": 56
+      "items": 12,
+      "fetch": 78
     },
     "next": [
       {
-        "query": "flashlight shadows forest step by step implementation tutorial code Roblox Studio implementation compatibility",
+        "query": "forest streaming trees tutorial Roblox Studio implementation compatibility",
         "topic": "forest",
         "priority": 9.0,
         "depth": 2,
         "origin": "relance_lacune"
       },
       {
-        "query": "tree leaves texture settings step by step implementation tutorial code",
-        "topic": "spruce",
-        "priority": 9.0,
-        "depth": 2,
-        "origin": "relance_lacune"
-      },
-      {
-        "query": "ambient exposure night settings",
+        "query": "ambient exposure night Roblox Studio implementation compatibility",
         "topic": "lighting",
-        "priority": 8.5,
-        "depth": 1,
-        "origin": "relance"
-      },
-      {
-        "query": "snow footprints decal Roblox Studio implementation compatibility",
-        "topic": "snow",
         "priority": 8.5,
         "depth": 1,
         "origin": "relance_lacune"
@@ -113,6 +134,20 @@
         "priority": 8.0,
         "depth": 2,
         "origin": "relance_lacune"
+      },
+      {
+        "query": "snow MaterialVariant settings Roblox Studio implementation compatibility",
+        "topic": "snow",
+        "priority": 8.0,
+        "depth": 2,
+        "origin": "relance_lacune"
+      },
+      {
+        "query": "Blender animation export Roblox",
+        "topic": "blender_animation",
+        "priority": 8.0,
+        "depth": 0,
+        "origin": "seed"
       }
     ]
   }
