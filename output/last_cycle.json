@@ -1,12 +1,51 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2027-01-01T17:27:25+00:00",
-  "finished": "2027-01-01T17:28:03+00:00",
+  "started": "2027-01-01T23:40:46+00:00",
+  "finished": "2027-01-01T23:41:29+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "flashlight shadows forest step by step implementation tutorial code Roblox Studio implementation compatibility",
+      "query": "forest streaming trees tutorial Roblox Studio implementation compatibility",
       "topic": "forest",
+      "depth": 2,
+      "origin": "relance_lacune",
+      "status": "done",
+      "created": 0,
+      "rejected": 7,
+      "duplicates": 5,
+      "fetched": 7,
+      "notes": [],
+      "followups": []
+    },
+    {
+      "query": "ambient exposure night Roblox Studio implementation compatibility",
+      "topic": "lighting",
+      "depth": 1,
+      "origin": "relance_lacune",
+      "status": "done",
+      "created": 0,
+      "rejected": 6,
+      "duplicates": 3,
+      "fetched": 6,
+      "notes": [],
+      "followups": []
+    },
+    {
+      "query": "first person camera Roblox Studio implementation compatibility step by step implementation tutorial code",
+      "topic": "fps_camera",
+      "depth": 2,
+      "origin": "relance_lacune",
+      "status": "done",
+      "created": 0,
+      "rejected": 8,
+      "duplicates": 2,
+      "fetched": 8,
+      "notes": [],
+      "followups": []
+    },
+    {
+      "query": "snow MaterialVariant settings Roblox Studio implementation compatibility",
+      "topic": "snow",
       "depth": 2,
       "origin": "relance_lacune",
       "status": "done",
@@ -16,127 +55,46 @@
       "fetched": 6,
       "notes": [],
       "followups": []
-    },
-    {
-      "query": "tree leaves texture settings step by step implementation tutorial code",
-      "topic": "spruce",
-      "depth": 2,
-      "origin": "relance_lacune",
-      "status": "done",
-      "created": 0,
-      "rejected": 3,
-      "duplicates": 7,
-      "fetched": 3,
-      "notes": [],
-      "followups": []
-    },
-    {
-      "query": "ambient exposure night settings",
-      "topic": "lighting",
-      "depth": 1,
-      "origin": "relance",
-      "status": "done",
-      "created": 2,
-      "rejected": 6,
-      "duplicates": 4,
-      "fetched": 8,
-      "notes": [
-        {
-          "id": "vdn-7f01e925cd3e",
-          "path": "knowledge/lighting/7f01e925cd3e-is-it-possible-to-make-different-light-settings-fo.md",
-          "status": "documente",
-          "topic": "lighting",
-          "query": "ambient exposure night settings",
-          "url": "https://devforum.roblox.com/t/5027426",
-          "missing": [
-            "aucune limite Roblox citee"
-          ]
-        },
-        {
-          "id": "vdn-731c8e55f4f3",
-          "path": "knowledge/lighting/731c8e55f4f3-rj200-glamarye-fast-effects-for-reshade-designed-f.md",
-          "status": "candidat",
-          "topic": "lighting",
-          "query": "ambient exposure night settings",
-          "url": "https://github.com/rj200/glamarye_fast_effects_for_reshade",
-          "missing": [
-            "aucune etape exploitable"
-          ]
-        }
-      ],
-      "followups": [
-        {
-          "query": "ambient exposure night settings step by step implementation tutorial code",
-          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-          "topic": "lighting"
-        }
-      ]
-    },
-    {
-      "query": "snow footprints decal Roblox Studio implementation compatibility",
-      "topic": "snow",
-      "depth": 1,
-      "origin": "relance_lacune",
-      "status": "done",
-      "created": 0,
-      "rejected": 5,
-      "duplicates": 7,
-      "fetched": 5,
-      "notes": [],
-      "followups": [
-        {
-          "query": "snow footprints decal Roblox Studio implementation compatibility step by step implementation tutorial code",
-          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-          "topic": "snow"
-        }
-      ]
     }
   ],
-  "created": 2,
-  "fetched": 22,
-  "rejected": 20,
-  "followups_added": 2,
+  "created": 0,
+  "fetched": 27,
+  "rejected": 27,
+  "followups_added": 0,
   "seeded": 0,
   "recovered": 0,
   "errors": [],
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 49,
+      "pending": 45,
       "running": 0,
-      "done": 460,
+      "done": 464,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
       "date": "2027-01-01",
-      "items": 12,
-      "fetch": 78
+      "items": 16,
+      "fetch": 105
     },
     "next": [
       {
-        "query": "forest streaming trees tutorial Roblox Studio implementation compatibility",
+        "query": "forest atmosphere fog settings",
         "topic": "forest",
         "priority": 9.0,
-        "depth": 2,
-        "origin": "relance_lacune"
+        "depth": 1,
+        "origin": "relance"
       },
       {
-        "query": "ambient exposure night Roblox Studio implementation compatibility",
+        "query": "Lighting ClockTime",
         "topic": "lighting",
         "priority": 8.5,
         "depth": 1,
-        "origin": "relance_lacune"
+        "origin": "relance"
       },
       {
-        "query": "first person camera Roblox Studio implementation compatibility step by step implementation tutorial code",
-        "topic": "fps_camera",
-        "priority": 8.0,
-        "depth": 2,
-        "origin": "relance_lacune"
-      },
-      {
-        "query": "snow MaterialVariant settings Roblox Studio implementation compatibility",
+        "query": "snow MaterialVariant settings step by step implementation tutorial code",
         "topic": "snow",
         "priority": 8.0,
         "depth": 2,
@@ -145,6 +103,13 @@
       {
         "query": "Blender animation export Roblox",
         "topic": "blender_animation",
+        "priority": 8.0,
+        "depth": 0,
+        "origin": "seed"
+      },
+      {
+        "query": "hands flashlight animation",
+        "topic": "fp_hands",
         "priority": 8.0,
         "depth": 0,
         "origin": "seed"

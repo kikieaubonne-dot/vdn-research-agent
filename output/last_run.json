@@ -1,45 +1,45 @@
 {
-  "started_utc": "2027-01-01T17:27:53+00:00",
+  "started_utc": "2027-01-01T23:41:19+00:00",
   "version": "5.0",
   "queries": 1,
   "trials": 3,
   "returned": 12,
-  "fetched": 5,
+  "fetched": 6,
   "accepted": 0,
   "created": 0,
   "updated": 0,
-  "duplicates": 7,
-  "rejected": 5,
+  "duplicates": 6,
+  "rejected": 6,
   "errors": [],
   "rejection_reasons": {
-    "hors sujet": 4,
-    "aucun lien avec Roblox ou la chaîne Blender": 4,
-    "pas assez de contenu technique": 3
+    "hors sujet": 5,
+    "pas assez de contenu technique": 5,
+    "aucun lien avec Roblox ou la chaîne Blender": 4
   },
   "trials_detail": [
     {
       "provider": "roblox_docs",
       "topic": "snow",
       "origin": "relance_lacune",
-      "strategy": "facet",
-      "query": "snow footprints decal performance",
+      "strategy": "terms",
+      "query": "snow MaterialVariant settings compatibility",
       "returned": 4,
       "accepted": 0,
       "new": 0,
       "updated": 0,
-      "duplicates": 3,
-      "offtopic": 1,
+      "duplicates": 2,
+      "offtopic": 2,
       "error": null,
-      "technical_mean": 0.28,
-      "duration_s": 1.06,
-      "reward": 0.062
+      "technical_mean": 0.08,
+      "duration_s": 2.08,
+      "reward": 0.0
     },
     {
       "provider": "devforum",
       "topic": "snow",
       "origin": "relance_lacune",
       "strategy": "terms",
-      "query": "snow footprints decal compatibility",
+      "query": "snow MaterialVariant settings compatibility",
       "returned": 4,
       "accepted": 0,
       "new": 0,
@@ -56,7 +56,7 @@
       "topic": "snow",
       "origin": "relance_lacune",
       "strategy": "terms",
-      "query": "snow footprints decal compatibility",
+      "query": "snow MaterialVariant settings compatibility",
       "returned": 4,
       "accepted": 0,
       "new": 0,
@@ -65,7 +65,7 @@
       "offtopic": 4,
       "error": null,
       "technical_mean": 0.04,
-      "duration_s": 7.96,
+      "duration_s": 7.53,
       "reward": 0.0
     }
   ],
@@ -73,11 +73,22 @@
   "rejected_candidates": [
     {
       "topical": 0.1,
-      "technical": 0.28,
+      "technical": 0.04,
       "roblox": true,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.1 < 0.5)"
+        "hors sujet (pertinence 0.1 < 0.5)",
+        "pas assez de contenu technique (0.04)"
+      ]
+    },
+    {
+      "topical": 0.1,
+      "technical": 0.12,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.1 < 0.5)",
+        "pas assez de contenu technique (0.12)"
       ]
     },
     {
@@ -92,12 +103,12 @@
       ]
     },
     {
-      "topical": 0.367,
+      "topical": 0.467,
       "technical": 0.16,
       "roblox": false,
       "noise": [],
       "reasons": [
-        "hors sujet (pertinence 0.367 < 0.5)",
+        "hors sujet (pertinence 0.467 < 0.5)",
         "aucun lien avec Roblox ou la chaîne Blender"
       ]
     },
@@ -128,5 +139,5 @@
     "devforum",
     "github"
   ],
-  "finished_utc": "2027-01-01T17:28:02+00:00"
+  "finished_utc": "2027-01-01T23:41:29+00:00"
 }

@@ -350,13 +350,13 @@
         "returned": 0
       },
       "terms": {
-        "n": 27,
+        "n": 28,
         "reward": 1.128,
-        "returned": 108,
+        "returned": 112,
         "accepted": 8,
         "new": 8,
-        "offtopic": 65,
-        "duplicates": 35,
+        "offtopic": 67,
+        "duplicates": 37,
         "errors": 0,
         "empty": 0,
         "recent": [
@@ -436,12 +436,12 @@
         "returned": 3
       },
       "terms": {
-        "n": 27,
+        "n": 28,
         "reward": 1.3176999999999999,
-        "returned": 91,
+        "returned": 95,
         "accepted": 7,
         "new": 7,
-        "offtopic": 64,
+        "offtopic": 68,
         "duplicates": 3,
         "errors": 0,
         "empty": 2,
@@ -732,13 +732,13 @@
     },
     "roblox_docs:forest": {
       "terms": {
-        "n": 30,
-        "reward": 1.814,
-        "returned": 102,
+        "n": 31,
+        "reward": 2.164,
+        "returned": 106,
         "accepted": 4,
         "new": 4,
-        "offtopic": 31,
-        "duplicates": 67,
+        "offtopic": 32,
+        "duplicates": 70,
         "errors": 0,
         "empty": 3,
         "recent": [
@@ -749,7 +749,7 @@
           0.0,
           0.0,
           0.0,
-          0.0
+          0.35
         ],
         "best_mean": 0.8
       },
@@ -800,23 +800,23 @@
     },
     "roblox_docs:snow": {
       "terms": {
-        "n": 30,
+        "n": 31,
         "reward": 3.9619999999999997,
-        "returned": 107,
+        "returned": 111,
         "accepted": 9,
         "new": 9,
-        "offtopic": 32,
-        "duplicates": 66,
+        "offtopic": 34,
+        "duplicates": 68,
         "errors": 0,
         "empty": 1,
         "recent": [
-          0.068,
           0.0,
           0.0,
           0.0,
           0.0,
           0.014,
           0.014,
+          0.0,
           0.0
         ],
         "best_mean": 0.994
@@ -868,18 +868,18 @@
     },
     "devforum:snow": {
       "terms": {
-        "n": 34,
+        "n": 35,
         "reward": 4.5348,
-        "returned": 133,
+        "returned": 137,
         "accepted": 18,
         "new": 18,
         "offtopic": 67,
-        "duplicates": 48,
+        "duplicates": 52,
         "errors": 0,
         "empty": 0,
         "recent": [
-          0.0,
           0.35,
+          0.0,
           0.0,
           0.0,
           0.0,
@@ -936,22 +936,22 @@
     },
     "github:snow": {
       "terms": {
-        "n": 28,
+        "n": 29,
         "reward": 2.6399999999999997,
-        "returned": 99,
+        "returned": 103,
         "accepted": 13,
         "new": 13,
-        "offtopic": 61,
+        "offtopic": 65,
         "duplicates": 10,
         "errors": 0,
         "empty": 3,
         "recent": [
-          0.058,
           0.0,
           0.0768,
           0.0,
           0.0,
           0.1,
+          0.0,
           0.0,
           0.0
         ],
@@ -1004,12 +1004,12 @@
     },
     "roblox_docs:lighting": {
       "terms": {
-        "n": 35,
+        "n": 36,
         "reward": 2.1559999999999997,
-        "returned": 114,
+        "returned": 115,
         "accepted": 3,
         "new": 3,
-        "offtopic": 30,
+        "offtopic": 31,
         "duplicates": 75,
         "errors": 0,
         "empty": 4,
@@ -1072,13 +1072,13 @@
     },
     "devforum:lighting": {
       "terms": {
-        "n": 31,
+        "n": 32,
         "reward": 3.428,
-        "returned": 122,
+        "returned": 126,
         "accepted": 19,
         "new": 19,
-        "offtopic": 55,
-        "duplicates": 43,
+        "offtopic": 56,
+        "duplicates": 46,
         "errors": 0,
         "empty": 0,
         "recent": [
@@ -1088,8 +1088,8 @@
           0.0,
           0.0,
           0.0,
-          0.0,
-          0.1192
+          0.1192,
+          0.0
         ],
         "best_mean": 0.15254
       },
@@ -1140,12 +1140,12 @@
     },
     "github:lighting": {
       "terms": {
-        "n": 34,
+        "n": 35,
         "reward": 3.542,
-        "returned": 108,
+        "returned": 112,
         "accepted": 16,
         "new": 16,
-        "offtopic": 70,
+        "offtopic": 74,
         "duplicates": 16,
         "errors": 0,
         "empty": 5,
@@ -1154,10 +1154,10 @@
           0.0,
           0.0,
           0.0,
-          0.0,
           0.01,
           0.0,
-          0.184
+          0.184,
+          0.0
         ],
         "best_mean": 0.18573333333333333
       },
@@ -2244,13 +2244,13 @@
     },
     "roblox_docs:fps_camera": {
       "terms": {
-        "n": 16,
+        "n": 17,
         "reward": 0.2672,
-        "returned": 64,
+        "returned": 68,
         "accepted": 2,
         "new": 2,
-        "offtopic": 40,
-        "duplicates": 22,
+        "offtopic": 43,
+        "duplicates": 23,
         "errors": 0,
         "empty": 0,
         "recent": [
@@ -2312,12 +2312,12 @@
     },
     "devforum:fps_camera": {
       "terms": {
-        "n": 13,
+        "n": 14,
         "reward": 0.036,
-        "returned": 52,
+        "returned": 56,
         "accepted": 1,
         "new": 1,
-        "offtopic": 47,
+        "offtopic": 51,
         "duplicates": 4,
         "errors": 0,
         "empty": 0,
@@ -2380,13 +2380,13 @@
     },
     "github:fps_camera": {
       "terms": {
-        "n": 11,
+        "n": 12,
         "reward": 0.0,
-        "returned": 35,
+        "returned": 37,
         "accepted": 0,
         "new": 0,
-        "offtopic": 15,
-        "duplicates": 2,
+        "offtopic": 16,
+        "duplicates": 3,
         "errors": 0,
         "empty": 0,
         "recent": [
