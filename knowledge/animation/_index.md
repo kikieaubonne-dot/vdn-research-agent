@@ -2,7 +2,7 @@
 
 Classement : statut, puis confiance, puis niveau de la source (1 = doc officielle). Les fiches rejetées sont en bas, gardées pour l'historique.
 
-## Documenté (44)
+## Documenté (45)
 
 - [[animation/c5e3853e32ee-animation-editor|Animation Editor]] — niv. 1 · conf. moyenne — « You can move these joints to [create poses](#create-poses) and then smoothly animate the rig from pose to pose. »
 - [[animation/901178697d43-animation-graph-editor|Animation Graph Editor]] — niv. 1 · conf. moyenne — « - **Animation Graph Editor**: Use this tool to take those clips and organize them into a logic tree to drive sophisticated gameplay behavior… »
@@ -10,6 +10,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/5a8a37647cbd-create-character-animations|Create character animations]] — niv. 1 · conf. moyenne — « url: /docs/en-us/tutorials/use-case-tutorials/animation/create-an-animation »
 - [[animation/8253c0dc656c-custom-particle-effects|Custom particle effects]] — niv. 1 · conf. moyenne — « A `Class.ParticleEmitter` has a property called **Texture** that determines the image that will be repeated in the effect. »
 - [[animation/77a67eafabb0-export-avatar-animations-from-maya|Export avatar animations from Maya]] — niv. 1 · conf. moyenne — « title: "Export avatar animations from Maya" »
+- [[animation/1003e6288e8f-export-character-model|Export character model]] — niv. 1 · conf. moyenne — « url: /docs/en-us/art/characters/creating/export-character »
 - [[animation/22303de0252d-export-rigid-accessories|Export rigid accessories]] — niv. 1 · conf. moyenne — « url: /docs/en-us/avatar/rigid-accessories/export »
 - [[animation/240a9f115b98-export-settings|Export settings]] — niv. 1 · conf. moyenne — « url: /docs/en-us/art/modeling/export-requirements »
 - [[animation/c232755ee727-how-can-i-get-past-this-accessory-texture-limit|How Can I Get Past This "Accessory Texture Limit"?]] — niv. 1 · conf. moyenne — « This only happens to SpecialMeshes, and only happens when an Accessory is worn by a Rig. »
@@ -49,7 +50,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/4c01cb4a85c6-set-first-person-arms-transparency-back-to-transpa|Set first person arms transparency back to transparent]] — niv. 2 · conf. faible — « bodyPart.LocalTransparencyModifier = bodyPart.Transparency »
 - [[animation/d51bdb3acdf3-setting-up-an-r15-block-rig-for-modelling-blender|Setting up an R15 Block Rig for Modelling (Blender 2.8x+)]] — niv. 2 · conf. faible — « In this short guide we will walk through the process of setting up and creating models to fit the R15 Block rig. »
 
-## Candidat (102)
+## Candidat (106)
 
 - [[animation/bc5d173890e9-animation-blending-issue|Animation Blending Issue]] — niv. 1 · conf. faible — « You need to change the animation track’s priority via Enum.AnimationPriority »
 - [[animation/49bb7932b65f-animation-events|Animation events]] — niv. 1 · conf. faible — « You can define animation **event markers** across the timeline span and use `Class.AnimationTrack:GetMarkerReachedSignal()|GetMarkerReachedS… »
@@ -109,6 +110,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[traversal/5466d1866451bdfac82f-how-do-i-create-a-ledge-climbing-system|How do I create a ledge climbing system?]] — niv. 2 · conf. faible
 - [[animation/c21d4af8f129-how-do-i-export-a-keyframesequence-to-a-file|How do I export a KeyframeSequence to a file?]] — niv. 2 · conf. faible — « The only thing I have is the animations and rig, but I don’t know how to import it. »
 - [[animation/4f5ae312ddad-how-do-i-make-an-animation-out-of-a-keyframesequen|How do I make an Animation out of a KeyFrameSequence?]] — niv. 2 · conf. faible — « I’ve read that you can create a temporary animation with it (Code: »
+- [[animation/c76ab9b60311-how-to-export-blender-camera-animation|How to export blender camera animation?]] — niv. 2 · conf. faible — « how would i be able to export camera animation from blender and import it as fbx »
 - [[animation/c3163288980d-how-to-make-custom-tool-animation-with-motor6d-not|How to make custom tool animation with Motor6D (Not a tutorial)]] — niv. 2 · conf. faible — « I created an animation for my gun reload, and I use a motor6D to animate the tool, the problem is that when I play the anims, it completly b… »
 - [[animation/cb328174acf3-how-would-i-export-a-blender-cutscene-to-moon-anim|How would I export a blender cutscene to moon animator?]] — niv. 2 · conf. faible — « Title self explanatory, but I wanna know how to animate the camera and a rig and export them to moon. »
 - [[animation/95c43ea40f6b-ik-foot-planting-without-using-animations|IK Foot Planting without using animations]] — niv. 2 · conf. faible — « local ray = workspace:Raycast(Char.LowerTorso.LeftHipRigAttachment.WorldCFrame.Position + StepSize * HRP.CFrame.LookVector, Vector3.new(0, -… »
@@ -146,12 +148,15 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/f539071d8938-aravkp-godot-dungeon-crawler-fps-first-person-acti|aravkp/godot-dungeon-crawler-fps — First-person action prototype in Godot 4.7.1: rigged arms viewmodel, wall running, destructible dungeon corridors and an enem]] — niv. 3 · conf. faible — « Only the texture pack's licence (CC0) and the sky panorama's restriction are »
 - [[animation/6d11c5aafaa1-darko-mesaros-workshop-serverless-with-cdk-welcome|darko-mesaros/workshop-serverless-with-cdk — Welcome to this workshop, where I will attempt to take you through what it takes to create a bare-bone serverless A]] — niv. 3 · conf. faible — « Welcome to this workshop, where I will attempt to take you through what it takes to create a bare-bone serverless Application with AWS Cloud… »
 - [[animation/ee99bfffa417-dillydog580-animate-roblox-characters-ai-driven-ro|dillydog580/animate-roblox-characters — AI-driven Roblox R6/R15 animation skill for Codex and Claude, using authentic Blender rigs, audited keyframing, Roblox e]] — niv. 3 · conf. faible — « AI-driven Roblox R6/R15 animation skill for Codex and Claude, using authentic Blender rigs, audited keyframing, Roblox export, and verified … »
+- [[animation/b17ef9fbcfd9-jgernandt-blender-hkx-a-blender-addon-to-import-ex|jgernandt/blender-hkx — A Blender addon to import/export HKX animations]] — niv. 3 · conf. faible — « A Blender addon to import/export HKX animations »
 - [[animation/d2de553bf31b-liyansong0015-dsh-sao-link-start-full-screen-sao-i|liyansong0015/dsh-sao-link-start — Full-screen SAO-inspired startup animation for DeepSeek Harness with adjustable beam, dial, language and character settings. ]] — niv. 3 · conf. faible — « Original high-fidelity rendering by default; optional compatibility mode for low-end GPUs and a tunnel-only intro. »
 - [[animation/db9d054f0e97-molyswu-hand-detection-using-neural-networks-ssd-o|molyswu/hand_detection — using Neural Networks (SSD) on Tensorflow. This repo documents steps and scripts used to train a hand detector using Tensorflow (Object]] — niv. 3 · conf. faible — « **Content of this document** - Motivation - Why Track/Detect hands with Neural Networks - Data preparation and network training in Tensorflo… »
 - [[animation/6707ae91a9e5-mraible-ng-demo-bare-bones-angular-and-angular-cli|mraible/ng-demo — 🦴 Bare Bones Angular and Angular CLI Tutorial]] — niv. 3 · conf. faible — « = &#x1F9B4; Bare Bones Angular and Angular CLI Tutorial »
 - [[animation/2f624ed0d8e0-nendotools-ac-track-tools-a-blender-add-on-designe|nendotools/ac-track-tools — A Blender add-on designed to simplify track configuration and setting management with various UI Panels and tools.]] — niv. 3 · conf. faible
 - [[animation/ca8b5eaca0f1-njanakiev-blender-scripting-introduction-to-blende|njanakiev/blender-scripting — Introduction to blender scripting]] — niv. 3 · conf. faible — « Then the subdivision surface modifier is added to the object to increase the resolution of the mesh and afterwards all the faces of the obje… »
 - [[animation/b7dd232478c4-recp-assetkit-blender-blender-extension-to-import|recp/assetkit-blender — Blender Extension to import/export assets via high performance AssetKit]] — niv. 3 · conf. faible — « Blender Extension to import/export assets via high performance AssetKit »
+- [[animation/87dcbea60369-theloneplant-blender-spritesheets-a-blender-plugin|theloneplant/blender-spritesheets — A Blender plugin that allows you to export 3D models and animations to spritesheets]] — niv. 3 · conf. faible — « A Blender plugin that allows you to export 3D models and animations to spritesheets »
+- [[animation/6cc6c1a60cce-timhendriks93-blender-servo-animation-export-your|timhendriks93/blender-servo-animation — Export your Blender animation to servo position values. They can be used with an Arduino compatible micro controller to ]] — niv. 3 · conf. faible — « Export your Blender animation to servo position values. »
 - [[animation/809af8c7eecf-walkoncross-blender-bvh-addon-enhanced-zyf-enhance|walkoncross/blender_bvh_addon_enhanced-zyf — Enhanced version of blender's bvh add-on with more settings supported. The bvh's rest pose should have the same han]] — niv. 3 · conf. faible — « - **Translation**: choose to load translation (a.k.a position) for all bones/only root bone/none from the MOTION part of .bvh file »
 
 ## Rejetées / obsolètes (8)

@@ -1,136 +1,124 @@
 {
-  "started_utc": "2027-01-01T23:41:19+00:00",
+  "started_utc": "2027-01-02T06:22:35+00:00",
   "version": "5.0",
   "queries": 1,
   "trials": 3,
   "returned": 12,
   "fetched": 6,
-  "accepted": 0,
-  "created": 0,
+  "accepted": 5,
+  "created": 5,
   "updated": 0,
   "duplicates": 6,
-  "rejected": 6,
+  "rejected": 1,
   "errors": [],
   "rejection_reasons": {
-    "hors sujet": 5,
-    "pas assez de contenu technique": 5,
-    "aucun lien avec Roblox ou la chaîne Blender": 4
+    "bruit : début du texte : « looking for »": 1
   },
   "trials_detail": [
     {
       "provider": "roblox_docs",
-      "topic": "snow",
-      "origin": "relance_lacune",
-      "strategy": "terms",
-      "query": "snow MaterialVariant settings compatibility",
+      "topic": "blender_animation",
+      "origin": "seed",
+      "strategy": "synonyms",
+      "query": "Blender animator export",
       "returned": 4,
-      "accepted": 0,
-      "new": 0,
+      "accepted": 1,
+      "new": 1,
       "updated": 0,
-      "duplicates": 2,
-      "offtopic": 2,
+      "duplicates": 3,
+      "offtopic": 0,
       "error": null,
-      "technical_mean": 0.08,
-      "duration_s": 2.08,
-      "reward": 0.0
+      "technical_mean": 1.0,
+      "duration_s": 1.13,
+      "reward": 0.55
     },
     {
       "provider": "devforum",
-      "topic": "snow",
-      "origin": "relance_lacune",
+      "topic": "blender_animation",
+      "origin": "seed",
       "strategy": "terms",
-      "query": "snow MaterialVariant settings compatibility",
+      "query": "Blender animation export",
       "returned": 4,
-      "accepted": 0,
-      "new": 0,
+      "accepted": 1,
+      "new": 1,
       "updated": 0,
-      "duplicates": 4,
-      "offtopic": 0,
+      "duplicates": 2,
+      "offtopic": 1,
       "error": null,
-      "technical_mean": 0.0,
-      "duration_s": 0.33,
-      "reward": 0.0
+      "technical_mean": 0.36,
+      "duration_s": 3.11,
+      "reward": 0.244
     },
     {
       "provider": "github",
-      "topic": "snow",
-      "origin": "relance_lacune",
+      "topic": "blender_animation",
+      "origin": "seed",
       "strategy": "terms",
-      "query": "snow MaterialVariant settings compatibility",
+      "query": "Blender animation export",
       "returned": 4,
-      "accepted": 0,
-      "new": 0,
+      "accepted": 3,
+      "new": 3,
       "updated": 0,
-      "duplicates": 0,
-      "offtopic": 4,
+      "duplicates": 1,
+      "offtopic": 0,
       "error": null,
-      "technical_mean": 0.04,
-      "duration_s": 7.53,
-      "reward": 0.0
+      "technical_mean": 0.893,
+      "duration_s": 5.53,
+      "reward": 0.8072
     }
   ],
-  "created_notes": [],
+  "created_notes": [
+    {
+      "id": "vdn-1003e6288e8f",
+      "path": "knowledge/animation/1003e6288e8f-export-character-model.md",
+      "status": "documente",
+      "topic": "blender_animation",
+      "query": "Blender animation export Roblox",
+      "url": "https://create.roblox.com/docs/art/characters/creating/export-character"
+    },
+    {
+      "id": "vdn-c76ab9b60311",
+      "path": "knowledge/animation/c76ab9b60311-how-to-export-blender-camera-animation.md",
+      "status": "candidat",
+      "topic": "blender_animation",
+      "query": "Blender animation export Roblox",
+      "url": "https://devforum.roblox.com/t/3117215"
+    },
+    {
+      "id": "vdn-87dcbea60369",
+      "path": "knowledge/animation/87dcbea60369-theloneplant-blender-spritesheets-a-blender-plugin.md",
+      "status": "candidat",
+      "topic": "blender_animation",
+      "query": "Blender animation export Roblox",
+      "url": "https://github.com/theloneplant/blender-spritesheets"
+    },
+    {
+      "id": "vdn-b17ef9fbcfd9",
+      "path": "knowledge/animation/b17ef9fbcfd9-jgernandt-blender-hkx-a-blender-addon-to-import-ex.md",
+      "status": "candidat",
+      "topic": "blender_animation",
+      "query": "Blender animation export Roblox",
+      "url": "https://github.com/jgernandt/blender-hkx"
+    },
+    {
+      "id": "vdn-6cc6c1a60cce",
+      "path": "knowledge/animation/6cc6c1a60cce-timhendriks93-blender-servo-animation-export-your.md",
+      "status": "candidat",
+      "topic": "blender_animation",
+      "query": "Blender animation export Roblox",
+      "url": "https://github.com/timhendriks93/blender-servo-animation"
+    }
+  ],
   "rejected_candidates": [
     {
-      "topical": 0.1,
-      "technical": 0.04,
+      "topical": 1.0,
+      "technical": 0.44,
       "roblox": true,
-      "noise": [],
+      "noise": [
+        "début du texte : « looking for »"
+      ],
       "reasons": [
-        "hors sujet (pertinence 0.1 < 0.5)",
-        "pas assez de contenu technique (0.04)"
-      ]
-    },
-    {
-      "topical": 0.1,
-      "technical": 0.12,
-      "roblox": true,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.1 < 0.5)",
-        "pas assez de contenu technique (0.12)"
-      ]
-    },
-    {
-      "topical": 0.367,
-      "technical": 0.0,
-      "roblox": false,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.367 < 0.5)",
-        "aucun lien avec Roblox ou la chaîne Blender",
-        "pas assez de contenu technique (0.0)"
-      ]
-    },
-    {
-      "topical": 0.467,
-      "technical": 0.16,
-      "roblox": false,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.467 < 0.5)",
-        "aucun lien avec Roblox ou la chaîne Blender"
-      ]
-    },
-    {
-      "topical": 0.533,
-      "technical": 0.0,
-      "roblox": false,
-      "noise": [],
-      "reasons": [
-        "aucun lien avec Roblox ou la chaîne Blender",
-        "pas assez de contenu technique (0.0)"
-      ]
-    },
-    {
-      "topical": 0.367,
-      "technical": 0.0,
-      "roblox": false,
-      "noise": [],
-      "reasons": [
-        "hors sujet (pertinence 0.367 < 0.5)",
-        "aucun lien avec Roblox ou la chaîne Blender",
-        "pas assez de contenu technique (0.0)"
+        "bruit : début du texte : « looking for »"
       ]
     }
   ],
@@ -139,5 +127,5 @@
     "devforum",
     "github"
   ],
-  "finished_utc": "2027-01-01T23:41:29+00:00"
+  "finished_utc": "2027-01-02T06:22:45+00:00"
 }

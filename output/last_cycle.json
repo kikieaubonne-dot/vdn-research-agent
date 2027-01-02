@@ -1,115 +1,236 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2027-01-01T23:40:46+00:00",
-  "finished": "2027-01-01T23:41:29+00:00",
+  "started": "2027-01-02T06:22:03+00:00",
+  "finished": "2027-01-02T06:22:46+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "forest streaming trees tutorial Roblox Studio implementation compatibility",
+      "query": "forest atmosphere fog settings",
       "topic": "forest",
-      "depth": 2,
-      "origin": "relance_lacune",
-      "status": "done",
-      "created": 0,
-      "rejected": 7,
-      "duplicates": 5,
-      "fetched": 7,
-      "notes": [],
-      "followups": []
-    },
-    {
-      "query": "ambient exposure night Roblox Studio implementation compatibility",
-      "topic": "lighting",
       "depth": 1,
-      "origin": "relance_lacune",
-      "status": "done",
-      "created": 0,
-      "rejected": 6,
-      "duplicates": 3,
-      "fetched": 6,
-      "notes": [],
-      "followups": []
-    },
-    {
-      "query": "first person camera Roblox Studio implementation compatibility step by step implementation tutorial code",
-      "topic": "fps_camera",
-      "depth": 2,
-      "origin": "relance_lacune",
+      "origin": "relance",
       "status": "done",
       "created": 0,
       "rejected": 8,
-      "duplicates": 2,
+      "duplicates": 4,
       "fetched": 8,
       "notes": [],
-      "followups": []
+      "followups": [
+        {
+          "query": "forest atmosphere fog settings step by step implementation tutorial code",
+          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+          "topic": "forest"
+        }
+      ]
     },
     {
-      "query": "snow MaterialVariant settings Roblox Studio implementation compatibility",
+      "query": "Lighting ClockTime",
+      "topic": "lighting",
+      "depth": 1,
+      "origin": "relance",
+      "status": "done",
+      "created": 3,
+      "rejected": 3,
+      "duplicates": 4,
+      "fetched": 6,
+      "notes": [
+        {
+          "id": "vdn-ef5b9ce37cba",
+          "path": "knowledge/lighting/ef5b9ce37cba-detect-lighting-clocktime.md",
+          "status": "documente",
+          "topic": "lighting",
+          "query": "Lighting ClockTime",
+          "url": "https://devforum.roblox.com/t/1662018",
+          "missing": [
+            "aucune limite Roblox citee"
+          ]
+        },
+        {
+          "id": "vdn-fdbfe1cd55f0",
+          "path": "knowledge/lighting/fdbfe1cd55f0-accessing-a-folder-in-lighting-matching-the-curren.md",
+          "status": "documente",
+          "topic": "lighting",
+          "query": "Lighting ClockTime",
+          "url": "https://devforum.roblox.com/t/575696",
+          "missing": [
+            "aucun parametre chiffre dans la source"
+          ]
+        },
+        {
+          "id": "vdn-05e58d7435f5",
+          "path": "knowledge/lighting/05e58d7435f5-how-to-slowly-change-lighting-brightness-depending.md",
+          "status": "candidat",
+          "topic": "lighting",
+          "query": "Lighting ClockTime",
+          "url": "https://devforum.roblox.com/t/3163039",
+          "missing": [
+            "aucune etape exploitable"
+          ]
+        }
+      ],
+      "followups": [
+        {
+          "query": "Lighting ClockTime settings",
+          "reason": "lacune : aucun parametre chiffre dans la source (vdn-fdbfe1cd55f0)",
+          "topic": "lighting"
+        },
+        {
+          "query": "Lighting ClockTime tutorial",
+          "reason": "lacune : aucune etape exploitable (vdn-05e58d7435f5)",
+          "topic": "lighting"
+        },
+        {
+          "query": "Lighting ClockTime step by step implementation tutorial code",
+          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+          "topic": "lighting"
+        }
+      ]
+    },
+    {
+      "query": "snow MaterialVariant settings step by step implementation tutorial code",
       "topic": "snow",
       "depth": 2,
       "origin": "relance_lacune",
       "status": "done",
       "created": 0,
-      "rejected": 6,
-      "duplicates": 6,
-      "fetched": 6,
+      "rejected": 5,
+      "duplicates": 7,
+      "fetched": 5,
       "notes": [],
       "followups": []
+    },
+    {
+      "query": "Blender animation export Roblox",
+      "topic": "blender_animation",
+      "depth": 0,
+      "origin": "seed",
+      "status": "done",
+      "created": 5,
+      "rejected": 1,
+      "duplicates": 6,
+      "fetched": 6,
+      "notes": [
+        {
+          "id": "vdn-1003e6288e8f",
+          "path": "knowledge/animation/1003e6288e8f-export-character-model.md",
+          "status": "documente",
+          "topic": "blender_animation",
+          "query": "Blender animation export Roblox",
+          "url": "https://create.roblox.com/docs/art/characters/creating/export-character",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee"
+          ]
+        },
+        {
+          "id": "vdn-c76ab9b60311",
+          "path": "knowledge/animation/c76ab9b60311-how-to-export-blender-camera-animation.md",
+          "status": "candidat",
+          "topic": "blender_animation",
+          "query": "Blender animation export Roblox",
+          "url": "https://devforum.roblox.com/t/3117215",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee"
+          ]
+        },
+        {
+          "id": "vdn-87dcbea60369",
+          "path": "knowledge/animation/87dcbea60369-theloneplant-blender-spritesheets-a-blender-plugin.md",
+          "status": "candidat",
+          "topic": "blender_animation",
+          "query": "Blender animation export Roblox",
+          "url": "https://github.com/theloneplant/blender-spritesheets",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee"
+          ]
+        },
+        {
+          "id": "vdn-b17ef9fbcfd9",
+          "path": "knowledge/animation/b17ef9fbcfd9-jgernandt-blender-hkx-a-blender-addon-to-import-ex.md",
+          "status": "candidat",
+          "topic": "blender_animation",
+          "query": "Blender animation export Roblox",
+          "url": "https://github.com/jgernandt/blender-hkx",
+          "missing": [
+            "aucun parametre chiffre dans la source"
+          ]
+        },
+        {
+          "id": "vdn-6cc6c1a60cce",
+          "path": "knowledge/animation/6cc6c1a60cce-timhendriks93-blender-servo-animation-export-your.md",
+          "status": "candidat",
+          "topic": "blender_animation",
+          "query": "Blender animation export Roblox",
+          "url": "https://github.com/timhendriks93/blender-servo-animation",
+          "missing": [
+            "aucun parametre chiffre dans la source"
+          ]
+        }
+      ],
+      "followups": [
+        {
+          "query": "Blender animation export settings",
+          "reason": "lacune : aucun parametre chiffre dans la source (vdn-1003e6288e8f)",
+          "topic": "blender_animation"
+        }
+      ]
     }
   ],
-  "created": 0,
-  "fetched": 27,
-  "rejected": 27,
-  "followups_added": 0,
+  "created": 8,
+  "fetched": 25,
+  "rejected": 17,
+  "followups_added": 5,
   "seeded": 0,
   "recovered": 0,
   "errors": [],
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 45,
+      "pending": 46,
       "running": 0,
-      "done": 464,
+      "done": 466,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
-      "date": "2027-01-01",
-      "items": 16,
-      "fetch": 105
+      "date": "2027-01-02",
+      "items": 4,
+      "fetch": 25
     },
     "next": [
       {
-        "query": "forest atmosphere fog settings",
+        "query": "forest atmosphere fog settings step by step implementation tutorial code",
         "topic": "forest",
-        "priority": 9.0,
-        "depth": 1,
-        "origin": "relance"
+        "priority": 8.5,
+        "depth": 2,
+        "origin": "relance_lacune"
       },
       {
-        "query": "Lighting ClockTime",
+        "query": "Lighting Brightness",
         "topic": "lighting",
         "priority": 8.5,
         "depth": 1,
         "origin": "relance"
       },
       {
-        "query": "snow MaterialVariant settings step by step implementation tutorial code",
+        "query": "snow accumulation mesh settings step by step implementation tutorial code",
         "topic": "snow",
         "priority": 8.0,
         "depth": 2,
         "origin": "relance_lacune"
       },
       {
-        "query": "Blender animation export Roblox",
-        "topic": "blender_animation",
+        "query": "hands flashlight animation",
+        "topic": "fp_hands",
         "priority": 8.0,
         "depth": 0,
         "origin": "seed"
       },
       {
-        "query": "hands flashlight animation",
-        "topic": "fp_hands",
+        "query": "triangle count performance",
+        "topic": "performance",
         "priority": 8.0,
         "depth": 0,
         "origin": "seed"

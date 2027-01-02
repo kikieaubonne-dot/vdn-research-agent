@@ -2491,6 +2491,38 @@
   "https://github.com/rj200/glamarye_fast_effects_for_reshade": {
    "id": "vdn-731c8e55f4f3",
    "path": "knowledge/lighting/731c8e55f4f3-rj200-glamarye-fast-effects-for-reshade-designed-f.md"
+  },
+  "https://devforum.roblox.com/t/1662018": {
+   "id": "vdn-ef5b9ce37cba",
+   "path": "knowledge/lighting/ef5b9ce37cba-detect-lighting-clocktime.md"
+  },
+  "https://devforum.roblox.com/t/575696": {
+   "id": "vdn-fdbfe1cd55f0",
+   "path": "knowledge/lighting/fdbfe1cd55f0-accessing-a-folder-in-lighting-matching-the-curren.md"
+  },
+  "https://devforum.roblox.com/t/3163039": {
+   "id": "vdn-05e58d7435f5",
+   "path": "knowledge/lighting/05e58d7435f5-how-to-slowly-change-lighting-brightness-depending.md"
+  },
+  "https://create.roblox.com/docs/art/characters/creating/export-character": {
+   "id": "vdn-1003e6288e8f",
+   "path": "knowledge/animation/1003e6288e8f-export-character-model.md"
+  },
+  "https://devforum.roblox.com/t/3117215": {
+   "id": "vdn-c76ab9b60311",
+   "path": "knowledge/animation/c76ab9b60311-how-to-export-blender-camera-animation.md"
+  },
+  "https://github.com/theloneplant/blender-spritesheets": {
+   "id": "vdn-87dcbea60369",
+   "path": "knowledge/animation/87dcbea60369-theloneplant-blender-spritesheets-a-blender-plugin.md"
+  },
+  "https://github.com/jgernandt/blender-hkx": {
+   "id": "vdn-b17ef9fbcfd9",
+   "path": "knowledge/animation/b17ef9fbcfd9-jgernandt-blender-hkx-a-blender-addon-to-import-ex.md"
+  },
+  "https://github.com/timhendriks93/blender-servo-animation": {
+   "id": "vdn-6cc6c1a60cce",
+   "path": "knowledge/animation/6cc6c1a60cce-timhendriks93-blender-servo-animation-export-your.md"
   }
  },
  "fingerprints": {
@@ -5511,6 +5543,47 @@
   "767ede5fe8262482": "vdn-731c8e55f4f3",
   "c280c6456666bde0": "vdn-731c8e55f4f3",
   "08be8ef3fa75d183": "vdn-986395eb08ed",
-  "6ae1d1f516ecd995": "vdn-c0959b99c46f"
+  "6ae1d1f516ecd995": "vdn-c0959b99c46f",
+  "0c36c8e7c820c607": "vdn-ef5b9ce37cba",
+  "4a3e27d99861e62b": "vdn-ef5b9ce37cba",
+  "f0865a07da1e45d8": "vdn-ef5b9ce37cba",
+  "16d65295ac24d190": "vdn-ef5b9ce37cba",
+  "a61f55d8694922e1": "vdn-fdbfe1cd55f0",
+  "7199df04c2b958bd": "vdn-fdbfe1cd55f0",
+  "4d0a0122d4833785": "vdn-05e58d7435f5",
+  "28737353417de229": "vdn-05e58d7435f5",
+  "5fe5d2470eebec30": "vdn-05e58d7435f5",
+  "bb796072b93872ad": "vdn-05e58d7435f5",
+  "8fce2f735eb19788": "vdn-05e58d7435f5",
+  "bff9100bcf67f550": "vdn-05e58d7435f5",
+  "c21599e37c38d216": "vdn-05e58d7435f5",
+  "65ec5a13cba7760e": "vdn-1003e6288e8f",
+  "8c4a2d086ec63b05": "vdn-1003e6288e8f",
+  "5bf9acf702988895": "vdn-1003e6288e8f",
+  "3208e4054337b7f2": "vdn-1003e6288e8f",
+  "1c92eaa406750460": "vdn-1003e6288e8f",
+  "38a0c404dd0a6a43": "vdn-1003e6288e8f",
+  "612ef284d821dcc2": "vdn-1003e6288e8f",
+  "99c465c19d698d6f": "vdn-c76ab9b60311",
+  "1808c436b4c587bb": "vdn-87dcbea60369",
+  "6cd5c6318009fc8f": "vdn-87dcbea60369",
+  "45e2e9df93dc6621": "vdn-87dcbea60369",
+  "b77275f4cd70a2dc": "vdn-87dcbea60369",
+  "fe4ba649c4e636ad": "vdn-87dcbea60369",
+  "53d7de7609b38db7": "vdn-87dcbea60369",
+  "7c48452111a34367": "vdn-87dcbea60369",
+  "46c23e18483982a7": "vdn-87dcbea60369",
+  "0afac62066d578b6": "vdn-b17ef9fbcfd9",
+  "96069754332fb945": "vdn-b17ef9fbcfd9",
+  "d7ee4bac8a56c76e": "vdn-b17ef9fbcfd9",
+  "e26a9ee785e61803": "vdn-b17ef9fbcfd9",
+  "e526ead73e4361b6": "vdn-6cc6c1a60cce",
+  "f2b25d7e128dc9fe": "vdn-6cc6c1a60cce",
+  "be5529468ae6ad37": "vdn-6cc6c1a60cce",
+  "b425ff875e2f96bd": "vdn-6cc6c1a60cce",
+  "505a47adf29c7a17": "vdn-6cc6c1a60cce",
+  "ea396614ad0fdde2": "vdn-6cc6c1a60cce",
+  "855dcd3131165f69": "vdn-6cc6c1a60cce",
+  "471c7091af125414": "vdn-6cc6c1a60cce"
  }
 }

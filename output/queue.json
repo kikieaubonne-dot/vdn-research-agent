@@ -2135,37 +2135,31 @@
       "depth": 0,
       "parent": null,
       "reason": "requete de base du sujet",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-15T20:12:16+00:00",
-      "updated": "2026-12-26T18:06:07+00:00",
+      "updated": "2027-01-02T06:22:45+00:00",
       "result": {
         "returned": 12,
-        "fetched": 8,
-        "created": 8,
-        "rejected": 0,
-        "duplicates": 2,
+        "fetched": 6,
+        "created": 5,
+        "rejected": 1,
+        "duplicates": 6,
         "updated": 0,
         "notes": [
-          "vdn-77a67eafabb0",
-          "vdn-0a9d12ab6395",
-          "vdn-7ce009e766f3",
-          "vdn-c8a336cbfc57",
-          "vdn-2b0a19448bca",
-          "vdn-1a66b4f33bae",
-          "vdn-b69331a599eb",
-          "vdn-1f830f8d303a"
+          "vdn-1003e6288e8f",
+          "vdn-c76ab9b60311",
+          "vdn-87dcbea60369",
+          "vdn-b17ef9fbcfd9",
+          "vdn-6cc6c1a60cce"
         ],
         "followups": [
-          "Blender animation export settings",
-          "Blender animation export tutorial",
-          "Keyframe settings",
-          "Keyframe tutorial"
+          "Blender animation export settings"
         ],
         "errors": 0
       },
-      "started_ts": 1795245141.9081688,
-      "finished_ts": 1795245153.4041152
+      "started_ts": 1798870955.2512202,
+      "finished_ts": 1798870965.0694516
     },
     "a12910e1f9d69453": {
       "key": "a12910e1f9d69453",
@@ -2909,28 +2903,25 @@
       "depth": 1,
       "parent": "9d342eeb76b809f1",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-9be57b985b77)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-15T23:24:18+00:00",
-      "updated": "2026-12-28T01:08:02+00:00",
+      "updated": "2027-01-02T06:22:17+00:00",
       "result": {
         "returned": 12,
         "fetched": 8,
-        "created": 2,
-        "rejected": 6,
-        "duplicates": 3,
+        "created": 0,
+        "rejected": 8,
+        "duplicates": 4,
         "updated": 0,
-        "notes": [
-          "vdn-50a4e88d1caf",
-          "vdn-dfa80e61e0b3"
-        ],
+        "notes": [],
         "followups": [
           "forest atmosphere fog settings step by step implementation tutorial code"
         ],
         "errors": 0
       },
-      "started_ts": 1795027960.6101744,
-      "finished_ts": 1795027975.2767735
+      "started_ts": 1798870923.8475707,
+      "finished_ts": 1798870937.2197502
     },
     "7c2cc9819381b163": {
       "key": "7c2cc9819381b163",
@@ -3699,15 +3690,15 @@
       "key": "6c7b4beff3e16d21",
       "topic": "forest",
       "query": "forest atmosphere fog settings step by step implementation tutorial code",
-      "priority": 9.0,
+      "priority": 8.5,
       "origin": "relance_lacune",
       "depth": 2,
       "parent": "afc374ed09840c9c",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "done",
+      "status": "pending",
       "attempts": 0,
       "created": "2026-11-18T18:52:55+00:00",
-      "updated": "2026-11-21T00:00:03+00:00",
+      "updated": "2027-01-02T06:22:17+00:00",
       "result": {
         "returned": 12,
         "fetched": 8,
@@ -4898,10 +4889,10 @@
       "depth": 1,
       "parent": "039742376eb01a03",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-77a67eafabb0)",
-      "status": "done",
+      "status": "pending",
       "attempts": 0,
       "created": "2026-11-21T07:12:33+00:00",
-      "updated": "2026-11-27T23:28:43+00:00",
+      "updated": "2027-01-02T06:22:45+00:00",
       "result": {
         "returned": 12,
         "fetched": 8,
@@ -14298,11 +14289,31 @@
       "depth": 1,
       "parent": "86c3ffd38ee265dc",
       "reason": "API citee par la source : Lighting.ClockTime (vdn-995486401e44)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-27T20:41:56+00:00",
-      "updated": "2026-12-27T20:41:56+00:00",
-      "result": null
+      "updated": "2027-01-02T06:22:26+00:00",
+      "result": {
+        "returned": 10,
+        "fetched": 6,
+        "created": 3,
+        "rejected": 3,
+        "duplicates": 4,
+        "updated": 0,
+        "notes": [
+          "vdn-ef5b9ce37cba",
+          "vdn-fdbfe1cd55f0",
+          "vdn-05e58d7435f5"
+        ],
+        "followups": [
+          "Lighting ClockTime settings",
+          "Lighting ClockTime tutorial",
+          "Lighting ClockTime step by step implementation tutorial code"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1798870937.2422354,
+      "finished_ts": 1798870946.471613
     },
     "6d4b515b539d607b": {
       "key": "6d4b515b539d607b",
@@ -14720,11 +14731,23 @@
       "depth": 2,
       "parent": "e794be2016960fcf",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-30T22:07:31+00:00",
-      "updated": "2026-12-30T22:07:31+00:00",
-      "result": null
+      "updated": "2027-01-02T06:22:35+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 5,
+        "created": 0,
+        "rejected": 5,
+        "duplicates": 7,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1798870946.4925041,
+      "finished_ts": 1798870955.2302127
     },
     "603fb63ae49dcf01": {
       "key": "603fb63ae49dcf01",
@@ -14854,11 +14877,56 @@
       "created": "2027-01-01T17:28:02+00:00",
       "updated": "2027-01-01T17:28:02+00:00",
       "result": null
+    },
+    "a8641fc9bf7f0a1f": {
+      "key": "a8641fc9bf7f0a1f",
+      "topic": "lighting",
+      "query": "Lighting ClockTime settings",
+      "priority": 8.0,
+      "origin": "relance",
+      "depth": 2,
+      "parent": "654cd0d0a30b8451",
+      "reason": "lacune : aucun parametre chiffre dans la source (vdn-fdbfe1cd55f0)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2027-01-02T06:22:26+00:00",
+      "updated": "2027-01-02T06:22:26+00:00",
+      "result": null
+    },
+    "fb4ecb6fe986d3f9": {
+      "key": "fb4ecb6fe986d3f9",
+      "topic": "lighting",
+      "query": "Lighting ClockTime tutorial",
+      "priority": 8.0,
+      "origin": "relance",
+      "depth": 2,
+      "parent": "654cd0d0a30b8451",
+      "reason": "lacune : aucune etape exploitable (vdn-05e58d7435f5)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2027-01-02T06:22:26+00:00",
+      "updated": "2027-01-02T06:22:26+00:00",
+      "result": null
+    },
+    "3bc573747aa05ec9": {
+      "key": "3bc573747aa05ec9",
+      "topic": "lighting",
+      "query": "Lighting ClockTime step by step implementation tutorial code",
+      "priority": 8.0,
+      "origin": "relance_lacune",
+      "depth": 2,
+      "parent": "654cd0d0a30b8451",
+      "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2027-01-02T06:22:26+00:00",
+      "updated": "2027-01-02T06:22:26+00:00",
+      "result": null
     }
   },
   "daily": {
-    "date": "2027-01-01",
-    "items": 16,
-    "fetch": 105
+    "date": "2027-01-02",
+    "items": 4,
+    "fetch": 25
   }
 }
