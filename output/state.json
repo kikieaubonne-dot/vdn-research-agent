@@ -382,7 +382,7 @@
     "viewmodel arms camera step by step implementation tutorial code": 2,
     "light shadows performance settings": 2,
     "Decal Transparency": 1,
-    "forest atmosphere fog settings step by step implementation tutorial code": 1,
+    "forest atmosphere fog settings step by step implementation tutorial code": 2,
     "viewmodel arms camera tutorial": 1,
     "light shadows performance Roblox Studio implementation compatibility": 2,
     "snow footprints decal tutorial": 2,
@@ -393,7 +393,7 @@
     "snow footprints decal settings": 2,
     "flashlight SpotLight shadows settings": 2,
     "first person camera settings": 1,
-    "hands flashlight animation": 1,
+    "hands flashlight animation": 2,
     "flashlight SpotLight shadows step by step implementation tutorial code": 2,
     "first person camera Roblox Studio implementation compatibility": 2,
     "snow terrain material tutorial step by step implementation tutorial code": 2,
@@ -798,9 +798,11 @@
     "ambient exposure night Roblox Studio implementation compatibility": 1,
     "snow MaterialVariant settings Roblox Studio implementation compatibility": 1,
     "Lighting ClockTime": 1,
-    "snow MaterialVariant settings step by step implementation tutorial code": 1
+    "snow MaterialVariant settings step by step implementation tutorial code": 1,
+    "Lighting Brightness": 1,
+    "snow accumulation mesh settings step by step implementation tutorial code": 1
   },
-  "runs": 561,
+  "runs": 565,
   "errors": [],
   "rotation": 4
 }

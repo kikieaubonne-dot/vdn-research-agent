@@ -350,13 +350,13 @@
         "returned": 0
       },
       "terms": {
-        "n": 29,
+        "n": 30,
         "reward": 1.128,
-        "returned": 116,
+        "returned": 120,
         "accepted": 8,
         "new": 8,
-        "offtopic": 70,
-        "duplicates": 38,
+        "offtopic": 73,
+        "duplicates": 39,
         "errors": 0,
         "empty": 0,
         "recent": [
@@ -436,12 +436,12 @@
         "returned": 3
       },
       "terms": {
-        "n": 29,
+        "n": 30,
         "reward": 1.3176999999999999,
-        "returned": 99,
+        "returned": 103,
         "accepted": 7,
         "new": 7,
-        "offtopic": 72,
+        "offtopic": 76,
         "duplicates": 3,
         "errors": 0,
         "empty": 2,
@@ -732,13 +732,13 @@
     },
     "roblox_docs:forest": {
       "terms": {
-        "n": 32,
+        "n": 33,
         "reward": 2.164,
-        "returned": 110,
+        "returned": 114,
         "accepted": 4,
         "new": 4,
-        "offtopic": 33,
-        "duplicates": 73,
+        "offtopic": 34,
+        "duplicates": 76,
         "errors": 0,
         "empty": 3,
         "recent": [
@@ -747,8 +747,8 @@
           0.0,
           0.0,
           0.0,
-          0.0,
           0.35,
+          0.0,
           0.0
         ],
         "best_mean": 0.8
@@ -800,24 +800,24 @@
     },
     "roblox_docs:snow": {
       "terms": {
-        "n": 31,
-        "reward": 3.9619999999999997,
-        "returned": 111,
+        "n": 32,
+        "reward": 3.9759999999999995,
+        "returned": 115,
         "accepted": 9,
         "new": 9,
-        "offtopic": 34,
-        "duplicates": 68,
+        "offtopic": 35,
+        "duplicates": 71,
         "errors": 0,
         "empty": 1,
         "recent": [
           0.0,
           0.0,
           0.0,
-          0.0,
           0.014,
           0.014,
           0.0,
-          0.0
+          0.0,
+          0.014
         ],
         "best_mean": 0.994
       },
@@ -868,13 +868,13 @@
     },
     "devforum:snow": {
       "terms": {
-        "n": 36,
+        "n": 37,
         "reward": 4.5348,
-        "returned": 141,
+        "returned": 145,
         "accepted": 18,
         "new": 18,
-        "offtopic": 68,
-        "duplicates": 55,
+        "offtopic": 71,
+        "duplicates": 56,
         "errors": 0,
         "empty": 0,
         "recent": [
@@ -936,21 +936,21 @@
     },
     "github:snow": {
       "terms": {
-        "n": 29,
+        "n": 30,
         "reward": 2.6399999999999997,
-        "returned": 103,
+        "returned": 107,
         "accepted": 13,
         "new": 13,
-        "offtopic": 65,
-        "duplicates": 10,
+        "offtopic": 68,
+        "duplicates": 11,
         "errors": 0,
         "empty": 3,
         "recent": [
-          0.0,
           0.0768,
           0.0,
           0.0,
           0.1,
+          0.0,
           0.0,
           0.0,
           0.0
@@ -1004,13 +1004,13 @@
     },
     "roblox_docs:lighting": {
       "terms": {
-        "n": 37,
+        "n": 38,
         "reward": 2.1559999999999997,
-        "returned": 119,
+        "returned": 123,
         "accepted": 3,
         "new": 3,
         "offtopic": 31,
-        "duplicates": 79,
+        "duplicates": 83,
         "errors": 0,
         "empty": 4,
         "recent": [
@@ -1072,11 +1072,11 @@
     },
     "devforum:lighting": {
       "terms": {
-        "n": 33,
-        "reward": 4.024,
-        "returned": 130,
-        "accepted": 22,
-        "new": 22,
+        "n": 34,
+        "reward": 4.776,
+        "returned": 134,
+        "accepted": 26,
+        "new": 26,
         "offtopic": 57,
         "duplicates": 46,
         "errors": 0,
@@ -1086,10 +1086,10 @@
           0.0,
           0.0,
           0.0,
-          0.0,
           0.1192,
           0.0,
-          0.596
+          0.596,
+          0.752
         ],
         "best_mean": 0.15254
       },
@@ -1140,11 +1140,11 @@
     },
     "github:lighting": {
       "terms": {
-        "n": 36,
-        "reward": 3.542,
-        "returned": 114,
-        "accepted": 16,
-        "new": 16,
+        "n": 37,
+        "reward": 4.33,
+        "returned": 118,
+        "accepted": 20,
+        "new": 20,
         "offtopic": 76,
         "duplicates": 16,
         "errors": 0,
@@ -1152,12 +1152,12 @@
         "recent": [
           0.0,
           0.0,
-          0.0,
           0.01,
           0.0,
           0.184,
           0.0,
-          0.0
+          0.0,
+          0.788
         ],
         "best_mean": 0.18573333333333333
       },
@@ -2742,19 +2742,20 @@
         "best_mean": 0.364
       },
       "synonyms": {
-        "n": 7,
+        "n": 8,
         "reward": 0.384,
-        "returned": 25,
+        "returned": 29,
         "accepted": 2,
         "new": 2,
         "offtopic": 11,
-        "duplicates": 12,
+        "duplicates": 16,
         "errors": 0,
         "empty": 0,
         "recent": [
           0.0,
           0.076,
           0.308,
+          0.0,
           0.0,
           0.0,
           0.0,
@@ -2786,24 +2787,24 @@
     },
     "devforum:fp_hands": {
       "terms": {
-        "n": 9,
-        "reward": 0.624,
-        "returned": 36,
-        "accepted": 5,
-        "new": 5,
-        "offtopic": 21,
+        "n": 10,
+        "reward": 0.672,
+        "returned": 40,
+        "accepted": 6,
+        "new": 6,
+        "offtopic": 24,
         "duplicates": 10,
         "errors": 0,
         "empty": 0,
         "recent": [
-          0.0,
           0.056,
           0.54,
           0.0,
           0.0,
           0.0,
           0.0,
-          0.0
+          0.0,
+          0.048
         ],
         "best_mean": 0.156
       },
@@ -2897,12 +2898,12 @@
         "best_mean": 0.016
       },
       "facet": {
-        "n": 7,
+        "n": 8,
         "reward": 0.042,
-        "returned": 21,
+        "returned": 25,
         "accepted": 0,
         "new": 0,
-        "offtopic": 13,
+        "offtopic": 17,
         "duplicates": 0,
         "errors": 0,
         "empty": 0,
@@ -2911,6 +2912,7 @@
           0.0,
           0.0,
           0.042,
+          0.0,
           0.0,
           0.0,
           0.0

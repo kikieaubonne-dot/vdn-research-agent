@@ -2523,6 +2523,42 @@
   "https://github.com/timhendriks93/blender-servo-animation": {
    "id": "vdn-6cc6c1a60cce",
    "path": "knowledge/animation/6cc6c1a60cce-timhendriks93-blender-servo-animation-export-your.md"
+  },
+  "https://devforum.roblox.com/t/2003767": {
+   "id": "vdn-da5eaa8c432f",
+   "path": "knowledge/lighting/da5eaa8c432f-lighting-brightness-problem.md"
+  },
+  "https://devforum.roblox.com/t/2659788": {
+   "id": "vdn-fd50ea9a804e",
+   "path": "knowledge/lighting/fd50ea9a804e-lighting-brightness-issue.md"
+  },
+  "https://devforum.roblox.com/t/350822": {
+   "id": "vdn-a4b03113a34a",
+   "path": "knowledge/lighting/a4b03113a34a-lighting-brightness-or-darkness-problem.md"
+  },
+  "https://devforum.roblox.com/t/14402": {
+   "id": "vdn-966df2a96361",
+   "path": "knowledge/lighting/966df2a96361-remove-backwards-lighting-with-high-brightness.md"
+  },
+  "https://github.com/techposts/ambisense": {
+   "id": "vdn-5d76b1177a4b",
+   "path": "knowledge/lighting/5d76b1177a4b-techposts-ambisense-ambisense-radar-controlled-led.md"
+  },
+  "https://github.com/3c0tr/litwithparticles": {
+   "id": "vdn-af3efe7c444f",
+   "path": "knowledge/lighting/af3efe7c444f-3c0tr-litwithparticles-an-unique-2d-texel-lighting.md"
+  },
+  "https://github.com/femtoblacksmith/image-brightness-analyzer": {
+   "id": "vdn-ab23fd2731c3",
+   "path": "knowledge/lighting/ab23fd2731c3-femtoblacksmith-image-brightness-analyzer-measure.md"
+  },
+  "https://github.com/m7medpro/smart-lighting-system-manger": {
+   "id": "vdn-290bde7d8356",
+   "path": "knowledge/lighting/290bde7d8356-m7medpro-smart-lighting-system-manger-an-endtoend.md"
+  },
+  "https://devforum.roblox.com/t/591342": {
+   "id": "vdn-691e199d072d",
+   "path": "knowledge/animation/691e199d072d-flashlight-i-made.md"
   }
  },
  "fingerprints": {
@@ -5584,6 +5620,19 @@
   "505a47adf29c7a17": "vdn-6cc6c1a60cce",
   "ea396614ad0fdde2": "vdn-6cc6c1a60cce",
   "855dcd3131165f69": "vdn-6cc6c1a60cce",
-  "471c7091af125414": "vdn-6cc6c1a60cce"
+  "471c7091af125414": "vdn-6cc6c1a60cce",
+  "e6c27b9fb6da46a1": "vdn-da5eaa8c432f",
+  "80a0d3c2e5b4e2c7": "vdn-da5eaa8c432f",
+  "496bd42d88ea4995": "vdn-fd50ea9a804e",
+  "67bc7eb10f32dd21": "vdn-fd50ea9a804e",
+  "709ddfe1a1374362": "vdn-fd50ea9a804e",
+  "5ee5a5fb2c448290": "vdn-a4b03113a34a",
+  "13a7307c02e9c815": "vdn-a4b03113a34a",
+  "502a799c964636ce": "vdn-966df2a96361",
+  "f320c6826cfaabcb": "vdn-af3efe7c444f",
+  "669aa5b93c34bbef": "vdn-af3efe7c444f",
+  "1d5ff84c75a7fb2f": "vdn-ab23fd2731c3",
+  "94be8634780f3043": "vdn-ab23fd2731c3",
+  "5b439512eba01625": "vdn-290bde7d8356"
  }
 }

@@ -50,7 +50,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/4c01cb4a85c6-set-first-person-arms-transparency-back-to-transpa|Set first person arms transparency back to transparent]] — niv. 2 · conf. faible — « bodyPart.LocalTransparencyModifier = bodyPart.Transparency »
 - [[animation/d51bdb3acdf3-setting-up-an-r15-block-rig-for-modelling-blender|Setting up an R15 Block Rig for Modelling (Blender 2.8x+)]] — niv. 2 · conf. faible — « In this short guide we will walk through the process of setting up and creating models to fit the R15 Block rig. »
 
-## Candidat (106)
+## Candidat (107)
 
 - [[animation/bc5d173890e9-animation-blending-issue|Animation Blending Issue]] — niv. 1 · conf. faible — « You need to change the animation track’s priority via Enum.AnimationPriority »
 - [[animation/49bb7932b65f-animation-events|Animation events]] — niv. 1 · conf. faible — « You can define animation **event markers** across the timeline span and use `Class.AnimationTrack:GetMarkerReachedSignal()|GetMarkerReachedS… »
@@ -102,6 +102,7 @@ Classement : statut, puis confiance, puis niveau de la source (1 = doc officiell
 - [[animation/1793c3ecde46-do-i-export-the-rig-from-blender-when-animating|Do i export the rig from blender when animating?]] — niv. 2 · conf. faible — « The default animations dont work on my r15 rig, if i animate in blender, do i make a seperate rig in blender and export that to studio aswel… »
 - [[animation/134b33f1a7ce-dragger-setting-that-uses-only-model-primary-part|Dragger setting that uses only model primary part for collision checking]] — niv. 2 · conf. faible — « There should be a toggleable setting that causes move tools to use the bounding box of the primary part of the model for all collision calcu… »
 - [[animation/90e57905cb55-fps-tools-using-viewmodels-tutorial-with-working-a|FPS Tools Using ViewModels Tutorial (With Working ADS!)[R6/R15 Compatible]]] — niv. 2 · conf. faible — « Step 2: Coding the ViewModel & Creating Basic Animation »
+- [[animation/691e199d072d-flashlight-i-made|Flashlight I made]] — niv. 2 · conf. faible — « Won’t be a brick spam anymore if you turned it into a union, export it as an obj file and import it back as a mesh part. »
 - [[animation/8452dd0a0624-free-r15-blender-rig-for-animation|Free R15 Blender Rig for Animation]] — niv. 2 · conf. faible — « Nice job making this rig bro, way easier to use than paint rig »
 - [[animation/5202c19072b5-help-with-animator|Help with Animator]] — niv. 2 · conf. faible — « For that you can use the animation track returned by the load animation like in the code sample and it should work. »
 - [[animation/5f1688bf0fe7-help-with-setting-up-r15-rig-for-modelling|Help with setting up r15 rig for modelling]] — niv. 2 · conf. faible — « I’m trying to make custom accessories for a game so I followed an “old” tutorial on how to set up a rig for modelling but I realized that fo… »

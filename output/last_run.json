@@ -1,124 +1,154 @@
 {
-  "started_utc": "2027-01-02T06:22:35+00:00",
+  "started_utc": "2027-01-02T14:30:58+00:00",
   "version": "5.0",
   "queries": 1,
   "trials": 3,
   "returned": 12,
-  "fetched": 6,
-  "accepted": 5,
-  "created": 5,
+  "fetched": 8,
+  "accepted": 1,
+  "created": 1,
   "updated": 0,
-  "duplicates": 6,
-  "rejected": 1,
+  "duplicates": 4,
+  "rejected": 7,
   "errors": [],
   "rejection_reasons": {
-    "bruit : début du texte : « looking for »": 1
+    "pas assez de contenu technique": 6,
+    "hors sujet": 5,
+    "aucun lien avec Roblox ou la chaîne Blender": 4
   },
   "trials_detail": [
     {
       "provider": "roblox_docs",
-      "topic": "blender_animation",
+      "topic": "fp_hands",
       "origin": "seed",
       "strategy": "synonyms",
-      "query": "Blender animator export",
+      "query": "hands torch animation",
       "returned": 4,
-      "accepted": 1,
-      "new": 1,
+      "accepted": 0,
+      "new": 0,
       "updated": 0,
-      "duplicates": 3,
+      "duplicates": 4,
       "offtopic": 0,
       "error": null,
-      "technical_mean": 1.0,
-      "duration_s": 1.13,
-      "reward": 0.55
+      "technical_mean": 0.0,
+      "duration_s": 0.01,
+      "reward": 0.0
     },
     {
       "provider": "devforum",
-      "topic": "blender_animation",
+      "topic": "fp_hands",
       "origin": "seed",
       "strategy": "terms",
-      "query": "Blender animation export",
+      "query": "hands flashlight animation",
       "returned": 4,
       "accepted": 1,
       "new": 1,
       "updated": 0,
-      "duplicates": 2,
-      "offtopic": 1,
+      "duplicates": 0,
+      "offtopic": 3,
       "error": null,
-      "technical_mean": 0.36,
-      "duration_s": 3.11,
-      "reward": 0.244
+      "technical_mean": 0.12,
+      "duration_s": 5.73,
+      "reward": 0.048
     },
     {
       "provider": "github",
-      "topic": "blender_animation",
+      "topic": "fp_hands",
       "origin": "seed",
-      "strategy": "terms",
-      "query": "Blender animation export",
+      "strategy": "facet",
+      "query": "hands flashlight animation settings",
       "returned": 4,
-      "accepted": 3,
-      "new": 3,
+      "accepted": 0,
+      "new": 0,
       "updated": 0,
-      "duplicates": 1,
-      "offtopic": 0,
+      "duplicates": 0,
+      "offtopic": 4,
       "error": null,
-      "technical_mean": 0.893,
-      "duration_s": 5.53,
-      "reward": 0.8072
+      "technical_mean": 0.0,
+      "duration_s": 7.86,
+      "reward": 0.0
     }
   ],
   "created_notes": [
     {
-      "id": "vdn-1003e6288e8f",
-      "path": "knowledge/animation/1003e6288e8f-export-character-model.md",
-      "status": "documente",
-      "topic": "blender_animation",
-      "query": "Blender animation export Roblox",
-      "url": "https://create.roblox.com/docs/art/characters/creating/export-character"
-    },
-    {
-      "id": "vdn-c76ab9b60311",
-      "path": "knowledge/animation/c76ab9b60311-how-to-export-blender-camera-animation.md",
+      "id": "vdn-691e199d072d",
+      "path": "knowledge/animation/691e199d072d-flashlight-i-made.md",
       "status": "candidat",
-      "topic": "blender_animation",
-      "query": "Blender animation export Roblox",
-      "url": "https://devforum.roblox.com/t/3117215"
-    },
-    {
-      "id": "vdn-87dcbea60369",
-      "path": "knowledge/animation/87dcbea60369-theloneplant-blender-spritesheets-a-blender-plugin.md",
-      "status": "candidat",
-      "topic": "blender_animation",
-      "query": "Blender animation export Roblox",
-      "url": "https://github.com/theloneplant/blender-spritesheets"
-    },
-    {
-      "id": "vdn-b17ef9fbcfd9",
-      "path": "knowledge/animation/b17ef9fbcfd9-jgernandt-blender-hkx-a-blender-addon-to-import-ex.md",
-      "status": "candidat",
-      "topic": "blender_animation",
-      "query": "Blender animation export Roblox",
-      "url": "https://github.com/jgernandt/blender-hkx"
-    },
-    {
-      "id": "vdn-6cc6c1a60cce",
-      "path": "knowledge/animation/6cc6c1a60cce-timhendriks93-blender-servo-animation-export-your.md",
-      "status": "candidat",
-      "topic": "blender_animation",
-      "query": "Blender animation export Roblox",
-      "url": "https://github.com/timhendriks93/blender-servo-animation"
+      "topic": "fp_hands",
+      "query": "hands flashlight animation",
+      "url": "https://devforum.roblox.com/t/591342"
     }
   ],
   "rejected_candidates": [
     {
-      "topical": 1.0,
-      "technical": 0.44,
+      "topical": 0.833,
+      "technical": 0.04,
       "roblox": true,
-      "noise": [
-        "début du texte : « looking for »"
-      ],
+      "noise": [],
       "reasons": [
-        "bruit : début du texte : « looking for »"
+        "pas assez de contenu technique (0.04)"
+      ]
+    },
+    {
+      "topical": 0.333,
+      "technical": 0.2,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.333 < 0.5)"
+      ]
+    },
+    {
+      "topical": 0.5,
+      "technical": 0.0,
+      "roblox": true,
+      "noise": [],
+      "reasons": [
+        "pas assez de contenu technique (0.0)"
+      ]
+    },
+    {
+      "topical": 0.167,
+      "technical": 0.0,
+      "roblox": false,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.167 < 0.5)",
+        "aucun lien avec Roblox ou la chaîne Blender",
+        "pas assez de contenu technique (0.0)"
+      ]
+    },
+    {
+      "topical": 0.167,
+      "technical": 0.0,
+      "roblox": false,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.167 < 0.5)",
+        "aucun lien avec Roblox ou la chaîne Blender",
+        "pas assez de contenu technique (0.0)"
+      ]
+    },
+    {
+      "topical": 0.167,
+      "technical": 0.0,
+      "roblox": false,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.167 < 0.5)",
+        "aucun lien avec Roblox ou la chaîne Blender",
+        "pas assez de contenu technique (0.0)"
+      ]
+    },
+    {
+      "topical": 0.167,
+      "technical": 0.0,
+      "roblox": false,
+      "noise": [],
+      "reasons": [
+        "hors sujet (pertinence 0.167 < 0.5)",
+        "aucun lien avec Roblox ou la chaîne Blender",
+        "pas assez de contenu technique (0.0)"
       ]
     }
   ],
@@ -127,5 +157,5 @@
     "devforum",
     "github"
   ],
-  "finished_utc": "2027-01-02T06:22:45+00:00"
+  "finished_utc": "2027-01-02T14:31:12+00:00"
 }

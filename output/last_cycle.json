@@ -1,186 +1,202 @@
 {
   "schema": "vdn.cycle/1",
-  "started": "2027-01-02T06:22:03+00:00",
-  "finished": "2027-01-02T06:22:46+00:00",
+  "started": "2027-01-02T14:30:19+00:00",
+  "finished": "2027-01-02T14:31:13+00:00",
   "stop_reason": "cycle termine",
   "items": [
     {
-      "query": "forest atmosphere fog settings",
+      "query": "forest atmosphere fog settings step by step implementation tutorial code",
       "topic": "forest",
-      "depth": 1,
-      "origin": "relance",
+      "depth": 2,
+      "origin": "relance_lacune",
       "status": "done",
       "created": 0,
       "rejected": 8,
       "duplicates": 4,
       "fetched": 8,
       "notes": [],
-      "followups": [
-        {
-          "query": "forest atmosphere fog settings step by step implementation tutorial code",
-          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-          "topic": "forest"
-        }
-      ]
+      "followups": []
     },
     {
-      "query": "Lighting ClockTime",
+      "query": "Lighting Brightness",
       "topic": "lighting",
       "depth": 1,
       "origin": "relance",
       "status": "done",
-      "created": 3,
-      "rejected": 3,
+      "created": 8,
+      "rejected": 0,
       "duplicates": 4,
-      "fetched": 6,
+      "fetched": 8,
       "notes": [
         {
-          "id": "vdn-ef5b9ce37cba",
-          "path": "knowledge/lighting/ef5b9ce37cba-detect-lighting-clocktime.md",
+          "id": "vdn-da5eaa8c432f",
+          "path": "knowledge/lighting/da5eaa8c432f-lighting-brightness-problem.md",
+          "status": "candidat",
+          "topic": "lighting",
+          "query": "Lighting Brightness",
+          "url": "https://devforum.roblox.com/t/2003767",
+          "missing": [
+            "aucune etape exploitable"
+          ]
+        },
+        {
+          "id": "vdn-fd50ea9a804e",
+          "path": "knowledge/lighting/fd50ea9a804e-lighting-brightness-issue.md",
+          "status": "candidat",
+          "topic": "lighting",
+          "query": "Lighting Brightness",
+          "url": "https://devforum.roblox.com/t/2659788",
+          "missing": [
+            "aucune limite Roblox citee",
+            "aucune etape exploitable"
+          ]
+        },
+        {
+          "id": "vdn-a4b03113a34a",
+          "path": "knowledge/lighting/a4b03113a34a-lighting-brightness-or-darkness-problem.md",
           "status": "documente",
           "topic": "lighting",
-          "query": "Lighting ClockTime",
-          "url": "https://devforum.roblox.com/t/1662018",
+          "query": "Lighting Brightness",
+          "url": "https://devforum.roblox.com/t/350822",
           "missing": [
             "aucune limite Roblox citee"
           ]
         },
         {
-          "id": "vdn-fdbfe1cd55f0",
-          "path": "knowledge/lighting/fdbfe1cd55f0-accessing-a-folder-in-lighting-matching-the-curren.md",
-          "status": "documente",
+          "id": "vdn-966df2a96361",
+          "path": "knowledge/lighting/966df2a96361-remove-backwards-lighting-with-high-brightness.md",
+          "status": "candidat",
           "topic": "lighting",
-          "query": "Lighting ClockTime",
-          "url": "https://devforum.roblox.com/t/575696",
+          "query": "Lighting Brightness",
+          "url": "https://devforum.roblox.com/t/14402",
           "missing": [
-            "aucun parametre chiffre dans la source"
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee",
+            "aucune etape exploitable"
           ]
         },
         {
-          "id": "vdn-05e58d7435f5",
-          "path": "knowledge/lighting/05e58d7435f5-how-to-slowly-change-lighting-brightness-depending.md",
+          "id": "vdn-5d76b1177a4b",
+          "path": "knowledge/lighting/5d76b1177a4b-techposts-ambisense-ambisense-radar-controlled-led.md",
           "status": "candidat",
           "topic": "lighting",
-          "query": "Lighting ClockTime",
-          "url": "https://devforum.roblox.com/t/3163039",
+          "query": "Lighting Brightness",
+          "url": "https://github.com/techposts/ambisense",
           "missing": [
+            "aucune limite Roblox citee"
+          ]
+        },
+        {
+          "id": "vdn-af3efe7c444f",
+          "path": "knowledge/lighting/af3efe7c444f-3c0tr-litwithparticles-an-unique-2d-texel-lighting.md",
+          "status": "candidat",
+          "topic": "lighting",
+          "query": "Lighting Brightness",
+          "url": "https://github.com/3c0tr/litwithparticles",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune etape exploitable"
+          ]
+        },
+        {
+          "id": "vdn-ab23fd2731c3",
+          "path": "knowledge/lighting/ab23fd2731c3-femtoblacksmith-image-brightness-analyzer-measure.md",
+          "status": "candidat",
+          "topic": "lighting",
+          "query": "Lighting Brightness",
+          "url": "https://github.com/femtoblacksmith/image-brightness-analyzer",
+          "missing": [
+            "aucun parametre chiffre dans la source",
+            "aucune limite Roblox citee",
+            "aucune etape exploitable"
+          ]
+        },
+        {
+          "id": "vdn-290bde7d8356",
+          "path": "knowledge/lighting/290bde7d8356-m7medpro-smart-lighting-system-manger-an-endtoend.md",
+          "status": "candidat",
+          "topic": "lighting",
+          "query": "Lighting Brightness",
+          "url": "https://github.com/m7medpro/smart-lighting-system-manger",
+          "missing": [
+            "aucune limite Roblox citee",
             "aucune etape exploitable"
           ]
         }
       ],
       "followups": [
         {
-          "query": "Lighting ClockTime settings",
-          "reason": "lacune : aucun parametre chiffre dans la source (vdn-fdbfe1cd55f0)",
+          "query": "Lighting Brightness tutorial",
+          "reason": "lacune : aucune etape exploitable (vdn-da5eaa8c432f)",
           "topic": "lighting"
         },
         {
-          "query": "Lighting ClockTime tutorial",
-          "reason": "lacune : aucune etape exploitable (vdn-05e58d7435f5)",
-          "topic": "lighting"
-        },
-        {
-          "query": "Lighting ClockTime step by step implementation tutorial code",
-          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+          "query": "Lighting Brightness settings",
+          "reason": "lacune : aucun parametre chiffre dans la source (vdn-966df2a96361)",
           "topic": "lighting"
         }
       ]
     },
     {
-      "query": "snow MaterialVariant settings step by step implementation tutorial code",
+      "query": "snow accumulation mesh settings step by step implementation tutorial code",
       "topic": "snow",
       "depth": 2,
       "origin": "relance_lacune",
       "status": "done",
       "created": 0,
-      "rejected": 5,
-      "duplicates": 7,
-      "fetched": 5,
+      "rejected": 7,
+      "duplicates": 5,
+      "fetched": 7,
       "notes": [],
       "followups": []
     },
     {
-      "query": "Blender animation export Roblox",
-      "topic": "blender_animation",
+      "query": "hands flashlight animation",
+      "topic": "fp_hands",
       "depth": 0,
       "origin": "seed",
       "status": "done",
-      "created": 5,
-      "rejected": 1,
-      "duplicates": 6,
-      "fetched": 6,
+      "created": 1,
+      "rejected": 7,
+      "duplicates": 4,
+      "fetched": 8,
       "notes": [
         {
-          "id": "vdn-1003e6288e8f",
-          "path": "knowledge/animation/1003e6288e8f-export-character-model.md",
-          "status": "documente",
-          "topic": "blender_animation",
-          "query": "Blender animation export Roblox",
-          "url": "https://create.roblox.com/docs/art/characters/creating/export-character",
+          "id": "vdn-691e199d072d",
+          "path": "knowledge/animation/691e199d072d-flashlight-i-made.md",
+          "status": "candidat",
+          "topic": "fp_hands",
+          "query": "hands flashlight animation",
+          "url": "https://devforum.roblox.com/t/591342",
           "missing": [
             "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee"
-          ]
-        },
-        {
-          "id": "vdn-c76ab9b60311",
-          "path": "knowledge/animation/c76ab9b60311-how-to-export-blender-camera-animation.md",
-          "status": "candidat",
-          "topic": "blender_animation",
-          "query": "Blender animation export Roblox",
-          "url": "https://devforum.roblox.com/t/3117215",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee"
-          ]
-        },
-        {
-          "id": "vdn-87dcbea60369",
-          "path": "knowledge/animation/87dcbea60369-theloneplant-blender-spritesheets-a-blender-plugin.md",
-          "status": "candidat",
-          "topic": "blender_animation",
-          "query": "Blender animation export Roblox",
-          "url": "https://github.com/theloneplant/blender-spritesheets",
-          "missing": [
-            "aucun parametre chiffre dans la source",
-            "aucune limite Roblox citee"
-          ]
-        },
-        {
-          "id": "vdn-b17ef9fbcfd9",
-          "path": "knowledge/animation/b17ef9fbcfd9-jgernandt-blender-hkx-a-blender-addon-to-import-ex.md",
-          "status": "candidat",
-          "topic": "blender_animation",
-          "query": "Blender animation export Roblox",
-          "url": "https://github.com/jgernandt/blender-hkx",
-          "missing": [
-            "aucun parametre chiffre dans la source"
-          ]
-        },
-        {
-          "id": "vdn-6cc6c1a60cce",
-          "path": "knowledge/animation/6cc6c1a60cce-timhendriks93-blender-servo-animation-export-your.md",
-          "status": "candidat",
-          "topic": "blender_animation",
-          "query": "Blender animation export Roblox",
-          "url": "https://github.com/timhendriks93/blender-servo-animation",
-          "missing": [
-            "aucun parametre chiffre dans la source"
+            "aucune limite Roblox citee",
+            "aucune etape exploitable"
           ]
         }
       ],
       "followups": [
         {
-          "query": "Blender animation export settings",
-          "reason": "lacune : aucun parametre chiffre dans la source (vdn-1003e6288e8f)",
-          "topic": "blender_animation"
+          "query": "hands flashlight animation settings",
+          "reason": "lacune : aucun parametre chiffre dans la source (vdn-691e199d072d)",
+          "topic": "fp_hands"
+        },
+        {
+          "query": "hands flashlight animation tutorial",
+          "reason": "lacune : aucune etape exploitable (vdn-691e199d072d)",
+          "topic": "fp_hands"
+        },
+        {
+          "query": "hands flashlight animation step by step implementation tutorial code",
+          "reason": "sources pertinentes mais sans etapes techniques suffisantes",
+          "topic": "fp_hands"
         }
       ]
     }
   ],
-  "created": 8,
-  "fetched": 25,
-  "rejected": 17,
+  "created": 9,
+  "fetched": 31,
+  "rejected": 22,
   "followups_added": 5,
   "seeded": 0,
   "recovered": 0,
@@ -188,41 +204,34 @@
   "lock_taken_over": false,
   "queue": {
     "counts": {
-      "pending": 46,
+      "pending": 47,
       "running": 0,
-      "done": 466,
+      "done": 467,
       "failed": 0,
       "skipped": 0
     },
     "daily": {
       "date": "2027-01-02",
-      "items": 4,
-      "fetch": 25
+      "items": 8,
+      "fetch": 56
     },
     "next": [
       {
-        "query": "forest atmosphere fog settings step by step implementation tutorial code",
-        "topic": "forest",
-        "priority": 8.5,
-        "depth": 2,
-        "origin": "relance_lacune"
-      },
-      {
-        "query": "Lighting Brightness",
+        "query": "Future lighting night tutorial",
         "topic": "lighting",
         "priority": 8.5,
         "depth": 1,
         "origin": "relance"
       },
       {
-        "query": "snow accumulation mesh settings step by step implementation tutorial code",
+        "query": "snow footprints decal Roblox Studio implementation compatibility step by step implementation tutorial code",
         "topic": "snow",
         "priority": 8.0,
         "depth": 2,
         "origin": "relance_lacune"
       },
       {
-        "query": "hands flashlight animation",
+        "query": "arms Motor6D viewmodel",
         "topic": "fp_hands",
         "priority": 8.0,
         "depth": 0,
@@ -231,6 +240,13 @@
       {
         "query": "triangle count performance",
         "topic": "performance",
+        "priority": 8.0,
+        "depth": 0,
+        "origin": "seed"
+      },
+      {
+        "query": "terrain MaterialVariant custom",
+        "topic": "terrain",
         "priority": 8.0,
         "depth": 0,
         "origin": "seed"

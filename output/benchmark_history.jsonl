@@ -194,3 +194,4 @@
 {"utc": "2027-01-01T23:41:29+00:00", "fingerprint": "5af458231264", "metrics": {"relevance_f1": 0.762, "relevance_precision": 0.667, "rag_hit_at_3": 0.9, "rag_mrr": 0.8, "negatives_clean": 1.0, "planner_ok": 1.0}}
 {"utc": "2027-01-02T06:22:46+00:00", "fingerprint": "5af458231264", "metrics": {"relevance_f1": 0.762, "relevance_precision": 0.667, "rag_hit_at_3": 0.9, "rag_mrr": 0.8, "negatives_clean": 1.0, "planner_ok": 1.0}}
 {"utc": "2027-01-02T10:38:07+00:00", "fingerprint": "5af458231264", "metrics": {"relevance_f1": 0.762, "relevance_precision": 0.667, "rag_hit_at_3": 0.9, "rag_mrr": 0.8, "negatives_clean": 1.0, "planner_ok": 1.0}}
+{"utc": "2027-01-02T14:31:13+00:00", "fingerprint": "5af458231264", "metrics": {"relevance_f1": 0.762, "relevance_precision": 0.667, "rag_hit_at_3": 0.9, "rag_mrr": 0.8, "negatives_clean": 1.0, "planner_ok": 1.0}}

@@ -2072,20 +2072,19 @@
       "depth": 0,
       "parent": null,
       "reason": "requete de base du sujet",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-15T20:12:16+00:00",
-      "updated": "2026-12-26T18:06:07+00:00",
+      "updated": "2027-01-02T14:31:12+00:00",
       "result": {
         "returned": 12,
         "fetched": 8,
-        "created": 2,
-        "rejected": 6,
-        "duplicates": 0,
+        "created": 1,
+        "rejected": 7,
+        "duplicates": 4,
         "updated": 0,
         "notes": [
-          "vdn-c5e3853e32ee",
-          "vdn-56c111b389f7"
+          "vdn-691e199d072d"
         ],
         "followups": [
           "hands flashlight animation settings",
@@ -2094,8 +2093,8 @@
         ],
         "errors": 0
       },
-      "started_ts": 1795274647.8809092,
-      "finished_ts": 1795274658.4894044
+      "started_ts": 1798900258.6486037,
+      "finished_ts": 1798900272.2995005
     },
     "2db072073b5322ec": {
       "key": "2db072073b5322ec",
@@ -3695,23 +3694,23 @@
       "depth": 2,
       "parent": "afc374ed09840c9c",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-11-18T18:52:55+00:00",
-      "updated": "2027-01-02T06:22:17+00:00",
+      "updated": "2027-01-02T14:30:33+00:00",
       "result": {
         "returned": 12,
         "fetched": 8,
         "created": 0,
         "rejected": 8,
-        "duplicates": 3,
+        "duplicates": 4,
         "updated": 0,
         "notes": [],
         "followups": [],
         "errors": 0
       },
-      "started_ts": 1795219190.7040315,
-      "finished_ts": 1795219203.5665655
+      "started_ts": 1798900219.3004982,
+      "finished_ts": 1798900233.532235
     },
     "197e12f70aa1401f": {
       "key": "197e12f70aa1401f",
@@ -5074,10 +5073,10 @@
       "depth": 1,
       "parent": "0e24a017125fd352",
       "reason": "lacune : aucun parametre chiffre dans la source (vdn-c5e3853e32ee)",
-      "status": "done",
+      "status": "pending",
       "attempts": 0,
       "created": "2026-11-21T15:24:18+00:00",
-      "updated": "2026-11-27T05:04:47+00:00",
+      "updated": "2027-01-02T14:31:12+00:00",
       "result": {
         "returned": 12,
         "fetched": 8,
@@ -5103,10 +5102,10 @@
       "depth": 1,
       "parent": "0e24a017125fd352",
       "reason": "lacune : aucune etape exploitable (vdn-56c111b389f7)",
-      "status": "done",
+      "status": "pending",
       "attempts": 0,
       "created": "2026-11-21T15:24:18+00:00",
-      "updated": "2026-11-27T15:08:01+00:00",
+      "updated": "2027-01-02T14:31:12+00:00",
       "result": {
         "returned": 12,
         "fetched": 8,
@@ -5130,10 +5129,10 @@
       "depth": 1,
       "parent": "0e24a017125fd352",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "done",
+      "status": "pending",
       "attempts": 0,
       "created": "2026-11-21T15:24:18+00:00",
-      "updated": "2026-11-27T23:28:54+00:00",
+      "updated": "2027-01-02T14:31:12+00:00",
       "result": {
         "returned": 12,
         "fetched": 8,
@@ -14324,11 +14323,35 @@
       "depth": 1,
       "parent": "86c3ffd38ee265dc",
       "reason": "API citee par la source : Lighting.Brightness (vdn-995486401e44)",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-27T20:41:56+00:00",
-      "updated": "2026-12-27T20:41:56+00:00",
-      "result": null
+      "updated": "2027-01-02T14:30:47+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 8,
+        "created": 8,
+        "rejected": 0,
+        "duplicates": 4,
+        "updated": 0,
+        "notes": [
+          "vdn-da5eaa8c432f",
+          "vdn-fd50ea9a804e",
+          "vdn-a4b03113a34a",
+          "vdn-966df2a96361",
+          "vdn-5d76b1177a4b",
+          "vdn-af3efe7c444f",
+          "vdn-ab23fd2731c3",
+          "vdn-290bde7d8356"
+        ],
+        "followups": [
+          "Lighting Brightness tutorial",
+          "Lighting Brightness settings"
+        ],
+        "errors": 0
+      },
+      "started_ts": 1798900233.5543585,
+      "finished_ts": 1798900247.091229
     },
     "aeb8560f37177bf7": {
       "key": "aeb8560f37177bf7",
@@ -14827,11 +14850,23 @@
       "depth": 2,
       "parent": "c4dc0e6c88df8337",
       "reason": "sources pertinentes mais sans etapes techniques suffisantes",
-      "status": "pending",
+      "status": "done",
       "attempts": 0,
       "created": "2026-12-31T18:48:37+00:00",
-      "updated": "2026-12-31T18:48:37+00:00",
-      "result": null
+      "updated": "2027-01-02T14:30:58+00:00",
+      "result": {
+        "returned": 12,
+        "fetched": 7,
+        "created": 0,
+        "rejected": 7,
+        "duplicates": 5,
+        "updated": 0,
+        "notes": [],
+        "followups": [],
+        "errors": 0
+      },
+      "started_ts": 1798900247.1137369,
+      "finished_ts": 1798900258.6263554
     },
     "6ba7932e3330ebf7": {
       "key": "6ba7932e3330ebf7",
@@ -14922,11 +14957,41 @@
       "created": "2027-01-02T06:22:26+00:00",
       "updated": "2027-01-02T06:22:26+00:00",
       "result": null
+    },
+    "d7bab40796435d12": {
+      "key": "d7bab40796435d12",
+      "topic": "lighting",
+      "query": "Lighting Brightness tutorial",
+      "priority": 8.0,
+      "origin": "relance",
+      "depth": 2,
+      "parent": "6d4b515b539d607b",
+      "reason": "lacune : aucune etape exploitable (vdn-da5eaa8c432f)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2027-01-02T14:30:47+00:00",
+      "updated": "2027-01-02T14:30:47+00:00",
+      "result": null
+    },
+    "b543711a67a3e28b": {
+      "key": "b543711a67a3e28b",
+      "topic": "lighting",
+      "query": "Lighting Brightness settings",
+      "priority": 8.0,
+      "origin": "relance",
+      "depth": 2,
+      "parent": "6d4b515b539d607b",
+      "reason": "lacune : aucun parametre chiffre dans la source (vdn-966df2a96361)",
+      "status": "pending",
+      "attempts": 0,
+      "created": "2027-01-02T14:30:47+00:00",
+      "updated": "2027-01-02T14:30:47+00:00",
+      "result": null
     }
   },
   "daily": {
     "date": "2027-01-02",
-    "items": 4,
-    "fetch": 25
+    "items": 8,
+    "fetch": 56
   }
 }
